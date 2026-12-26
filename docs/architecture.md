@@ -4,7 +4,9 @@ How the program is put together: what happens at start, which threads exist, and
 
 The code keeps the names and comments it was written with, in Portuguese. Function addresses in the comments, such as `FUN_0044e5a0` or `14018ff40`, point to the matching routine in the original executables.
 
-## 1. One Tree, Three Programs
+## 1. One Tree, Five Packages
+
+The five packages contain three different programs, because the installer and the ZIP of the same version carry the same `Everything.exe`, as in the originals.
 
 | Macro | Values | Effect |
 |---|---|---|

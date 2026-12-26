@@ -15,13 +15,13 @@ How the reconstruction was compared with the original programs, what came out, a
 | `Everything-1.5.0.1424b.x64-Setup.exe` | 3,071,656 | `ca2b380da56fbbe4a52332ec451a5c88c36d98c795be01f6f43730bb6db86652` |
 | `Everything-1.5.0.1424b.x64.zip` | 3,595,416 | `f8e5d907305fc1aff288ad4d722548f36a1ef8c3389933b1fbc935dba7083084` |
 
-`Everything.exe` inside them:
+`Everything.exe` inside them. The installer and the ZIP of the same version carry the same file:
 
-| Edition | Bytes | SHA-256 |
+| Packages | Bytes | SHA-256 |
 |---|---:|---|
-| 1.4 | 1,785,000 | `d38f48dd60de6b10f9a132718ccbfddc171a7a7d1cc88ef2e4ce73c0c43dcd5f` |
-| 1.4 Lite | 1,699,496 | `0d52220c71e87f2c12e08746fb09bb27c5ec34ff5a35e92f5e946bc2390ecb02` |
-| 1.5 | 5,146,280 | `4c994da9c376ce264fb4f0b8a46d76abad3ce160d0cb8aa85883867ebc725fd4` |
+| 1.4 Installer and ZIP | 1,785,000 | `d38f48dd60de6b10f9a132718ccbfddc171a7a7d1cc88ef2e4ce73c0c43dcd5f` |
+| 1.4 Lite Installer | 1,699,496 | `0d52220c71e87f2c12e08746fb09bb27c5ec34ff5a35e92f5e946bc2390ecb02` |
+| 1.5 Installer and ZIP | 5,146,280 | `4c994da9c376ce264fb4f0b8a46d76abad3ce160d0cb8aa85883867ebc725fd4` |
 
 They are not in this repository.
 

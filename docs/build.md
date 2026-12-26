@@ -14,8 +14,8 @@ The `bin` folder of WinLibs must be in `PATH`. The 64-bit package is enough: the
 ## 2. Commands
 
 ```powershell
-python build.py                               # three editions, setups and ZIPs
-python build.py 1.4-x86                       # one edition
+python build.py                               # the five packages
+python build.py 1.4-x86                       # the installer and the ZIP of 1.4
 python build.py 1.4-x86 1.5-x64 --exe-only    # only Everything.exe
 python build.py --tests                       # also the test programs
 python build.py --out D:\out                  # another output folder

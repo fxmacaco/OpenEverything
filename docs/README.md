@@ -1,6 +1,6 @@
 # Open Everything Documentation
 
-Guides and reference for the reconstruction of voidtools Everything 1.4.1.1032 and 1.5.0.1424b.
+Guides and reference for the reconstruction of five voidtools Everything packages: 1.4.1.1032 x86 (Installer, Portable ZIP, Lite Installer) and 1.5.0.1424b Beta x64 (Installer, Portable ZIP).
 
 ## Using it
 
