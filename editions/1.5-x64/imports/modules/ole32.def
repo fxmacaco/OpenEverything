@@ -1,0 +1,10 @@
+LIBRARY ole32.dll
+EXPORTS
+CLSIDFromString
+CoCreateInstance
+CoInitialize
+CoTaskMemFree
+CoUninitialize
+CreateStreamOnHGlobal
+DoDragDrop
+PropVariantClear

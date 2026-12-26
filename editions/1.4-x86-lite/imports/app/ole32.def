@@ -1,0 +1,12 @@
+LIBRARY ole32.dll
+EXPORTS
+CLSIDFromString@8
+CoCreateInstance@20
+CoInitialize@4
+CoInitializeEx@8
+CoTaskMemFree@4
+CoUninitialize@0
+CreateStreamOnHGlobal@12
+DoDragDrop@16
+OleInitialize@4
+OleUninitialize@0

@@ -1,0 +1,5 @@
+/* gerado por extrai_res.py */
+LANGUAGE 0x09, 0x01
+101 ICON "res/grupo101.ico"
+1 16 "res/version1.bin"
+1 24 "res/manifest1.bin"

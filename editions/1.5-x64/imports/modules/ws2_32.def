@@ -1,0 +1,14 @@
+LIBRARY ws2_32.dll
+EXPORTS
+FreeAddrInfoW
+GetAddrInfoW
+WSAAsyncSelect
+WSACleanup
+WSAGetLastError
+WSAStartup
+closesocket
+connect
+recv
+send
+setsockopt
+socket

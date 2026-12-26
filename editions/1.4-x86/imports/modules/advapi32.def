@@ -1,0 +1,20 @@
+LIBRARY advapi32.dll
+EXPORTS
+AllocateAndInitializeSid@44
+CheckTokenMembership@12
+CloseServiceHandle@4
+ControlService@12
+CreateServiceW@52
+DeleteService@4
+FreeSid@4
+GetTokenInformation@20
+OpenSCManagerW@12
+OpenServiceW@12
+QueryServiceConfigW@16
+QueryServiceStatus@8
+RegDeleteKeyW@8
+RegQueryValueW@16
+RegisterServiceCtrlHandlerExW@12
+SetServiceStatus@8
+StartServiceCtrlDispatcherW@4
+StartServiceW@12

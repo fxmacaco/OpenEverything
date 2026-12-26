@@ -1,0 +1,14 @@
+/* gerado por extrai_res.py */
+LANGUAGE 0x09, 0x01
+102 BITMAP "res/bmp102.bmp"
+103 10 "res/rcdata103.bin"
+104 10 "res/rcdata104.bin"
+105 10 "res/rcdata105.bin"
+106 10 "res/rcdata106.bin"
+107 10 "res/rcdata107.bin"
+108 10 "res/rcdata108.bin"
+109 10 "res/rcdata109.bin"
+110 10 "res/rcdata110.bin"
+101 ICON "res/grupo101.ico"
+1 16 "res/version1.bin"
+1 24 "res/manifest1.bin"
