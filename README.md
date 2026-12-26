@@ -9,6 +9,10 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="assets/fx.webp" alt="fx" height="150" />
+</p>
+
 **Open Everything: the voidtools Everything file search, but open source.**
 
 Everything is a Windows program that finds files by name as you type. This repository is a reconstruction of five of its Windows packages, 1.4.1.1032 x86 (Installer, Portable ZIP and Lite Installer) and 1.5.0.1424b Beta x64 (Installer and Portable ZIP), in plain C, written from the analysis of the original executables. It has its own index, search parser, regex engine, NTFS reader, service, servers, windows and installers.
@@ -57,6 +61,7 @@ OpenEverything/
 │   └── 1.5-x64/
 ├── tests/                  # test programs and side-by-side comparisons
 ├── docs/                   # guides and reference
+├── assets/                 # README image
 └── licenses/               # license of the original program
 ```
 
