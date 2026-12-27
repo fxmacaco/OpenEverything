@@ -1,0 +1,3777 @@
+1045	Polski	0	3776
+Everything
+Wersja %s
+Prawa autorskie © 2026 David Carpenter
+David Carpenter
+OK
+O %s
+Liczba elementów do posortowania: %d. Czy kontynuować?\nZbieranie danych i sortowanie może potrwać kilka minut.
+Potwierdź sortowanie
+Nie można utworzyć dziennika USN na woluminie \\\\.\\%c:
+Utwórz dziennik USN
+Nie można usunąć dziennika USN na partycji \\\\.\\%c:
+Usuń dziennik USN
+Nie można otworzyć woluminu \\\\.\\%c:
+Otwórz dziennik USN
+Zmiany zostały wprowadzone na serwerze ETP/FTP\nCzy chcesz zrestartować serwer ETP/FTP?
+Zrestartować serwer ETP/FTP?
+Ładowanie...
+Aktualizowanie...
+Sprawdzanie bazy danych...
+Nie można załadować utworzonej bazy danych: %s
+Ścieżka bazy danych nie istnieje
+Plik bazy danych nie istnieje
+Nie można otworzyć pliku bazy danych do odczytu
+Nie można skompresować strumienia bazy danych
+Baza danych nie jest prawidłową bazą danych programu Everything
+Nieobsługiwana wersja bazy danych %08x
+Nie można odczytać pliku bazy danych
+Baza danych jest nieaktualna
+Baza danych jest uszkodzona
+Usuwanie dziennika USN...
+Indeksowanie...
+Odpytywanie dziennika USN o %s (%c:)
+Tworzenie dziennika USN w %s (%c:)
+Skanowanie %s (%c:)
+Przydzielanie indeksów folderu...
+Sortowanie indeksów FRN folderów...
+Konwersja FRN-ów folderu nadrzędnego do wskazań folderów...
+Usuwanie osieroconych folderów...
+Znajdowanie wykluczonych folderów...
+Odbudowa indeksów folderów...
+Sortowanie nazw folderów...
+Ustawianie korekcji nazw folderów...
+Przydzielanie indeksów plików...
+Konwersja FRN-ów pliku do wskazań folderów...
+Usuwanie osieroconych plików...
+Sortowanie nazw plików...
+Obliczanie rozmiaru dekodowania...
+Zapisywanie na dysku...
+Nie znaleziono listy plików
+Nie udało się otworzyć listy plików
+Nie udało się zdekompresować strumienia kompresji listy plików
+Nie udało się otworzyć woluminu \\\\.\\%c: do odczytu
+Nie udało się otworzyć %c:\\ do odczytu
+Nie udało się sprawdzić lub utworzyć dziennika USN na \\\\.\\%c
+Nie udało się uzyskać informacji o woluminie %c:\\
+Lokalizacja bazy danych %s nie istnieje
+Nie udało się utworzyć pliku Everything.db.tmp w %s do zapisu
+Nie udało się zapisać do pliku Everything.db.tmp w %s
+Nie udało się skompresować bazy danych
+Nie udało się zastąpić pliku Everything.db plikiem Everything.db.tmp w %s
+Zapisywanie na dysku...
+Sortowanie...
+Łączenie z serwerem ETP...
+Uruchamianie Winsock...
+Połącz z serwerem ETP
+Nie udało się połączyć z %s.\n%s
+Nie udało się uruchomić Winsock.
+Uzyskiwanie nazwy hosta...
+Nie udało się uzyskać nazwy lokalnego hosta.
+Tworzenie gniazda sieciowego...
+Nie udało się utworzyć gniazda sieciowego.
+Wyszukiwanie %s...
+Nie udało się wyszukać hosta.
+Nie znaleziono hosta.
+Połączenie odrzucone.
+Podłączanie do %s...
+Nie udało się połączyć.
+Podłączono do %s oczekiwanie na odpowiedź...
+Połączenie zresetowane przez serwer.
+Żądanie nazwy komputera...
+Oczekiwanie na odpowiedź...
+Żądanie nazwy komputera nie powiodło się.
+Wysyłanie użytkownika...
+Nieprawidłowa nazwa użytkownika.
+Wysyłanie hasła...
+Nieprawidłowe hasło.
+Wysyłanie zapytania...
+Zapytanie do serwera ETP
+Nie udało się odpytać serwera ETP %s.\n%s
+Tworzenie wątku...
+Sprawdź aktualizacje
+Nie można sprawdzić aktualizacji: %s
+Nie udało się utworzyć wątku.
+Wysyłanie żądania wersji...
+Nie udało się wysłać żądania wersji.
+Nie udało się pobrać wersji.
+Nie znaleziono informacji o najnowszej wersji.
+Wyszukaj w Everything
+Wyszukiwanie
+Rozmiar całkowity
+Wolne miejsce
+Nazwa
+Ścieżka
+Rozmiar
+Data modyfikacji
+Nieautoryzowane
+Błąd
+Nie znaleziono
+Zostały wprowadzone zmiany na serwerze HTTP\nCzy chcesz zrestartować serwer HTTP?
+Zrestartować serwer HTTP?
+Dysk lokalny
+Dysk wymienny
+Pliki tekstowe TXT
+Wszystkie pliki
+KB
+&Nowe okno
+&Uruchom serwer HTTP
+&Uruchom serwer ETP/FTP
+&Połącz z serwerem ETP...
+&Opcje...
+&Wyjdź
+&Plik
+&Edycja
+&Szukaj
+&Narzędzia
+&Pomoc
+&Kopiuj tutaj
+&Przenieś tutaj
+&Utwórz skrót tutaj
+Anuluj
+1 wybrany element
+%s wybranych elementów
+1 element
+%s elementów
+Skocz do
+&Nowe okno
+&Zamknij okno
+&Wytnij
+&Kopiuj
+&Wklej
+&Zaznacz wszystko
+&Odwróć zaznaczenie
+&Powiększenie
+&Powiększ
+&Pomniejsz
+&Resetuj
+&Uwzględniaj wielkość liter
+&Uwzględniaj całe wyrazy
+&Uwzględniaj ścieżkę
+&Wyrażenia regularne
+&Uruchom serwer HTTP
+&Uruchom serwer ETP/FTP
+&Połącz z serwerem ETP...
+&Odłącz serwer ETP
+&Opcje...
+&Pomoc Everything
+&Strona domowa
+&Sprawdź aktualizacje...
+&O Everything
+Data modyfikacji
+Data utworzenia
+Data dostępu
+Atrybuty
+Kopiuj ścieżkę
+Kopiuj pełną nazwę
+Przeglądaj ścieżkę
+Przeglądaj
+Otwórz ścieżkę
+&Otwórz
+Czy na pewno chcesz otworzyć %d plików?
+Potwierdź otwarcie
+Opcje Everything
+Anuluj
+Zastosuj
+Ogólne
+Widok
+NTFS
+Serwer ETP/FTP
+Serwer HTTP
+Brak
+%s\n(domyślnie %s)
+Włączone
+Wyłączone
+Puste
+&Język:
+Ustaw język, którego Everything będzie używać do wyświetlania tekstu.\nWymaga restartu.
+Domyślny użytkownika
+&Sprawdź aktualizacje przy starcie
+Powiadom mnie, gdy dostępne są aktualizacje z %s.
+&Uruchom w tle
+Everything będzie zawsze działał w tle. Odznacz, aby został wyłączony po zamknięciu wszystkich okien.
+&Uruchamiaj Everything przy starcie systemu
+Automatycznie uruchamia "Everything" po zalogowaniu do Windows.\nUpewnij się, że opcja „Uruchom jako administrator” jest wyłączona, jeśli Everything nie uruchamia się po uruchomieniu systemu.
+&Pokazuj Everything w menu kontekstowym
+Dodaje element "Szukaj w Everything..." do menu kontekstowego.
+&Skrót w menu Start
+Umieszcza skrót do programu w menu Start systemu.
+&Skrót na Pulpicie
+Umieszcza skrót do programu na pulpicie.
+&Skrót szybkiego uruchamiania
+Umieszcza skrót do programu na pasku szybkiego uruchamiania.
+&Uwzględniaj ścieżkę, jeśli wyszukiwanie zawiera separator ścieżki
+Wyszukuje pełne ścieżki, gdy szukana fraza zawiera ukośnik odwrotny (\\).
+&Utwórz nowe okno podczas uruchamiania Everything
+Tworzy nowe okno lub pokazuje istniejące podczas uruchamiania Everything.
+&Zezwalaj na wiele instancji programu
+Tworzy nowy proces wyszukiwania za każdym razem, gdy uruchamiasz Everything.
+&Wyładuj bazę danych, gdy program jest nieaktywny
+Baza danych jest ładowana tylko, gdy otwarte jest przynajmniej jedno okno programu "Everything". Monitorowanie bazy danych odbywa się tylko, gdy jest ona załadowana. Baza danych jest aktualizowana w czasie ładowania i może to trwać kilka sekund.
+&Potwierdź duże sortowania
+Wyświetla okno dialogowe potwierdzenia przed wykonaniem dużego sortowania.
+&Zmiana klawisza skrótu nowego okna:
+Kombinacja klawiszy skrótu.\nKombinacją skrótu dla nowego okna mogą być:\nKlawisz Windows\nControl\nAlt\nShift
+&Klawisz skrótu nowego okna:
+Kod klawisza wirtualnego skrótu.
+Bezczynność
+Najniższy
+Poniżej normalnego
+Normalny
+Powyżej normalnego
+Wysoki
+Czasu rzeczywistego
+&Odśwież widok natychmiast po przewinięciu
+Odświeża widok natychmiast po przewinięciu. Włączenie może zmniejszyć wydajność przewijania.
+&Automatyczne przewijanie widoku przy zaznaczaniu
+Widok listy wyników będzie stopniowo przewijany, gdy przeciągasz kursorem zaznaczenie elementów poza widoczny obszar.
+&Pokaż podpowiedzi
+Wyświetla wyskakujące okienka podpowiedzi (takie, jak to).
+&Podświetl wiersz pod kursorem
+Podświetla wiersz po najechaniu na niego kursorem.
+&Pogrubiaj znalezione frazy
+Wyróżnia znalezione frazy w wynikach, pogrubiając ich czcionkę.
+&Pokaż wybrany element na pasku stanu
+Pokazuje szczegóły wybranego pliku lub folderu na pasku stanu.
+&Priorytet ładowania ikon:
+Priorytet wątku ładowania ikon.
+&Maks. rozmiar cache ikon:
+Maksymalny rozmiar indeksów ikon systemu do buforowania, w kilobajtach. 0 = bez limitu.
+&Priorytet ładowania info. o plikach:
+Priorytet wątku ładowania informacji o plikach (rozszerzenie, atrybuty itp.).
+&Maks. rozmiar cache info. o plikach:
+Maksymalny rozmiar info. o pliku do buforowania, w kilobajtach. 0 = bez limitu.
+&Lokalizacja bazy danych:
+Ustaw lokalizację pliku bazy danych.\nPozostaw puste, aby zapisać plik bazy danych w domyślnej lokalizacji danych programu.
+Wybierz lokalizację bazy danych.
+&Lokalne woluminy NTFS:
+Wybierz wolumin, aby zmodyfikować jego wartości.
+&Włącz dziennik USN
+Włącza lub wyłącza dziennik USN na tym woluminie.\nDziennik USN jest zarządzany przez sterownik NTFS.\nDziennik USN jest wymagany do monitorowania zmian na tym woluminie.
+&Maksymalny rozmiar:
+Docelowy maksymalny rozmiar dziennika zmian w KB.\n1 KB = 1024 bajty.\nZalecane: 32768 KB lub więcej.\nZmiana tej wartości może nie być natychmiastowa.\nDziennik USN ostatecznie się powiększy lub zmniejszy do żądanego rozmiaru.
+&Rozmiar przyrostu:
+Rozmiar przydzielonej pamięci, który jest dodawany na końcu i usuwany z początku dziennika zmian (w KB).\n1 KB = 1024 bajty.\nZalecane: 4096 KB – 8192 KB.
+&Uwzględnij w bazie danych
+Uwzględnia ten wolumin w bazie danych Everything.\nJeśli niezaznaczone, Everything nie będzie automatycznie uwzględniać tego woluminu.
+&Monitoruj zmiany
+Monitoruje zmiany w tym woluminie, aby indeks Everything był aktualny.\nWymagany jest dziennik USN.
+Ustawienia wybranego lokalnego woluminu NTFS
+Ustawienia dla %s
+Wybierz folder, gdzie chcesz trzymać bazę danych:
+&Nasłuchuj portu:
+Nasłuchuje nowych połączeń na wskazanym porcie.
+&Hasło:
+Hasło serwera ETP/FTP.\nPuste = hasło ignorowane.
+&Host firewalla serwera ETP/FTP:
+Host firewalla serwera ETP/FTP.\nJeśli ta opcja jest ustawiona i serwer ETP/FTP przejdzie w tryb pasywny, będzie używał host:port do nasłuchiwania połączeń danych.\n(puste = aktywne)
+&Port firewalla serwera ETP/FTP:
+Port firewalla serwera ETP/FTP.\nIgnorowane, jeśli host danych serwera ETP/FTP nie jest ustawiony.\n
+&Włącz rejestrowanie logów
+Rejestruje wszystkie połączenia, żądania i odpowiedzi serwera ETP/FTP.
+&Plik logu:
+Ustaw nazwę pliku logu serwera ETP/FTP.\nPuste = log zapisywany jest w ścieżce Logs\\ETP_Server_Log.txt w domyślnej lokalizacji danych programu.
+Uruchom serwer ETP/FTP przy starcie programu
+Uruchamia serwer ETP/FTP przy uruchamianiu Everything.\n
+Wybierz plik logu serwera ETP/FTP.
+Maksymalny rozmiar pliku logu serwera ETP, w KB.\n(0 = nieograniczony)\n1 KB = 1024 bajtów.
+Rozmiar przydzielonej pamięci, który jest usuwany z początku logu serwera ETP/FTP, w KB.\n
+Zapisz plik logu serwera ETP/FTP
+&Nasłuchuj portu:
+Nasłuchuje nowych połączeń na wskazanym porcie.
+&Nazwa użytkownika:
+Nazwa użytkownika podstawowego uwierzytelniania dostępu.\nPuste = nazwa użytkownika ignorowana.
+&Hasło:
+Hasło podstawowego uwierzytelniania dostępu.\nPuste = hasło ignorowane.
+&Włącz rejestrowanie logów
+Rejestruje wszystkie żądania i odpowiedzi serwera HTTP.
+&Plik logu:
+Ustaw nazwę pliku logu serwera HTTP.\nPuste = log zapisywany jest w ścieżce Logs\\HTTP_Server_Log.txt w domyślnej lokalizacji danych programu.
+Uruchom serwer HTTP przy starcie programu
+Uruchamia serwer HTTP przy uruchamianiu Everything.
+Wybierz plik logu serwera HTTP.
+Maksymalny rozmiar pliku logu serwera HTTP, w KB.\n(0 = nieograniczony)\n1 KB = 1024 bajtów.
+Rozmiar przydzielonej pamięci, który jest usuwany z początku logu serwera HTTP, w KB.
+Zapisz plik logu serwera HTTP
+Zmień język
+Zmiana języka nastąpi po restarcie Everything.
+Wersja %d.%d.%d.%d Everything jest dostępna.\n\n%s\n\nCzy chcesz otworzyć teraz stronę pobierania?
+Wersja %d.%d.%d.%d jest dostępna.\n\nCzy chcesz ją teraz pobrać?
+Everything jest aktualny!
+Zawiera polecenia do pracy z programem.
+Zawiera polecenia do edycji wyników wyszukiwania.
+Zawiera przełączniki wyszukiwania.
+Zawiera polecenia narzędzi.
+Zawiera polecenia pomocy.
+Podgląd tematów pomocy.
+Zaznacza cały tekst.
+Wybiera wszystkie elementy.
+Odwraca zaznaczenie elementów.
+Usuwa zaznaczony tekst i kopiuje go do schowka.
+Kopiuje zaznaczony tekst do schowka. Aby umieścić go w nowej lokalizacji, użyj polecenia Wklej.
+Otwiera nowe okno wyszukiwania.
+Zamyka to okno.
+Przełącza uwzględnianie wielkości liter podczas wyszukiwania.
+Przełącza uwzględnianie fragmentów lub tylko całych wyrazów podczas wyszukiwania.
+Przełącza uwzględnianie pełnej ścieżki lub tylko nazwy podczas wyszukiwania.
+Wyświetla informacje o programie, numer wersji i prawa autorskie.
+Usuwa wybrane elementy i kopiuje je do schowka.
+Kopiuje wybrane elementy do schowka. Aby umieścić je w nowej lokalizacji, użyj polecenia Wklej.
+Wstaw skopiowane lub wycięte elementy do wybranej lokalizacji.
+Utwórz skróty do skopiowanych lub wyciętych elementów w wybranej lokalizacji.
+Rozłącza połączenie z serwerem ETP.
+Wstaw skopiowany lub wycięty tekst w wybranej lokalizacji.
+Edytuj opcje programu.
+Uruchamia serwer ETP/FTP, umożliwiając użytkownikom zdalnym wyszukiwanie i dostęp do plików i folderów za pomocą klienta ETP/FTP.
+Łączy z serwerem ETP, umożliwiając wyszukiwanie i dostęp do plików i folderów hosta.
+Uruchamia serwer HTTP, umożliwiając użytkownikom zdalnym wyszukiwanie i dostęp do plików i folderów za pomocą przeglądarki internetowej.
+Łączy ze stroną internetową Everything i sprawdza dostępność aktualizacji programu.
+Otwórz stronę Everything w przeglądarce internetowej.
+Włącza obsługę wyrażeń regularnych zgodnych z Perlem (PCRE).
+Zwiększ rozmiar czcionek i ikon.
+Zmniejsz rozmiar czcionek i ikon.
+Przywraca rozmiar czcionek i ikon do domyślnego rozmiaru na pulpicie.
+Otwiera stronę pobierania pakietu językowego
+&Host:
+&Port:
+&Nazwa użytkownika:
+&Hasło:
+Użyj linków FTP
+Wykluczenia
+Lista ścieżek
+Lista ścieżek
+&Sprawdź nośniki
+Uzyskaj dostęp do tego nośnika.
+Wybierz folder do wykluczenia
+Usuń folder
+Usuwa wybraną ścieżkę z listy wykluczeń.
+Dodaj folder
+Dodaj folder do listy wykluczeń.
+Rozszerzenie
+Typ
+&Zezwól na pobieranie plików
+Zezwalaj klientom HTTP na pobieranie plików.
+&Zezwól na pobieranie plików
+Zezwalaj klientom ETP/FTP na pobieranie plików.
+Wyszukiwanie wykluczonych plików...
+Odbudowa indeksów plików...
+&Eksportuj...
+Gotowe
+&Nazwa użytkownika:
+Nazwa użytkownika serwera ETP/FTP.\nPuste = nazwa użytkownika ignorowana.
+!Stworzone przez\nvoidtools\n\n!Programowanie\nDavid Carpenter\n\n!Tłumaczenie i testowanie\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nSacher Collado Benitez (ScB)\nEric Binet\nPoul Bundgaard\nMateus Scherer Cardoso\nQasim Chireh\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nSonam Dawa\nde4dcod3\nDinoTechno\ndis1\nDownzen\nalyzeedus dwadeh\nImre Kristoffer Eilertsen\nÅke Engelbrektson\nAbdulhamid Fadavi (hamid56)\nEgyed Ferenc\nChristian Arellano García\ngeogeo.gr\nIrshat Ghalip\nGregor\nshai horn\nhorst.epp\njeiea\njekovcar\nReza Jelodar\nJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nTakuma Koga (koga2020)\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nNotNull\nOdyssey\nozzii\nStefano Piccardi\nMarko Puskaric\nrexx\nRicardo A. Rivas\nIgor Rückert\nJadran Rudec\nSam\nJulian Seward\nZafar Shamsiddinov\nDenis Sjostrom\nHenry Spencer\nStamimail\nsuperjohn\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\ntuska\nUniversity of Cambridge\nVeikkoM\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nXisterion\nBurak Yavuz (BouRock)\nDmitry Yerokhin\nCarl Yuan\nZubair Ibn Zamir\nZbigniew Zienko\nஅனிஷ் பிரபு தி.(Anish Prabu T.), Ashwin and Aarthi\nนิติกร คำภักดี\n\n\n\n\n\nDziękujemy za korzystanie z Everything!
+&Typ
+&Wartość
+&Zastosuj do
+Uwzględnij
+Dodaje ten element do bazy danych.\nPozwala wybrać, które foldery i pliki mają zostać uwzględnione.
+&Uwzględnij
+Dodaje ten element do bazy danych
+Wyklucz
+Wyklucza ten element z bazy danych.\nUwzględnia wszystkie pliki i foldery z wyjątkiem wykluczonych.
+&Wyklucz
+Wyklucza ten element z bazy danych
+&Ten plik
+&Pliki i foldery
+Stosuje się do plików i folderów.
+&Tylko pliki
+Stosuje się tylko do plików. (Domyślne)
+&Tylko foldery
+Stosuje się tylko do folderów.
+&Ten folder, podfoldery i pliki
+Stosuje się do tego folderu, podfolderów i plików. (Domyślne)
+&Tylko ten folder
+Stosuje się tylko do tego folderu.
+&Tylko ten folder i pliki w tym folderze
+Stosuje się tylko do tego folderu i plików w tym folderze.
+&Uwzględnij ukryte pliki i foldery
+&Uwzględnia ukryte pliki i foldery w bazie danych.
+&Uwzględnij pliki i foldery systemowe
+&Uwzględnia pliki i foldery systemowe w bazie danych.
+&Włącz listę wykluczeń
+Włącza listę wykluczeń.\nUżyj funkcji Pomiń wyniki, aby szybko wykluczyć pliki/foldery bez odbudowywania indeksu.\nRęczne odbudowanie bazy danych może być konieczne, aby znaleźć pliki/foldery przeniesione z wykluczonego folderu.
+Lista zasad określających, które pliki lub foldery są uwzględniane lub wykluczane w bazie danych.\nMożna uwzględniać lub wykluczać tylko pliki lub foldery, które normalnie pojawiają się w bazie danych.\nZasady są stosowane w kolejności od góry do dołu.\n\nAby uwzględnić tylko wybrane pliki i foldery, ustaw pierwszą zasadę jako uwzględnienie.\n\nAby uwzględnić wszystkie pliki i foldery z wyjątkiem wybranych, ustaw pierwszą zasadę jako Wyklucz.\n\n(Puste = żadne pliki ani foldery nie są wykluczone)
+&Dodaj folder
+Uwzględnia lub wyklucza folder
+&Dodaj plik
+Uwzględnia lub wyklucza plik
+&Dodaj filtr
+Uwzględnia lub wyklucza filtr symboli wieloznacznych do plików lub folderów
+&Przesuń w górę
+&Przesuń w dół
+&Usuń
+Uwzględnij lub wyklucz folder
+Uwzględnij lub wyklucz plik
+Uwzględnij lub wyklucz filtr
+&Folder:
+&Plik:
+&Filtr:
+&Autorzy
+Sekundy
+<i>Everything</i>
+<b>%s</b> wynik dla <b>
+<b>%s</b> wyników dla <b>
+wyników <b>%s</b> - <b>%s</b> z <b>%s</b> dla <b>
+Przeglądaj w poszukiwaniu pliku
+Przeglądaj w poszukiwaniu folderu
+Określ folder.\nMożna stosować symbole wieloznaczne.
+Określ plik.\nMożna stosować symbole wieloznaczne.
+Określ filtr symboli wieloznacznych.\n* oznacza zero lub więcej znaków.\n? oznacza tylko jeden znak.\nDodaj separator ścieżki, aby dopasować go do pełnych ścieżek
+&Ukryj wyniki, gdy pole wyszukiwania jest puste
+Wyświetla wyniki tylko po wpisaniu zapytania.
+&Wyklucz ukryte pliki i foldery
+Wyklucza z bazy danych pliki i foldery z atrybutem Ukryty.\nOdbudowanie bazy danych może być konieczne w celu znalezienia plików/folderów z usuniętym atrybutem Ukryty.
+&Wyklucz systemowe pliki i foldery
+Wyklucza z bazy danych pliki i foldery z atrybutem Systemowy.\nOdbudowanie bazy danych może być konieczne w celu znalezienia plików/folderów z usuniętym atrybutem Systemowy.
+Eksportuj listę wyników
+Eksportuje wyniki do pliku.
+Pomoc Everything
+Odinstaluj Everything
+Nie można zmienić nazwy bazy danych
+Zmień nazwę bazy danych
+Otwórz
+Otwórz ścieżkę folderu.
+Otwórz w domyślnej przeglądarce plików.
+Otwórz ścieżkę folderu w domyślnej przeglądarce plików.
+Kopiuje pełną ścieżkę do schowka.
+Kopiuje Ścieżkę do schowka.
+Zawiera polecenia do zmiany rozmiaru czcionek i ikon.
+MB
+GB
+Listy plików
+DUŻE LITERY
+CAŁE WYRAZY
+ŚCIEŻKA
+WYRAŻENIA REGULARNE
+%s z %s wybranych obiektów
+1 z 1 wybranych obiektów
+Klawiatura
+&Polecenia:
+Lista poleceń
+Skróty polecenia: %s
+Lista skrótów klawiszowych wybranego polecenia.
+&Dodaj...
+Dodaj skrót klawiszowy do wybranego polecenia.
+&Edytuj...
+Edytuj wybrany skrót klawiszowy.
+&Usuń
+Usuwa wybrany skrót klawiszowy
+&Przywróć domyślne
+Przywraca wszystkie ustawienia na tej stronie do stanu domyślnego.
+Dodaj skrót klawiszowy
+Edytuj skrót klawiszowy
+&Użyj skrótu w:
+Określa fokus.\nGlobalny = dowolny fokus w oknie Everything.
+Globalnie
+Lista wyników
+Edycja wyszukiwania
+Edytor
+&Klawisz skrótu:
+Wciśnij nowy skrót klawiszowy.
+&Widok
+Zawiera polecenia do zmiany widoku.
+&Szukaj składni
+Pokaż pomoc dla wyszukiwania składni.
+Pojedyncze kliknięcie w obszarze powiadomień
+Otwiera Everything jednym kliknięciem ikony w obszarze powiadomień na pasku zadań.
+&Pokaż ikonę w obszarze powiadomień
+Pokazuje lub ukrywa ikonę Everything w obszarze powiadomień na pasku zadań.
+&Kopiuj ścieżkę razem z cudzysłowami
+Podczas kopiowania ścieżki uwzględnia początkowy i końcowy cudzysłów.
+&Szybkie wyszukiwanie ASCII
+Używaj porównań jednobajtowych podczas wyszukiwania tekstu ASCII.\nMapowanie wielkości liter z tekstu spoza ASCII na ASCII będzie ignorowane.\nWyłącz, aby naprawić problem dopasowywania liter i oraz I z kropką bez uwzględniania wielkości liter.\nWłącz Szybkie wyszukiwanie ASCII, aby poprawić wydajność wyszukiwania.
+&Zamknij okno po wykonaniu
+Zamyka okno po wykonaniu polecenia.
+&Format rozmiaru:
+Wyświetla rozmiary w Bajtach, KB lub MB, w zależności od rozmiaru lub zawsze wyświetla rozmiary w Bajtach lub KB.
+Auto
+bajty
+KB
+&Otwórz ścieżkę dwukrotnym kliknięciem w kolumnie ścieżki
+Otwiera ścieżkę elementu po dwukrotnym kliknięciu w kolumnie ścieżki.
+Uruchom w osobnym wątku
+Automatycznie pokaż historię wyników wyszukiwania
+Sortuj wg daty/godziny od najnowszej do najstarszej
+Sortuj wg rozmiaru od największego do najmniejszego
+&Pamiętaj ostatnie wyszukiwanie
+Zapamiętuje wyszukiwanie między sesjami Everything.
+&Automatycznie dodawaj nowe nośniki wymienne
+Everything odbuduje bazę danych, uwzględniając nowe woluminy nośników wymiennych.
+&Automatycznie dodawaj nowe nośniki stałe
+Everything odbuduje bazę danych, uwzględniając nowe woluminy nośników stałych.
+&Pokaż liczbę wyników z liczbą zaznaczonych
+Wyświetlając liczbę wybranych elementów pokazywana będzie też liczba wyników.
+&Zaznacz frazę wyszukiwania kliknięciem
+Zaznacza cały tekst w polu wyszukiwania, gdy jest ono kliknięte myszą.
+&Przejdź do wyszukiwania przy aktywacji
+Przechodzi do pola edycji wyszukiwania po aktywacji okna programu.
+&Prostokąt zaznaczenia:
+Wyświetla maskę zaznaczenia z mieszaniem alfa lub maskę zaznaczenia XOR.
+Domyślny systemu
+Maska przezroczysta
+Maska XOR
+&Przywróć domyślne
+Przywraca wszystkie ustawienia na tej stronie do stanu domyślnego.
+Odpytywanie dziennika USN o %s (%s)
+Skanowanie %s (%s)
+Nie można utworzyć dziennika USN na %s
+Nie można usunąć dziennika USN z %s
+&Utwórz nowe okno w obszarze powiadomień
+Tworzy nowe okno lub pokazuje istniejące przy otwarciu Everything z obszaru powiadomień.
+&Klawisz skrótu Nowe okno:
+Wciśnij nowy skrót klawiszowy tworzenia nowego okna wyszukiwania.\nWciśnij Backspace, aby skasować.
+&Klawisz skrótu Pokaż okno:
+Wciśnij nowy skrót klawiszowy pokazywania okna wyszukiwania.\nJeśli okno nie istnieje, utworzone zostanie nowe okno.\nWciśnij Backspace, aby skasować.
+&Listy plików:
+Spis zawierający listy plików do uwzględnienia w indeksie Everything.
+&Dodaj...
+Dodaj listę plików do spisu.
+&Usuń
+Usuwa wybraną listę plików z listy.
+&Edytor listy plików
+Otwiera edytor listy plików, aby tworzyć nowe listy plików lub zmodyfikować istniejące.
+Wybierz listę plików
+Wartości rozdzielone przecinkami CSV
+Lista plików EFU
+&Protokół URL es:
+Otwiera "Everything" z URL-i es:.
+&Rozwiń zmienne środowiskowe
+Rozwiń zmienne środowiskowe umieszczone w cudzysłowie %.
+&Rozmiar okna
+Zawiera polecenia do zmiany rozmiaru okna.
+&Autodopasowanie
+Automatycznie dopasowuje szerokość kolumn i rozmiar okna.
+&Mały
+Ustawia mały rozmiar okna.
+&Średni
+Ustawia średni rozmiar okna.
+&Duży
+Ustawia duży rozmiar okna.
+&Uwzględniaj znaki diakrytyczne
+Przełącza uwzględnianie znaków diakrytycznych podczas wyszukiwania.
+ZNAKI DIAKRYTYCZNE
+Czcionki i kolory
+Indeksy
+&Skojarzenie plików EFU
+Kojarzy listy plików (pliki EFU) z "Everything"
+Otwórz za pomocą
+Foldery
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+Zbyt wiele błędów podczas tworzenia DB
+Nie można utworzyć %s
+Nie można zapisać do %s
+&Opcje wiersza poleceń
+Pokazuje pomoc dotyczącą opcji wiersza poleceń.
+Otwieranie listy plików...
+Nie udało się otworzyć listy plików %s
+Normalny
+Normalny (Pogrubione)
+Sortowana kolumna
+Sortowana kolumna (Pogrubione)
+Miejsce upuszczenia
+Miejsce upuszczenia (Pogrubione)
+Wybrane
+Wybrane (Pogrubione)
+Wybrane nieaktywne
+Wybrane nieaktywne (Pogrubione)
+Wiersz pod kursorem
+Wiersz pod kursorem (Pogrubione)
+Wiersz pod kursorem w sortowanej kolumnie
+Wiersz pod kursorem w sortowanej kolumnie (Pogrubione)
+Wiersz naprzemienny
+Wiersz naprzemienny (Pogrubione)
+Wiersz naprzemienny w sortowanej kolumnie
+Wiersz naprzemienny w sortowanej kolumnie (Pogrubione)
+&Czcionka:
+Określa nazwę rodziny czcionek dla listy wyników.
+&Rozmiar:
+Określa rozmiar czcionki listy wyników.
+(Domyślne)
+&Stany elementu:
+Lista stanów, które można zastosować do elementów
+Ustawienia stanu: %s
+&Kolor tekstu:
+&Kolor tła:
+&Styl czcionki:
+Przykład:
+Domyślny
+Własne
+Pogrubione
+AaBbCcXxYyZz
+&Przywróć domyślne
+Przywraca wszystkie ustawienia na tej stronie do stanu domyślnego.
+Użyj domyślnego koloru tekstu dla tego stanu elementu.
+Użyj domyślnego koloru tła dla tego stanu elementu.
+Użyj domyślnego stylu czcionki dla tego stanu elementu.
+Użyj własnego koloru tekstu dla tego stanu elementu.
+Użyj własnego koloru tła dla tego stanu elementu.
+Użyj własnego stylu czcionki dla tego stanu elementu.
+Określ kolor tekstu dla tego stanu elementu.
+Określ kolor tła dla tego stanu elementu.
+Określ styl czcionki dla tego stanu elementu.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+support@voidtools.com
+www.voidtools.com
+https://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+https://support.voidtools.com/everything/Search_syntax
+https://support.voidtools.com/everything/Command_line_options
+https://support.voidtools.com/everything/Search_commands
+&Odczytaj rozszerzone informacje
+Odczytuje rozmiar pliku, datę modyfikacji, datę utworzenia i atrybuty wybranego elementu.
+Czytanie rozszerzonych informacji...
+&Usuń
+Usuwa wybrane elementy.
+&Zmień nazwę
+Zmienia nazwę wybranych elementów.
+&Właściwości
+Wyświetla właściwości wybranych elementów.
+&Odśwież
+Odświeża wszystkie rozszerzone informacje, ikony i pamięć podręczną miniatur.
+Nie można otworzyć woluminu %s do odczytu...
+&Wyklucz foldery:
+&Uwzględnij tylko pliki:
+&Wyklucz pliki:
+&Dodaj folder...
+Wybierz folder do dodania do listy folderów wykluczonych.
+&Dodaj filtr...
+Wprowadź filtr wieloznaczny folderu, aby dodać go do listy folderów wykluczonych.
+&Usuń
+Usuwa wybrany element z listy folderów wykluczonych.
+Wybierz folder
+Lista folderów do wykluczenia.\nPuste = brak wykluczonych folderów.
+Lista filtrów wieloznacznych rozdzielonych średnikami (;), określających pliki do uwzględnienia.\nPuste = uwzględnij wszystkie pliki.\nCała nazwa pliku jest uwzględniana.\nDołącz separator ścieżki (\\), aby uwzględnić pełną ścieżkę.\nregex: = wyrażenia regularne.\nPrzykład: *.mp3;*.jpg
+Lista filtrów wieloznacznych rozdzielonych średnikami (;), określających pliki do wykluczenia.\nPuste = żaden plik nie wykluczony.\nCała nazwa pliku jest uwzględniana.\nDołącz separator ścieżki (\\), aby uwzględnić pełną ścieżkę.\nregex: = wyrażenia regularne.\nPrzykład: *.lnk;*.tmp;c:\\pagefile.sys
+Dodaj filtr
+Edytuj filtr
+&Filtr:
+Wpisz filtr wieloznaczny.\n** = oznacza dowolny znak dowolną liczbę razy.\n* = oznacza dowolny znak poza \\ dowolną liczbę razy.\nCała nazwa pliku jest uwzględniana.\nDołącz separator ścieżki (\\), aby uwzględnić pełną ścieżkę.\nregex: = uwzględnij wyrażenie regularne.
+Lista folderów rozdzielonych średnikami (;) do uwzględnienia na tym woluminie.\nPuste = uwzględnij wszystkie foldery.\nPrzykład: C:\\Windows;C:\\Program Files
+&Zakładki
+Zawiera polecenia do pracy z zakładkami.
+Dodaj do zakładek...
+Dodaje bieżące wyszukiwanie do zakładek.
+Organizuj zakładki...
+Otwiera menedżera zakładek.
+Nowa zakładka
+Edytuj zakładkę
+&Nazwa:
+&Pamiętaj wielkość liter:
+&Wielkie litery
+&Pamiętaj całe wyrazy:
+&Całe wyrazy
+&Pamiętaj uwzględnienie ścieżki:
+&Uwzględniaj ścieżkę
+&Pamiętaj znaki diakrytyczne:
+&Znaki diakrytyczne
+&Pamiętaj regex:
+&Regex
+&Pamiętaj sortowanie:
+%s (Rosnąco)
+%s (Malejąco)
+&Szukaj:
+&Nowa...
+&Edytuj...
+&Usuń
+&Przenieś w górę
+&Przenieś w dół
+Organizuj zakładki
+&Importuj...
+&Eksportuj...
+Importuj plik zakładek
+Eksportuj plik zakładek
+&Makro:
+&Skrót klawiszowy:
+Nazwa tej zakładki
+Zapamiętaj ustawienie wielkości liter dla tej zakładki. Włącz, aby określić ustawienie wielkości liter. Wyłącz, aby użyć domyślnego ustawienia wielkości liter.
+Uwzględnia lub ignoruje wielkość liter przy otwarciu tej zakładki.
+Zapamiętaj ustawienie całych wyrazów dla tej zakładki. Włącz, aby określić ustawienie całych wyrazów. Wyłącz, aby użyć domyślnego ustawienia całych wyrazów.
+Uwzględnia lub ignoruje całość wyrazów przy otwarciu tej zakładki.
+Zapamiętaj ustawienie uwzględniania ścieżki dla tej zakładki. Włącz, aby określić ustawienie uwzględniania ścieżki. Wyłącz, aby użyć domyślnego uwzględniania ścieżki.
+Uwzględnia lub ignoruje ścieżkę przy otwarciu tej zakładki.
+Zapamiętaj ustawienie znaków diakrytycznych dla tej zakładki. Włącz, aby określić ustawienie znaków diakrytycznych. Wyłącz, aby użyć domyślnego ustawienia znaków diakrytycznych.
+Uwzględnia lub ignoruje znaki diakrytyczne przy otwarciu tej zakładki.
+Zapamiętaj ustawienie regex dla tej zakładki. Włącz, aby określić ustawienie regex. Wyłącz, aby użyć domyślnego ustawienia regex.
+Włącza lub wyłącza wyrażenia regularne przy otwarciu tej zakładki.
+Zapamiętaj sortowanie dla tej zakładki. Włącz, aby sortować wyniki po otwarciu zakładki. Wyłącz, aby użyć domyślnego sortowania.
+Sortuje wyniki wg tej kolumny przy otwarciu tej zakładki.
+Ustawia wyszukiwanie na tę wartość przy otwarciu tej zakładki.
+Wpisz tę frazę, a następnie dwukropek (:), aby zastąpić ją wyszukiwaniem z tej zakładki.\nPuste = brak makra.
+Wciśnij nowy skrót klawiszowy dla tej zakładki.\nWciśnij Backspace, aby usunąć.
+Lista zakładek.\nWciśnij F2 lub kliknij dwukrotnie, aby edytować istniejącą zakładkę.\nWciśnij Delete, aby usunąć istniejącą zakładkę.
+Utwórz nową zakładkę.
+Edytuj wybraną zakładkę.
+Usuwa wybraną zakładkę.
+Przesuwa wybraną zakładkę o jedną pozycję w górę.\n(Alt + Strzałka w górę)
+Przesuwa wybraną zakładkę o jedną pozycję w dół.\n(Alt + Strzałka w dół)
+Importuje zakładki z pliku (CSV).
+Eksportuje zakładki do pliku (CSV).
+&Wyjdź
+Zamyka program Everything.
+Usuń (trwale)
+Edytuj
+Otwórz wybrane i zamknij Everything
+Otwórz nowe
+Otwórz za pomocą
+Otwórz domyślną akcją
+Odtwórz
+Podgląd
+Drukuj
+Drukuj do
+Uruchom jako
+Pełny ekran
+&Konsola
+&Edytor listy plików...
+Otwiera edytor listy plików Everything, aby tworzyć lub edytować listy plików.
+Element w górę
+Element w dół
+Strona w górę
+Strona w dół
+Początek listy
+Koniec listy
+Wybierz element w górę
+Wybierz element w dół
+Wybierz stronę w górę
+Wybierz stronę w dół
+Wybierz do początku listy
+Wybierz do końca listy
+Przejdź w górę
+Przejdź w dół
+Przejdź o stronę w górę
+Przejdź o stronę w dół
+Przejdź na początek listy
+Przejdź na koniec listy
+Wybierz w górę i przejdź
+Wybierz w dół i przejdź
+Wybierz stronę w górę i przejdź
+Wybierz stronę w dół i przejdź
+Wybierz do początku listy i przejdź
+Wybierz do końca listy i przejdź
+Przejdź do pola wyszukiwania
+Przejdź do listy wyników
+&Dopasuj rozmiar wszystkich kolumn
+Menu kontekstowe
+Przewiń w lewo lub miniatura w lewo
+Przewiń w lewo lub miniatura w prawo
+Przewiń stronę lub przejdź do miniatury w lewo
+Przewiń stronę lub przejdź do miniatury w prawo
+Wybierz zaznaczenie
+Przełącz wybór zaznaczenia
+Usuń poprzedni wyraz
+Następne okno
+Poprzednie okno
+Sortuje wg nazwy
+Sortuje wg ścieżki
+Sortuje wg rozmiaru
+Sortuje wg rozszerzenia
+Sortuje wg typu
+Sortuje wg daty modyfikacji
+Sortuje wg daty utworzenia
+Sortuje wg atrybutów
+Przełącz kolumnę Ścieżki
+Przełącz kolumnę Rozmiaru
+Przełącz kolumnę Rozszerzenia
+Przełącz kolumnę Typu
+Przełącz kolumnę Daty modyfikacji
+Przełącz kolumnę Daty utworzenia
+Przełącz kolumnę Atrybutów
+&Uwzględnij tylko:
+&Przeglądaj...
+&Wymuś odbudowę
+Odbudowuje bazę danych
+&Przywróć domyślne
+Przywraca wszystkie ustawienia na tej stronie do stanu domyślnego.
+&Pobieranie...
+Interfejs użytkownika
+8
+400
+0
+0
+MS Shell Dlg
+Edytor listy plików Everything
+&Plik
+Zawiera polecenia do pracy z listą plików.
+&Edycja
+Zawiera polecenia do zmiany listy plików.
+&Pomoc
+Zawiera polecenia dotyczące pomocy.
+&Nowy\tCtrl+N
+Tworzy nową pustą listę plików.
+&Otwórz...\tCtrl+O
+Otwiera istniejącą listę plików.
+&Zapisz\tCtrl+S
+Zapisuje bieżącą listę plików.
+&Zapisz jako...
+Zapisuje bieżącą listę plików pod określoną nazwą pliku.
+&Zamknij\tCtrl+W
+Zamyka edytor listy plików.
+&Usuń\tSkasuj
+Usuwa bieżący wybór.
+&Dodaj folder...
+Dodaj folder wraz z podfolderami i plikami do listy plików.
+&Dodaj plik(i)...
+Dodaj wiele plików do listy plików.
+&Odczytaj rozszerzone informacje\tCtrl+E
+Odczytuje rozmiar pliku, datę modyfikacji, datę utworzenia i atrybuty zaznaczonego elementu.
+&Zaznacz wszystko\tCtrl+A
+Zaznacza wszystkie pliki i foldery.
+&Tematy pomocy\tF1
+Pokazuje tematy pomocy.
+&O edytorze listy plików Everything\tCtrl+F1
+Wyświetla informacje o edytorze listy plików Everything.
+Zapisywanie...
+Wystąpił błąd podczas zapisywania listy plików.
+Bez tytułu
+Lista plików zawarta w pliku %s uległa zmianie.\n\nCzy chcesz zapisać zmiany?
+Otwieranie...
+Wystąpił błąd podczas otwierania listy plików.
+Skanowanie...
+Wybierz folder, aby dodać go do listy plików.
+Wybierz pliki, które chcesz dodać do listy plików.
+Sortowanie...
+Odczytywanie rozszerzonych informacji...
+Nazwa elementu
+Rozmiar
+Rozszerzenie
+Typ
+Data modyfikacji
+Data utworzenia
+Atrybuty
+&Otwórz listę plików...
+Otwiera istniejącą listę plików.
+Zamknij listę plików
+Zamyka otwartą listę plików.
+&Pokaż okno
+&Przywróć domyślne
+Przywraca wszystkie ustawienia na tej stronie do stanu domyślnego.
+&Przywróć domyślne
+Przywraca wszystkie ustawienia na tej stronie do stanu domyślnego.
+&Nie zaznaczaj rozszerzenia przy zmianie nazwy
+Nie zaznacza rozszerzenia pliku podczas zmiany jego nazwy, w przeciwnym razie zaznaczana jest cała nazwa pliku.
+&Sortuj najpierw daty malejąco
+Sortuje w pierwszej kolejności daty od najnowszej do najstarszej.
+&Sortuj najpierw rozmiar malejąco
+Sortuje w pierwszej kolejności rozmiary od największego do najmniejszego.
+&Przyciągaj do krawędzi pulpitu
+Obramowanie okna Everything będzie przyciągać się do krawędzi pulpitu podczas przenoszenia lub zmiany rozmiaru.\nUżyj klawisza Shift, aby tymczasowo przełączyć tę opcję podczas przenoszenia lub zmiany rozmiaru okna wyszukiwania.
+piksele(i)
+Odległość w pikselach od krawędzi pulpitu, przy której okno programu zostanie przyciągnięte.
+&Przejdź do listy wyników:
+Ograniczenie: Nie można przenieść fokusu powyżej pierwszego elementu ani poniżej ostatniego elementu.\nPowtórzenie: Przeniesienie fokusu powyżej pierwszego elementu spowoduje przejście do ostatniego elementu, a przeniesienie fokusu poniżej ostatniego elementu spowoduje przejście do górnego elementu.\nPowtórzenie z wyszukiwaniem: Przeniesienie fokusu powyżej pierwszego elementu lub poniżej ostatniego elementu spowoduje przejście do pola wyszukiwania.
+Ograniczenie
+Powtórzenie
+Powtórzenie z wyszukiwaniem
+&Zezwalaj na dosłowne operatory
+<space> = AND, | = OR i ! = NOT.\nWłączenie pozwala na używanie operatorów literalnych AND, OR i NOT.
+&Przywróć domyślne
+Przywraca wszystkie ustawienia na tej stronie do stanu domyślnego.
+&Podwójne buforowanie
+Użyj bufora ekranu podczas renderowania listy wyników, aby uniknąć migotania.
+&Koloruj wiersze naprzemiennie
+Wyświetla różne kolory tła dla każdego wiersza naprzemiennie.
+&Dodaj...
+Dodaje folder do listy.
+&Usuń
+Usuwa wybrany folder z listy.
+&Aktualizuj teraz
+Przeskanowuje ponownie wybrany folder.
+&Aktualizuj wszystkie
+Przeskanowuje ponownie wszystkie foldery.
+&Foldery:
+Lista folderów do uwzględnienia w indeksie Everything.
+&Próbuj monitorować zmiany
+Próbuje monitorować zmiany w tym folderze.\nWiele zmian, które pojawiają się w krótkim przedziale czasowym może zostać pominiętych.
+&Aktualizuj co:
+Przeskanowuje ponownie wybrany folder w określonym przedziale czasu.
+&Aktualizuj:
+Przeskanowuje ponownie wybrany folder o określonej godzinie w określonym dniu.
+&o:
+Określa godzinę aktualizacji.
+Codziennie
+W każdą niedzielę
+W każdy poniedziałek
+W każdy wtorek
+W każdą środę
+W każdy czwartek
+W każdy piątek
+W każdą sobotę
+Określa dzień aktualizacji.
+Określa przedział czasu ponownego skanowania.
+Minuty
+Godziny
+Określa przedział czasu ponownego skanowania w minutach lub godzinach.
+&Nie aktualizuj
+Nigdy nie skanuj ponownie tego folderu. Kliknij Aktualizuj teraz, aby przeskanować go ręcznie.
+Ustawienia dla %s
+Ustawienia dla wybranego folderu
+Wybierz folder
+Lista plików Everything
+Eksportowanie...
+Ładowanie %s...
+Skanowanie %s...
+&Zezwól na grupowanie w nawiasach okrągłych
+Zezwala na użycie nawiasu lewego '(' i prawego ')' do tworzenia grup.
+Własna akcja 1
+Własna akcja 2
+Własna akcja 3
+Własna akcja 4
+Własna akcja 5
+Własna akcja 6
+Własna akcja 7
+Własna akcja 8
+Własna akcja 9
+Własna akcja 10
+Własna akcja 11
+Własna akcja 12
+&Utwórz skrót
+Tworzy skróty do wybranych elementów.
+&Składnia wyrażeń regularnych
+Pokazuje pomoc dla składni wyrażeń regularnych.
+Składnia wyrażeń regularnych - Everything
+\r\nSkładnia wyrażeń regularnych:\r\n\r\na|b\tOznacza a lub b\r\ngr(a|e)y\tOznacza gray lub grey\r\n.\tOznacza pojedynczy znak\r\n[abc]\tOznacza pojedynczy znak a, b lub c\r\n[^abc]\tOznacza dowolny pojedynczy znak oprócz a, b lub c\r\n[a-z]\tOznacza pojedynczy znak w zakresie od a do z\r\n[a-zA-Z]\tOznacza pojedynczy znak w zakresie od a do z lub od A do Z\r\n^\tOznacza początek nazwy pliku\r\n$\tOznacza koniec nazwy pliku\r\n( )\tDefiniuje oznaczone podwyrażenie\r\n\\1 - \\9\tOdpowiada wynikowi dopasowania n-tego oznaczonego podwyrażenia\r\n*\tDopasowuje poprzedzający element zero lub więcej razy\r\n?\tDopasowuje poprzedzający element zero lub jeden raz\r\n+\tDopasowuje poprzedzający element jeden lub więcej razy\r\n*?\tLeniwie dopasowuje poprzedzający element zero lub więcej razy\r\n+?\tLeniwie dopasowuje poprzedzający element jeden lub więcej razy\r\n{x}\tDopasowuje poprzedzający element x razy\r\n{x,}\tDopasowuje poprzedzający element x lub więcej razy\r\n{x,y}\tDopasowuje poprzedzający element między x a y razy\r\n\\\tTraktuj znak specjalny dosłownie\r\n\\Q...\\E\tSekwencja literału ...\r\n\\a\tAlarm, czyli znak BEL (hex 07)\r\n\\cx\t"Control-x", gdzie x jest dowolnym znakiem ASCII\r\n\\e\tZnak wyjścia (hex 1B)\r\n\\f\tPrzełącz stronę (hex 0C)\r\n\\n\tPrzesunięcie linii (hex 0A)\r\n\\r\tPowrót karetki (hex 0D)\r\n\\t\tTabulator (hex 09)\r\n\\0dd\tZnak z kodem ósemkowym 0dd\r\n\\ddd\tZnak z kodem ósemkowym ddd lub odwołaniem wstecznym\r\n\\o{ddd..}\tZnak z kodem ósemkowym ddd..\r\n\\xhh\tZnak z kodem szesnastkowym hh\r\n\\x{hhh..}\tZnak z kodem szesnastkowym hhh..\r\n\\d\tDowolna cyfra dziesiętna\r\n\\D\tDowolny znak, który nie jest cyfrą dziesiętną\r\n\\h\tDowolny poziomy znak odstępu\r\n\\H\tDowolny znak, który nie jest poziomym znakiem odstępu\r\n\\s\tDowolny znak odstępu\r\n\\S\tDowolny znak, który nie jest znakiem odstępu\r\n\\v\tDowolny pionowy znak odstępu\r\n\\V\tDowolny znak, który nie jest pionowym znakiem odstępu\r\n\\w\tDowolny znak "będący wyrazem"\r\n\\W\tDowolny znak "niebędący wyrazem"\r\n\\p{xx}\tZnak z właściwością xx\r\n\\P{xx}\tZnak bez właściwości xx\r\n\\X\tRozszerzona grupa grafemów Unicode\r\n\\b\tDopasowuje na granicy wyrazu\r\n\\B\tDopasowuje, gdy nie znajduje się na granicy wyrazu\r\n\\A\tDopasowania na początku tematu\r\n\\Z\tDopasowania na końcu tematu odnoszą się również do dopasowania przed nowym wierszem na końcu tematu\r\n\\z\tDopasowuje tylko do końca tematu\r\n\\G\tDopasowuje na pierwszej pasującej pozycji w temacie\r\n
+Szukaj składni - Everything
+\r\nOperatory:\r\n\tspace\tAND\r\n\t|\tOR\r\n\t!\tNOT\r\n\t< >\tGrupowanie\r\n\t" "\tSzukaj dokładnej frazy.\r\n\r\nSymbole wieloznaczne:\r\n\t*\tZawiera zero lub więcej znaków.\r\n\t?\tZawiera jeden znak.\r\n\r\nMakra:\r\n\tquot:\tDosłowny podwójny cudzysłów (")\r\n\tapos:\tDosłowny apostrof (')\r\n\tamp:\tDosłowny znak ampersand (&)\r\n\tlt:\tDosłowne mniej niż (<)\r\n\tgt:\tDosłowne więcej niż (>)\r\n\t#<n>:\tDosłowny znak Unicode <n> w systemie dziesiętnym.\r\n\t#x<n>:\tDosłowny znak Unicode <n> w systemie szesnastkowym.\r\n\taudio:\tWyszukaj pliki audio.\r\n\tzip:\tWyszukaj pliki skompresowane.\r\n\tdoc:\tWyszukaj pliki dokumentów.\r\n\texe:\tWyszukaj pliki wykonywalne.\r\n\tpic:\tWyszukaj pliki obrazów.\r\n\tvideo:\tWyszukaj pliki wideo.\r\n\r\nModyfikatory:\r\n\tascii:\tWłącz szybkie porównywanie liter ASCII.\r\n\tcase:\tUwzględniaj wielkość liter.\r\n\tdiacritics:\tUwzględniaj znaki diakrytyczne.\r\n\tfile:\tUwzględniaj tylko pliki.\r\n\tfolder:\tUwzględniaj tylko foldery.\r\n\tnoascii:\tWyłącz szybkie porównywanie liter ASCII.\r\n\tnocase:\tNie uwzględniaj wielkości liter.\r\n\tnodiacritics:\tNie uwzględniaj znaków diakrytycznych.\r\n\tnofileonly:\tNie uwzględniaj tylko plików.\r\n\tnofolderonly:\tNie uwzględniaj tylko folderów.\r\n\tnopath:\tNie uwzględniaj ścieżki.\r\n\tnoregex:\tWyłącz regex.\r\n\tnowfn:\tNie uwzględniaj całości nazwy pliku.\r\n\tnowholefilename:\tNie uwzględniaj całości nazwy pliku.\r\n\tnowholeword:\tNie uwzględniaj tylko całych wyrazów.\r\n\tnowildcards:\tWyłącz symbole wieloznaczne.\r\n\tnoww:\tNie uwzględniaj tylko całych wyrazów.\r\n\tpath:\tUwzględniaj ścieżkę i nazwę pliku.\r\n\tregex:\tWłącz regex.\r\n\tutf8:\tWyłącz szybkie porównywanie liter ASCII.\r\n\twfn:\tUwzględniaj całą nazwę pliku.\r\n\twholefilename:\tUwzględniaj całą nazwę pliku.\r\n\twholeword:\tUwzględniaj tylko całe wyrazy.\r\n\twildcards:\tWłącz symbole wieloznaczne.\r\n\tww:\tUwzględniaj tylko całe wyrazy.\r\n\r\nFunkcje:\r\n\talbum:<text>\tWyszukiwanie w mediach metadanych albumu.\r\n\tansicontent:<text>\tWyszukiwanie tekstu w zawartości pliku ANSI.\r\n\tartist:<text>\tWyszukiwanie w mediach metadanych wykonawcy.\r\n\tattrib:<attributes>\tWyszukaj pliki i foldery z określonymi atrybutami plików.\r\n\tattribdupe:\tZnajduje pliki i foldery o tych samych atrybutach.\r\n\tattributes:<attributes>\tWyszukaj foldery zawierające pasującą nazwę pliku.\r\n\tbitdepth:<bitdepth>\tZnajdź obrazy o określonej liczbie bitów na piksel.\r\n\tchild:<filename>\tWyszukaj foldery zawierające element podrzędny o pasującej nazwie pliku.\r\n\tchildcount:<count>\tWyszukaj foldery zawierające określoną liczbę podfolderów i plików.\r\n\tchildfilecount:<count>\tWyszukaj foldery zawierające określoną liczbę plików.\r\n\tchildfoldercount:<n>\tWyszukaj foldery zawierające określoną liczbę podfolderów.\r\n\tcomment:<text>\tWyszukiwanie w mediach metadanych komentarzy.\r\n\tcontent:<text>\tWyszukiwanie tekstu w zawartości pliku.\r\n\tcount:<max>\tOgranicz liczbę wyników do maksimum.\r\n\tdateaccessed:<date>\tWyszukaj pliki i foldery z określoną datą dostępu.\r\n\tdatecreated:<date>\tWyszukaj pliki i foldery z określoną datą utworzenia.\r\n\tdatemodified:<date>\tWyszukaj pliki i foldery z określoną datą modyfikacji.\r\n\tdaterun:<date>\tWyszukaj pliki i foldery z określoną datą otwarcia.\r\n\tda:<date>\tWyszukaj pliki i foldery z określoną datą dostępu.\r\n\tdadupe:\tZnajduje pliki i foldery z tą samą datą dostępu.\r\n\tdc:<date>\tWyszukaj pliki i foldery z określoną datą utworzenia.\r\n\tdcdupe:\tZnajduje pliki i foldery z tą samą datą utworzenia.\r\n\tdimensions:<w>X<h>\tZnajduje obrazy o określonej szerokości i wysokości.\r\n\tdm:<date>\tWyszukaj pliki i foldery z określoną datą modyfikacji.\r\n\tdmdupe:\tZnajduje pliki i foldery z tą samą datą modyfikacji.\r\n\tdr:<date>\tWyszukaj pliki i foldery z określoną datą otwarcia.\r\n\tdupe:\tWyszukaj duplikaty nazw plików.\r\n\tempty:\tWyszukaj puste foldery.\r\n\tendwith:<text>\tNazwy plików (wraz z rozszerzeniem) kończące się tekstem.\r\n\text:<ext1;ext2;...>\tWyszukaj pliki z pasującym rozszerzeniem na określonej liście rozszerzeń rozdzielonych średnikami.\r\n\tfilelist:<fn1|fn2|...>\tWyszukaj listy nazw plików rozdzielonych znakiem (|) na określonej liście plików.\r\n\tfilelistfilename:<name>\tWyszukaj pliki i foldery należące do nazwy na liście plików.\r\n\tfrn:<frn>\tWyszukaj pliki i foldery o podanym numerze referencyjnym pliku.\r\n\tfsi:<index>\tWyszukaj pliki i foldery w określonym indeksie wewnętrznego systemu plików, opartym na zerze.\r\n\tgenre:<text>\tWyszukiwanie w mediach metadanych dotyczących gatunku.\r\n\theight:<height>\tZnajduje obrazy o określonej wysokości w pikselach.\r\n\tinfolder:<path>\tWyszukaj pliki i foldery w określonej ścieżce, z wyłączeniem podfolderów.\r\n\tlen:<length>\tWyszukaj pliki i foldery, które odpowiadają określonej długości nazwy pliku.\r\n\tnamepartdupe:\tWyszukaj pliki i foldery, które pasują do określonej długości nazwy pliku.\r\n\torientation:<type>\tWyszukaj obrazy o określonej orientacji (poziomej lub pionowej).\r\n\tparent:<path>\tWyszukaj pliki i foldery w określonej ścieżce, z wyłączeniem podfolderów.\r\n\tparents:<count>\tWyszukaj pliki i foldery z określoną liczbą folderów nadrzędnych.\r\n\trc:<date>\tWyszukaj pliki i foldery z określoną datą ostatniej zmiany.\r\n\trecentchange:<date>\tWyszukaj pliki i foldery z określoną datą ostatniej zmiany.\r\n\troot:\tWyszukaj pliki i foldery bez folderów nadrzędnych.\r\n\truncount:<count>\tWyszukaj pliki i foldery z określoną liczbą otwarć.\r\n\tshell:<name>\tWyszukaj znaną nazwę folderu powłoki, w tym podfoldery i pliki.\r\n\tsize:<size>\tWyszukaj pliki o określonym rozmiarze w bajtach.\r\n\tsizedupe:\tWyszukaj zduplikowane rozmiary.\r\n\tstartwith:<text>\tWyszukaj nazwy plików zaczynających się od tekstu.\r\n\ttitle:<text>\tWyszukiwanie w mediach metadanych tytułu.\r\n\ttrack:<number>\tZnajduje pliki multimedialne z określonym numerem ścieżki.\r\n\ttype:<type>\tWyszukaj pliki i foldery o określonym typie.\r\n\tutf16content:<text>\tWyszukiwanie tekstu w zawartości pliku UTF-16.\r\n\tutf16becontent:<text>\tWyszukiwanie tekstu w zawartości pliku UTF-16 Big Endian.\r\n\tutf8content:<text>\tWyszukiwanie tekstu w zawartości pliku UTF-8.\r\n\twidth:<width>\tZnajduje obrazy o określonej szerokości w pikselach.\r\n\r\nSkładnia funkcji:\r\n\tfunction:wartość\tRówne wartości.\r\n\tfunction:<=wartość\tMniejsze lub równe wartości.\r\n\tfunction:<wartość\tMniejsze niż wartość.\r\n\tfunction:=wartość\tRówne wartości.\r\n\tfunction:>wartość\tWiększe niż wartość.\r\n\tfunction:>=wartość\tWiększe lub równe wartości.\r\n\tfunction:początek..koniec\tMieści się w zakresie wartości od początku do końca.\r\n\tfunction:początek-koniec\tMieści się w zakresie wartości od początku do końca.\r\n\r\nSkładnia rozmiaru:\r\n\tsize[kb|mb|gb]\r\n\r\nStałe rozmiaru:\r\n\tempty\r\n\ttiny\t0 KB < rozmiar <= 10 KB\r\n\tsmall\t10 KB < rozmiar <= 100 KB\r\n\tmedium\t100 KB < rozmiar <= 1 MB\r\n\tlarge\t1 MB < rozmiar <= 16 MB\r\n\thuge\t16 MB < rozmiar <= 128 MB\r\n\tgigantic\trozmiar > 128 MB\r\n\tunknown\r\n\r\nSkładnia daty:\r\n\tyear\r\n\tmonth/year lub year/month w zależności od ustawień regionalnych\r\n\tday/month/year, month/day/year lub year/month/day w zależności od ustawień regionalnych\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMM[DD[Thh[mm[ss[.sss]]]]]\r\n\r\nStałe daty:\r\n\ttoday\r\n\tyesterday\r\n\ttomorrow\r\n\t<last|past|prev|current|this|coming|next><year|month|week>\r\n\t<last|past|prev|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tunknown\r\n\r\nStałe atrybutów:\r\n\tA\tArchiwalny\r\n\tC\tSkompresowany\r\n\tD\tKatalog\r\n\tE\tZaszyfrowany\r\n\tH\tUkryty\r\n\tI\tTreść niezindeksowana\r\n\tL\tPunkt ponownej analizy\r\n\tN\tNormalny\r\n\tO\tOffline\r\n\tP\tPlik rzadki\r\n\tR\tTylko do odczytu\r\n\tS\tSystemowy\r\n\tT\tTymczasowy\r\n\tV\tUrządzenie
+Opcje wiersza poleceń - Everything
+\r\nEverything.exe [filename] [-opcje]\r\n\r\nfilename\tOtwórz określoną listę plików.\r\n\r\n-?\tPokaż tą pomoc.\r\n-admin\tUruchom "Everything" jako administrator.\r\n-admin-server-share-links\tUżyj linków \\\\Server\\C$ do połączeń ETP.\r\n-app-data\tPrzechowuj dane w danych programu.\r\n-bookmark <name>\tOtwórz zakładkę.\r\n-case\tWłącz uwzględnianie wielkości liter.\r\n-choose-language\tPokaż stronę wyboru języka.\r\n-choose-volumes\tNie indeksuj automatycznie woluminów.\r\n-close\tZamknij obecne okno wyszukiwania.\r\n-config <filename>\tNazwa pliku ini.\r\n-connect <user:pass@host:port>\tPołącz z serwerem ETP.\r\n-console\tPokaż konsolę debugowania.\r\n-copyto <filename1> <...>\tPokaż narzędzie do zmiany nazw wielu plików z określonymi nazwami plików.\r\n-create-file-list <filename> <path>\tUtwórz listę plików ścieżki.\r\n-create-file-list-exclude-files <list>\twyklucz filtr wieloznaczny rozdzielony średnikami dla plików.\r\n-create-file-list-exclude-folders <list>\twyklucz filtr wieloznaczny rozdzielony średnikami dla folderów.\r\n-create-file-list-include-only-files <list>\tuwzględnij tylko filtr wieloznaczny rozdzielony średnikami dla plików.\r\n-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\r\n-db <filename>\tNazwa pliku bazy danych.\r\n-debug\tPokaż konsolę debugowania.\r\n-debug-log\tRejestruj informacje debugowania na dysku.\r\n-delete-usn-journal <volume>\tUsuń dziennik USN.\r\n-details\tPokaż wyniki w widoku szczegółów.\r\n-diacritics\tWłącz uwzględnianie znaków diakrytycznych.\r\n-disable-run-as-admin\tWyłącz funkcję Uruchom jako administrator.\r\n-disable-update-notification\tWyłącz powiadomienie o aktualizacji przy starcie.\r\n-drive-links\tUżyj linków C: do połączeń ETP.\r\n-edit <filename>\tOtwórz listę plików z edytora listy plików.\r\n-enable-run-as-admin\tWłącz funkcję Uruchom jako administrator.\r\n-enable-update-notification\tWłącz powiadomienie o aktualizacji przy starcie.\r\n-exit\tZamknij "Everything".\r\n-first-instance\tUruchom tylko, gdy jest to pierwsza instancja "Everything".\r\n-filelist <filename>\tOtwórz listę plików.\r\n-filename <filename>\tWyszukaj plik lub folder wg nazwy pliku.\r\n-filter <name>\tWybierz filtr wyszukiwania.\r\n-focus-bottom-result\tPrzejdź do dolnego wyniku.\r\n-focus-last-run-result\tPrzejdź do wyniku ostatniego otwarcia.\r\n-focus-most-run-result\tPrzejdź do wyniku najczęstszego otwarcia.\r\n-focus-results\tPrzejdź do listy wyników.\r\n-focus-top-result\tPrzejdź do górnego wyniku.\r\n-ftp-links\tUżyj linków ftp://host/C: do połączeń ETP.\r\n-fullscreen\tPokaż okno wyszukiwania w trybie pełnoekranowym.\r\n-h\tPokaż tą pomoc.\r\n-help\tPokaż tą pomoc.\r\n-home\tOtwórz okno domowe wyszukiwania.\r\n-install <location>\tZainstaluj "Everything" w nowej lokalizacji.\r\n-install-client-service\tZainstaluj klienta "Everything" jako usługa.\r\n-install-config <filename>\tZainstaluj określony plik ini.\r\n-install-desktop-shortcut\tZainstaluj skrót na pulpicie.\r\n-install-efu-association\tZainstaluj skojarzenie plików EFU.\r\n-install-folder-context-menu\tZainstaluj opcję w menu kontekstowym.\r\n-install-quick-launch-shortcut\tZainstaluj skrót szybkiego uruchamiania.\r\n-install-run-on-system-startup\tZainstaluj uruchamianie "Everything" przy starcie systemu.\r\n-install-service\tZainstaluj i uruchom usługę "Everything".\r\n-install-service-pipe-name <name>\tUżyj określonej nazwy dla nazwy potoku usługi "Everything".\r\n-install-service-security-descriptor\tOkreśl deskryptor zabezpieczeń potoku.\r\n-install-start-menu-shortcuts\tZainstaluj skróty do "Everything" w menu Start.\r\n-install-url-protocol\tZainstaluj protokół URL.\r\n-instance <name>\tNazwa instancji "Everything".\r\n-l\tZaładuj lokalną bazę danych.\r\n-language <langID>\tUstaw język wg określonego identyfikatora języka.\r\n-load-delay <milliseconds>\tOpóźnienie w milisekundach przed załadowaniem bazy danych.\r\n-local\tZaładuj lokalną bazę danych.\r\n-matchpath\tWłącz uwzględnianie pełnej ścieżki.\r\n-maximized\tMaksymalizuj okno wyszukiwania.\r\n-minimized\tMinimalizuj okno wyszukiwania.\r\n-moveto <filename1> <...>\tPokaż narzędzie do zmiany nazw wielu plików z określonymi nazwami plików.\r\n-name-part <filename>\tWyszukaj część nazwy pliku.\r\n-newwindow\tUtwórz nowe okno wyszukiwania.\r\n-noapp-data\tPrzechowuj dane w lokalizacji pliku wykonywalnego.\r\n-nocase\tWyłącz uwzględnianie wielkości liter.\r\n-nodb\tNie zapisuj ani nie wczytuj z pliku bazy danych "Everything".\r\n-nodiacritics\tWyłącz uwzględnianie znaków diakrytycznych.\r\n-nofullscreen\tPokaż okno wyszukiwania w oknie.\r\n-nomatchpath\tWyłącz uwzględnianie pełnej ścieżki.\r\n-nomaximized\tOdmaksymalizuj okno wyszukiwania.\r\n-nominimized\tOdminimalizuj okno wyszukiwania.\r\n-nonewwindow\tPokaż istniejące okno wyszukiwania.\r\n-noontop\tWyłącz zawsze na wierzchu.\r\n-noregex\tWyłącz regex.\r\n-noverbose\tWyświetlaj tylko podstawowe komunikaty debugowania.\r\n-nowholeword\tWyłącz uwzględnianie całych wyrazów.\r\n-noww\tWyłącz uwzględnianie całych wyrazów.\r\n-ontop\tWłącz zawsze na wierzchu.\r\n-p <path>\tWyszukaj ścieżkę.\r\n-parent <path>\tWyszukaj pliki i foldery w określonym folderze.\r\n-parentpath <path>\tWyszukaj element nadrzędny ścieżki.\r\n-path <path>\tWyszukaj ścieżkę.\r\n-quit\tZamknij "Everything".\r\n-read-only\tŁaduje bazę danych w trybie tylko do odczytu.\r\n-regex\tWłącz regex.\r\n-reindex\tWymuś odbudowę bazy danych.\r\n-rename <filename1> <...>\tPokaż narzędzie do zmiany nazw wielu plików z określonymi nazwami plików.\r\n-rescan-all\tAktualizuj wszystkie indeksy folderów.\r\n-s <text>\tUstaw wyszukiwanie.\r\n-search <text>\tUstaw wyszukiwanie.\r\n-search-file-list <filename>\tWyszukaj w określonym pliku tekstowym listę nazw plików.\r\n-select <filename>\tPrzejdź do i zaznacz określony wynik.\r\n-server-share-links\tUżyj linków \\\\Server\\C: do połączeń ETP.\r\n-service-pipe-name <name>\tpodłącz do potoku usługi o określonej nazwie.\r\n-sort <name>\tUstaw sortowanie wg określonej nazwy.\r\n-sort-ascending\tSortuj rosnąco.\r\n-sort-descending\tSortuj malejąco.\r\n-start-client-service\tUruchom usługę klienta "Everything".\r\n-start-service\tUruchom usługę "Everything".\r\n-startup\tUruchom "Everything" w tle.\r\n-stop-client-service\tZatrzymaj usługę klienta "Everything".\r\n-stop-service\tZatrzymaj usługę "Everything".\r\n-svc\tUruchom "Everything" jako usługę.\r\n-svc-pipe-name <name>\tHostuj serwer potokowy o określonej nazwie.\r\n-svc-security-descriptor <sd>\tHostuj serwer potokowy z deskryptorem zabezpieczeń.\r\n-thumbnail-size <size>\tOkreśl rozmiar miniatur w pikselach.\r\n-thumbnails\tPokaż wyniki w widoku miniatur.\r\n-toggle-window\tUkrywa bieżące wierzchnie okno wyszukiwania lub pokazuje okno wyszukiwania.\r\n-uninstall [path]\tOdinstaluj "Everything" z określonej ścieżki.\r\n-uninstall-client-service\tOdinstaluj usługę klienta "Everything".\r\n-uninstall-desktop-shortcut\tOdinstaluj skrót na pulpicie.\r\n-uninstall-efu-association\tOdinstaluj skojarzenie plików EFU.\r\n-uninstall-folder-context-menu\tOdinstaluj menu kontekstowe folderu.\r\n-uninstall-quick-launch-shortcut\tOdinstaluj skrót szybkiego uruchamiania.\r\n-uninstall-run-on-system-startup\tUsuń uruchamianie "Everything" przy starcie systemu.\r\n-uninstall-service\tOdinstaluj usługę "Everything".\r\n-uninstall-start-menu-shortcuts\tOdinstaluj skróty "Everything" z menu Start.\r\n-uninstall-url-protocol\tOdinstaluj protokół URL.\r\n-uninstall-user\tOdinstaluj pliki użytkownika.\r\n-update\tZapisz bazę danych na dysku.\r\n-url <[es:]search>\tUstaw wyszukiwanie z URL ES:.\r\n-verbose\tPokaż wszystkie komunikaty debugowania.\r\n-wholeword\tWłącz uwzględnianie całych wyrazów.\r\n-ww\tWłącz uwzględnianie całych wyrazów.
+&Klawisz skrótu Przełącz okno:
+Wciśnij nowy skrót klawiszowy przełączania okna wyszukiwania.\nJeśli okno wyszukiwania nie istnieje, zostanie utworzone nowe.\nWciśnij Backspace, aby usunąć.
+&Filtry
+Pokazuje lub ukrywa pasek filtrów.
+&Sortuj wg
+Zawiera polecenia do sortowania listy wyników.
+&Rosnąco
+&Malejąco
+&Pokaż polecenia zawierające:
+Wyszukuje polecenia zawierające ten tekst.
+&Filtry
+Zawiera polecenia do pracy z filtrami.
+Dodaj do filtrów...
+Dodaje bieżące wyszukiwanie do twoich filtrów.
+Organizuj filtry...
+Otwiera menedżera filtrów.
+Nowy filtr
+Edytuj filtr
+&Nazwa:
+&Uwzględniaj wielkość liter
+&Uwzględniaj całe wyrazy
+&Uwzględniaj ścieżkę
+&Uwzględniaj znaki diakrytyczne
+&Wyrażenia regularne
+&Szukaj:
+&Nowy...
+&Edytuj...
+&Usuń
+&Przenieś w górę
+&Przenieś w dół
+Organizuj filtry
+&Importuj...
+&Eksportuj...
+Importuj plik filtrów
+Eksportuj plik filtrów
+&Makro:
+&Skrót klawiszowy:
+Nazwa filtra
+Uwzględnia lub ignoruje wielkość liter.
+Uwzględnia lub ignoruje całe wyrazy.
+Uwzględnia lub ignoruje ścieżkę.
+Uwzględnia lub ignoruje znaki diakrytyczne.
+Włącza lub wyłącza wyrażenia regularne.
+Szuka w tym tekście, gdy filtr jest aktywny.
+W polu wyszukiwania wpisz tę frazę zakańczając dwukropkiem (:), aby zastąpić ją wyszukiwaniem z tego filtra.\n(Puste = bez makra).
+Wciśnij nowy skrót klawiszowy dla tego filtra.\nWciśnij Backspace, aby usunąć.
+Lista filtrów.\nWciśnij F2 lub kliknij dwukrotnie istniejący filtr.\nWciśnij Delete, aby usunąć istniejący filtr.
+Utwórz nowy filtr.
+Edytuj wybrany filtr.
+Usuwa wybrane filtry.
+Przesuwa wybrany filtr o jedną pozycję w górę.\n(Alt + Strzałka w górę)
+Przesuwa wybrany filtr o jedną pozycję w dół.\n(Alt + Strzałka w dół)
+Importuje filtry z pliku (CSV).
+Eksportuje filtry do pliku (CSV).
+&Resetuj
+Przywraca domyślne filtry.
+Wszystko
+Dźwięki
+Skompresowane
+Dokumenty
+Wykonywalne
+Foldery
+Obrazy
+Wideo
+&Zapamiętaj filtr:
+Zapamiętuje ustawienia filtra dla tej zakładki. Włącz, aby określić ustawienia filtra dla tej zakładki. Wyłącz, aby użyć domyślnych ustawień filtra.
+Określ filtr do użycia przy otwarciu tej zakładki.
+&Pasek stanu
+Pokazuje lub ukrywa pasek stanu.
+Sugestie frazy z historii
+Historia
+&Szukaj podczas wpisywania
+Po włączeniu tej opcji wyniki wyszukiwania będą aktualizowane za każdym razem, gdy zostaną zmienione parametry wyszukiwania. Wyłączenie spowoduje, że wyniki zostaną zaktualizowane tylko po wciśnięciu klawisza Enter.
+&Nazwa pliku bazy danych dla wielu użytkowników
+Użyj nazwy pliku bazy danych: "Everything.Komputer.Użytkownik.db".
+Pokaż historię wyszukiwania
+Pokaż całą historię wyszukiwania
+&Idź do
+Zawiera polecenia do przeglądania historii wyszukiwania.
+Wstecz
+Przechodzi do poprzedniego wyszukiwania.
+Dalej
+Przechodzi do następnego wyszukiwania.
+Dopasuj rozmiar wszystkich kolumn do okna
+&Dopasuj rozmiar kolumny
+Historia wyszukiwania
+&Włącz historię wyszukiwania
+Włącza lub wyłącza historię wyszukiwania.
+&Zachowaj historię wyszukiwania przez:
+dni
+Zachowuje historię wyszukiwania przez określoną liczbę dni, zanim zostanie usunięta.
+&Wyczyść
+Usuwa całą historię wyszukiwania na dysku i w pamięci.
+Czy na pewno chcesz usunąć całą historię wyszukiwania?\n\nTej operacji nie można cofnąć.
+&Przywróć domyślne
+Przywraca wszystkie ustawienia na tej stronie do stanu domyślnego.
+&Zawsze pokazuj sugestie wyszukiwania
+Wyświetla listę proponowanych wyszukiwań podczas wpisywania zapytania.\nPropozycje są zawsze wyświetlane, jeśli funkcja Szukaj podczas wpisywania jest wyłączona.\nPropozycje można również wyświetlić za pomocą funkcji Sugestie frazy z historii.
+&Kompresuj bazę danych
+Kompresuje bazę danych podczas zapisywania na dysk.\nWłączenie kompresji poprawia wydajność ładowania i zapisywania na wolnych dyskach twardych.
+Anulować bieżące zapytanie?
+Menu kontekstowe
+Nie można otworzyć usługi Everything: %d
+Nie można utworzyć usługi Everything: %d
+Nie można otworzyć menadżera kontroli usług: %d
+Nie można uruchomić usługi Everything: %d
+Nie można zatrzymać usługi Everything: %d
+Nie można usunąć usługi Everything: %d
+&Zastąp ukośniki ukośnikami odwrotnymi
+Ukośniki (/) zostaną zastąpione ukośnikami odwrotnymi (\\).
+&Usługa Everything
+Zainstaluj lub odinstaluj usługę "Everything".\nUsługa Everything jest wymagana do indeksowania woluminów NTFS z poziomu standardowego konta użytkownika.\nWłączenie usługi umożliwi WSZYSTKIM lokalnym kontom użytkowników indeksowanie wszystkich nazw plików na woluminach NTFS.
+&Port usługi:
+Określa port sieciowy usługi dla połączeń z hostem lokalnym.
+Ustawienia dla elementu menu kontekstowego: %s
+Otwórz (Foldery)
+Otwórz (Pliki)
+&Elementy menu kontekstowego:
+&Przywróć domyślne
+Przywraca wszystkie ustawienia na tej stronie do stanu domyślnego.
+&Pokaż
+Pokazuje ten element w menu kontekstowym.
+&Pokaż przy wciśniętym klawiszu Shift
+Pokazuje ten element w menu kontekstowym przy wciśniętym klawiszu Shift.
+&Nie pokazuj
+Nie pokazuje tego elementu w menu kontekstowym.
+&Polecenie:
+Polecenie dla tego elementu menu kontekstowego.\n$exec(aplikacja parametry) uruchamia aplikację z parametrami.\n$openpath(nazwapliku) otwiera folder zawierający nazwapliku i wybiera nazwapliku.\n$parent(nazwapliku) zwraca folder nadrzędny wskazanego pliku lub folderu.\n$pathpart(nazwapliku) zwraca folder nadrzędny wskazanego pliku lub folderu.\n$namepart(nazwapliku) zwraca część nazwy wskazanego pliku lub folderu.\n%1 = wybrana nazwapliku.\n$$ = $\n$( = (\n$) = )
+Wyniki
+&Przywróć domyślne
+Przywraca wszystkie ustawienia na tej stronie do stanu domyślnego.
+Przechowuj dane i ustawienia w %APPDATA%\\Everything
+Przechowuje dane i ustawienia w %APPDATA%\\Everything.\nWyłącz, aby trzymać ustawienia i dane w tej samej lokalizacji co Everything.exe
+Indeks 
+W górę o jeden katalog...
+%s wynik
+%s wyników
+%s do %s z %s wyników
+< Poprzedni
+Następny >
+&Powiąż z interfejsami:
+Nasłuchuj nowych połączeń na określonej liście interfejsów rozdzielonych średnikami (;).\nPuste = nasłuchuj na wszystkich interfejsach.
+$s?{$s - }$t
+&Wybierz...
+&Folder ładowania plików:
+Ustawia folder, z którego będą ładowane pliki HTTP.\nTe pliki nie muszą znajdować się w bazie danych.\nPuste = pliki serwera z podfolderu Serwer HTTP w domyślnej lokalizacji dla danych programu.
+&Przeglądaj...
+Przeglądaj w poszukiwaniu katalogu głównego serwera HTTP.
+&Strona domyślna:
+Ustaw domyślną stronę.\nPuste = pokaż listę woluminów.
+&Wybierz...
+Wybierz stronę domyślną.
+&Maks. rozmiar:
+&Przywróć domyślne
+Przywraca wszystkie ustawienia na tej stronie do stanu domyślnego.
+Wybierz katalog główny serwera HTTP
+Wybierz domyślną stronę
+&Powiąż z interfejsami:
+Nasłuchuj nowych połączeń na określonej liście interfejsów rozdzielonych średnikami (;).\nPuste = nasłuchuj na wszystkich interfejsach.
+&Maks. rozmiar:
+&Wybierz...
+&Przywróć domyślne
+Przywraca wszystkie ustawienia na tej stronie do stanu domyślnego.
+Nie można uruchomić serwera ETP: %s
+Nie można uruchomić serwera HTTP: %s
+Nie można połączyć się z serwerem ETP: %s
+Odłączono od serwera ETP: %s
+IP lub nazwa hosta serwera ETP
+Numer portu serwera ETP
+Nazwa użytkownika serwera ETP.\nPuste = anonimowy
+Hasło do serwera ETP.
+&Typ łącza:
+Wybierz ścieżkę formatowania.
+C:
+\\\\Serwer\\C
+\\\\Serwer\\C$
+ftp://host/C:
+nasłuch nieudany %d
+powiązanie nieudane %d
+połączenie nieudane %d
+getaddrinfo nieudane %d
+Połączenie zamknięte przez serwer
+błąd gniazda sieciowego %d
+WSAStartup nieudane %d
+Nieobsługiwane WSADATA %d %d
+odbiór nieudany %d
+wysłanie nieudane %d
+Nie udało się nawiązać połączenia.
+Nieprawidłowa nazwa użytkownika lub hasło.
+Nazwa na liście plików
+Przełącz kolumnę Nazwy na liście plików
+&Kopiuj do schowka w formacie CSV
+Anulować bieżące sortowanie?
+Anulować bieżący odczyt rozszerzonych informacji?
+&Na wierzchu
+Zawiera polecenia do utrzymania tego okna na wierzchu innych.
+&Nigdy
+Pozwala innym oknom nakładać się na to okno.
+&Zawsze
+Zawsze umieszcza to okno nad innymi.
+&Podczas wyszukiwania
+Podczas wyszukiwania to okno pozostanie na wierzchu innych.
+Nie można otworzyć listy plików: %s
+Nie znaleziono %s.
+%s nie jest prawidłową listą plików.
+&Pamiętaj indeks:
+Zapamiętuje indeks tej zakładki. Włącz, aby określić indeks dla tej zakładki. Wyłącz, aby pozostawić indeks bez zmian.
+&Lokalna baza danych
+Ładuje lokalną bazę danych przy otwarciu tej zakładki.
+&Lista plików:
+Otwiera określoną listę plików przy otwarciu tej zakładki.
+&Przeglądaj...
+Wybierz listę plików.
+&Serwer ETP:
+Łączy się z określonym serwerem ETP przy otwarciu tej zakładki.\nnazwa użytkownika:hasło@host:port
+&Typ łącza:
+Wybierz formatowanie ścieżki.
+&Odznacz wybór wyniku po wyszukaniu
+Czyści wybór na liście wyników po edycji parametrów wyszukiwania.
+&Włącz serwer ETP/FTP
+Zezwala użytkownikom zdalnym na wyszukiwanie i dostęp do twoich plików i folderów za pomocą klienta ETP/FTP.
+&Włącz serwer HTTP
+Zezwala użytkownikom zdalnym na wyszukiwanie i dostęp do twoich plików i folderów z poziomu przeglądarki internetowej.
+&Klawisz skrótu obecnie używany przez:
+Lista poleceń już przypisanych do klawisza skrótu.\nDodanie nowego klawisza skrótu spowoduje usunięcie wszystkich istniejących klawiszy skrótu o tym samym zakresie i kluczu.
+Nie udało się uruchomić jako administrator
+Nie można zaktualizować usługi Everything: %d
+Liczba otwarć
+Data ostatniej zmiany
+Przełącz kolumnę Liczby otwarć
+Przełącz kolumnę Daty ostatniej zmiany
+Wysyłanie zapytania...
+&Załaduj dziennik USN do bazy danych ostatnich zmian
+Ładuje wszystkie pliki i foldery z dziennika USN do bazy danych ostatnich zmian.\nWłączenie może zmniejszyć wydajność uruchamiania "Everything".\nIndeksowanie ostatnich zmian musi być włączone.\nWymaga dziennika USN.
+bajty
+Historia otwarć
+&Włącz historię otwarć
+Włącza lub wyłącza historię otwarć.\nHistoria otwarć zapamiętuje, ile razy element został otwarty.\nWciśnięcie Enter w edycji wyszukiwania przejdzie do wyniku z największą liczbą otwarć.
+&Zachowaj historię otwarć przez:
+dni
+Zachowuje historię otwarć przez określoną liczbę dni przed jej usunięciem.
+&Wyczyść
+Usuwa całą historię otwarć z dysku i pamięci.
+Czy na pewno chcesz usunąć całą historię otwarć?\n\nTej operacji nie można cofnąć.
+Ustaw liczbę otwarć
+Liczba otwarć:
+Ustawia ile razy ten element był otwierany.\nUstaw na 0, aby usunąć liczbę otwarć.
+Ustaw liczbę otwarć...
+Ustawia liczbę otwarć wybranych elementów.
+Przełącz kolumnę Daty dostępu
+Pole wyszukiwania
+(Użyj ostatniej wartości)
+Włączone
+Wyłączone
+&Uwzględniaj wielkość liter:
+Uwzględnia wielkość liter przy otwarciu nowego okna wyszukiwania.
+&Uwzględniaj całe wyrazy:
+Uwzględnia całe wyrazy przy otwarciu nowego okna wyszukiwania.
+&Uwzględniaj ścieżkę:
+Uwzględnia ścieżkę przy otwarciu nowego okna wyszukiwania.
+&Uwzględniaj znaki diakrytyczne:
+Uwzględnia znaki diakrytyczne przy otwarciu nowego okna wyszukiwania.
+&Wyrażenia regularne:
+Włącza lub wyłącza wyrażenia regularne przy otwarciu nowego okna wyszukiwania.
+&Szukaj:
+Ustawia niestandardowe wyszukiwanie.
+Używa tych ustawień wyszukiwania przy otwarciu nowego okna wyszukiwania.
+&Filtr:
+Używa tego filtra przy otwarciu nowego okna wyszukiwania.
+&Sortuj:
+Używa tego sortowania przy otwarciu nowego okna wyszukiwania.\nDla ostatniej wartości zostanie użyte tylko szybkie sortowanie.\nSzybkie sortowanie można włączyć na karcie Indeksy w opcjach.
+&Indeks:
+Określa indeks, który zostanie użyty przy otwarciu nowego okna wyszukiwania.
+&Lista plików:
+Określa listę plików, która zostanie użyta przy otwarciu nowego okna wyszukiwania.
+&Przeglądaj...
+Przeglądaj w poszukiwaniu listy plików.
+&Serwer ETP:
+Łączy się z serwerem ETP przy otwarciu nowego okna wyszukiwania.\nnazwa użytkownika:hasło@host:port
+&Typ łącza:
+Określa rodzaj łącza.
+Własne
+Lokalna baza danych
+Lista plików
+Serwer ETP
+&Przywróć domyślne
+Przywraca wszystkie ustawienia na tej stronie do stanu domyślnego.
+Pole wyszukiwania
+Przechodzi do pola edycji wyszukiwania.
+&Dopasuj całą nazwę przy użyciu symboli wieloznacznych
+Jeśli wyłączone, symbole wieloznaczne mogą wystąpić w dowolnym miejscu nazwy. Użyj wholefilename: lub nowholefilename:, aby zastąpić.
+Data otwarcia
+Przełącz kolumnę Daty otwarcia
+&Uruchom jako administrator
+Uruchamia Everything jako administrator.\nWłączenie może spowodować wyświetlanie monitu kontroli konta użytkownika podczas uruchamiania Everything.\nUsługa "Everything" nie jest wymagana podczas działania jako administrator.\nOstrzeżenie: gdy włączone, aplikacje uruchamiane z "Everything" również będą uruchamiane jako administrator.\nWymaga restartu.\nNiezaznaczone = uruchamiaj jako standardowy użytkownik.\nZaznaczone = uruchamiaj jako administrator.\nNieokreślone = uruchamiaj jako standardowy użytkownik. (aktualnie działa jako administrator, ponieważ "Everything" zostało uruchomione z podwyższonymi uprawnieniami.)
+&Przełącz kierunek LdP/PdL
+Przełącza kierunek tekstu w Everything.
+Odmowa dostępu: Zainstaluj usługę Everything lub uruchom jako administrator, aby zindeksować ten wolumin.
+"Everything" wymaga uprawnień administratora, aby zindeksować woluminy systemowe NTFS.\n\nZainstaluj usługę Everything lub uruchom jako administrator, aby zindeksować woluminy NTFS.
+Wybierz opcję:
+&Uruchom jako administrator
+&Zainstaluj usługę "Everything"
+&Nie indeksuj woluminu systemowego NTFS
+&Szczegóły
+Wyświetla informacje o każdym elemencie w oknie.
+&Średnie miniatury
+Wyświetla elementy przy użyciu średnich miniatur.
+&Duże miniatury
+Wyświetla elementy przy użyciu dużych miniatur.
+&Bardzo duże miniatury
+Wyświetla elementy przy użyciu bardzo dużych miniatur.
+&Priorytet ładowania miniatur:
+Priorytet wątku ładowania miniatur.
+Wybierz w lewo
+Wybierz w prawo
+Wybierz w lewo i przejdź
+Wybierz w prawo i przejdź
+Pod kursorem
+Pod kursorem (Pogrubione)
+Pod kursorem zaznaczone
+Pod kursorem zaznaczone (Pogrubione)
+&Usuń
+Usuwa wybrany wolumin NTFS offline z listy.
+TB
+PB
+&Priorytet operatorów:
+Wyższy priorytet OR: A B | C D = A (B | C) D\nWyższy priorytet AND: A B | C D = (A B) | (C D)
+OR > AND
+AND > OR
+Miniatura pod kursorem
+Miniatura pod kursorem (Pogrubione)
+&Otwarcie kliknięciem:
+Otwiera element pojedynczym lub podwójnym kliknięciem.
+Użyj ustawień systemowych
+Pojedyncze kliknięcie
+Podwójne kliknięcie
+&Podkreślaj tytuły elementów:
+Określa, kiedy tytuły elementów będą podkreślone.\nOtwarcie kliknięciem musi być włączone.
+Użyj ustawień systemowych
+Zawsze
+Nigdy
+Po najechaniu
+&Wybór całego wiersza
+Wybór elementu obejmuje cały wiersz.
+Indeksowanie %s...
+Czy na pewno chcesz trwale usunąć ten plik?\n\n%s
+Błąd %d: nie można trwale usunąć:\n%s\n\nSpróbować ponownie?
+ReFS
+&Usuń
+Usuwa wybrany wolumin offline ReFS z listy.
+&Lokalne woluminy ReFS:
+Wybierz wolumin, aby zmodyfikować jego wartości.
+&Uwzględnij tylko:
+Lista folderów na tym woluminie rozdzielonych średnikami (;) do uwzględnienia.\nPuste = uwzględnij wszystkie foldery.\nPrzykład: C:\\Windows;C:\\Program Files
+Ustawienia dla wybranych lokalnych woluminów ReFS
+Ustawienia dla %s
+&Automatycznie dodawaj nowe nośniki wymienne
+Everything odbuduje bazę danych, uwzględniając nowe woluminy nośników wymiennych.
+&Automatycznie dodawaj nowe nośniki stałe
+Everything odbuduje bazę danych, uwzględniając nowe woluminy nośników stałych.
+&Włącz dziennik USN
+Włącza lub wyłącza dziennik USN na tym woluminie.\nDziennik USN jest zarządzany przez sterownik ReFS.\nDziennik USN jest wymagany do monitorowania zmian na tym woluminie.
+&Maksymalny rozmiar:
+Docelowy maksymalny rozmiar dziennika zmian w KB.\n1 KB = 1024 bajty.\nZalecane: 32768 KB lub więcej.\nZmiana tej wartości może nie być natychmiastowa.\nDziennik USN ostatecznie się powiększy lub zmniejszy do żądanego rozmiaru.
+&Rozmiar przyrostu:
+Rozmiar przydzielonej pamięci, który jest dodawany na końcu i usuwany z początku dziennika zmian (w KB).\n1 KB = 1024 bajty.\nZalecane: 4096 KB – 8192 KB.
+&Uwzględnij w bazie danych
+Uwzględnia ten wolumin w bazie danych Everything.\nJeśli niezaznaczone, Everything nie będzie automatycznie uwzględniać tego woluminu.
+&Monitoruj zmiany
+Monitoruje zmiany w tym woluminie, aby indeks Everything był aktualny.\nWymagany jest dziennik USN.
+Odmowa dostępu: Zainstaluj usługę Everything lub uruchom jako administrator, aby zindeksować ten wolumin.
+&Załaduj dziennik USN do bazy danych ostatnich zmian
+Ładuje wszystkie pliki i foldery z dziennika USN do bazy danych ostatnich zmian.\nWłączenie może zmniejszyć wydajność uruchamiania "Everything".\nIndeksowanie ostatnich zmian musi być włączone.\nWymaga dziennika USN.
+&Podgląd
+Pokazuje lub ukrywa panel boczny podglądu.
+Podgląd
+&Pokaż rozmiar całkowity na pasku stanu
+Pokazuje całkowity rozmiar wybranych plików na pasku stanu. Indeksowanie rozmiaru musi być włączone. Włączenie obniży wydajność wyszukiwania Everything.
+Przejdź do wyniku z największą liczbą otwarć
+Przejdź do wyniku z ostatnim otwarciem
+Sortuje wg nazwy.
+Sortuje wg ścieżki.
+Sortuje wg rozmiaru.
+Sortuje wg rozszerzenia.
+Sortuje wg typu.
+Sortuje wg daty modyfikacji.
+Sortuje wg daty utworzenia.
+Sortuje wg atrybutów.
+Sortuje wg nazwy na liście plików.
+Sortuje wg liczby otwarć.
+Sortuje wg daty ostatniej zmiany.
+Sortuje wg daty dostępu.
+Sortuje wg daty otwarcia.
+Sortuje rosnąco.
+Sortuje malejąco.
+&Powiadomienia o procesie aktualizacji katalogu
+Przeskanowuje ponownie folder, podfoldery i pliki po otrzymaniu powiadomienia o aktualizacji katalogu.\nPowiadomienie to pojawi się, gdy zostanie wprowadzonych zbyt wiele zmian.\nWłączenie tej opcji może zmniejszyć wydajność indeksowania folderów.
+&Monitoruj zmiany
+Przeładowuje listę plików, jeśli została zmodyfikowana.
+Ustawienia dla %s
+Ustawienia dla wybranej listy plików
+Organizuj historię wyszukiwania
+&Szukaj:
+Filtruj listę wg wyszukiwania.
+Lista wszystkich poprzednich wyszukiwań.
+&Otwórz
+Otwiera wybrany element.
+&Usuń
+Usuwa wybrane elementy.
+&Usuń wszystko
+Usuwa wszystkie wyniki.
+&Importuj...
+Importuje historię wyszukiwania z pliku wartości rozdzielonych przecinkami (CSV). Istniejące wyszukiwania zostaną zaktualizowane.
+&Eksportuj...
+Eksportuje historię wyszukiwania do pliku wartości rozdzielonych przecinkami (CSV).
+Szukane
+Liczba wyszukiwań
+Data ostatniego szukania
+Importuj historię wyszukiwania
+Eksportuj historię wyszukiwania
+Organizuj historię wyszukiwania...
+Otwiera menedżera historii wyszukiwania.
+&Indeksuj rozmiar pliku
+Przechowuje i zarządza informacjami o rozmiarze plików. Wymaga dodatkowych %d bajtów pamięci dla każdego pliku.
+&Indeksuj rozmiar folderu
+Przechowuje i zarządza informacjami o rozmiarze folderów. Włączenie tej opcji może obniżyć wydajność programu Everything. Wymaga dodatkowych %d bajtów pamięci dla każdego folderu.
+&Indeksuj datę utworzenia
+Przechowuje i zarządza informacjami o dacie utworzenia plików i folderów. Wymaga dodatkowych %d bajtów pamięci dla każdego pliku i folderu.
+&Indeksuj datę modyfikacji
+Przechowuje i zarządza informacjami o dacie modyfikacji plików i folderów. Wymaga dodatkowych %d bajtów pamięci dla każdego pliku i folderu.
+&Indeksuj datę dostępu
+Przechowuje i zarządza informacjami o dacie dostępu plików i folderów. Wymaga dodatkowych %d bajtów pamięci dla każdego pliku i folderu.
+&Indeksuj atrybuty
+Przechowuje i zarządza informacjami o atrybutach plików i folderów. Wymaga dodatkowych %d bajtów pamięci dla każdego pliku i folderu.
+&Szybkie sortowanie wg rozmiaru
+Pozwala na natychmiastowe sortowanie wg rozmiaru. Wymaga dodatkowych %d bajtów pamięci dla każdego pliku i folderu.
+Szybkie sortowanie wg daty utworzenia
+Pozwala na natychmiastowe sortowanie wg daty utworzenia. Wymaga dodatkowych %d bajtów pamięci dla każdego pliku i folderu.
+&Szybkie sortowanie wg daty modyfikacji
+Pozwala na natychmiastowe sortowanie wg daty modyfikacji. Wymaga dodatkowych %d bajtów pamięci dla każdego pliku i folderu.
+Szybkie sortowanie wg daty dostępu
+Pozwala na natychmiastowe sortowanie wg daty dostępu. Wymaga dodatkowych %d bajtów pamięci dla każdego pliku i folderu.
+&Szybkie sortowanie wg atrybutów
+Pozwala na natychmiastowe sortowanie wg atrybutów. Wymaga dodatkowych %d bajtów pamięci dla każdego pliku i folderu.
+&Szybkie sortowanie wg ścieżki
+Pozwala na natychmiastowe sortowanie wg ścieżki. Wymaga dodatkowych %d bajtów pamięci dla każdego pliku i folderu.\nWydajność wyszukiwania jest zmniejszona podczas sortowania wg ścieżki.
+&Szybkie sortowanie wg rozszerzenia
+Pozwala na natychmiastowe sortowanie wg rozszerzenia. Wymaga dodatkowych %d bajtów pamięci dla każdego pliku i folderu.
+Zmień nazwę
+&Stary format:
+Format pasujący do starych nazw.\nCała nazwa pliku jest uwzględniana
+&Nowy format:
+Format dla nowych nazw.\nZmieniane są tylko nazwy plików zgodne ze starym formatem.\nZmiana nowego formatu wygeneruje nowe nazwy elementów.
+&Stare nazwy elementów:
+Lista oryginalnych nazw.
+&Nowe nazwy elementów:
+Lista nowych nazw wygenerowanych z nowego formatu.
+Błąd %d: Nie można zmienić nazwy:\n%s\nna:\n%s\n\nSpróbować ponownie?
+<Stara nazwa pliku nie pasuje do starego formatu>
+<Zduplikowana nowa nazwa pliku>
+&Wyszukiwanie zaawansowane...
+Wykonuj bardziej złożone wyszukiwania, takie jak wyszukiwanie wg zawartości, rozmiaru, daty i typu pliku.
+Wyszukiwanie zaawansowane
+Uwzględniaj wielkość liter
+Uwzględnia lub ignoruje wielkości liter.
+Uwzględniaj całe wyrazy
+Uwzględnia dowolną frazę lub tylko całe wyrazy.
+Uwzględniaj znaki diakrytyczne
+Uwzględnia lub ignoruje znaki akcentowe.
+do
+Nazwy zawierające...
+&wszystkie te wyrazy:
+Użyj spacji do dzielenia wyrazów.\nUżyj *, aby dopasować zero lub więcej znaków\nUżyj ?, aby dopasować pojedynczy znak.
+&dokładnie to wyrażenie:
+Spacje są uwzględnione w wyszukiwaniu.
+&którykolwiek z tych wyrazów:
+Użyj spacji do dzielenia wyrazów.
+&żaden z tych wyrazów:
+Użyj spacji do dzielenia wyrazów.
+&Wyraz lub fraza w pliku:
+Przeszukaj zawartość pliku pod kątem wyrazu lub frazy.\nZawartość pliku nie jest indeksowana.\nPołącz z innymi filtrami, aby uzyskać najlepszą wydajność.
+Zawartość pliku nie jest indeksowana.\nPołącz z innymi filtrami, aby uzyskać najlepszą wydajność.
+Typ zawartości:
+Autowykrywanie
+ANSI
+UTF-8
+Unicode
+Unicode big endian
+Autowykrywanie spróbuje odczytać zawartość pliku z powiązanym IFilter.\nJeśli nie ma powiązanego IFilter, zostanie użyty kod UTF-8.
+&Znajduje się w:
+Ogranicz wyniki do określonego folderu.
+&Przeglądaj...
+Wybierz folder...
+Znajduje się w
+Uwzględnij podfoldery
+Uwzględnia podfoldery w przeszukiwanej lokalizacji.
+&Data modyfikacji:
+Data początkowa i końcowa zakresu dat modyfikacji.\nPozostaw obie opcje niezaznaczone, aby wyszukać wszystkie elementy.\nUstaw tylko datę początkową, aby wyszukać elementy zmodyfikowane w określonym dniu lub po nim.\nUstaw tylko datę końcową, aby wyszukać elementy zmodyfikowane w określonym dniu lub przed nim.\nUstaw zarówno datę początkową, jak i końcową, aby wyszukać w zakresie dat.
+Data modyfikacji nie jest indeksowana.\nPołącz z innymi filtrami, aby uzyskać najlepszą wydajność lub włącz indeksowanie wg daty modyfikacji.
+Data utworzenia:
+Data początkowa i końcowa zakresu dat utworzenia.\nPozostaw obie opcje niezaznaczone, aby wyszukać wszystkie elementy.\nUstaw tylko datę początkową, aby wyszukać elementy utworzone w określonym dniu lub po nim.\nUstaw tylko datę końcową, aby wyszukać elementy utworzone w określonym dniu lub przed nim.\nUstaw zarówno datę początkową, jak i końcową, aby wyszukać w zakresie dat.
+Data utworzenia nie jest indeksowana.\nPołącz z innymi filtrami, aby uzyskać najlepszą wydajność lub włącz indeksowanie wg daty utworzenia.
+Data ostatniego dostępu:
+Data początkowa i końcowa zakresu dat dostępu.\nPozostaw obie opcje niezaznaczone, aby wyszukać wszystkie elementy.\nUstaw tylko datę początkową, aby wyszukać elementy, do których uzyskano dostęp w określonym dniu lub po nim.\nUstaw tylko datę końcową, aby wyszukać elementy, do których uzyskano dostęp w określonym dniu lub przed nim.\nUstaw zarówno datę początkową, jak i końcową, aby wyszukać w zakresie dat.
+Data dostępu nie jest indeksowana.\nPołącz z innymi filtrami, aby uzyskać najlepszą wydajność lub włącz indeksowanie wg daty dostępu.
+Data ostatniej zmiany:
+Data początkowa i końcowa zakresu dat ostatniej zmiany.\nPozostaw obie opcje niezaznaczone, aby wyszukać wszystkie elementy.\nUstaw tylko datę początkową, aby wyszukać elementy ostatnio zmienione w określonym dniu lub po nim.\nUstaw tylko datę końcową, aby wyszukać elementy ostatnio zmienione w określonym dniu lub przed nim.\nUstaw zarówno datę początkową, jak i końcową, aby wyszukać w zakresie dat.
+&Filtr:
+Wyszukaj za pomocą gotowego filtra.
+&Typ:
+Wyszukaj typ pliku lub ogranicz wyszukiwanie tylko do folderów.
+(Wszystkie pliki i foldery)
+Wszystkie typy plików
+Pliki bez rozszerzenia
+Foldery
+Puste foldery
+Lokalizacja główna
+&Rozszerzenie:
+Wyszukaj listę rozszerzeń bez kropki rozdzielonych średnikiem (;).
+Rozmiar:
+Minimalny i maksymalny rozmiar.\nPozostaw oba pola puste, aby wyszukać wszystkie.\nUstaw tylko minimalny rozmiar, aby wyszukać elementy o rozmiarze dokładnym lub większym.\nUstaw tylko maksymalny rozmiar, aby wyszukać elementy o rozmiarze dokładnym lub mniejszym.\nUstaw zarówno minimalny, jak i maksymalny rozmiar, aby wyszukać elementy w zakresie rozmiarów.
+Rozmiar nie jest indeksowany.\nPołącz z innymi filtrami, aby uzyskać najlepszą wydajność lub włącz indeksowanie wg rozmiaru.
+bajty
+KB
+MB
+GB
+Wybierz format rozmiaru.\nKB = 1024 bajtów.\nMB = 1024 KB.\nGB = 1024 MB.
+&Atrybuty:
+Archiwum
+Skompresowany
+Katalog
+Zaszyfrowany
+Ukryty
+Treść niezindeksowana
+Punkt ponownej analizy
+Normalny
+Offline
+Plik rzadki
+Tylko do odczytu
+Systemowy
+Tymczasowy
+Urządzenie
+Zaznacz żądane atrybuty.\nPozostaw wszystkie atrybuty niezaznaczone, aby wyszukać wszystkie pliki.
+Informacje te nie są indeksowane i ich zebranie może zająć trochę czasu.\nPołącz z innymi filtrami, aby uzyskać najlepszą wydajność lub włącz indeksowanie tych informacji.
+&Uwzględnia to wyrażenie regularne:
+Wyszukaj wyrażenie regularne.
+&Długość nazwy:
+Długość nazwy w znakach.
+Uwzględnij ścieżkę
+Przeszukaj długość całej ścieżki.
+&Głębokość folderu:
+Liczba poziomów folderów od katalogu głównego.
+&Liczba otwarć:
+Liczba otwarć pliku lub folderu w "Everything".
+Data otwarcia:
+Data początkowa i końcowa zakresu dat otwarcia.\nPozostaw obie opcje niezaznaczone, aby wyszukać wszystkie elementy.\nUstaw tylko datę początkową, aby wyszukać elementy otwarte w określonym dniu lub po nim.\nUstaw tylko datę końcową, aby wyszukać elementy otwarte w określonym dniu lub przed nim.\nUstaw zarówno datę początkową, jak i końcową, aby wyszukać zakres dat.
+&Foldery, w których nazwa podfolderu lub pliku zawiera:
+Znajduje tylko foldery zawierające plik lub podfolder o określonej nazwie.
+Foldery z taką liczbą podfolderów i plików:
+Znajduje foldery zawierające określoną liczbę podfolderów i plików.
+Foldery z taką liczbą plików:
+Znajduje foldery zawierające określoną liczbę plików.
+Foldery z taką liczbą podfolderów:
+Znajduje foldery zawierające określoną liczbę podfolderów.
+Zduplikowane:
+Nazwa
+Data modyfikacji
+Data utworzenia
+Data ostatniego dostępu
+Rozmiar
+Atrybuty
+Znajduje zduplikowane pliki i foldery.\nWyszukuje zduplikowane pliki i foldery w całym indeksie (nie w bieżących wynikach).\nAby uzyskać najlepsze wyniki, użyj jednej opcji zduplikowania oraz wyszukiwania rozszerzenia lub typu.
+Opcje zduplikowania będą działać tylko w przypadku informacji indeksowanych i z włączoną funkcją szybkiego sortowania.
+&Nazwa na liście plików zawierająca:
+Znajduje pliki i foldery znajdujące się na indeksowanej liście plików, gdzie nazwa na liście plików pasuje do tego wyszukiwania.
+&Wyszukaj listę nazw plików:
+Wyszukuje listę nazw plików z określonego pliku.
+Przeglądaj...
+Przeglądaj listę plików.
+Wybierz listę plików
+Zwiększ rozmiar miniatur
+Zmniejsz rozmiar miniatur
+&Darowizna
+Wesprzyj dalszy rozwój "Everything".
+https://www.voidtools.com/donate/
+Szukaj w Everything...
+Kopiuj nazwę
+Kopiuje Nazwę do schowka.
+Otwórz wybrane i nie zamykaj Everything
+&Automatycznie usuń woluminy offline
+Automatycznie usuwa woluminy z indeksu, gdy przejdą w tryb offline.
+&Automatycznie usuń woluminy offline
+Automatycznie usuwa woluminy z indeksu, gdy przejdą w tryb offline.
+Pod kursorem nieaktywne zaznaczone
+Pod kursorem nieaktywne zaznaczone (Pogrubione)
+&Zapamiętaj widok:
+Zapamiętuje widok dla tej zakładki. Włącz, aby załadować bieżący widok przy otwarciu zakładki. Wyłącz, aby użyć widoku domyślnego.
+Ustawia widok przy otwarciu tej zakładki.
+Szczegóły
+Miniatury (%d x %d)
+Miniatury (%d x %d) (Średnie)
+Miniatury (%d x %d) (Duże)
+Miniatury (%d x %d) (Bardzo duże)
+&Pamiętaj wyszukiwanie:
+Zapamiętuje wyszukiwanie dla tej zakładki. Włącz, aby określić wyszukiwanie dla tej zakładki. Wyłącz, aby pozostawić wyszukiwanie bez zmian przy otwarciu tej zakładki.
+&Edytuj...
+Zmień wybrany wykluczony folder lub filtr.
+Otwórz najczęściej otwierane
+Nie można zapisać ustawień.\n\nPrzechować ustawienia i dane w %APPDATA%\\Everything?
+Włącz, aby zachować historię wyszukiwania przez określoną liczbę dni.\nWyłącz, aby zachować historię wyszukiwania na zawsze.
+Włącz, aby zachować historię otwarć przez określoną liczbę dni.\nWyłącz, aby zachować historię otwarć na zawsze.
+&Indeksuj ostatnie zmiany
+Przechowuje listę zmian w bazie danych Everything.\nUmożliwia wyszukiwanie i sortowanie wg daty ostatniej zmiany.\nWłączenie może zmniejszyć wydajność Everything.\nIndeksowanie ostatnich zmian jest podobne do indeksowania daty modyfikacji, z tą różnicą, że indeksowane są tylko pliki ostatnio zmodyfikowane.
+Dodatkowe opcje wyszukiwania:
+Uwzględnia dodatkowe opcje wyszukiwania na końcu wyszukiwania zaawansowanego.
+&Sortuj wszystkie wyniki historii wyszukiwania wg:
+Po kliknięciu rozwijanego przycisku w edycji wyszukiwania, wyświetla wszystkie wyniki wyszukiwania wg tego typu sortowania.
+Data szukania
+Liczba wyszukiwań
+Szukane
+Zastąp
+Lista nazw plików.\nKażdy wiersz reprezentuje jeden plik.\nLiczba wierszy musi odpowiadać początkowej liczbie plików.
+&Zastąp...
+Znajdź i zastąp tekst.
+&Kopiuj do folderu...
+Kopiuje wybrane elementy do innej lokalizacji.
+&Przenieś do folderu...
+Przenosi wybrane elementy do innej lokalizacji.
+Kopiuj do
+Przenieś do
+Podgląd
+Przejdź do podglądu
+&Licencja
+Licencja - Everything
+\r\nEverything\r\n\r\n\tPrawa autorskie © 2026 voidtools\r\n\t\r\n\tNiniejszym udziela się bezpłatnie zgody każdej osobie uzyskującej kopię\r\n\ttego oprogramowania i powiązanych plików dokumentacji ("Oprogramowanie")\r\n\tna korzystanie z Oprogramowania bez ograniczeń, w tym między innymi prawa\r\n\tdo używania, kopiowania, modyfikowania, łączenia, publikowania, dystrybuowania,\r\n\tudzielania sublicencji i/lub sprzedaży kopii Oprogramowania, a także na\r\n\tzezwalanie osobom, którym dostarczono Oprogramowanie, na takie działanie,\r\n\tz zastrzeżeniem następujących warunków:\r\n\t\r\n\tPowyższa informacja o prawach autorskich i niniejsza informacja o zezwoleniu\r\n\tmuszą być zawarte we wszystkich kopiach lub istotnych częściach Oprogramowania.\r\n\t\r\n\tOPROGRAMOWANIE JEST UDOSTĘPNIANE "TAKIE, JAKIE JEST", BEZ ŻADNEJ GWARANCJI,\r\n\tWYRAŹNEJ ANI DOROZUMIANEJ, W TYM MIĘDZY INNYMI GWARANCJI PRZYDATNOŚCI HANDLOWEJ,\r\n\tPRZYDATNOŚCI DO OKREŚLONEGO CELU I NIENARUSZALNOŚCI PRAW. W ŻADNYM WYPADKU\r\n\tAUTORZY LUB POSIADACZE PRAW AUTORSKICH NIE PONOSZĄ ODPOWIEDZIALNOŚCI ZA ŻADNE\r\n\tROSZCZENIA, SZKODY ANI INNĄ ODPOWIEDZIALNOŚĆ, CZY TO Z TYTUŁU UMOWY, CZYNU\r\n\tNIEDOZWOLONEGO LUB INNEGO, WYNIKAJĄCE Z, ZWIĄZANE Z LUB W ZWIĄZKU Z\r\n\tOPROGRAMOWANIEM LUB KORZYSTANIEM Z NIEGO LUB INNYMI DZIAŁANIAMI ZWIĄZANYMI\r\n\tZ OPROGRAMOWANIEM.\r\n\r\nWyrażenia regularne zgodne z Perlem (PCRE)\r\n\r\n\tPrawa autorskie (c) 1997-2012 Uniwersytet Cambridge\r\n\t\r\n\tRedystrybucja i wykorzystanie w formie źródłowej i binarnej, z modyfikacjami\r\n\tlub bez, są dozwolone pod warunkiem spełnienia następujących warunków:\r\n\t\r\n\t* Redystrybucje kodu źródłowego muszą zawierać powyższą informację o prawach\r\n\t  autorskich, tę listę warunków oraz następujące wyłączenie odpowiedzialności.\r\n\t\r\n\t* Redystrybucje w formie binarnej muszą zawierać powyższą informację o prawach\r\n\t  autorskich, niniejszą listę warunków oraz poniższe wyłączenie odpowiedzialności\r\n\t  w dokumentacji i/lub innych materiałach dostarczonych wraz z dystrybucją.\r\n\t\r\n\t* Ani nazwa Uniwersytetu Cambridge, ani nazwiska jego współpracowników nie mogą\r\n\t  być używane do promowania lub popierania produktów opracowanych na podstawie\r\n\t  tego oprogramowania bez uprzedniej wyraźnej pisemnej zgody.\r\n\t\r\n\tTO OPROGRAMOWANIE JEST DOSTARCZANE PRZEZ POSIADACZY PRAW AUTORSKICH\r\n\tI WSPÓŁPRACOWNIKÓW "TAKIE, JAKIE JEST" I WSZELKIE WYRAŹNE LUB DOROZUMIANE\r\n\tGWARANCJE, W TYM MIĘDZY INNYMI DOROZUMIANE GWARANCJE PRZYDATNOŚCI HANDLOWEJ\r\n\tI PRZYDATNOŚCI DO OKREŚLONEGO CELU, SĄ WYŁĄCZONE. W ŻADNYM WYPADKU WŁAŚCICIEL\r\n\tPRAW AUTORSKICH ANI WSPÓŁPRACOWNICY NIE PONOSZĄ ODPOWIEDZIALNOŚCI ZA ŻADNE\r\n\tBEZPOŚREDNIE, POŚREDNIE, PRZYPADKOWE, SPECJALNE, PRZYKŁADOWE LUB WTÓRNE SZKODY\r\n\t(W TYM, ALE NIE WYŁĄCZNIE, ZAKUP TOWARÓW LUB USŁUG ZASTĘPCZYCH; UTRATĘ\r\n\tUŻYTKOWANIA, DANYCH LUB ZYSKÓW; LUB PRZERWĘ W DZIAŁALNOŚCI) BEZ WZGLĘDU NA\r\n\tPRZYCZYNĘ ICH POWSTANIA I NA JAKĄKOLWIEK TEORIĘ ODPOWIEDZIALNOŚCI, CZY TO NA\r\n\tPODSTAWIE UMOWY, ODPOWIEDZIALNOŚCI NA ZASADZIE RYZYKA, CZY TEŻ DELIKTU (W TYM\r\n\tZANIEDBANIA LUB INNEGO) WYNIKAJĄCE W JAKIKOLWIEK SPOSÓB Z UŻYWANIA TEGO\r\n\tOPROGRAMOWANIA, NAWET JEŚLI ZOSTALI POINFORMOWANI O MOŻLIWOŚCI WYSTĄPIENIA\r\n\tTAKIEJ SZKODY.\r\n
+&Uwzględniaj wielkość liter
+Uwzględnia lub ignoruje wielkość liter w starym formacie.\nWygenerowany stary format zawsze uwzględnia wielkość liter.
+&Wyrażenia regularne
+Włącza wyrażenia regularne.\nStary format zostanie ponownie wygenerowany po przełączeniu.
+Wyrażenie regularne uwzględni stare nazwy elementów.\nWszystkie dopasowania w nazwie pliku zostaną zastąpione.
+Nazwy odpowiadające wyrażeniu w starym formacie są zastępowane tym wyrażeniem.\nZmiana nowego formatu spowoduje wygenerowanie nowych nazw.
+%s [Aktualizowanie]
+&Widok:
+Używa tego widoku przy otwarciu nowego okna wyszukiwania.
+&Zaawansowane
+Zawiera zaawansowane polecenia.
+&Zaawansowane kopiowanie do folderu...
+Kopiuje wybrane elementy do innej lokalizacji.
+&Zaawansowane przenoszenie do folderu...
+Przenosi wybrane elementy do innej lokalizacji.
+&Rozmiar bufora:
+Rozmiar bufora do przechowywania zmian wprowadzonych w tym folderze, podfolderze i plikach.\nZmiany zostaną pominięte, jeśli Everything nie będzie w stanie przetworzyć tego bufora wystarczająco szybko.\nDyski sieciowe są ograniczone do 64 KB.\n1 KB = 1024 bajtów.
+&Aktualizuj przy pełnym buforze
+Przeskanowuje ponownie cały folder, podfoldery i pliki, jeśli bufor zmian jest pełny.
+Wybierz folder
+Wybierz folder...
+(.*?) Dopasuj i zapisz dowolną liczbę znaków (leniwy)
+(.*)  Dopasuj i zapisz dowolną liczbę znaków (zachłanny)
+.    Dowolny pojedynczy znak
+*    Zero lub więcej razy
++    Jeden lub więcej razy
+^    Początek nazwy pliku
+$    Koniec nazwy pliku
+\\b   Granica wyrazu
+[ ]  Dowolny jeden znak w zestawie
+[^ ] Dowolny jeden znak nie w zestawie
+|    Lub
+\\    Traktuj znak specjalny dosłownie
+( )  Zapisz dopasowanie podwyrażenia
+Pomoc...\tF1
+\\0   Tekst dopasowany w starym formacie
+\\%d   Zapisane dopasowanie %d
+Pomoc...\tF1
+%%%d   Dopasuj dowolną liczbę znaków i zapisz dopasowanie w zmiennej %d
+%%   Dopasuj jeden dosłowny %
+%%%d   zastąp zapisanym dopasowaniem w zmiennej %d
+$pathpart(x)   Część x ścieżki
+$strippath(x)   Usuń część x ścieżki
+$striproot(x)   Usuń źródło x
+$uppercase(x)   Konwertuj x na WIELKIE LITERY
+$lowercase(x)   Konwertuj x na małe litery
+$titlecase(x)   Konwertuj x na Jak w tytule
+%%   Pojedynczy dosłowny %
+$$   Pojedynczy dosłowny $
+$(   Pojedynczy dosłowny (
+$)   Pojedynczy dosłowny )
+\0
+\0
+\0
+\0
+Otwórz ostatnio otwarte
+Dysk offline
+%S %S
+&Stary format:
+Format pasujący do starych nazw.\nPrzy użyciu zmiennej cała nazwa elementu jest uwzględniana.
+&Nowy format:
+Format dla nowych nazw elementów.\nPrzenoszone lub kopiowane są tylko nazwy elementów zgodne ze starym formatem.\nZmiana nowego formatu wygeneruje nowe nazwy elementów.
+&Stare nazwy elementów:
+Lista oryginalnych pełnych ścieżek i nazw elementów.
+&Nowe nazwy elementów:
+Lista nowych pełnych ścieżek i nazw elementów wygenerowana z nowego formatu.
+%S %S
+&Organizuj kolumny...
+Organizuj kolumny
+&Dodaj...
+Wybierz nowy typ kolumny, który chcesz dodać do listy.
+&Usuń
+Usuwa wybrane typy kolumn z listy.
+&Przesuń w górę
+Przesuwa wybrany typ kolumny o jedną pozycję w górę.
+&Przesuń w dół
+Przesuwa wybrany typ kolumny o jedną pozycję w dół.
+&Dodaj kolumny...
+&Szukaj:
+Wpisz część nazwy właściwości, aby filtrować wyniki.
+Nazwa
+Typ
+Nazwa oficjalna
+Wybierz właściwość
+Sortuje wg: {{NAME}}.
+Strumień integralności
+Nie czyść danych
+&Uwzględniaj prefiks
+Uwzględnia tylko początek wyrazów.
+PREFIKS
+&Uwzględniaj sufiks
+Uwzględnia tylko koniec wyrazów.
+SUFIKS
+&Ignoruj interpunkcję
+Przełącza uwzględnianie znaków interpunkcyjnych i symboli w nazwach podczas wyszukiwania.
+!INTERPUNKCJA
+&Ignoruj odstępy
+Przełącza uwzględnianie znaków odstępu w nazwach podczas wyszukiwania.
+!ODSTĘP
+Zapisywanie bazy danych Everything na dysku.
+Aktualizacja: {{PATH}}
+Ładowanie ostatnich zmian...
+Ładowanie historii otwarć...
+&Wklej bez znaków interpunkcyjnych
+&Historia
+Zawiera polecenia do przeglądania historii wyszukiwania.
+&Losowo
+Sortuje wg losowej kolejności.
+Otwierane za pomocą
+Szerokość
+Wysokość
+Wymiary
+Proporcje obrazu
+Rozdzielczość bitowa
+Długość
+Próbkowanie audio
+Kanały audio
+Rozdzielczość bitowa próbkowania
+Bitrate audio
+Format audio
+Sygnatura pliku
+Tytuł
+Wykonawca
+Album
+Rok
+Komentarz
+Ścieżka
+Gatunek
+Klatek na sekundę
+Format wideo
+Bitrate wideo
+Ocena
+Tagi
+MD5
+SHA-1
+SHA-256
+CRC-32
+Rozmiar na dysku
+Opis
+Wersja
+Nazwa produktu
+Wersja produktu
+Firma
+Rodzaj
+Długość nazwy
+Pełna długość ścieżki
+Temat
+Autorzy
+Data wykonania
+Oprogramowanie
+Data nabycia
+Prawa autorskie
+ID obrazu
+Rozdzielczość pozioma
+Rozdzielczość pionowa
+Kompresja
+Jednostka rozdzielczości
+Odwzorowanie kolorów
+Skompresowanych bitów na piksel
+Producent aparatu
+Model aparatu
+F-Stop
+Czas ekspozycji
+Czułość ISO
+Korekta ekspozycji
+Ogniskowa
+Maksymalna przysłona
+Przysłona
+Tryb pomiaru
+Odległość obiektu
+Tryb lampy błyskowej
+Zasilanie lampy błyskowej
+Ogniskowa 35mm
+Producent obiektywu
+Model obiektywu
+Producent lampy błyskowej
+Model lampy błyskowej
+Numer seryjny aparatu
+Kontrast
+Jasność
+Źródło światła
+Program ekspozycji
+Nasycenie
+Ostrość
+Balans bieli
+Interpretacja fotometryczna
+Zoom cyfrowy
+Wersja Exif
+Szerokość geograficzna
+Długość geograficzna
+Wysokość n.p.m.
+Podtytuł
+Całkowity bitrate
+Reżyser
+Producent
+Pisarz
+Wydawca
+Dostawca treści
+Data zakodowania
+Zakodowane przez
+URL autora
+URL promotora
+Dostępność offline
+Status offline
+Udostępniono za pomocą
+Właściciel
+Komputer
+Wykonawca albumu
+Powód klasyfikacji wiekowej
+Kompozytor
+Dyrygent
+Opis grupy
+Nastrój
+Część setu
+Klucz początkowy
+Uderzeń na minutę
+Chronione
+Część kompilacji
+Kategoria wiekowa
+Okres
+Osoby
+Kategoria
+Status zawartości
+Typ zawartości dokumentu
+Liczba stron
+Liczba wyrazów
+Liczba znaków
+Liczba wierszy
+Liczba wierszy zwykłego tekstu
+Liczba akapitów
+Szablon
+Skala
+Linki zmodyfikowane
+Język
+Ostatni autor
+Numer rewizji
+Numer wersji
+Menedżer
+Data utworzenia treści
+Data zapisania
+Data wydrukowania
+Całkowity czas edycji
+Oryginalna nazwa pliku
+Data wydania
+Liczba slajdów
+Liczba notatek
+Liczba ukrytych slajdów
+Format prezentacji
+Znaki towarowe
+Nazwa wyświetlana
+Długość nazwy w bajtach UTF-8
+Pełna długość ścieżki w bajtach UTF-8
+Liczba podrzędnych
+Liczba folderów podrzędnych
+Liczba plików podrzędnych
+Liczba podrzędnych z dysku
+Liczba folderów podrzędnych z dysku
+Liczba plików podrzędnych z dysku
+Głębokość folderu
+Całkowity rozmiar
+Całkowity rozmiar na dysku
+Data zmiany
+Liczba dowiązań twardych
+Usuń oczekujące
+Jest katalogiem
+Liczba alternatywnych strumieni danych
+Nazwy alternatywnych strumieni danych
+Całkowity rozmiar alternatywnego strumienia danych
+Całkowity rozmiar alternatywnego strumienia danych na dysku
+Rozmiar skompresowany
+Format kompresji
+Przesunięcie jednostki kompresji
+Przesunięcie fragmentu kompresji
+Przesunięcie klastra kompresji
+Stopień kompresji
+Ponowna analiza tagu
+Protokół zdalny
+Wersja protokołu zdalnego
+Flagi protokołu zdalnego
+Logicznych bajtów na sektor
+Fizyczny rozmiar sektora operacji atomowych
+Fizyczny rozmiar sektora dla wydajności
+Efektywny fizyczny rozmiar sektora operacji atomowych
+Flagi informacji o przechowywaniu pliku
+Przesunięcie bajtowe dla wyrównania sektorów
+Przesunięcie bajtowe dla wyrównania partycji
+Wymagania dotyczące wyrównania
+Numer seryjny woluminu
+ID pliku
+Liczba klatek
+Rozmiar klastra
+Rozmiar sektora
+Dostępny wolny rozmiar dysku
+Wolny rozmiar dysku
+Całkowity rozmiar dysku
+\0
+Maksymalna długość komponentu
+Flagi systemu plików
+System plików
+Orientacja
+Koniec pliku
+Krótka nazwa
+Krótka pełna ścieżka
+Status szyfrowania
+Nazwy dowiązań twardych
+Typ indeksu
+Typ napędu
+Typ binarny
+Dopasowanie wyrażenia regularnego 0
+Dopasowanie wyrażenia regularnego 1
+Dopasowanie wyrażenia regularnego 2
+Dopasowanie wyrażenia regularnego 3
+Dopasowanie wyrażenia regularnego 4
+Dopasowanie wyrażenia regularnego 5
+Dopasowanie wyrażenia regularnego 6
+Dopasowanie wyrażenia regularnego 7
+Dopasowanie wyrażenia regularnego 8
+Dopasowanie wyrażenia regularnego 9
+Liczba siostrzanych
+Liczba folderów równorzędnych
+Liczba plików równorzędnych
+Numer indeksu
+Cel skrótu
+Nieaktualne
+Poniesienie kary za pozycjonowanie
+Notatka producenta
+Powiązany plik dźwiękowy
+Prędkość migawki
+Przekodowano do synchronizacji
+Katalog uwzględniający wielkość liter
+Data indeksowania
+Częstotliwość nazwy
+Częstotliwość rozmiaru
+Częstotliwość rozszerzenia
+Dopasowania wyrażeń regularnych 1-9
+URL
+Pełna ścieżka
+ID pliku nadrzędnego
+SHA-512
+SHA-384
+CRC-64
+Pierwszy bajt
+Pierwsze 2 bajty
+Pierwsze 4 bajty
+Pierwsze 8 bajtów
+Pierwsze 16 bajtów
+Pierwsze 32 bajty
+Pierwsze 64 bajty
+Pierwsze 128 bajtów
+Ostatni bajt
+Ostatnie 2 bajty
+Ostatnie 4 bajty
+Ostatnie 8 bajtów
+Ostatnie 16 bajtów
+Ostatnie 32 bajty
+Ostatnie 64 bajty
+Ostatnie 128 bajtów
+Znacznik kolejności bajtów
+Etykieta woluminu
+Pełna ścieżka listy plików
+Wyświetl pełną ścieżkę
+Przeanalizowana nazwa
+Przeanalizowana pełna ścieżka
+Nazwa podstawowa
+Atrybuty powłoki
+Jest folderem
+Prawidłowe UTF-8
+Długość nazwy podstawowej
+Długość rozszerzenia
+Długość ścieżki
+Czas daty modyfikacji
+Czas daty utworzenia
+Czas daty dostępu
+Data daty modyfikacji
+Data daty utworzenia
+Data daty dostępu
+Nazwa nadrzędna
+Ponowna analiza celu
+Liczba potomnych
+Liczba folderów potomnych
+Liczba plików potomnych
+Ikona
+Miniatura
+Zawartość
+-
+&Statystyki
+Pokazuje okno statystyk indeksu.
+Statystyki
+Wklej z nowymi wierszami OR
+&Usuń kolumnę
+&Znajdź...
+Znajdź tekst w nazwach elementów.
+Znajdź poprzedni
+&Zastosuj
+&Znajdź następny
+Znajduje następny plik lub folder, który spełnia kryteria bieżącego znajdowania.
+Wyszukaj wartość kolumny
+Używa domyślnego ustawienia pokazywania.
+&Przejdź do...
+Przechodzi do określonego numeru pliku lub folderu.
+&Zaawansowane sortowanie...
+Pokazuje okno dialogowe zaawansowanego sortowania, w którym można wybrać kolejność sortowania podstawową, drugorzędną i trzeciorzędną.
+Właściwości
+Otwórz "Everything" z URL-i es:.\nNieokreślone = częściowo zainstalowane.
+Pasek menu
+Pokazuje lub ukrywa główny pasek menu. Jeśli jest ukryty, można go przywrócić, klikając prawym przyciskiem myszy w pasek narzędzi lub tytułu.
+&Kopiuj jako TSV
+Wartości rozdzielone tabulatorem TXT
+&Motyw
+Zawiera polecenia do zmiany motywu tego okna.
+&Domyślny użytkownika
+Użyj domyślnego motywu systemu.
+&Standardowy
+Użyj motywu standardowego.
+&Ciemny
+Użyj motywu ciemnego.
+&Indeks
+Zawiera polecenia do pracy z indeksami.
+Znajdź filtr...
+Następny filtr
+Poprzedni filtr
+FAT
+Dyski sieciowe
+Czy na pewno chcesz trwale usunąć ten folder?\n\n{{FILENAME}}
+Właściwości Everything
+Audio
+Zawartość
+Dokument
+Exif
+Plik
+ID3
+Indeks
+IPTC
+Obraz
+Program
+Szukaj
+Skrót
+Wideo
+Wolumin
+Komentarz Vorbis
+XMP
+Właściwości systemu Windows
+&Ustaw datę elementu...
+Ustaw datę modyfikacji, utworzenia i/lub dostępu wybranych elementów.
+Wklej dosłowny znak spacji
+Indeksy sieciowe
+&Cofnij
+&Cofnij przeniesienie
+&Cofnij kopiowanie
+&Cofnij usunięcie
+&Cofnij zmianę nazwy
+Cofa ostatnią operację na pliku.
+Cofnij przeniesienie {{OLD_FILENAME}} do {{NEW_PATH}}
+Cofnij kopiowanie {{OLD_FILENAME}} do {{NEW_PATH}}
+Cofnij usunięcie {{FILENAME}}
+Cofnij zmianę nazwy {{OLD_FILENAME}} do {{NEW_FILENAME}}
+&Ponów
+&Ponów przeniesienie
+&Ponów kopiowanie
+&Ponów usunięcie
+&Ponów zmianę nazwy
+Ponawia ostatnią operację na pliku.
+Ponów przeniesienie {{NEW_FILENAME}} do {{OLD_PATH}}
+Ponów kopiowanie {{NEW_FILENAME}} do {{OLD_PATH}}
+Ponów usunięcie {{FILENAME}}
+Ponów zmianę nazwy {{NEW_FILENAME}} do {{OLD_FILENAME}}
+&Historia cofania...
+Pokazuje historię cofania i opcjonalnie cofa wiele operacji.
+Prawa autorskie © {{YEAR}} voidtools
+&Dziennik indeksowania...
+Pokazuje wszystkie zmiany w indeksie.
+&Włącz pomijanie wyników
+Ukrywa w wynikach wyszukiwania pominięte pliki i foldery.
+&Wyczyść pominięte wyniki
+Losowo
+Zawartość
+Zamknij panel
+&Aktualizuj indeksy
+Monitoruje indeksy pod kątem zmian i aktualizuje wyniki.
+&Wstrzymaj aktualizowanie
+Monitoruje indeksy pod kątem zmian i aktualizuje wyniki tylko po wznowieniu.
+&Zatrzymaj aktualizowanie
+Zatrzymuje monitorowanie indeksów pod kątem zmian. Zmiany w woluminach FAT, dyskach sieciowych i indeksach folderów mogą zostać pominięte po zatrzymaniu.
+&Aktualizuj indeksowane właściwości
+Odczytuje właściwości z dysku.
+Wstrzymaj indeksowanie właściwości
+Zatrzymuje odczytywanie właściwości z dysku.
+&Inne...
+Wybierz inne kryterium sortowania.
+&Mieszaj pliki i foldery
+Sortuje pliki i foldery razem.
+&Znajdź duplikaty: {{NAME}}
+Wtyczki
+&Kolor akcentu:
+Zdefiniuj kolor akcentujący, aby wyróżnić dany element.
+B
+Data zmiany elementu źródłowego
+Zawartość ANSI
+Zawartość UTF-8
+Zawartość UTF-16
+Zawartość UTF-16BE
+Zawartość Tekst/Zwykły
+&Skala:
+Rozmiar okien, elementów sterujących i czcionek.\nWymaga restartu.
+%
+(&Pokazywane domyślnie)
+Pomiń
+Dodaje aktualnie wybrany element do listy pominiętych wyników.
+Pomiń rozszerzenie
+Dodaje rozszerzenie aktualnie wybranego pliku do listy pominiętych wyników.
+Usuń pominięcie wyniku
+Usuwa bieżący wybór z listy pominiętych wyników.
+Metadane
+Plik
+Indeks
+Zawartość
+Wolumin
+Organizuj pomijanie wyników...
+Zarządzaj listą pominiętych wyników.
+Szukaj
+Właściwość systemu
+&Aktualizuj
+Zawiera polecenia do ponownego skanowania woluminów FAT, dysków sieciowych i indeksów folderów.
+Aktualizuj wszystko
+Przeskanowuje ponowne wszystkie woluminy FAT, dyski sieciowe i indeksy folderów.
+Podgląd
+Automatycznie uruchamia "Everything" po zalogowaniu do Windows.\nNiezaznaczone = wyłączone.\nZaznaczone = włączone.\nNieokreślone = częściowo zainstalowane.
+Element pod kursorem
+Element nadrzędny pod kursorem
+Wybierz
+Wybierz element: {{FILENAME}}
+Przełącz wybór
+Odznacz
+Kopiuj wartość kolumny
+Kopiuj: {{PROPERTY}} z: {{FILENAME}}
+Otwórz: {{FILENAME}}
+Wyszukaj: {{NAME}}.
+Przeglądaj: {{FILENAME}}
+Wyszukaj: {{NAME}} z: {{FILENAME}}
+Kopiuj nazwę: {{FILENAME}}
+Kopiuj ścieżkę: {{FILENAME}}
+Kopiuj pełną ścieżkę: {{FILENAME}}
+Pomiń: {{FILENAME}}
+Pomiń rozszerzenie: {{EXTENSION}}
+Wytnij element: {{FILENAME}}
+Kopiuj element: {{FILENAME}}
+Wklej do: {{FILENAME}}
+Usuń: {{FILENAME}}
+Zmień nazwę: {{FILENAME}}
+Wyświetl właściwości dla: {{FILENAME}}
+Dysk sieciowy
+&Zaawansowana zmiana nazw...
+Zmienianie nazw wielu elementów.
+Ostatnie listy plików
+Otwórz ostatnio otwarte listy plików.
+&Przenieś pasek filtrów na lewo
+&Przenieś pasek filtrów na prawo
+&Import i eksport ustawień...
+Tworzenie kopii zapasowej, przywracanie lub resetowanie ustawień.
+Znajdź w historii wyszukiwania...
+Znajdź i przywróć poprzednie wyszukiwanie.
+Znajdź zakładkę...
+Następna zakładka
+Poprzednia zakładka
+Przejdź do następnej kolumny
+Przejdź do poprzedniej kolumny
+ID
+Data
+Operacja
+Nazwa
+Ścieżka
+Nowa nazwa
+Nowa ścieżka
+Rozmiar
+Data modyfikacji
+Data utworzenia
+Data dostępu
+Atrybuty
+Data modyfikacji elementu nadrzędnego
+Data modyfikacji nowego elementu nadrzędnego
+&Historia otwarć...
+Organizuj historię plików i folderów otwieranych w Everything.
+&Natychmiast przejdź do nowych kart wyszukiwania
+Po otwarciu wyszukiwania w nowej karcie natychmiast na nią przełącz.
+Menu
+Pasek zadań
+Pole wyszukiwania
+Pasek filtrów
+Nagłówek
+Lista wyników
+Pasek stanu
+Podgląd
+&Debuguj
+Zawiera polecenia do debugowania Everything.
+Kopiuj wartość kolumny pod kursorem
+Kopiuje {{PROPERTY}} do schowka.
+Pokazuje lub ukrywa konsolę debugowania.
+Poprzedni element
+Następny element
+Przejdź do poprzedniego elementu
+Przejdź do następnego elementu
+Wybierz od poprzedniego elementu
+Wybierz do następnego elementu
+Wybierz od poprzedniego elementu i przejdź
+Wybierz do następnego elementu i przejdź
+Kopiuj ścieżkę z cudzysłowami
+Kopiuj pełną ścieżkę z cudzysłowami
+Od
+Do
+Data otrzymania
+Data wysłania
+Nazwy plików w kontenerze
+Liczba plików w kontenerze
+Kojarzy listy plików (pliki EFU) z "Everything".\nNiezaznaczone = nie zainstalowane.\nZaznaczone = zainstalowane.\nNieokreślone = częściowo zainstalowane.
+Brak
+&Foldery
+Pokazuje lub ukrywa panel boczny folderów.
+Właściwość niestandardowa 0
+Właściwość niestandardowa 1
+Właściwość niestandardowa 2
+Właściwość niestandardowa 3
+Właściwość niestandardowa 4
+Właściwość niestandardowa 5
+Właściwość niestandardowa 6
+Właściwość niestandardowa 7
+Właściwość niestandardowa 8
+Właściwość niestandardowa 9
+Rozmiar przydziału
+SFV CRC-32
+Sidecar MD5
+Sidecar SHA-1
+Sidecar SHA-256
+SFV poprawne
+Sidecar MD5 poprawne
+Sidecar SHA-1 poprawne
+Sidecar SHA-256 poprawne
+Alternatywny strumień danych ANSI
+Alternatywny strumień danych UTF-8
+Alternatywny strumień danych UTF-16
+Alternatywny strumień danych UTF-16BE
+Alternatywny strumień danych Tekst/Zwykły
+Alternatywny strumień danych heksadecymalnych
+Typ rozpoznany
+Typ zawartości
+Otwarte przez
+Maszyna docelowa
+Nie można utworzyć dziennika USN na {{VOLUME}}\n\nBłąd {{ERROR}}
+Nie można usunąć dziennika USN na {{VOLUME}}\n\nBłąd {{ERROR}}
+Przeszukaj w Everything
+Szukaj ścieżkę w Everything
+Panel boczny folderów
+Panel boczny filtrów
+Panel boczny zakładek
+&Okno
+Następna ramka
+Poprzednia ramka
+Kopiuj pełną ścieżkę z ukośnikami
+&Pasek filtrów
+&Filtry
+Pokazuje lub ukrywa panel boczny filtrów.
+Sidecar SHA-512
+Sidecar SHA-512 poprawne
+(Domyślny)
+Element nadrzędny
+Podgląd
+Ścieżka nadrzędna
+Pierwsze 256 bajtów
+Pierwsze 512 bajtów
+Ostatnie 256 bajtów
+Ostatnie 512 bajtów
+Panel
+Online
+&Rozwiń
+&Zwiń
+Rozwija lub zwija wybrany folder.
+Przewiń w górę
+Przewiń w dół
+Przewiń w lewo
+Przewiń w prawo
+Przewiń stronę w górę
+Przewiń stronę w dół
+Przewiń stronę w lewo
+Przewiń stronę w prawo
+Szukaj w {{NAME}}...
+Liczba otwarć rosnąco
+Liczba otwarć malejąco
+Wyczyść liczbę otwarć
+Kolumna 0
+Kolumna 1
+Kolumna 2
+Kolumna 3
+Kolumna 4
+Kolumna 5
+Kolumna 6
+Kolumna 7
+Kolumna 8
+Kolumna 9
+Przeglądaj w Everything
+Przechodzi do wybranego folderu z panelu bocznego folderów.
+Przeglądaj ścieżkę w Everything
+Przeglądaj w Everything: {{FILENAME}}
+aplikacja/zip
+audio/flac
+audio/midi
+audio/mpeg
+audio/ogg
+audio/wav
+audio/x-ape
+obraz/bmp
+obraz/gif
+obraz/jpeg
+obraz/png
+obraz/tiff
+obraz/vnd.adobe.photoshop
+obraz/webp
+obraz/x-icon
+obraz/x-pcx
+obraz/x-tga
+tekst/plain
+wideo/avi
+wideo/x-flv
+wideo/mp4
+wideo/x-matroska
+aplikacja/x-msdownload
+aplikacja/pdf
+Pomiń tymczasowo
+Tymczasowo pomija wybrane wyniki do momentu zamknięcia okna wyszukiwania.
+Tymczasowo pomiń: {{FILENAME}}
+Wyszukaj w Everything: {{FILENAME}}
+Otwórz poleceniem Otwórz
+Tymczasowo pomiń rozszerzenie
+Tymczasowo pomija rozszerzenie wybranego elementu do momentu zamknięcia okna wyszukiwania.
+Foldery nadrzędne
+Zawiera polecenia do pracy z folderami nadrzędnymi.
+Znajdź duplikaty nazw
+Znajdź duplikaty rozmiarów
+Zamknij panel
+ID strefy
+URL strony odsyłającej
+URL hosta
+Kodowanie znaków
+&Importuj...
+Importuje nazwy plików z pliku.
+&Eksportuj...
+Eksportuje bieżącą listę plików do pliku.
+&Otwórz\tEnter
+Otwiera wybrany element.
+Otwórz ścieżkę\tCtrl+Enter
+Otwiera folder zawierający wybrany element.
+&Wytnij\tCtrl+X
+Wycina wybrane nazwy plików do schowka.
+&Kopiuj\tCtrl+C
+Kopiuje wybrane nazwy plików do schowka.
+&Wklej\tCtrl+V
+Wkleja nazwy plików ze schowka do listy plików.
+&Zmień nazwę\tF2
+Zmień nazwę wybranego elementu.
+&Narzędzia
+Zawiera polecenia narzędzi.
+&Aktualizuj
+Przeskanowuje ponownie katalogi główne na liście plików.
+&Oblicz rozmiar folderu
+Oblicza rozmiar każdego folderu na podstawie plików na liście plików.
+&Usuń duplikaty
+Usuwa zduplikowane nazwy plików z listy plików.
+Nagłówek
+Nazwa katalogu głównego
+Użyta przestrzeń dyskowa
+Ścieżka woluminu
+aplikacja/x-ole-storage
+Wyczyść
+Usuń następny wyraz
+Ustaw slot listy plików 0
+Ustaw slot listy plików 1
+Ustaw slot listy plików 2
+Ustaw slot listy plików 3
+Ustaw slot listy plików 4
+Ustaw slot listy plików 5
+Ustaw slot listy plików 6
+Ustaw slot listy plików 7
+Ustaw slot listy plików 8
+Ustaw slot listy plików 9
+Wybierz rodzinę czcionki do użycia dla wybranego elementu.
+Wybierz rozmiar czcionki dla wybranego elementu.
+Odświeża wyszukiwanie, wszystkie rozszerzone informacje, ikony i miniatury.
+Ustaw wyszukiwanie na tę wartość przy otwarciu tej zakładki.\nUżyj $param:, aby odwołać się do parametru przekazanego do makra.\nUżyj klawiszy Shift + Enter, aby dodać nowy wiersz.
+Składnia wyrażeń regularnych
+Szukaj składni
+\r\nOperatory:\r\n\r\n\tspace\tAND\r\n\t|\tOR\r\n\t!\tNOT\r\n\t< >\tGrupowanie\r\n\t" "\tTraktuj znaki operatorów dosłownie.\r\n\r\nSymbole wieloznaczne:\r\n\r\n\t*\tZastępuje dowolny znak (oprócz \\) zero lub więcej razy.\r\n\t**\tZastępuje dowolny znak zero lub więcej razy.\r\n\t?\tZastępuje dowolny pojedynczy znak (oprócz \\).\r\n\tW przypadku użycia symbolu wieloznacznego cała nazwa pliku jest uwzględniana.\r\n\r\nEncje znaków:\r\n\r\n\t&sp:\tDosłowny znak spacji ( )\r\n\t&vert:\tDosłowna linia pionowa (|)\r\n\t&excl:\tDosłowny wykrzyknik (!)\r\n\t&lt:\tDosłowne mniej niż (<)\r\n\t&gt:\tDosłowne więcej niż (>)\r\n\t&quot:\tDosłowny podwójny cudzysłów (")\r\n\t&#<n>:\tDosłowny znak Unicode <n> w systemie dziesiętnym.\r\n\t&#x<n>:\tDosłowny znak Unicode <n> w systemie szesnastkowym.\r\n\r\nMakra:\r\n\r\n\taudio:\tWyszukaj pliki audio.\r\n\tzip:\tWyszukaj pliki skompresowane.\r\n\tdoc:\tWyszukaj pliki dokumentów.\r\n\texe:\tWyszukaj pliki wykonywalne.\r\n\timage:\tWyszukaj pliki obrazów.\r\n\tvideo:\tWyszukaj pliki wideo.\r\n\r\nModyfikatory:\r\n\r\n\tbinary:\tDopasuj jako strumień bajtów, \\\\ = \\ \\xff = bajt szesnastkowy.\r\n\tcase:\tUwzględniaj wielkość liter.\r\n\tdiacritics:\tUwzględniaj znaki diakrytyczne.\r\n\tendwith:\tUwzględniaj koniec nazwy pliku lub właściwości.\r\n\tfile:\tUwzględniaj tylko pliki.\r\n\tfolder:\tUwzględniaj tylko foldery.\r\n\thex:\tKonwertuj podwójne znaki szesnastkowe na bajty.\r\n\thighlight:\tPodświetl wyszukiwane wyrażenie.\r\n\tignorepunc:\tIgnoruj znaki interpunkcyjne w nazwie pliku lub właściwości.\r\n\tignorews:\tIgnoruj znaki odstępu w nazwie pliku lub właściwości.\r\n\tlen:\tUwzględniaj długość nazwy pliku lub właściwości w znakach UTF-16.\r\n\tfromdisk:\tWyszukaj właściwości i zawartość dysku.\r\n\ttonumber:\tKonwertuj tekst na liczbę w celu porównania.\r\n\tpath:\tUwzględniaj pełną ścieżkę.\r\n\tprefix:\tUwzględniaj początek wyrazu.\r\n\tregex:\tWłącz wyrażenia regularne.\r\n\tstartwith:\tUwzględniaj początek nazwy pliku lub właściwości.\r\n\tsuffix:\tUwzględniaj koniec wyrazu.\r\n\ttostring:\tKonwertuj właściwość na ciąg wyświetlany w celu porównania.\r\n\twhole:\tUwzględniaj całą nazwę pliku lub właściwość.\r\n\tww:\tUwzględniaj tylko całe wyrazy.\r\n\twildcards:\tWłącz symbole wieloznaczne zawartości.\r\n\tWyłącz modyfikator za pomocą prefiksu no.\r\n\tModyfikatory można łączyć i używać z funkcjami wyszukiwania.\r\n\tAby włączyć modyfikator globalnie, dodaj przed nim prefiks ?.\r\n\r\nsymbole wieloznaczne: składnia modyfikatorów wyszukiwania:\r\n\r\n\t*\tZastępuje dowolny znak zero lub więcej razy.\r\n\t?\tZastępuje dowolny pojedynczy znak.\r\n\t#\tZastępuje dowolną pojedynczą cyfrę (0-9).\r\n\t[ ]\tZastępuje dowolny ze znaków określonych w zestawie.\r\n\t[! ]\tZastępuje dowolny znak określony w zestawie.\r\n\t\\\tTraktuj następujący znak dosłownie.\r\n\r\nFunkcje:\r\n\r\n\talbum:\tWyszukaj pliki multimedialne, w których właściwość albumu zawiera określony tekst.\r\n\tartist:\tWyszukaj pliki multimedialne, w których właściwość wykonawcy zawiera określony tekst.\r\n\tattrib:\tWyszukaj pliki i foldery, których atrybuty obejmują wszystkie określone flagi.\r\n\tbitdepth:\tWyszukaj pliki multimedialne, w których właściwość rozdzielczości bitowej odpowiada określonej liczbie.\r\n\tchild:\tWyszukaj foldery, w których nazwa pliku podrzędnego zawiera określony tekst.\r\n\tchild-count:\tWyszukaj foldery, w których liczba podfolderów i plików odpowiada określonej liczbie.\r\n\tchild-file-count:\tWyszukaj foldery, w których liczba plików odpowiada określonej liczbie.\r\n\tchild-folder-count:\tWyszukaj foldery, w których liczba podfolderów odpowiada określonej liczbie.\r\n\tcomment:\tWyszukaj pliki multimedialne, w których właściwość komentarza zawiera określony tekst.\r\n\tcontent:\tWyszukaj pliki, których zawartość zawiera określony tekst.\r\n\tcount:\tOgranicz liczbę wyników do określonej liczby.\r\n\tdc:\tWyszukaj pliki i foldery, których data utworzenia odpowiada określonej dacie.\r\n\tdepth:\tWyszukaj pliki i foldery, w których liczba elementów nadrzędnych odpowiada określonej liczbie.\r\n\tdm:\tWyszukaj pliki i foldery, których data modyfikacji odpowiada określonej dacie.\r\n\tdupe:\tWyszukaj pliki i foldery, w których wartości określonego typu właściwości są zduplikowane.\r\n\tempty:\tWyszukaj foldery, w których liczba podfolderów i plików wynosi zero.\r\n\text:\tWyszukaj pliki, których rozszerzenie znajduje się na określonej liście rozdzielonej średnikami.\r\n\tfilelist:\tWyszukaj pliki i foldery, których nazwa pliku znajduje się na określonej liście rozdzielonej średnikami.\r\n\tfilelist-filename:\tWyszukaj pliki i foldery, w których nazwa pliku z listy plików właściciela zawiera określony tekst.\r\n\tfrn:\tWyszukaj pliki i foldery, których numer referencyjny pliku odpowiada określonemu numerowi.\r\n\tgenre:\tWyszukaj pliki multimedialne, w których właściwość gatunku zawiera określony tekst.\r\n\theight:\tWyszukaj pliki multimedialne, w których wysokość odpowiada określonej liczbie pikseli.\r\n\tindex-type:\tWyszukaj pliki i foldery, w których właściwość typu indeksu zawiera określony tekst.\r\n\tlength:\tWyszukaj pliki multimedialne, których właściwość długości odpowiada określonemu czasowi trwania.\r\n\tname:\tWyszukaj pliki i foldery, których część nazwy zawiera określony tekst.\r\n\torientation:\tWyszukaj pliki multimedialne, których proporcje obrazu są ustawione na poziome lub pionowe.\r\n\tparent:\tWyszukaj pliki i foldery, których element nadrzędny odpowiada określonej ścieżce.\r\n\tpath-part:\tWyszukaj pliki i foldery, w których część ścieżki zawiera określony tekst.\r\n\troot:\tWyszukaj pliki i foldery bez folderu nadrzędnego.\r\n\trun-count:\tWyszukaj pliki i foldery, w których liczba otwarć odpowiada określonej liczbie.\r\n\tsi:\tPrzeszukaj indeks systemu przy użyciu określonej zaawansowanej składni zapytania.\r\n\tsize:\tWyszukaj pliki i foldery, których rozmiar odpowiada określonej liczbie bajtów.\r\n\tstar-rating:\tWyszukaj pliki multimedialne, których właściwość oceny odpowiada określonej wartości (1-5).\r\n\tstem:\tWyszukaj pliki i foldery, których nazwa bez rozszerzenia zawiera określony tekst.\r\n\ttag:\tWyszukaj pliki multimedialne, w których właściwość tagu zawiera określony tekst.\r\n\ttitle:\tWyszukaj pliki multimedialne, w których właściwość tytułu zawiera określony tekst.\r\n\ttrack:\tWyszukaj pliki multimedialne, w których właściwość utworu odpowiada określonemu numerowi.\r\n\ttype:\tWyszukaj pliki i foldery, których typ pasuje do określonego tekstu.\r\n\twidth:\tWyszukaj pliki multimedialne, w których szerokość odpowiada określonej liczbie pikseli.\r\n\r\nSkładnia funkcji:\r\n\r\n\tfunction:wartość\tRówne wartości o określonej szczegółowości.\r\n\tfunction:<=wartość\tMniejsze lub równe wartości.\r\n\tfunction:<wartość\tMniejsze niż wartość.\r\n\tfunction:=wartość\tDokładnie równe wartości.\r\n\tfunction:==wartość\tDokładnie równe wartości.\r\n\tfunction:>wartość\tWiększe niż wartość.\r\n\tfunction:>=wartość\tWiększe lub równe wartości.\r\n\tfunction:!=wartość\tNie równe wartości.\r\n\tfunction:!wartość\tNie równe wartości o określonej szczegółowości.\r\n\tfunction:początek..koniec\tMieści się w zakresie wartości od początku do końca (włącznie).\r\n\tfunction:początek-koniec\tMieści się w zakresie wartości od początku do końca (włącznie).\r\n\tfunction:<val1 val2>\tPasuje do val1 I val2\r\n\tfunction:<val1 | val2>\tPasuje do val1 LUB val2\r\n\tfunction:val1;val2\tPasuje do val1 LUB val2\r\n\r\nSkładnia rozmiaru:\r\n\r\n\tsize[kb|mb|gb]\r\n\r\nStałe rozmiaru:\r\n\r\n\tempty\t0 bajtów\r\n\ttiny\t0 KB < rozmiar <= 10 KB\r\n\tsmall\t10 KB < rozmiar <= 100 KB\r\n\tmedium\t100 KB < rozmiar <= 1 MB\r\n\tlarge\t1 MB < rozmiar <= 16 MB\r\n\thuge\t16 MB < rozmiar <= 128 MB\r\n\tgigantic\trozmiar > 128 MB\r\n\tunknown\r\n\r\nSkładnia czasu trwania:\r\n\r\n\t[[[DD:]HH:]MM:]SS[.sss]\r\n\t[<n><d|day|days>][<n><h|hour|hours>][<n><m|min|mins|minute|minutes>][<n><s|sec|secs|second|seconds>]\r\n\tP[n]Y[n]M[n]DT[n]H[n]M[n]S\r\n\tP[n]W\r\n\tPYYYYMMDDThhmmss\r\n\tP[YYYY]-[MM]-[DD]T[hh]:[mm]:[ss]\r\n\r\nStałe czasu trwania:\r\n\r\n\tvery-short\tPoniżej 1 minuty.\r\n\tshort\t1 - 5 minut.\r\n\tmedium\t5 - 30 minut.\r\n\tlong\t30 - 60 minut.\r\n\tvery-long\tPonad 60 minut.\r\n\tunknown\r\n\r\nSkładnia daty:\r\n\r\n\tyear\r\n\tmonth/year or year/month w zależności od ustawień regionalnych\r\n\tday/month/year, month/day/year lub year/month/day w zależności od ustawień regionalnych\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMMDD[Thh[mm[ss[.sss]]]]]\r\n\tYYMMDD\r\n\tFILETIME (>99999999)\r\n\r\nStałe daty:\r\n\r\n\ttoday\r\n\tyesterday\r\n\t<last|current|this|coming|next><year|month|week>\r\n\t<last|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tpast[x]<year[s]|month[s]|week[s]|day[s]|hour[s]|minute[s]|min[s]|second[s]|sec[s]>\r\n\t<prev|previous>[x]<year[s]|month[s]|week[s]>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tmtd|ytd\r\n\tunknown\r\n\r\nStałe atrybutów:\r\n\r\n\tA\tArchiwalny\r\n\tC\tSkompresowany\r\n\tD\tKatalog\r\n\tE\tZaszyfrowany\r\n\tH\tUkryty\r\n\tI\tTreść niezindeksowana\r\n\tL\tPunkt ponownej analizy\r\n\tM\tWycofanie dostępu do danych\r\n\tN\tNormalny\r\n\tO\tOffline\r\n\tP\tPrzypięty\r\n\tR\tTylko do odczytu\r\n\tS\tSystemowy\r\n\tT\tTymczasowy\r\n\tU\tOdpięty\r\n\tV\tStrumień integralności\r\n\tX\tNie czyść danych\r\n\r\nCzęści nazwy pliku:\r\n\r\n\tPełna ścieżka\tC:\\folder\\file.txt\r\n\tNazwa\tfile.txt\r\n\tŚcieżka\tC:\\folder\r\n\tNazwa podstawowa\tfile\r\n\tRozszerzenie\ttxt\r\n\r\nPrzykłady:\r\n\r\n\tc:\tWyszukaj pliki i foldery na dysku C:.\r\n\td:|e:\tWyszukaj pliki i foldery na dysku D: LUB E:.\r\n\t!f:\tWyszukaj pliki i foldery NIE na dysku F:.\r\n\t\\downloads\tWyszukaj pliki i foldery w folderze Pobrane.\r\n\t!\\appdata\tWyszukaj pliki i foldery NIE w folderze appdata.\r\n\tc:\\windows\\\tWyszukaj pliki i foldery w C:\\Windows.\r\n\t"c:\\Program Files\\"\tWyszukaj pliki i foldery w C:\\Program Files.\r\n\tsize:>1gb\tWyszukaj pliki i foldery, których rozmiar jest większy niż 1 GB.\r\n\tsize:10mb..50mb\tWyszukaj pliki i foldery, których rozmiar mieści się w przedziale od 10 MB do 50 MB.\r\n\tsize:<1mb\tWyszukaj pliki i foldery, których rozmiar jest mniejszy niż 1 MB.\r\n\tdm:today\tWyszukaj pliki i foldery, których data modyfikacji przypada na dzień dzisiejszy.\r\n\tdm:>2022\tWyszukaj pliki i foldery, których data modyfikacji przypada po 2022 r.\r\n\tdm:2021-07..2022-06\tWyszukaj pliki i foldery, których data modyfikacji przypada między lipcem 2021 r. a czerwcem 2022 r.\r\n\tdm:<2020\tWyszukaj pliki i foldery, których data modyfikacji przypada przed rokiem 2020.\r\n\t*.mp3\tWyszukaj pliki mp3.\r\n\text:jpg;png\tWyszukaj pliki, których rozszerzenie pasuje do jpg lub png.\r\n\tattrib:h\tWyszukaj pliki i foldery, których atrybuty zawierają ukrytą flagę.\r\n\tlength:>1hour\tWyszukaj pliki multimedialne, których długość przekracza 1 godzinę.\r\n\tlength:10mins..30mins\tWyszukaj pliki multimedialne, których długość mieści się w przedziale od 10 do 30 minut.\r\n\tlength:<1min\tWyszukaj pliki multimedialne, których długość jest krótsza niż 1 minuta.\r\n\tcontent:abc\tWyszukaj pliki, których zawartość zawiera abc.\r\n\tcontent:<abc 123>\tWyszukaj pliki, których zawartość zawiera abc i 123.\r\n\tregex:content:^foo\tWyszukaj pliki, których zawartość zaczyna się od foo.\r\n
+Opcje wiersza poleceń
+\r\nSkładnia:\r\n\tEverything.exe [filename] [-opcje]\r\n\r\nfilename:\r\n\tWyszukaj określony plik lub folder.\r\n\r\n\r\n\r\nWyszukiwanie:\r\n\r\n\t-basename <path>\r\n\t\tWyszukaj nazwę bazową (wraz z rozszerzeniem) w określonej ścieżce.\r\n\r\n\t-bookmark <name>\r\n\t\tOtwórz zakładkę.\r\n\r\n\t-case\r\n\t-no-case\r\n\t\tWłącz lub wyłącz uwzględnianie wielkości liter.\r\n\r\n\t-diacritics\r\n\t-no-diacritics\r\n\t\tWłącz lub wyłącz uwzględnianie znaków diakrytycznych.\r\n\r\n\t-explore <path-list>\r\n\t\tUstaw wybór panelu bocznego folderów na określoną listę ścieżek rozdzielonych średnikami (;).\r\n\r\n\t-explore-expand\r\n\t\tPołącz z: -explore or -explore-path\r\n\t\tRozwiń odkryty element w panelu bocznym folderów.\r\n\r\n\t-explore-sub-folders\r\n\t-no-explore-sub-folders\r\n\t\tPołącz z: -explore or -explore-path\r\n\t\tWłącz lub wyłącz wyszukiwanie w podfolderach w panelu bocznym folderów.\r\n\r\n\t-extension <filename>\r\n\t\tWyszukaj pliki o tym samym rozszerzeniu o podanej nazwie pliku.\r\n\r\n\t-filename <filename>\r\n\t\tWyszukaj plik lub folder.\r\n\r\n\t-filter <name>\r\n\t\tWybierz filtr wyszukiwania.\r\n\r\n\t-home\r\n\t\tOtwórz stronę główną wyszukiwania.\r\n\r\n\t-ignore-punctuation\r\n\t-no-ignore-punctuation\r\n\t\tUwzględniaj lub ignoruj znaki interpunkcyjne w nazwach.\r\n\r\n\t-ignore-white-space\r\n\t-no-ignore-white-space\r\n\t\tUwzględniaj lub ignoruj znaki odstępu w nazwach.\r\n\r\n\t-local\r\n\t\tZaładuj lokalną bazę danych.\r\n\r\n\t-match-path\r\n\t-no-match-path\r\n\t\tUwzględniaj pełną ścieżkę lub tylko nazwę.\r\n\r\n\t-omit-results\r\n\t-no-omit-results\r\n\t\tWłącz lub wyłącz pomijanie wyników.\r\n\r\n\t-path <path>\r\n\t-p <path>\r\n\t\tWyszukaj ścieżkę.\r\n\r\n\t-path-part <filename>\r\n\t\tWyszukaj fragment ścieżki w określonej nazwie pliku.\r\n\r\n\t-parent <path>\r\n\t\tWyszukaj pliki i foldery bezpośrednio w określonym folderze.\r\n\r\n\t-prefix\r\n\t-no-prefix\r\n\t\tUwzględniaj początek wyrazów.\r\n\r\n\t-regex\r\n\t-no-regex\r\n\t\tWłącz wyrażenia regularne.\r\n\r\n\t-search <text>\r\n\t-s <text>\r\n\t\tUstaw wyszukiwanie.\r\n\r\n\t-search* ...\r\n\t-s* ...\r\n\t\tUstaw pozostałą linię poleceń jako wyszukiwanie.\r\n\t\tPozostała część wiersza poleceń jest traktowana jako dosłowna.\r\n\r\n\t-search-file-list <filename>\r\n\t\tWyszukaj listę nazw plików w określonym pliku tekstowym.\r\n\r\n\t-stem <filename>\r\n\t\tWyszukaj nazwę podstawową w określonej nazwie pliku.\r\n\r\n\t-suffix\r\n\t-no-suffix\r\n\t\tUwzględniaj tylko koniec wyrazów.\r\n\r\n\t-temp-omit-results\r\n\t-no-temp-omit-results\r\n\t\tWłącz lub wyłącz tymczasowe pomijanie wyników.\r\n\r\n\t-whole-words\r\n\t-ww\r\n\t-no-whole-words\r\n\t-no-ww\r\n\t\tWłącz lub wyłącz uwzględnianie całych wyrazów.\r\n\r\n\t-url <[es:]search>\r\n\t\tUstaw wyszukiwanie z URL-a es:.\r\n\r\n\r\n\r\nWyniki:\r\n\r\n\t-columns <property-list>\r\n\t-add-columns <property-list>\r\n\t-remove-columns <property-list>\r\n\t\tUstaw, dodaj lub usuń określoną listę kolumn rozdzielonych średnikami (;).\r\n\r\n\t-details\r\n\t\tPokaż wyniki w widoku szczegółowym.\r\n\r\n\t-select <filename>\r\n\t\tPrzejdź do określonego wyniku i go wybierz.\r\n\r\n\t-select-bottom-result\r\n\t-select-last-run-result\r\n\t-select-most-run-result\r\n\t-select-top-result\r\n\t\tPrzejdź do określonego wyniku i go wybierz.\r\n\r\n\t-sort <name>\r\n\t\tUstaw sortowanie wg określonej nazwy właściwości.\r\n\r\n\t-sort-ascending\r\n\t-sort-descending\r\n\t\tSortuj w kolejności rosnącej lub malejącej.\r\n\r\n\t-secondary-sort <name>\r\n\t\tUstaw sortowanie drugorzędne na określoną nazwę właściwości.\r\n\r\n\t-secondary-sort-ascending\r\n\t-secondary-sort-descending\r\n\t\tUstaw kolejność drugorzędnego sortowania.\r\n\r\n\t-tertiary-sort <name>\r\n\t\tUstaw sortowanie trzeciorzędne na określoną nazwę właściwości.\r\n\r\n\t-tertiary-sort-ascending\r\n\t-tertiary-sort-descending\r\n\t\tUstaw kolejność trzeciorzędnego sortowania.\r\n\r\n\t-thumbnails\r\n\t\tPokaż wyniki w widoku miniatur.\r\n\r\n\t-thumbnail-size <size>\r\n\t\tOkreśl rozmiar miniatur w pikselach.\r\n\r\n\r\n\r\nOkno:\r\n\r\n\t-bookmarks-sidebar\r\n\t-folders-sidebar\r\n\t-preview\r\n\t-filters-sidebar\r\n\t-no-bookmarks-sidebar\r\n\t-no-folders-sidebar\r\n\t-no-preview\r\n\t-no-filters-sidebar\r\n\t\tPokaż lub ukryj określony panel boczny.\r\n\r\n\t-close\r\n\t\tZamknij bieżące okno wyszukiwania.\r\n\r\n\t-close-all\r\n\t\tZamknij wszystkie okna wyszukiwania.\r\n\r\n\t-filters-bar\r\n\t-no-filters-bar\r\n\t\tPokaż lub ukryj pasek filtrów.\r\n\r\n\t-filter-bar-right-align\r\n\t-no-filter-bar-right-align\r\n\t\tPokaż pasek filtrów po lewej lub prawej stronie edycji wyszukiwania.\r\n\r\n\t-filters-sidebar\r\n\t-no-filters-sidebar\r\n\t\tPokaż lub ukryj panel boczny filtrów.\r\n\r\n\t-focus-folders-sidebar\r\n\t-focus-result-list\r\n\t-focus-search-edit\r\n\t\tPrzejdź do określonego elementu.\r\n\r\n\t-fullscreen\r\n\t-no-fullscreen\r\n\t\tPokaż okno wyszukiwania w pełnym ekranie lub jako normalne okno.\r\n\r\n\t-invert-layout\r\n\t-no-invert-layout\r\n\t\tOdwróć kolejność czytania.\r\n\r\n\t-maximize\r\n\t-no-maximize\r\n\t\tMaksymalizuj lub przywróć okno wyszukiwania.\r\n\r\n\t-menu\r\n\t-fullscreen-menu\r\n\t-no-menu\r\n\t-no-fullscreen-menu\r\n\t\tPokaż lub ukryj menu.\r\n\r\n\t-minimize\r\n\t-unminimize\r\n\t\tMinimalizuj lub odminimalizuj okno wyszukiwania.\r\n\r\n\t-minimize-all\r\n\t-unminimize-all\r\n\t\tMinimalizuj lub odminimalizuj wszystkie okna wyszukiwania.\r\n\r\n\t-new-window\r\n\t-no-new-window\r\n\t\tUtwórz nowe okno wyszukiwania lub wykorzystaj istniejące okno.\r\n\r\n\t-new-tab\r\n\t-no-new-tab\r\n\t\tUtwórz nową kartę lub wykorzystaj istniejące okno.\r\n\r\n\t-ontop\r\n\t-no-ontop\r\n\t\tWłącz lub wyłącz zawsze na wierzchu.\r\n\r\n\t-standard-theme\r\n\t-dark-theme\r\n\t\tUstaw standardowy lub ciemny motyw.\r\n\r\n\t-status-bar\r\n\t-no-status-bar\r\n\t\tPokaż lub ukryj pasek stanu.\r\n\r\n\t-toggle-window\r\n\t\tUkrywa bieżące wierzchnie okno wyszukiwania lub je pokazuje.\r\n\r\n\t-x <x>\r\n\t-y <y>\r\n\t-width <width>\r\n\t-height <height>\r\n\t\tUstaw położenie i rozmiar okna we współrzędnych ekranu.\r\n\r\n\t-zoom <percent>\r\n\t\tUstaw skalowanie okna na określony procent.\r\n\r\n\r\n\r\nBaza danych:\r\n\r\n\t-add-exclude-folders <folder-path-list>\r\n\t-exclude-folders <folder-path-list>\r\n\t\tDodaj lub ustaw określoną listę ścieżek folderów rozdzielonych średnikami (;) do wykluczenia z indeksu.\r\n\r\n\t-add-filelists <filelist-filename-list>\r\n\t-filelists <filelist-filename-list>\r\n\t\tDodaj lub ustaw określoną listę list plików rozdzielonych średnikami (;) do indeksowania.\r\n\r\n\t-add-folders <folder-path-list>\r\n\t-folders <folder-list>\r\n\t\tDodaj lub ustaw określoną listę folderów rozdzielonych średnikami (;) do indeksowania.\r\n\r\n\t-add-network-indexes <host-list>\r\n\t-network-indexes <host-list>\r\n\t\tDodaj lub ustaw określoną listę indeksów sieciowych rozdzielonych średnikami (;) do indeksowania.\r\n\r\n\t-add-properties <list>\r\n\t-properties <list>\r\n\t\tDodaj lub ustaw określoną listę właściwości rozdzielonych średnikami (;) do indeksowania.\r\n\r\n\t-add-volumes <volume-list>\r\n\t-volumes <volume-list>\r\n\t\tDodaj lub ustaw określoną listę woluminów rozdzielonych średnikami (;) do indeksowania.\r\n\r\n\t-db <filename>\r\n\t\tNazwa pliku bazy danych.\r\n\r\n\t-load-delay <milliseconds>\r\n\t\tOpóźnienie w milisekundach przed załadowaniem bazy danych.\r\n\r\n\t-monitor-pause\r\n\t-monitor-resume\r\n\t\tObserwuj indeksy pod kątem zmian, ale nie aktualizuj wyników.\r\n\t\tPodczas wstrzymania, Everything będzie nadal monitorować zmiany w woluminach.\r\n\r\n\t-monitor-start\r\n\t-monitor-stop\r\n\t\tRozpocznij lub zatrzymaj monitorowanie zmian w indeksach.\r\n\t\tZmiany niektórych indeksów zostaną pominięte po zatrzymaniu.\r\n\r\n\t-no-auto-include\r\n\t\tNie uwzględniaj automatycznie woluminów.\r\n\r\n\t-no-db\r\n\t\tNie zapisuj ani nie ładuj z pliku bazy danych "Everything".\r\n\r\n\t-read-only\r\n\t\tŁaduje bazę danych w trybie tylko do odczytu.\r\n\r\n\t-reindex\r\n\t\tWymuś odbudowę bazy danych.\r\n\r\n\t-rescan <path>\r\n\t\tAktualizuj indeks FAT, dysku sieciowego lub folderu ze wskazanej ścieżki.\r\n\r\n\t-rescan-all\r\n\t\tAktualizuj wszystkie indeksy FAT, dysku sieciowego lub folderu.\r\n\r\n\t-save-db\r\n\t-save-db-now\r\n\t\tZapisz bazę danych na dysku.\r\n\t\tUżyj -save-db-now, aby zablokować do momentu zapisania bazy danych na dysku.\r\n\r\n\r\n\r\nLista plików:\r\n\r\n\t-create-file-list <filename> <path-list>\r\n\t\tUtwórz listę plików z określonej listy ścieżek na dysku rozdzielonych średnikami (;).\r\n\r\n\t-create-file-list-exclude-files <list>\r\n\t\tWyklucz pliki pasujące do dowolnego z filtrów wieloznacznych rozdzielonych średnikami (;).\r\n\r\n\t-create-file-list-exclude-folders <list>\r\n\t\tWyklucz foldery pasujące do dowolnego z filtrów wieloznacznych rozdzielonych średnikami (;).\r\n\r\n\t-create-file-list-include-only-files <list>\r\n\t\tUwzględnij tylko pliki pasujące do dowolnego z filtrów wieloznacznych rozdzielonych średnikami (;).\r\n\r\n\t-create-file-list-include-only-folders <list>\r\n\t\tUwzględnij tylko foldery pasujące do dowolnego z filtrów wieloznacznych rozdzielonych średnikami (;).\r\n\r\n\t-create-file-list-no-files\r\n\t\tNie uwzględniaj plików.\r\n\r\n\t-create-file-list-no-folders\r\n\t\tNie uwzględniaj folderów.\r\n\r\n\t-create-file-list-no-subfolders\r\n\t\tNie przechodź do podfolderów.\r\n\r\n\t-edit <filename>\r\n\t\tOtwórz listę plików za pomocą edytora listy plików.\r\n\r\n\t-filelist <filename>\r\n\t\tOtwórz listę plików.\r\n\r\n\t-filelist-editor\r\n\t\tPokaż edytor listy plików.\r\n\r\n\r\n\r\nETP:\r\n\r\n\t-admin-server-share-links\r\n\t\tUżyj linków \\\\Server\\C$ do połączeń ETP.\r\n\r\n\t-connect <user:pass@host:port>\r\n\t\tPołącz z serwerem ETP.\r\n\r\n\t-drive-links\r\n\t\tUżyj linków C: do połączeń ETP.\r\n\r\n\t-ftp-links\r\n\t\tUżyj linków ftp://host/C: do połączeń ETP.\r\n\r\n\t-server-share-links\r\n\t\tUżyj linków \\\\Server\\C: do połączeń ETP.\r\n\r\n\r\n\r\nInstalacja:\r\n\r\n\t-app-data\r\n\t-no-app-data\r\n\t\tPrzechowuj dane w %APPDATA%\\Everything lub w tej samej lokalizacji co Everything.exe.\r\n\r\n\t-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\r\n\t\tUtwórz dziennik USN na określonym woluminie.\r\n\t\tOkreśl rozmiar maksymalny i rozmiar przyrostu w bajtach.\r\n\r\n\t-delete-usn-journal <volume>\r\n\t\tUsuń dziennik USN.\r\n\r\n\t-enable-run-as-admin\r\n\t-disable-run-as-admin\r\n\t\tWłącz lub wyłącz opcję Uruchom jako administrator.\r\n\r\n\t-enable-index-as-admin\r\n\t-disable-index-as-admin\r\n\t\tWłącz lub wyłącz indeksowanie jako administrator.\r\n\r\n\t-enable-update-notification\r\n\t-disable-update-notification\r\n\t\tWłącz lub wyłącz powiadomienie o aktualizacji podczas uruchamiania.\r\n\r\n\t-install-client-service\r\n\t-uninstall-client-service\r\n\t\tZainstaluj lub odinstaluj klienta "Everything" jako usługę.\r\n\r\n\t-install-config <filename>\r\n\t\tZainstaluj określony plik ini.\r\n\r\n\t-install-desktop-shortcut\r\n\t-uninstall-desktop-shortcut\r\n\t\tZainstaluj lub odinstaluj skrót na pulpicie.\r\n\r\n\t-install-efu-association\r\n\t-uninstall-efu-association\r\n\t\tZainstaluj lub odinstaluj skojarzenie plików EFU.\r\n\r\n\t-install-folder-context-menu\r\n\t-uninstall-folder-context-menu\r\n\t\tZainstaluj lub odinstaluj opcję w menu kontekstowym.\r\n\r\n\t-install-language <language-id>\r\n\t\tWybierz określony język.\r\n\r\n\t-install-quick-launch-shortcut\r\n\t-uninstall-quick-launch-shortcut\r\n\t\tZainstaluj lub odinstaluj skrót szybkiego uruchamiania.\r\n\r\n\t-install-run-on-system-startup\r\n\t-uninstall-run-on-system-startup\r\n\t\tUruchamiaj "Everything" przy starcie systemu.\r\n\r\n\t-install-service\r\n\t-uninstall-service\r\n\t\tZainstaluj lub odinstaluj usługę "Everything".\r\n\r\n\t-install-service-pipe-name <name>\r\n\t\tUżyj określonej nazwy dla nazwy potoku usługi "Everything".\r\n\r\n\t-install-service-security-descriptor\r\n\t\tOkreśl deskryptor zabezpieczeń potoku.\r\n\r\n\t-install-start-menu-shortcuts\r\n\t-uninstall-start-menu-shortcuts\r\n\t\tZainstaluj lub odinstaluj skróty do"Everything" w menu Start.\r\n\r\n\t-install-url-protocol\r\n\t-uninstall-url-protocol\r\n\t\tZainstaluj lub odinstaluj protokół URL.\r\n\r\n\t-setup\r\n\t\tUruchom instalator Everything.\r\n\r\n\t-start-client-service\r\n\t-stop-client-service\r\n\t\tUruchom lub zatrzymaj usługę klienta "Everything".\r\n\r\n\t-start-service\r\n\t-stop-service\r\n\t\tUruchom lub zatrzymaj usługę "Everything".\r\n\r\n\t-unsetup\r\n\t\tUruchom deinstalator Everything.\r\n\r\n\tPolecenia instalacyjne zwracane są natychmiast.\r\n\r\n\r\n\r\nOgólne:\r\n\r\n\t-?\r\n\t-help\r\n\t-h\r\n\t\tPokaż tą pomoc.\r\n\r\n\t-add-config\r\n\t\tZaładuj plik konfiguracyjny.\r\n\t\tAby zastosować niektóre ustawienia, może być konieczne zrestartowanie "Everything".\r\n\r\n\t-admin\r\n\t\tUruchom "Everything" jako administrator.\r\n\r\n\t-config <filename>\r\n\t\tNazwa pliku ini.\r\n\r\n\t-debug\r\n\t\tPokaż konsolę debugowania.\r\n\r\n\t-debug-log\r\n\t\tRejestruj informacje debugowania na dysku.\r\n\r\n\t-exit\r\n\t\tZamknij "Everything".\r\n\r\n\t-index-as-admin\r\n\t\tUruchom dodatkowy proces indeksowania jako administrator.\r\n\r\n\t-instance <name>\r\n\t\tNazwa instancji "Everything".\r\n\r\n\t-language <language-id>\r\n\t\tWybierz określony język.\r\n\r\n\t-rename <filename1> <...>\r\n\t-copy-to <filename1> <...>\r\n\t-move-to <filename1> <...>\r\n\t\tPokaż narzędzie do zmiany nazw wielu plików z określonymi nazwami plików.\r\n\r\n\t-rename-list <file-list.txt>\r\n\t-copy-to-list <file-list.txt>\r\n\t-move-to-list <file-list.txt>\r\n\t\tPokaż narzędzie do zmiany nazw wielu plików z listą nazw plików z określonej listy plików tekstowych/zwykłego.\r\n\r\n\t-restart\r\n\t\tZrestartuj Everything.\r\n\r\n\t-restore-previous-session\r\n\t\tPrzywróć poprzednią sesję.\r\n\r\n\t-restore-session <session.json>\r\n\t\tPrzywróć sesję z określonego pliku sesji JSON.\r\n\r\n\t-safemode\r\n\t\tUruchom "Everything" z wyłączonymi wtyczkami.\r\n\r\n\t-startup\r\n\t\tUruchom "Everything" w tle.\r\n\r\n\t-svc\r\n\t\tWpis usługi "Everything".\r\n\r\n\t-verbose\r\n\t-no-verbose\r\n\t\tWyświetl wszystkie lub tylko podstawowe komunikaty debugowania.\r\n\r\n\t-wait\r\n\t\tPoczekaj na zakończenie istniejącego procesu Everything przed powrotem.\r\n\t\tPołącz z -exit\r\n\r\nŚrodkowe myślniki (-) w opcjach wiersza poleceń można pominąć.\r\n
+Wyszukaj ten tekst, gdy filtr jest aktywny.\nUżyj $param: aby odwołać się do parametru przekazanego do makra.
+Zainstaluj lub odinstaluj usługę "Everything".\nUsługa Everything lub proces indeksowania administratora są wymagane do indeksowania woluminów NTFS przy użyciu standardowego konta użytkownika.\nDziałanie procesu indeksowania administratora nie jest wymagane podczas instalowania usługi Everything.\nUruchomienie jako administrator nie jest wymagane podczas instalowania usługi Everything.\nWłączenie usługi umożliwi WSZYSTKIM lokalnym kontom użytkowników indeksowanie wszystkich nazw plików na woluminach NTFS.\nNiezaznaczone = nie zainstalowane.\nZaznaczone = zainstalowane i uruchomione.\nNieokreślone = zainstalowane, ale nie uruchomione.
+Polecenie dla tego elementu menu kontekstowego.\n<pathpart:filename> zwraca element ścieżki.\n<basename:filename> zwraca element nazwy z rozszerzeniem.\n%1 = wybrana nazwa pliku.
+Format pasujący do starych nazw.\nPrzy użyciu zmiennej cała nazwa pliku jest uwzględniana.
+Autowykrywanie spróbuje odczytać zawartość pliku z powiązanym IFilter.\nJeśli nie ma powiązanego IFilter, pliki będą traktowane jako tekstowe/zwykłe.
+Zawartość iFilter
+Maksymalna głębokość podrzędnych
+Pasek znajdowania
+&Informacje do usuwania problemów
+Pokazuje informacje techniczne, które mogą być przydatne w rozwiązaniu problemów.
+&Nowy folder
+W górę o jeden katalog
+Całkowity rozmiar podrzędnych
+Wiersz
+Liczba wystąpień podrzędnych
+Przeindeksuj właściwości
+Kopiuj: {{NAME}}
+Nazwa woluminu
+Kolumna A
+Kolumna B
+Kolumna C
+Kolumna D
+Kolumna E
+Kolumna F
+&Znajdź i wybierz...
+Przejdź do poprzedniego wybranego
+Przejdź do następnego wybranego
+$s?{$s - }$t$i?{ ($i)}
+Wyczyść pokazywanie duplikatów
+Zaawansowane
+&Nowa karta
+Tworzy nową kartę.
+&Zamknij kartę
+Zamyka tę kartę.
+Karty
+Zezwól użytkownikom na wyszukiwanie i dostęp do twoich plików z poziomu przeglądarki internetowej
+Zezwól użytkownikom na wyszukiwanie i dostęp do twoich plików za pomocą klienta ETP/FTP
+Serwer Everything
+Zezwól użytkownikom zdalnym na dostęp do twojego indeksu za pomocą "Everything"
+https://www.voidtools.com/everything/plugins/
+Liczba wystąpień potomnych
+&Zakładki
+Pokazuje lub ukrywa panel boczny zakładek.
+Przełącz sortowanie rosnąco
+Opcje
+ID obiektu
+ID utworzenia woluminu
+ID utworzenia obiektu
+ID domeny
+Dodaje element "Szukaj w Everything..." do menu kontekstowego.\nNiezaznaczone = nie zainstalowane.\nZaznaczone = zainstalowane.\nNieokreślone = częściowo zainstalowane.
+Znajdź i aktywuj filtr.
+Znajdź i otwórz zakładkę.
+Ostatnie kolumny
+Przywróć ostatnio usuniętą kolumnę
+Otwórz własne 1
+Otwórz własne 2
+Otwórz własne 3
+Otwórz własne 4
+Otwórz własne 5
+Otwórz własne 6
+Otwórz własne 7
+Otwórz własne 8
+Otwórz własne 9
+Otwórz własne 10
+Otwórz własne 11
+Otwórz własne 12
+aplikacja/vnd.rar
+aplikacja/x-7z-compressed
+Kopiuj wartość kolumny
+Pokaż foldery
+Pokaż zakładki
+Pokaż filtry
+Pokaż podgląd
+Tymczasowo pomiń rozszerzenie: {{EXTENSION}}
+Wyczyść wybór
+&Wyczyść tymczasowo pominięte
+Pokaż pasek filtrów
+CRC-32 danych folderu
+CRC-64 danych folderu
+MD5 danych folderu
+SHA-1 danych folderu
+SHA-256 danych folderu
+SHA-512 danych folderu
+CRC-32 danych i nazw folderu
+CRC-64 danych i nazw folderu
+MD5 danych i nazw folderu
+SHA-1 danych i nazw folderu
+SHA-256 danych i nazw folderu
+SHA-512 danych i nazw folderu
+CRC-32 nazw folderu
+CRC-64 nazw folderu
+MD5 nazw folderu
+SHA-1 nazw folderu
+SHA-256 nazw folderu
+SHA-512 nazw folderu
+CRC-32 danych folderu z dysku
+CRC-64 danych folderu z dysku
+MD5 danych folderu z dysku
+SHA-1 danych folderu z dysku
+SHA-256 danych folderu z dysku
+SHA-512 danych folderu z dysku
+CRC-32 danych i nazw folderu z dysku
+CRC-64 danych i nazw folderu z dysku
+MD5 danych i nazw folderu z dysku
+SHA-1 danych i nazw folderu z dysku
+SHA-256 danych i nazw folderu z dysku
+SHA-512 danych i nazw folderu z dysku
+CRC-32 nazw folderu z dysku
+CRC-64 nazw folderu z dysku
+MD5 nazw folderu z dysku
+SHA-1 nazw folderu z dysku
+SHA-256 nazw folderu z dysku
+SHA-512 nazw folderu z dysku
+Długa nazwa
+Długa pełna ścieżka
+Nazwa podpisu cyfrowego
+Znacznik czasu podpisu cyfrowego
+Przełącz podfoldery
+Liczba ścieżek audio
+Liczba ścieżek wideo
+Liczba ścieżek napisów
+Host indeksu sieciowego
+&Zgłoś błąd...
+Wyślij anonimowy raport o błędzie do voidtools z przeglądarki internetowej.
+Kopiuj właściwość
+Kopiuje określoną właściwość wybranych elementów do schowka.
+Oryginalna lokalizacja
+Data usunięcia
+Następna karta
+Poprzednia karta
+Baza danych Everything DB
+Kopiuje wszystkie właściwości jako wartości rozdzielone tabulatorami
+Edytuj...
+Czy na pewno chcesz wkleić do {{COUNT}} folderów?
+Stan
+Pokazuje pliki i foldery wybranej lokalizacji.
+<TEXTJOIN:" - ",TRUE,$s,$a,$d,$f>
+&Otwórz wyszukiwania w kartach
+Tworzy nową kartę podczas uruchamiania Everything.exe z wyszukiwaniem, adresem URL lub listą plików.\nWyszukiwania otwierają się w nowej karcie, a nie w nowych oknach.
+Playlista Winamp M3U
+Playlista Winamp M3U8 (UTF-8)
+wiadomość/rfc822
+Włącz tymczasowe pomijanie wyników
+Ukrywa w wynikach wyszukiwania pliki i foldery tymczasowo pominięte z poziomu menu kontekstowego do momentu zamknięcia okna wyszukiwania.
+Komentarz Vorbis
+Metadane QuickTime
+Metadane QuickTime
+Resetuj kolumny
+Przywróć poprzednią sesję
+Otwiera ponownie te same okna i karty z ostatniej sesji.
+Ostatnio zamknięte karty
+Zawiera polecenia do przywracania ostatnio zamkniętych kart.
+Ostatnio zamknięte okna
+Zawiera polecenia do przywracania ostatnio zamkniętych okien.
+Przywróć ostatnio zamkniętą kartę
+Przywróć ostatnio zamknięte okno
+Wyczyść ostatnio otwarte listy plików
+Usuwa wszystkie elementy z historii ostatnio otwartych list plików.
+Usuwa wszystkie pliki i foldery z listy tymczasowo pominiętych.
+&Szczegóły w konsoli
+Pokazuje wszystkie lub tylko podstawowe dane wyjściowe w konsoli debugowania.
+&Rozpocznij rejestrowanie debugowania
+Zapisuje wynik debugowania do %TEMP%\\Everything Debug Log.txt
+&Zatrzymaj rejestrowanie debugowania
+Zatrzymuje zapisywanie wyniku debugowania do %TEMP%\\Everything Debug Log.txt i otwiera ten plik w edytorze tekstu.
+&Konfiguracja
+Otwiera plik ustawień Everything w edytorze tekstu.
+Odznacz wszystko
+Tworzy nowy, pusty folder.
+Otwórz ponownie wszystkie karty
+Otwiera ponownie wszystkie ostatnio zamknięte karty.
+Otwórz ponownie wszystkie okna
+Otwiera ponownie wszystkie ostatnio zamknięte okna.
+Wybierz kartę 1
+Wybierz kartę 2
+Wybierz kartę 3
+Wybierz kartę 4
+Wybierz kartę 5
+Wybierz kartę 6
+Wybierz kartę 7
+Wybierz kartę 8
+Wybierz kartę 9
+Wybierz kartę 10
+Obraz
+&Otwórz zamkniętą kartę
+Przeszukaj (Nowe okno)
+Przeszukaj (Nowa karta)
+Przeszukaj ścieżkę w Everything (Nowe okno)
+Przeszukaj ścieżkę w Everything (Nowa karta)
+Przeglądaj w Everything (Nowe okno)
+Przeglądaj w Everything (Nowa karta)
+Przeglądaj ścieżkę w Everything (Nowe okno)
+Przeglądaj ścieżkę w Everything (Nowa karta)
+Rozmiar nadrzędny
+Wielkość katalogu głównego
+JavaScript Object Notation JSON
+Strona internetowa HTML
+Odpięte
+Przypięte
+Wycofanie dostępu do danych
+Wybierz zakres
+Przełącz wybór zakresu zaznaczenia
+Szukaj: {{PROPERTY}}
+Uzupełnianie frazy
+&Duplikuj kartę
+(Puste)
+Wybierz losowy wynik
+&Uruchom proces indeksowania jako administrator
+Uruchamia dodatkowy proces indeksowania Everything jako administrator, aby indeksować i monitorować woluminy NTFS.\nUsługa Everything nie jest wymagana podczas działania procesu indeksowania jako administrator.\nUruchom jako administrator nie jest wymagane podczas działania procesu indeksowania jako administrator.
+Brak
+Maksymalny rozmiar:
+Utrzymuj dziennik o rozmiarze mniejszym od podanego w KB.\nWcześniejsze elementy są usuwane, aby zrobić miejsce dla nowych.\n1 KB = 1024 bajty.
+Włącz dziennik
+Włącza rejestrowanie zmian w bazie danych Everything.
+&Motyw:
+Wybierz pomiędzy ciemnym a standardowym motywem.
+&Element:
+Wybierz element, aby wyświetlić jego ustawienia.\nWszystkie elementy dziedziczą (domyślne) ustawienia.
+&Standard rozmiaru:
+Wyświetla rozmiary z prefiksami binarnymi lub dziesiętnymi.\nTo ustawienie będzie miało również wpływ na rozmiary w wyszukiwaniach.\nJEDEC: 1 KB = 1024 bajty.\nIEC: 1 KiB = 1024 bajty.\nMetryczny: 1 kB = 1000 bajtów.
+JEDEC
+IEC
+Metryczny
+MB
+ 
+&Opóźnienie wyszukiwania:
+Określ czas oczekiwania w milisekundach przed rozpoczęciem wyszukiwania.\n0 = bez opóźnienia.
+milisekund
+&Uwzględniaj prefiks:
+Uwzględnia prefiks przy otwarciu nowego okna wyszukiwania.
+&Uwzględniaj sufiks:
+Uwzględnia sufiks przy otwarciu nowego okna wyszukiwania.
+&Ignoruj interpunkcję:
+Ignoruje znaki interpunkcyjne w nazwach przy otwarciu nowego okna wyszukiwania.
+&Ignoruj odstępy:
+Ignoruje znaki odstępu w nazwach przy otwarciu nowego okna wyszukiwania.
+&Kolumny:
+Wybierz, które kolumny mają być widoczne i w jakiej kolejności mają być wyświetlane.
+Wybierz kolumny...
+Wybierz...
+Zaawansowane sortowanie
+Sortuj wg
+Potem wg
+(brak)
+Inne...
+Rosnąco
+Malejąco
+Ustaw pierwszy typ sortowania.
+Ustaw drugorzędny typ sortowania.
+Ustaw trzeciorzędny typ sortowania.
+Sortuje w kolejności rosnącej lub malejącej.
+Historia cofania
+&Cofnij
+Cofa wybraną operację.
+&Szukaj:
+&Operacja:
+Wszystkie operacje
+Usuń
+Zmień nazwę
+Przenieś
+Kopiuj
+Data
+Operacja
+Nazwa
+Ścieżka
+Nowa nazwa
+Nowa ścieżka
+&Otwórz nową ścieżkę
+&Otwórz ścieżkę
+&Kopiuj nową pełną ścieżkę
+&Kopiuj pełną ścieżkę
+&Usuń
+&Zmień nazwę
+Dziennik indeksowania
+&Otwórz ścieżkę
+Otwiera lokalizację aktualnie wybranego elementu.\nDla przeniesionych plików/folderów zostanie otwarta nowa ścieżka.
+&Cofnij
+Cofa tę operację.\nUsuniętych plików/folderów nie można cofnąć.
+&Usuń
+Usuwa wybrane elementy.\nPrzytrzymaj klawisz Shift, aby trwale usunąć.
+&Eksportuj...
+Eksportuje zmiany do pliku (CSV).
+&Szukaj:
+&Operacja:
+Wszystkie operacje
+Utwórz folder
+Usuń folder
+Zmień nazwę folderu
+Przenieś folder
+Modyfikuj folder
+Utwórz plik
+Usuń plik
+Zmień nazwę pliku
+Przenieś plik
+Modyfikuj plik
+Eksportuj historię indeksu
+&Otwórz nową ścieżkę
+&Otwórz ścieżkę
+&Kopiuj nową pełną ścieżkę
+&Kopiuj pełną ścieżkę
+&Kopiuj pełną ścieżkę
+&Zmień nazwę
+Dziennik indeksowania
+O programie
+&Uruchom usługę "Everything"
+{{NAME}} (zalecane)
+&Uruchom proces indeksowania jako administrator
+Uruchamia dodatkowy proces indeksowania Everything jako administrator.\nGłówny proces interfejsu programu będzie nadal działał jako standardowy użytkownik.
+Zainstaluj i uruchom usługę Everything.
+Uruchom Everything jako administrator.
+Wyłącz automatyczne indeksowanie woluminów NTFS.\nRęczne indeksowanie woluminów NTFS dostępne w opcjach.
+Uwzględniaj ścieżkę
+Uwzględnia pełną ścieżkę lub tylko nazwę.
+&Uwzględnia to zaawansowane zapytanie w indeksie systemowym:
+Przeszukuje indeks systemu przy użyciu określonej składni zapytania zaawansowanego.
+Znajdź zduplikowane pliki i foldery o tej właściwości.
+Połącz z innymi filtrami, aby uzyskać najlepszą wydajność.
+Wybierz...
+Kliknij, aby wybrać nową ikonę.
+Wybierz...
+Kliknij, aby wybrać kolumny.
+&Uwzględniaj wielkość liter:
+&Uwzględniaj znaki diakrytyczne:
+&Uwzględniaj cały wyraz:
+&Uwzględniaj ścieżkę:
+&Uwzględniaj prefiks:
+Uwzględnia tylko początek wyrazów.
+&Uwzględniaj sufiks:
+Uwzględnia tylko koniec wyrazów.
+&Ignoruj interpunkcję:
+Ignoruje lub uwzględnia znaki interpunkcyjne.
+&Ignoruj odstępy:
+Ignoruje lub uwzględnia odstępy.
+&Wyrażenia regularne:
+Ikona:
+&Szukaj:
+&Filtr:
+&Kolumny:
+Pokazuje tylko te kolumny przy otwarciu zakładki.
+&Sortuj:
+Sortuje w kolejności rosnącej lub malejącej.
+&Widok:
+&Indeks:
+Otwiera ten indeks, gdy wybierzesz tę zakładkę.
+&Lista plików:
+&Serwer ETP:
+(Bez zmian)
+Włączone
+Wyłączone
+Własne
+Lokalna baza danych
+Lista plików
+Serwer ETP
+Wybierz kolumny...
+Nowa zakładka
+Skrót klawiszowy aktualnie używany przez:\n{{NAME}}
+Makro aktualnie używane przez:\n{{NAME}}
+&Szukaj:
+Nazwa
+Szukane
+Makro
+Klawisz
+(Separator)
+Zakładki
+Nowy folder
+Zakładki
+&Otwórz
+&Otwórz wszystkie zakładki
+&Otwórz wszystkie zakładki
+&Otwórz w nowej karcie
+&Otwórz w nowym oknie
+&Dołącz do wyszukiwania
+&Wytnij
+&Kopiuj
+&Wklej
+&Zmień nazwę
+&Nowa zakładka...
+&Nowy folder...
+&Nowy separator
+&Zwiń
+&Rozwiń
+Nie można zmienić nazwy folderu zakładek.\n\nOkreślona nazwa już istnieje.
+&Sortuj wg nazwy
+Wybierz zakładkę
+&Szukaj:
+&Otwórz
+&Otwórz wszystkie zakładki
+&Otwórz w nowej karcie
+&Otwórz w nowym oknie
+&Dołącz do wyszukiwania
+&Kopiuj wyszukiwanie
+&Zwiń
+&Rozwiń
+Zakładka | {{NAME}}
+Usuń zakładkę
+Czy na pewno chcesz usunąć tę zakładkę?\n\n{{NAME}}
+{{NAME}} ({{NUMBER}})
+Zakładki
+Wyszukaj zakładki
+&Rozwiń
+&Zwiń
+Rozwiń wszystko
+Zwiń wszystko
+&Otwórz
+&Otwórz w nowej karcie
+&Otwórz w nowym oknie
+&Dołącz do wyszukiwania
+&Edytuj...
+&Kopiuj
+&Usuń
+Wyczyść
+Szukaj
+Kolumna
+&Edytuj...
+Zmień wybraną kolumnę.
+&Resetuj
+Przywraca domyślne kolumny.
+Wybierz kolumny
+&Wytnij
+&Kopiuj
+&Wklej
+Otwórz listę plików
+Importuj listę plików
+Konsola debugowania
+Wyszukaj: {{NAME}}
+Kopiuj: {{NAME}}
+Nowa karta
+Ustaw wyszukiwanie na tej karcie
+&Przeglądaj w nowej karcie
+&Przeglądaj dołączone
+&Przeglądaj
+&Otwórz listę plików
+&Dołącz nazwę pliku
+&Wyszukaj całą nazwę pliku
+&Wyszukaj nazwę pliku w nowej karcie
+Wyszukaj nazwę pliku w nowym oknie
+&Wyszukaj nazwę pliku
+Anuluj
+&Wyszukaj nazwę
+&Wyszukaj całą nazwę
+&Wyszukaj tekst
+&Wyszukaj tekst w nowej karcie
+&Wyszukaj tekst bez znaków interpunkcyjnych
+&Dołącz tekst
+Edytuj listę plików {{NUMBER}}
+&Dodaj folder...
+Wybierz folder do dodania do listy plików.
+&Dodaj plik(i)...
+Wybierz pliki do dodania do listy plików.
+&Nowy...
+Utwórz nowy wpis nazwy pliku na liście plików.
+&Edytuj...
+Edytuj wybraną nazwę pliku.
+&Usuń
+Usuwa wybrane nazwy plików z listy plików.
+&Importuj...
+Importuje nazwy plików z pliku (CSV).
+&Eksportuj...
+Eksportuje nazwy plików do pliku (CSV).
+&Usuń wszystko
+Usuwa wszystkie nazwy plików z listy plików.
+Nazwa elementu
+Nowa nazwa pliku
+Importuj listę plików
+Eksportuj listę plików
+&Wytnij
+&Kopiuj
+&Wklej
+Dodaj folder
+Dodaj pliki
+Nazwa pliku:
+Pełna ścieżka i nazwa pliku lub nazwa bazowa.\nSymbole wieloznaczne są obsługiwane.
+Filtr | {{NAME}}
+{{NAME}} ({{NUMBER}})
+Wybierz...
+&Kolumny:
+Tymczasowo dodaj te kolumny, dopóki ten filtr jest aktywny.
+&Sortuj:
+Tymczasowo ustaw kolejność sortowania, gdy ten filtr jest aktywny.
+&Widok:
+Tymczasowo ustaw widok, gdy ten filtr jest aktywny.
+&Uwzględniaj prefiks
+Uwzględnia tylko początek nazw.
+&Uwzględniaj sufiks
+Uwzględnia tylko koniec nazw.
+&Ignoruj interpunkcję
+Ignoruje znaki interpunkcyjne w nazwach.
+&Ignoruj odstępy
+Ignoruje znaki odstępu w nazwach.
+(Bez zmian)
+Dodaj kolumny...
+Nazwa
+Szukane
+Makro
+Klawisz
+Filtry
+&Wytnij
+&Kopiuj
+&Wklej
+&Zmień nazwę
+Wybierz filtr
+&Szukaj:
+&Aktywuj
+&Kopiuj szukane
+Usuń filtr
+Czy na pewno chcesz usunąć ten filtr?\n\n{{NAME}}
+Filtry
+&Aktywuj
+&Przełącz
+&Edytuj...
+&Kopiuj
+&Usuń
+Zamknij pasek znajdowania
+Poprzedni
+Znajdź poprzednie wystąpienie
+Następny
+Znajdź następne wystąpienie
+&Podświetlaj wszystkie
+&Uwzględniaj wielkość liter
+&Uwzględniaj znaki diakrytyczne
+&Uwzględniaj całe wyrazy
+Osiągnięto początek wyników, kontynuowano od dołu.
+Osiągnięto koniec wyników, kontynuowano od góry.
+Nie znaleziono podanego tekstu: {{TEXT}}
+Szybkie znajdowanie
+Znajdź w wynikach
+Foldery
+Podfoldery
+Everything
+Zwiń wszystko
+Rozwiń wszystko
+Pokaż skrót skrót szybkiego uruchamiania.\nNiezaznaczone = nie zainstalowane.\nZaznaczone = zainstalowane.\nNieokreślone = częściowo zainstalowane.
+Nowy folder ({{NUMBER}})
+Nowy folder
+Podfoldery
+Przeglądaj folder ze schowka
+{{LABEL}} ({{PATH}})
+Przejdź do wyniku
+&Przejdź do czego:
+Plik lub folder
+Folder
+Plik
+Ustaw nowy indeks wyniku.\nMoże to być wyrażenie, np.: 1 + 2\nUżyj +/-, aby określić przesunięcie, np.: +5
+Numer wyniku
+Numer wyniku folderu
+Numer wyniku pliku
+{{WHAT}} (1 - {{END}}):
+{{WHAT}} (0):
+&Szukaj: {{NAME}}
+&Znajdź duplikaty (W tym pierwszy)
+Znajdź duplikaty (&Oprócz pierwszego)
+Znajdź unikalne (&W tym pierwszy duplikat)
+&Znajdź unikalne (Nie zduplikowane)
+Regmatch0
+Regmatch1
+Regmatch2
+Regmatch3
+Regmatch4
+Regmatch5
+Regmatch6
+Regmatch7
+Regmatch8
+Regmatch9
+BPM
+BPP
+&Kopiuj
+&Znajdź...
+&Znajdź następny
+&Zaznacz wszystko
+Informacje do usuwania problemów
+https://www.voidtools.com/bugreport/
+Edytuj listę
+&Dodaj folder...
+Przeglądaj folder do dodania do listy.
+&Dodaj pliki...
+Przeglądaj pliki do dodania do listy.
+&Dodaj filtr...
+Utwórz nowy filtr.
+&Edytuj...
+Edytuj wybrany element.
+&Usuń
+Usuwa wybrane elementy z listy.
+&Importuj...
+Importuje elementy z pliku tekstowego.
+&Eksportuj...
+Eksportuje elementy do pliku tekstowego.
+&Usuń wszystko
+Usuwa wszystkie elementy z listy.
+Element
+Nowy filtr
+Wybierz plik
+Wybierz folder
+Dodaj folder
+Dodaj pliki
+Edytuj filtr
+Importuj listę
+Eksportuj listę
+&Wytnij
+&Kopiuj
+&Wklej
+Filtr:
+Wpisz filtr wieloznaczny.\n** = oznacza dowolny znak dowolną liczbę razy.\n* = oznacza dowolny znak poza \\ dowolną liczbę razy.\nCała nazwa pliku jest uwzględniana.\nDołącz separator ścieżki (\\), aby uwzględnić pełne ścieżki i nazwy plików.\nregex: = uwzględnij wyrażenie regularne.
+Licencja
+&Nowy folder
+Wyszukaj: {{NAME}}
+Nieprawidłowy znak
+Nazwa makra nie może zawierać dwukropka (:)
+ - 
+(Puste)
+Organizuj pominięte wyniki
+Nazwa elementu
+Typ
+Data dodania
+&Dodaj folder...
+Przeglądaj foldery, które chcesz dodać do listy pominiętych wyników.\nPodfoldery i pliki również zostaną pominięte.
+&Dodaj plik(i)...
+Przeglądaj pliki, które chcesz dodać do listy pominiętych wyników.
+&Dodaj filtr...
+Dodaj niestandardowy filtr do listy pominiętych wyników.
+&Edytuj...
+Edytuj wybrany pominięty wynik.
+&Usuń
+Usuwa wybrane elementy z listy pominiętych wyników.
+&Importuj...
+Importuje nazwy plików z pliku CSV.
+&Eksportuj...
+Eksportuje pominięte wyniki do pliku (CSV).
+&Usuń wszystko
+Usuń wszystkie pliki, foldery i filtry z listy pominiętych wyników.
+&Szukaj:
+&Włącz
+&Wyłącz
+Otwórz ścieżkę
+&Wytnij
+&Kopiuj
+&Wklej
+Eksportuj pominięte wyniki
+Importuj pominięte wyniki
+Pomiń wyniki
+Edytuj filtr pomijania wyników
+Dodaj filtr pomijania wyników
+&Filtr:
+Wpisz filtr wieloznaczny.\n** = oznacza dowolny znak dowolną liczbę razy.\n* = oznacza dowolny znak (oprócz \\) dowolną liczbę razy.\n? = oznacza pojedynczy znak.\nCała nazwa pliku jest uwzględniana.\nDołącz separator ścieżki, aby uwzględnić pełne ścieżki.\nregex: = włącz wyrażenia regularne.
+&Pomiń pliki i foldery
+Za pomocą tego filtra dopasowane będą pliki i foldery.
+&Pomiń foldery
+Za pomocą tego filtra dopasowane będą tylko foldery.
+&Pomiń pliki
+Za pomocą tego filtra dopasowane będą tylko pliki.
+Folder
+Filtr folderu
+Plik
+Filtr pliku
+Filtr plików i folderów
+Czy na pewno chcesz wyczyścić wszystkie pominięte wyniki?
+Wszystkie pliki, foldery i filtry zostaną usunięte z listy pominiętych wyników.\n\nTej operacji nie można cofnąć.
+&Edytuj...
+&Przeindeksuj
+&Aktualizuj teraz
+&Zaawansowane
+&Wątki
+(&Użyj domyślnego)
+&Wiele wątków
+&Dedykowany wątek
+&Jeden globalny wątek
+&Usuń
+&Dodaj...
+&Dodaj folder...
+&Dodaj filtr...
+&Dodaj własny...
+{{NAME}} ({{FILENAME}})
+{{LABEL}} ({{PATH}})
+{{NAME}} (Własny)
+{{NAME}} (Offline)
+{{NAME}} ({{DEFAULT}})
+...
+Otwórz edytor listy.
+Ręczny restart
+Zamknąć Everything?
+Kliknij Tak, aby zamknąć Everything.\nZrestartuj Everything, aby uruchomić go jako standardowy użytkownik.
+{{NAME}} (Domyślny użytkownika)
+{{CATEGORY}} | {{COMMAND}}
+{{PARENT}} | {{CATEGORY}} | {{COMMAND}}
+Nie można zapisać do lokalizacji bazy danych:\n\n{{PATH}}\n\nWybierz inną lokalizację bazy danych.
+Skróty dla wybranego polecenia
+{{COMMAND}} ({{USE_IN}})
+&Automatycznie dodawaj nowe nośniki stałe
+Everything odbuduje bazę danych, uwzględniając nowe woluminy nośników stałych.
+&Automatycznie dodawaj nowe nośniki wymienne
+Everything odbuduje bazę danych, uwzględniając nowe woluminy nośników wymiennych.
+&Automatycznie usuń woluminy offline
+Automatycznie usuwa woluminy z indeksu, gdy przejdą w tryb offline.
+&Lokalne woluminy FAT/FAT32/exFAT:
+&Usuń
+Usuwa wybrany wolumin offline FAT z listy.
+&Aktualizuj teraz
+Przeskanowuje ponownie wybrany wolumin FAT.
+&Aktualizuj wszystkie
+Przeskanowuje ponownie wszystkie woluminy FAT.
+&Uwzględnij w bazie danych
+Uwzględnia ten wolumin w bazie danych Everything.\nJeśli niezaznaczone, Everything nie uwzględni automatycznie tego woluminu.
+&Uwzględnij tylko:
+Lista folderów na tym woluminie rozdzielonych średnikami (;) do uwzględnienia.\nPuste = uwzględnij wszystkie foldery.\nPrzykład: C:\\Windows;C:\\Program Files
+&Próbuj monitorować zmiany
+Próbuje monitorować zmiany w tym woluminie FAT.\nWiele zmian, które pojawiają się w krótkim przedziale czasowym może zostać pominiętych.
+&Rozmiar bufora:
+Rozmiar bufora do przechowywania zmian wprowadzonych w tym woluminie FAT.\nZmiany zostaną pominięte, jeśli Everything nie będzie w stanie przetworzyć tego bufora wystarczająco szybko.\n1 KB = 1024 bajtów.
+&Aktualizuj przy pełnym buforze
+Przeskanowuje ponownie cały wolumin FAT, jeśli bufor zmian jest pełny.
+&Aktualizuj
+Przeskanowuje ponownie ten wolumin FAT o określonej godzinie w określonym dniu.
+Określa dzień aktualizacji.
+&o
+Określa godzinę aktualizacji.
+&Aktualizuj co
+Przeskanowuje ponownie ten wolumin FAT okresowo w określonych odstępach czasu.
+Określa przedział czasu ponownego skanowania w minutach lub godzinach.
+Określa przedział czasu ponownego skanowania.
+&Nigdy nie aktualizuj
+Nigdy nie skanuj ponownie tego woluminu FAT. Kliknij Aktualizuj teraz, aby przeskanować go ręcznie.
+Ustawienia dla {{NAME}}
+Ustawienia dla wybranego lokalnego woluminu FAT
+&Automatycznie uwzględnij nowe mapowane dyski sieciowe
+Everything odbuduje bazę danych, uwzględniając nowy dysk sieciowy.
+&Automatycznie usuń mapowane dyski sieciowe w trybie offline
+Automatycznie usuwa dyski sieciowe z indeksu w przypadku przejścia w tryb offline.
+&Zmapowane dyski sieciowe:
+&Usuń
+Usuwa wybrany dysk sieciowy offline z listy.
+&Aktualizuj teraz
+Przeskanowuje ponownie wybrany dysk sieciowy.
+&Aktualizuj wszystkie
+Przeskanowuje ponownie wszystkie dyski sieciowe.
+&Uwzględnij w bazie danych
+Dodaje ten dysk sieciowy do bazy danych Everything.
+&Uwzględnij tylko:
+Lista folderów na tym dysku sieciowym rozdzielonych średnikami do uwzględnienia.\nPuste = uwzględnij wszystkie foldery.\nPrzykład: C:\\Windows;C:\\Program Files
+&Próbuj monitorować zmiany
+Próbuje monitorować zmiany w tym dysku sieciowym.\nWiele zmian, które pojawiają się w krótkim przedziale czasowym może zostać pominiętych.
+&Rozmiar bufora:
+Rozmiar bufora do przechowywania zmian wprowadzonych w tym dysku sieciowym.\nZmiany zostaną pominięte, jeśli Everything nie będzie w stanie przetworzyć tego bufora wystarczająco szybko.\n1 KB = 1024 bajtów.
+&Aktualizuj przy pełnym buforze
+Przeskanowuje ponownie cały dysk sieciowy, jeśli bufor zmian jest pełny.
+&Szybka aktualizacja
+Przeskanowuje ponownie tylko foldery, które zostały zmodyfikowane od ostatniego skanowania.\nDocelowy udział serwera MUSI znajdować się na woluminie NTFS lub zgodnym.\nWymaga indeksowania daty modyfikacji.
+&Aktualizuj
+Przeskanowuje ponownie ten dysk sieciowy o określonej godzinie w określonym dniu.
+Określa dzień aktualizacji.
+&o
+Określa godzinę aktualizacji.
+&Aktualizuj co
+Przeskanowuje ponownie ten dysk sieciowy okresowo w określonych odstępach czasu.
+Określa przedział czasu ponownego skanowania w minutach lub godzinach.
+Określa przedział czasu ponownego skanowania.
+&Nigdy nie aktualizuj
+Nigdy nie skanuj ponownie tego dysku sieciowego. Kliknij Aktualizuj teraz, aby przeskanować go ręcznie.
+Ustawienia dla {{NAME}}
+Ustawienia dla wybranego dysku sieciowego
+&Dodaj własny...
+Dodaj wirtualny folder lub ścieżkę ze zmienną środowiskową.
+&Indeksuj podfoldery
+Uwzględnia podfoldery.
+&Szybka aktualizacja
+Przeskanowuje ponownie tylko foldery, które zostały zmodyfikowane od ostatniego skanowania.\nWoluminy FAT nie są obsługiwane.\nWymaga indeksowania daty modyfikacji.
+Dodaj folder
+Dodać folder NTFS?
+Ten folder jest już indeksowany na karcie NTFS.
+Skanowanie: {{PATH}}
+Dodaj własną ścieżkę
+Edytuj własną ścieżkę
+&Ścieżka:
+Pełna ścieżka, na przykład:\nD:\\\n\\\\Server\nControl Panel\nftp://server/share\n%TEMP%
+&Przeglądaj...
+Przeglądaj folder.
+&Indeksy zdalne Everything:
+&Dodaj...
+Dodaj indeks zdalny Everything.
+&Usuń
+Usuwa wybrany indeks zdalny Everything.
+&Hasło:
+Ustaw hasło logowania.\nHasła rozróżniają wielkość liter.
+&Uwzględnij tylko:
+Lista folderów do uwzględnienia.\nUwzględnione foldery można mapować na inną ścieżkę.\nNa przykład mapuj D:\\media na \\\\server\\media\nPozostaw puste, aby indeksować wszystkie pliki i foldery.
+&Dodaj folder...
+Dodaj folder do uwzględnienia.\nOpcjonalnie przemapuj folder na nową ścieżkę.
+&Edytuj...
+Edytuj wybrany folder.
+&Usuń
+Usuwa wybrany folder z listy uwzględnionych.
+&Monitoruj zmiany
+Monitoruje zmiany w indeksie zdalnym Everything.
+Ustawienia dla {{NAME}}
+Ustawienia dla wybranego indeksu zdalnego Everything
+{{NAME}} (Logowanie nieudane)
+{{PATH}} ({{MOUNT}})
+Dodaj indeks zdalny Everything
+Edytuje indeks zdalny Everything
+&Host:
+Host i port serwera Everything.\nSkładnia: host:port\nhost: Nazwa hosta lub adres IP.\nport: Port serwera (opcjonalnie).\nDomyślny port to 14630
+&Nazwa użytkownika:
+Nazwa użytkownika do logowania.
+&Hasło:
+Hasło logowania.\nHasła rozróżniają wielkość liter.
+Nie można {{ACTION}} indeksu sieciowego
+edytuj
+dodaj
+Dodaj Uwzględnij tylko
+Edytuj Uwzględnij tylko
+&Ścieżka:
+Ścieżka do folderu na serwerze, która zostanie uwzględniona.\nNa przykład: D:\\Media
+&Zamontuj jako:
+Ustaw lokalizację montowania Everything dla tej ścieżki.\nPozostaw puste, aby zamontować w tej samej lokalizacji co ścieżka.\nNa przykład: \\\\Server\\Media
+&Właściwości
+&Dodaj...
+Dodaj właściwość do indeksu.
+&Usuń
+Usuwa wybraną właściwość z indeksu.
+&Uwzględnij foldery
+Indeksuje wybraną właściwość dla folderów.
+&Uwzględnij pliki
+Indeksuje wybraną właściwość dla plików.
+&Uwzględnij tylko foldery:
+Lista filtrów wieloznacznych rozdzielonych średnikami, określających foldery do uwzględnienia.\n** = oznacza dowolny znak dowolną liczbę razy.\n* = oznacza dowolny znak (oprócz \\) dowolną liczbę razy.\nPodfoldery są uwzględniane.\nUwzględnia ukośnik odwrotny (\\), aby dopasować pełne ścieżki i nazwy plików. W przeciwnym razie dopasuje tylko nazwy.\nPuste = uwzględnij wszystkie foldery.\nregex: = wyrażenia regularne.\nPrzykład: C:\\Downloads;D:\\My Documents;E:\\
+&Wyklucz foldery:
+Lista filtrów wieloznacznych rozdzielonych średnikami, określających foldery do wykluczenia.\n** = oznacza dowolny znak dowolną liczbę razy.\n* = oznacza dowolny znak (oprócz \\) dowolną liczbę razy.\nUwzględnia ukośnik odwrotny (\\), aby dopasować pełne ścieżki i nazwy plików. W przeciwnym razie dopasuje tylko nazwy.\nPuste = brak wykluczonych folderów.\nregex: = wyrażenia regularne.\nPrzykład: C:\\Windows;D:\\Temp;E:\\
+&Uwzględnij tylko pliki:
+Lista filtrów wieloznacznych rozdzielonych średnikami, określających pliki do uwzględnienia.\n** = oznacza dowolny znak dowolną liczbę razy.\n* = oznacza dowolny znak (oprócz \\) dowolną liczbę razy.\nUwzględnia ukośnik odwrotny (\\), aby dopasować pełne ścieżki i nazwy plików. W przeciwnym razie dopasuje tylko nazwy.\nPuste = uwzględnij wszystkie pliki.\nregex: = wyrażenia regularne.\nPrzykład: *.jpg;*.png;D:\\**.gif
+&Wyklucz pliki:
+Lista filtrów wieloznacznych rozdzielonych średnikami, określających pliki do wykluczenia.\n** = oznacza dowolny znak dowolną liczbę razy.\n* = oznacza dowolny znak (oprócz \\) dowolną liczbę razy.\nUwzględnia ukośnik odwrotny (\\), aby dopasować pełne ścieżki i nazwy plików. W przeciwnym razie dopasuje tylko nazwy.\nPuste = brak wykluczonych plików.\nregex: = wyrażenia regularne.\nPrzykład: *.tmp;*.db;D:\\Images\\**(BAD)*.gif
+&Wyklucz treść niezindeksowaną
+Wyklucza pliki i foldery z atrybutem Treść niezindeksowana.
+&Wyklucz wycofanie dostępu do danych
+Wyklucza pliki i foldery z atrybutem Wycofanie dostępu do danych.\nWłącz, aby zapobiec pobieraniu treści z chmury.
+&Maksymalny rozmiar:
+Właściwości zostaną zignorowane w przypadku plików o rozmiarze większym niż określony.\n0 = uwzględnia wszystko.\n1 KB = 1024 bajtów.\n1 MB = 1024 KB.\n1 GB = 1024 MB.
+&Szybkie sortowanie
+Przełącza szybkie sortowanie dla tego typu właściwości.\nPo włączeniu sortowanie wg tej właściwości będzie natychmiastowe i trwałe.
+Ustawienia dla: {{NAME}}
+Ustawienia dla wybranej właściwości
+Indeksowanie: {{FILENAME}}
+Nie można dodać właściwości
+Właściwości nazwy i ścieżki są zawsze indeksowane.
+Rozmiar, datę utworzenia, datę modyfikacji, datę dostępu i atrybuty można indeksować na karcie Indeks.
+&Indeksuj zawartość plików
+Indeksuje zawartość określonych plików.\nEverything będzie przechowywać zawartość w pamięci.\nAby uzyskać najlepszą wydajność, użyj filtrów wykluczania zawartości, aby ograniczyć liczbę indeksowanych plików.
+&Uwzględnij tylko foldery:
+Lista filtrów wieloznacznych rozdzielonych średnikami, określających foldery do uwzględnienia.\n** = oznacza dowolny znak dowolną liczbę razy.\n* = oznacza dowolny znak (oprócz \\) dowolną liczbę razy.\nPodfoldery są uwzględniane.\nUwzględnia ukośnik odwrotny (\\), aby dopasować pełne ścieżki i nazwy plików. W przeciwnym razie dopasuje tylko nazwy.\nPuste = uwzględnij wszystkie foldery.\nregex: = wyrażenia regularne.\nPrzykład: C:\\Downloads;D:\\My Documents;E:\\
+&Wyklucz foldery:
+Lista filtrów wieloznacznych rozdzielonych średnikami, określających foldery do wykluczenia.\n** = oznacza dowolny znak dowolną liczbę razy.\n* = oznacza dowolny znak (oprócz \\) dowolną liczbę razy.\nUwzględnia ukośnik odwrotny (\\), aby dopasować pełne ścieżki i nazwy plików. W przeciwnym razie dopasuje tylko nazwy.\nPuste = brak wykluczonych folderów.\nregex: = wyrażenia regularne.\nPrzykład: C:\\Windows;D:\\Temp;E:\\
+&Uwzględnij tylko pliki:
+Lista filtrów wieloznacznych rozdzielonych średnikami, określających pliki do uwzględnienia.\n** = oznacza dowolny znak dowolną liczbę razy.\n* = oznacza dowolny znak (oprócz \\) dowolną liczbę razy.\nUwzględnia ukośnik odwrotny (\\), aby dopasować pełne ścieżki i nazwy plików. W przeciwnym razie dopasuje tylko nazwy.\nPuste = uwzględnij wszystkie pliki.\nregex: = wyrażenia regularne.\nPrzykład: *.docx;*.pdf;D:\\**.txt
+&Wyklucz pliki:
+Lista filtrów wieloznacznych rozdzielonych średnikami, określających pliki do wykluczenia.\n** = oznacza dowolny znak dowolną liczbę razy.\n* = oznacza dowolny znak (oprócz \\) dowolną liczbę razy.\nUwzględnia ukośnik odwrotny (\\), aby dopasować pełne ścieżki i nazwy plików. W przeciwnym razie dopasuje tylko nazwy.\nPuste = brak wykluczonych plików.\nregex: = wyrażenia regularne.\nPrzykład: *.tmp;*.db;D:\\Docs\\**(BAD)*.txt
+&Wyklucz treść niezindeksowaną
+Wyklucza pliki i foldery z atrybutem Treść niezindeksowana.
+&Wyklucz wycofanie dostępu do danych
+Wyklucza pliki i foldery z atrybutem Wycofanie dostępu do danych.\nWłącz, aby zapobiec pobieraniu treści z chmury.
+&Maksymalny rozmiar:
+Zawartość zostanie zignorowana w przypadku plików o rozmiarze większym niż określony.\n0 = uwzględnij wszystko.\n1 KB = 1024 bajtów.\n1 MB = 1024 KB.\n1 GB = 1024 MB.
+Zawartość tekstowa jest przechowywana w pamięci.
+Ustaw filtry wykluczające zawartość, aby uzyskać najlepszą wydajność.
+&Włącz wtyczki
+Włącza lub wyłącza ładowanie wtyczek.\nWymaga restartu.
+&Wtyczki:
+{{NAME}} ({{FILENAME}})
+&Usuń
+Usuwa wybraną wtyczkę.\nWymaga restartu.
+&Opis:
+&Autor:
+&Wersja:
+&Link:
+&Włącz wtyczkę
+Włącza lub wyłącza wybraną wtyczkę.\nWymaga restartu.
+&Znajdź więcej wtyczek...
+Otwiera stronę voidtools z wtyczkami w przeglądarce internetowej.
+Ustawienia dla: {{NAME}}
+Ustawienia wybranej wtyczki
+(włącz, aby pokazać)
+Usuń wtyczkę
+Czy na pewno chcesz usunąć następującą wtyczkę?\n\n{{NAME}}\n\nWtyczka zostanie trwale usunięta.\nEverything zostanie zrestartowane w celu usunięcia wtyczki.
+&Pokaż tylko zmodyfikowane ustawienia
+Pokazuje wszystkie lub tylko zmodyfikowane ustawienia.
+&Pokaż ustawienia zawierające:
+Wyszukaj ustawienia zawierające ten tekst.
+&true (wł.)
+&false (wył.)
+&Edytuj...
+&Resetuj
+Przywraca wybrane ustawienie do wartości domyślnej.
+Nazwa
+Wartość
+&Przywróć domyślne
+Przywraca wszystkie ustawienia na tej stronie do stanu domyślnego.
+Wybierz kolor.
+&Przełącz
+&Kopiuj
+Wartość dla: {{NAME}}
+Wartość dla wybranego ustawienia
+https://www.voidtools.com/everything/options/advanced/
+Dodaj wolumin NTFS
+Edytuj wolumin NTFS
+Dodaj wolumin ReFS
+Edytuj wolumin ReFS
+Dodaj wolumin FAT
+Edytuj wolumin FAT
+Dodaj dysk sieciowy
+Edytuj dysk sieciowy
+&Ścieżka UNC:
+Ścieżka udziału sieciowego.\nNa przykład: \\\\server\\share
+&Nazwa woluminu:
+Nazwa woluminu lub nazwa pliku obrazu.\nNa przykład: \\\\?\\Volume{GUID}\nKliknij Wybierz..., aby wybrać nazwę istniejącego woluminu wg litery dysku.
+&Ścieżka montowania:
+Ścieżka montowania w indeksie Everything.\nNa przykład: C:
+&Katalog główny:
+Katalog główny do indeksowania na tym woluminie, względem katalogu głównego woluminu.\nPozostaw puste, aby indeksować wszystkie pliki i foldery.\nNa przykład: Program Files\\Everything
+&Wybierz...
+&Przeglądaj...
+Wolumin NTFS już istnieje.
+Wolumin ReFS już istnieje.
+Wolumin FAT już istnieje.
+Dysk sieciowy już istnieje.
+Wybierz wolumin
+&Woluminy:
+{{NAME}} ({{PATH}})
+&Pokaż zaawansowane właściwości
+{{VALUE}} kbps
+{{VALUE}} kHz
+{{VALUE}} fps
+{{VALUE}} dpi
+{{VALUE}} m
+{{VALUE}} bcps
+{{VALUE}} krok
+f/{{VALUE}}
+1/{{VALUE}} sek
+{{VALUE}} sek
+{{VALUE}} mm
+mm:ss
+hh:mm:ss
+d:hh:mm:ss
+{{WIDTH}} x {{HEIGHT}}
+Tak
+Nie
+Zmień nazwę
+&Lokalizacja:
+&Nowa nazwa:
+Wpisz nową nazwę pliku.
+&Presety
+Załaduj lub zapisz predefiniowaną operację.
+&Uwzględniaj znaki diakrytyczne
+Uwzględnia lub ignoruje znaki diakrytyczne w starym formacie.
+&Ignoruj rozszerzenie
+Ignoruje rozszerzenie plików.\nStary format zostanie ponownie wygenerowany po przełączeniu.
+Wstaw wyrażenie do starego formatu. (Ctrl+Spacja)
+Wstaw wyrażenie do nowego formatu. (Ctrl+Spacja)
+Następująca nazwa pliku jest nieprawidłowa lub zbyt długa:\n\n{{FILENAME}}\n\nWybierz inną nazwę pliku.
+{{NAME}}   Numer porządkowy nazwy pliku
+{{NAME}}   Łączna liczba nazw plików
+{{NAME}}   Uzyskaj część ścieżki
+{{NAME}}   Uzyskaj bazową nazwę
+{{NAME}}   Uzyskaj ścieżkę względną z katalogu głównego
+{{NAME}}   Konwertuj na WIELKIE LITERY
+{{NAME}}   Konwertuj na małe litery
+{{NAME}}   Konwertuj na Jak w tytule
+Wstaw właściwość...
+Dodaj do presetów...
+Organizuj presety...
+Nazwa pliku jest nieprawidłowa lub zbyt długa.
+Nazwa pliku nie może zawierać więcej niż 255 znaków.
+Nazwa pliku nie może zawierać żadnego z tych znaków:\n\t \\ / : * ? " < > |
+Organizuj presety
+Nazwa
+Stary format
+Nowy format
+&Nowy
+Utwórz nowy preset.
+&Edytuj...
+Edytuj wybrany preset.
+&Przenieś w górę
+Przesuwa wybrany preset o jedną pozycję w górę.\n(Alt + Strzałka w górę)
+&Przenieś w dół
+Przesuwa wybrany preset o jedną pozycję w dół.\n(Alt + Strzałka w dół)
+&Usuń
+Usuwa wybrane presety.
+&Importuj...
+Importuje presety z pliku (CSV).
+&Eksportuj...
+Eksportuje presety do pliku (CSV).
+&Wytnij
+&Kopiuj
+&Wklej
+&Zmień nazwę
+Importuj presety
+Eksportuj presety
+Zmień nazwę presetów
+Edytuj preset
+Nowy preset
+&Nazwa:
+Opisowa nazwa tego presetu.
+&Stary format:
+&Nowy format:
+&Uwzględniaj wielkość liter
+&Uwzględniaj znaki diakrytyczne
+&Wyrażenia regularne
+&Ignoruj rozszerzenie
+Historia otwarć
+&Szukaj:
+&Otwórz
+Otwórz wybrane elementy
+&Otwórz ścieżkę
+Otwórz lokalizację wybranego elementu.
+&Usuń
+Usuwa wybrane elementy historii otwarć
+&Importuj...
+Importuje historię otwarć z pliku CSV.
+&Eksportuj...
+Eksportuje historię otwarć do pliku CSV.
+&Usuń wszystko
+Usuwa wszystkie elementy historii otwarć
+Importuj historię otwarć
+Eksportuj historię otwarć
+Historia otwarć
+Nazwa
+Ścieżka
+Liczba otwarć
+Data otwarcia
+&Kopiuj
+Szukaj
+Edytuj slot listy plików...
+Edytuj listę plików...
+Wybierz uwzględnienie pliku...
+Wybierz uwzględnienie listy plików...
+Wybierz listę ścieżek...
+&Cofnij
+&Wytnij
+&Kopiuj
+&Wklej
+Wklej i przejdź
+&Usuń
+&Wybierz wszystko
+&Kierunek czytania od prawej do lewej
+Operator wyszukiwania
+AND\tspace
+OR\t|
+NOT\t!
+Grupa\t< >
+Cytat\t" "
+Modyfikator wyszukiwania
+Uwzględniaj wielkość liter\tcase:
+Uwzględniaj znaki diakrytyczne\tdiacritics:
+Uwzględniaj całe wyrazy\tww:
+Uwzględniaj ścieżkę\tpath:
+Uwzględniaj prefiks\tprefix:
+Uwzględniaj sufiks\tsuffix:
+Ignoruj interpunkcję\tnopunc:
+Ignoruj odstępy\tnows:
+Wyrażenia regularne\tregex:
+Funkcja wyszukiwania
+Wyszukiwanie zawartości\tcontent:
+Znajduje się w...
+Data modyfikacji przed\tdm:<
+Data modyfikacji po\tdm:>
+Rozmiar mniejszy niż\tsize:<
+Rozmiar większy niż\tsize:>
+Wyszukiwanie właściwości...
+Historia wyszukiwania
+&Otwórz w nowej karcie
+&Otwórz w nowym oknie
+&Kopiuj
+Wybierz historię wyszukiwania
+&Szukaj:
+Szukane
+Liczba wyszukiwań
+Data ostatniego szukania
+&Otwórz
+&Otwórz w nowej karcie
+&Otwórz w nowym oknie
+&Kopiuj
+Ustaw datę elementu
+Ustaw datę utworzenia
+&Własne:
+&Bez zmian
+&Data modyfikacji
+&Data dostępu
+&Teraz
+Ustaw datę modyfikacji
+&Własne:
+&Bez zmian
+&Data utworzenia
+&Data dostępu
+&Teraz
+Ustaw datę dostępu
+&Własne:
+&Bez zmian
+&Data utworzenia
+&Data modyfikacji
+&Teraz
+Wpisz datę w formacie ISO 8601:\nYYYY-MM-DDThh:mm:ss\nW przypadku pominiętych informacji używana jest najwcześniejsza godzina.\nNa przykład: {{NOW}}\nUżyj $property-name:, aby uzyskać dostęp do wartości właściwości z bieżącego pliku.\nNa przykład: $date-taken:
+Nie można ustawić czasu pliku dla:\n\n{{FILENAME}}\n\nBłąd {{ERROR}}
+Plik jest otwarty w innym programie, a nazwa pliku jest nieprawidłowa lub zbyt długa.
+Nazwa pliku jest nieprawidłowa lub zbyt długa.
+Nie znaleziono pliku.
+Nie znaleziono ścieżki.
+Plik już istnieje.
+Odmowa dostępu.
+Czy chcesz nadpisać "{{FILENAME}}"?
+Czy chcesz zmienić nazwę "{{OLD_FILENAME}}" na "{{NEW_FILENAME}}"?
+W tej lokalizacji istnieje już plik o tej samej nazwie.
+Nie udało się nadpisać istniejącego pliku.
+Plik nie został znaleziony lub nazwa pliku jest nieprawidłowa lub zbyt długa.
+Usuń
+Nazwa pliku jest zbyt długa.\n\nPrzytrzymaj klawisz Shift podczas usuwania, aby trwale usunąć ten plik lub folder.
+Nazwa pliku ma kropkę na końcu (.)\n\nPrzytrzymaj klawisz Shift podczas usuwania, aby trwale usunąć ten plik lub folder.
+Czy na pewno chcesz trwale usunąć tych {{COUNT}} elementów?
+Kopiuj
+Przenieś
+Nadpisz istniejący plik?
+Następujący plik już istnieje:\n\n{{NEW_FILENAME}}\n\nCzy chcesz go zastąpić tym:\n\n{{OLD_FILENAME}}
+Nie można wykonać operacji {{ACTION}}:\n\n{{OLD_FILENAME}}\n\nna:\n\n{{NEW_FILENAME}}\n\nBłąd {{ERROR}}
+Nie można wykonać operacji {{ACTION}}:\n\n{{OLD_FILENAME}}\n\nna:\n\n{{NEW_FILENAME}}\n\nBłąd {{ERROR}}: {{MESSAGE}}
+Nie można wykonać operacji {{ACTION}}:\n\n{{FILENAME}}\n\nBłąd {{ERROR}}: {{MESSAGE}}
+Nie można wykonać operacji {{ACTION}}:\n\n{{FILENAME}}\n\nBłąd {{ERROR}}
+Nie można wykonać operacji {{ACTION}}\n\nBłąd {{ERROR}}: {{MESSAGE}}
+kopiuj
+przenieś
+zmień nazwę
+usuń
+trwale usuń
+Błąd operacji na pliku: {{ERROR}}
+{{STEM}} ({{NUMBER}}){{EXTENSION}}
+POMIŃ
+Wyniki mogą zostać pominięte.\nKliknij dwukrotnie, aby wyłączyć pomijanie wyników.\nWciśnij klawisz Alt + kliknij dwukrotnie, aby edytować pominięcia.
+TYMCZASOWE POMIJANIE
+Wyniki mogą zostać tymczasowo pominięte.\nKliknij dwukrotnie, aby wyczyścić tymczasowo pominięte wyniki.
+DUPLIKAT
+UNIKALNY
+ODRĘBNY
+!ODRĘBNY
+WSTRZYMANO
+ZATRZYMANO
+{{ACTION}}:
+Indeksowanie właściwości
+Indeksowanie właściwości (WSTRZYMANO)
+Indeksowanie
+Wyszukiwanie zawartości
+Wyszukiwanie właściwości
+Wyszukiwanie właściwości
+Sortowanie
+Odczytywanie rozszerzonych informacji o pliku
+Oczekiwanie na usługę Everything...
+Powiększenie: {{PERCENT}}%
+Tworzenie listy elementów...
+Indeks anulowany.
+Anuluj indeks
+Wstrzymaj indeksowanie właściwości
+Wznów indeksowanie właściwości
+Anuluj wyszukiwanie zawartości
+Anuluj wyszukiwanie właściwości
+Anuluj wyszukiwanie właściwości
+Anuluj sortowanie
+Anuluj odczytywanie rozszerzonych informacji o pliku
+Anuluj aktualizację
+{{ACTION}}: {{PERCENT}}%
+{{ACTION}}: {{PERCENT}}%\n{{DETAIL}}
+ŹRÓDŁO
+   |   
+{{KEY}}: {{VALUE}}
+{{STATUS}} ({{JUMP_TO_LABEL}}: {{JUMP_TO_TEXT}})
+{{DB_STATUS}} {{STATUS}}
+Pokaż wszystkie karty
+Otwórz nową kartę
+Zamknij kartę
+&Zamknij wiele kart
+&Zamknij karty po lewej stronie
+&Zamknij karty po prawej stronie
+&Zamknij inne karty
+Nowa karta
+{{COMMAND}} ({{KEY}})
+Edytuj tabelę
+&Dodaj element...
+Utwórz nowy element.
+&Edytuj...
+Edytuj wybrany element.
+&Usuń
+Usuwa wybrane elementy.
+&Importuj...
+Importuje elementy z pliku tekstowego.
+&Eksportuj...
+Eksportuje elementy do pliku tekstowego.
+&Usuń wszystko
+Usuwa wszystkie elementy.
+Importuj tabelę
+Eksportuj tabelę
+&Wytnij
+&Kopiuj
+&Wklej
+Nowy element
+Edytuj element
+&Spróbuj ponownie
+&Pomiń
+&Pomiń wszystko
+&Tak
+&Nie
+&Czekaj
+&Zakończ
+Wróć o jedno wyszukiwanie
+W przód o jedno wyszukiwanie
+&Dalej
+&Wstecz
+Wybierz język
+Umowa licencyjna
+&Zgadzam się
+Lokalizacja instalacji
+Opcje instalacji
+Opcje instalacji
+&Instaluj
+&Zakończ
+Instalowanie
+Instalacja zakończona
+&Odinstaluj
+Odinstaluj
+Odinstalowywanie
+Odinstalowanie zakończone
+Wybierz operację na ustawieniach
+Eksportuj ustawienia
+&Eksportuj
+Eksport zakończony
+Importuj ustawienia
+&Importuj
+Import zakończony
+Resetuj ustawienia
+&Resetuj
+Reset zakończony
+Jesteś pewien?\n\nBieżące ustawienia zostaną utracone.
+&Dodaj
+Dodaj wtyczkę
+Instalacja Everything {{VERSION}}
+Ustawienia Everything {{VERSION}}
+Nie można dodać wtyczki\n\nBłąd {{ERROR}}
+Nie można wykonać polecenia dodania wtyczki:\n\n{{COMMAND}}\n\nBłąd {{ERROR}}
+Język:
+Umowa licencyjna:
+&Folder instalacji:
+&Przeglądaj...
+Instalacja będzie wymagała co najmniej {{SIZE_IN_MB}} MB wolnego miejsca na dysku.
+Lokalizacja ustawień i danych
+%&APPDATA%\\Everything
+&Folder instalacji
+Przed włączeniem upewnij się, że Everything ma uprawnienia do zapisu w folderze instalacyjnym.
+{{NAME}} (zalecane)
+Indeksowanie NTFS
+&Zainstaluj usługę Everything
+Indeksowanie i monitorowanie woluminów NTFS z poziomu usługi podczas działania programu głównego jako standardowy użytkownik.
+&Uruchamiaj proces indeksowania jako administrator
+Uruchamia oddzielny proces indeksowania i monitorowania woluminów NTFS.
+&Uruchamiaj jako administrator
+&Konfiguracja ręczna
+Skonfiguruj indeksowanie NTFS później w Narzędzia -> Opcje -> NTFS.
+&Automatycznie indeksuj woluminy NTFS
+&Automatycznie indeksuj woluminy FAT
+Uruchamiaj "Everything" podczas uruchamiania systemu dla bieżącego użytkownika.
+Dodaje element "Szukaj w Everything..." do menu kontekstowego dla bieżącego użytkownika.
+Utwórz skrót w menu Start dla wszystkich użytkowników.
+Utwórz skrót na pulpicie dla bieżącego użytkownika.
+Utwórz skrót skrót szybkiego uruchamiania w obszarze powiadomień dla bieżącego użytkownika.
+Otwórz "Everything" z URL-i es: dla bieżącego użytkownika.
+Skojarz pliki EFU (Everything File Lists) z "Everything" dla bieżącego użytkownika.
+&Uruchamianie skryptu instalacyjnego:
+Everything został zainstalowany.
+&Uruchom Everything
+&Odinstaluj Everything z:
+&Uruchamianie skryptu odinstalowującego:
+Everything został odinstalowany.
+&Eksportuj ustawienia
+&Importuj ustawienia
+&Resetuj ustawienia
+Historia wyszukiwania, historia otwarć, filtry i zakładki nie są uwzględniane w ustawieniach.
+&Przeglądaj...
+&Eksportuj plik:
+Everything pomyślnie wyeksportował twoje ustawienia.
+&Przeglądaj...
+&Importuj plik:
+Everything pomyślnie zaimportował twoje ustawienia.
+&Zrestartuj Everything
+Everything zresetuje twoje ustawienia do wartości domyślnych
+Everything zresetował twoje ustawienia
+Nazwa:
+Opis:
+Autor:
+Wersja:
+Link:
+&Zrestartuj Everything
+{{NAME}} ({{FILENAME}})
+Instalacja
+Odinstalowywanie
+Nie można uruchomić polecenia administratora.\n\nBłąd {{ERROR}}
+Nie można uruchomić polecenia użytkownika.\n\nBłąd {{ERROR}}
+Wybierz folder instalacyjny Everything
+Importuj i eksportuj ustawienia
+Instalacja wtyczki
+Nie można odczytać z:\n\n{{FILENAME}}\n\nBłąd {{ERROR}}
+KiB
+MiB
+GiB
+TiB
+PiB
+kB
+MB
+GB
+TB
+PB
+Nie można połączyć się z indeksem sieciowym. Błąd {{ERROR}}
+Nie można odnaleźć hosta indeksu sieciowego. Błąd {{ERROR}}
+Nieprawidłowa nazwa użytkownika lub hasło.
+Osiągnięto początek wyników, kontynuowano od dołu.
+Osiągnięto koniec wyników, kontynuowano od góry.
+Nie znaleziono wybranego elementu.
+Wybierz listę plików
+Wybierz plik tekstowy
+Przeładować plik konfiguracyjny?
+{{FILENAME}}\n\nPlik konfiguracyjny Everything został zmodyfikowany poza programem.\nCzy chcesz ponownie załadować zmodyfikowany plik konfiguracyjny?\n\nEverything uruchomi się ponownie, aby ponownie załadować zmodyfikowany plik konfiguracyjny.
+Czy na pewno chcesz usunąć całą historię ostatnio otwartych list plików?\n\nTej operacji nie można cofnąć.
+{{TITLE}} (i 1 inna karta)
+{{TITLE}} (i {{NUMBER}} innych kart)
+{{NAME}} ({{CANONICAL_NAME}})
+Migrowanie...
+Ładowanie .metadata.efu...
+Ładowanie pominiętych wyników...
+Baza danych Everything jest uszkodzona. Kliknij OK, aby wyjść. Zrestartuj Everything, aby odbudować bazę danych. Błąd {{MESSAGE}}
+Łączenie z {{HOST}}...
+Tworzenie listy indeksu...
+Tworzenie hierarchii folderów...
+Zakończyć istniejącą instancję Everything?
+Everything nadal się wyłącza.\nMoże to potrwać kilka sekund.
+Przekroczono limit czasu oczekiwania na zamknięcie Everything.exe.
+Nie można przydzielić {{SIZE}} bajtów
+Podfoldery i pliki
+Eksportuj tylko wybrane
+{{LABEL}} ({{PATH}})
+{{NAME}} ({{PATH}})
+Zapewnia usługi indeksowania NTFS i dziennika USN dla klienta wyszukiwania Everything.
+{{FILE}}({{LINE}}): {{FUNCTION}}(): Błąd krytyczny: {{MESSAGE}}
+{{KEY}} ({{USE_IN}})
+...
+Pliki INI
+https://www.voidtools.com/everything/beta-update.ini
+{{TITLE}} [Administrator]
+{{TITLE}} [Tylko do odczytu]
+{{TITLE}} [Tryb awaryjny]
+$s?{$s - }$a?{$a - }$d?{$d - }$f?{$f - }$t$i?{ ($i)}
+Włącz serwer Everything
+Włącza lub wyłącza serwer Everything.
+&Powiąż z interfejsami:
+Nasłuchuje nowych połączeń na określonej liście interfejsów rozdzielonych średnikami.\nPuste = nasłuchuje na wszystkich interfejsach.
+&Port:
+Numer portu serwera Everything
+&Konta użytkowników:
+Lista kont użytkowników.\nKlienci muszą zalogować się przy użyciu jednego z tych danych logowania.
+&Dodaj...
+Utwórz nowe konto użytkownika z określonym dostępem do plików.
+&Usuń
+Usuwa wybrane konto użytkownika.
+Ustawienia dla wybranego konta użytkownika
+&Hasło:
+Ustaw hasło dla wybranego konta użytkownika.
+&Uwzględnij tylko:
+Lista ścieżek do uwzględnienia (i opcjonalnie przemapowania)\nPuste = uwzględnij wszystkie.
+&Dodaj folder...
+Utwórz nowy element do uwzględnienia i opcjonalnego przemapowania.
+&Edytuj...
+Edytuj wybrany element do uwzględnienia.
+&Usuń
+Usuwa wybrany element do uwzględnienia.
+Włączyć dziennik indeksowania?
+Dziennik indeksowania jest wymagany do aktualizowania indeksów klientów.
+Zwiększyć rozmiar dziennika indeksowania do {{SIZE_IN_MB}} MB?
+Zalecany jest rozmiar dziennika indeksowania co najmniej {{SIZE_IN_MB}} MB.
+Wyłączyć automatyczne uwzględnianie nowych woluminów?
+Wyłącz, aby uniemożliwić klientom niepożądany dostęp do nowych woluminów.
+Nie można uruchomić serwera Everything
+(puste)
+{{PATH}} ({{MOUNT}})
+Nielicencjonowany
+Licencjonowany na: {{NAME}}
+Ważne do: {{DATE}}
+Licencja wygasła: {{DATE}}
+Zarejestruj...
+Wprowadź informacje o licencji.
+Zmień...
+Odnów...
+Dodaj użytkownika
+Edytuj użytkownika
+Nazwa:
+Nazwa użytkownika, której dać dostęp.\nMoże być pusta.
+Dodaj Uwzględnij tylko
+Edytuj Uwzględnij tylko
+&Ścieżka:
+Lokalna ścieżka do indeksowanego folderu do uwzględnienia.\nNa przykład: D:\\Media
+&Przemapuj do:
+Przemapuj ścieżkę lokalną na tę nową lokalizację zdalną.\nNa przykład: \\\\Server\\Media\nPozostaw puste, aby nie przemapowywać.
+Rejestracja licencji serwerowej Everything
+&Organizacja:
+Wprowadź nazwę firmy, przedsiębiorstwa lub organizacji non-profit.
+&Klucz:
+Wprowadź klucz licencyjny.
+Zakup licencję
+Otwiera witrynę voidtools, w celu zakupu licencji serwerowej Everything.
+Pokaż skrót w menu Start.\nNiezaznaczone = nie zainstalowane.\nZaznaczone = zainstalowane.\nNieokreślone = częściowo zainstalowane.
+Pokaż skrót na pulpicie.\nNiezaznaczone = nie zainstalowane.\nZaznaczone = zainstalowane.\nNieokreślone = częściowo zainstalowane.
+{{NAME}} (Nielicencjonowany)
+Automatyczne uwzględnianie stałych woluminów NTFS w indeksie.
+Automatyczne uwzględnianie stałych woluminów FAT w indeksie.
+Kopiuj ustawienia i dane Everything 1.5a
+Zaznacz to pole, jeśli po raz pierwszy aktualizujesz program Everything z wersji 1.5a.

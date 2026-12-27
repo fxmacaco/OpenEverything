@@ -1,0 +1,3777 @@
+1048	Română	0	1639
+Everything
+Versiunea %s
+Copyright © 2026 voidtools
+David Carpenter
+OK
+Despre %s
+Sigur vrei să sortezi cele %d de itemuri?\nCulegerea informațiilor și sortarea datelor ar putea dura cîteva minute.
+Confirmarea Sortării
+Nu am putut crea Jurnalul USN pe volumul \\\\.\\%c:
+Creează Jurnal USN
+Nu am putut șterge Jurnalul USN de pe volumul \\\\.\\%c:
+Șterge Jurnalul USN
+Nu pot deschide volumul \\\\.\\%c:
+Deschide Jurnalul USN
+Au fost făcute modificări la serverul ETP/FTPVrei să-l repornești?
+Repornești serverul ETP/FTP?
+Deschid baza de date...
+Actualizez baza de date...
+Interoghez baza de date...
+Baza de date creată nu a putut fi deschisă: %s
+Calea bazei de date nu există
+Fila bazei de date nu există
+Nu pot deschide fila bazei de date pentru a o citi
+Nu pot comprima fluxul bazei de date
+Baza de date nu este validă (potrivită) pentru Everything
+Bază de date nesuportată versiunea %08x
+Nu pot citi fila bazei de date
+Baza de date nu este la zi
+Baza de date este stricată (coruptă)
+Șterg jurnalul USN...
+Creez baza de date...
+Interoghez Jurnalul Modificărilor USN pe %s (%c:)
+Creez Jurnalul Modificărilor USN pe %s (%c:)
+Scanez %s (%c:)
+Aloc indexurile dosarelor...
+Sortez indexurile FRN ale dosarelor...
+Convertesc FRN-urile părinte ale dosarelor la indicatoare de dosar...
+Înlătur dosarele orfane...
+Găsesc dosarele excluse...
+Reconstruiesc indexurile dosarelor...
+Sortez numele dosarelor...
+Setez decalajele numelor dosarelor...
+Aloc indexurile filelor...
+Convertesc FRN-urile filelor la indicatoare de dosar...
+Înlătur filele orfane...
+Sortez numele filelor...
+Calculez mărimea decodată...
+Salvez pe hardisc...
+Lista de file nu a fost găsită
+Lista de file nu a putut fi deschisă
+Eșec la decomprimarea fluxului de comprimare a listei de file
+Eșec la deschiderea volumului \\\\.\\%c: pentru citire
+Eșec la deschiderea %c:\\ pentru citire
+Eșec la interogarea sau crearea Jurnalului USN pe \\\\.\\%c
+Eșec la obținerea de informații despre volumul %c:\\
+Locul %s al bazei de date nu există
+Eșec la crearea Everything.db.tmp în %s pentru scriere
+Eșec la scrierea în Everything.db.tmp din %s
+Comprimarea bazei de date a eșuat
+Eșec la înlocuirea Everything.db cu Everything.db.tmp în %s
+Salvez pe hardisc...
+Sortez...
+Conectare la Serverul ETP...
+Pornesc Winsock...
+Conectează la Serverul ETP
+Conectarea la %s a eșuat.\n%s
+Pornirea Winsock a eșuat.
+Obțin numele gazdei serverului...
+Obținerea numelui gazdei locale a eșuat.
+Creez socket...
+Crearea socketului a eșuat.
+Caut %s...
+Căutarea gazdei serverului a eșuat.
+Gazda serverului nu a fost găsită.
+Conectare refuzată.
+Conectare la %s...
+Conectare eșuată.
+Conectat la %s, aștept răspunsul...
+Conexiune întreruptă de către server.
+Solicit numele calculatorului...
+Aștept răspunsul...
+Solicitarea numelui calculatorului a eșuat.
+Expediez numele de utilizator...
+Numele de utilizator nu este valid.
+Expediez parola...
+Parola nu este validă.
+Expediez interogarea...
+Interoghez serverul ETP
+Eșec la interogarea serverului ETP.\n%s
+Creez firul de execuție...
+Căutare de actualizări
+Căutarea actualizărilor a eșuat: %s
+Crearea firului de execuție a eșuat.
+Expediez solicitarea versiunii...
+Expedierea solicitării de versiune a eșuat.
+Recepționarea versiunii a eșuat.
+Nu au fost găsite informații despre ultima versiune disponibilă.
+Caută cu Everything
+Căutare
+Mărime Totală
+Spațiu Liber
+Nume
+Cale
+Mărime
+Data Modificării
+Neautorizat
+Eroare
+Negăsit
+Au fost făcute modificări la serverul HTTP\nVrei să-l repornești?
+Repornești serverul HTTP?
+Dispozitiv Local
+Dispozitiv Detașabil
+File Text
+Toate Filele
+KB
+Fereastră de Căutare &Nouă
+Pornește Serverul &HTTP
+Pornește Serverul &ETP/FTP
+&Conectează la Serverul ETP...
+&Opțiuni...
+&Ieși
+&Filă
+&Editează
+&Caută
+&Unelte
+A&jutor
+&Copiază Aici
+&Mută Aici
+Creează &Scurtătură Aici
+Anulează
+1 item selectat
+%s itemuri selectate
+1 item
+%s itemuri
+Sari la
+Fereastră de Căutare &Nouă
+Înc&hide Fereastra Curentă
+&Decupează
+&Copiază
+&Lipește
+Selectează &Tot
+&Inversează Selecția
+Mărimea Li&terelor
+&Crește
+&Scade
+&Resetează
+Potrivește cu Caseta Literelor (&MAJ/min)
+Potrivește cu Cu&vintele Întregi
+&Potrivește cu Calea
+Activează Expresiile &Regulate
+Pornește Serverul &HTTP
+Pornește Serverul &ETP/FTP
+&Conectează la Serverul ETP...
+&Deconectează de la Serverul ETP
+&Opțiuni...
+Cu&prins
+&Situl Everything
+Caută Act&ualizări...
+&Despre Everything...
+Data Modificării
+Data Creării
+Data Accesării
+Atribute
+Co&piază Calea
+Copiază Numele și Ca&lea
+Explorează Calea
+Explorează
+Deschide Calea
+&Deschide
+Sigur vrei să deschizi cele %d file?
+Confirmarea deschideri
+Opțiuni Everything
+Anulează
+Aplică
+Generale
+Vedere
+NTFS
+Server ETP/FTP
+Server HTTP
+Nimic
+%s\n(implicit: %s)
+Activată
+Dezactivată
+Nimic
+&Limbă:
+Limba folosită pentru interfața programului\nNecesită repornire.
+Limba implicită a utilizatorului
+Caută act&ualizări ale softului la pornire
+Utilizatorul este avertizat cînd sînt disponibile actualizări de la %s.
+Rulează în &fundal (minimizare în loc de închidere)
+Softul rulează permanent, nefiind închis, ci minimizat în sertar [system tray]. Debifarea opțiunii va duce la închiderea softului prin folosirea butonului sau a comenzii de închidere.
+Pornește softul odată cu &sistemul de operare
+Programul Everything este lansat automat la pornirea SO Windows\nAsigură-te că 
+Arată comanda "Caută cu Everything" în &meniul contextual al dosarelor
+Este adăugată comanda "Caută cu Everything..." la meniul contextual al dosarelor afișate în Windows/File Explorer.
+Creează scurtături în Meniul de Start din Windows
+Sînt create scurtături referitoare la soft în Meniul de Start din Windows [Start Menu].
+Creează scurtătură către soft pe Birou
+Este creată o scurtătură către soft pe Biroul Windows [Desktop].
+Creează scurtătură în Bara de Lansare &Rapidă
+Este creată o scurtătură în Bara de Lansare Rapidă Windows [Quick Launch Bar].
+Potrivește cu calea cînd un termen de căutat conține un se&parator de cale
+Cînd un termen de căutat conține o liniuță înclinată înapoi \\ se caută doar în locul indicat\n(xyz c:\\ găsește doar elementele xyz de pe partiția C).
+Permite &ferestre de căutare multiple ale softului
+E creată o fereastră nouă a programului ori de cîte ori se clichează pe fila executabilă sau pe scurtătura ei.
+Permite &instanțe multiple ale softului
+E creat un proces nou al softului ori de cîte ori se clichează pe fila executabilă sau pe scurtătura ei.
+&Dezîncarcă baza de date dacă softul e inactiv
+Baza de date este funcțională doar dacă există ferestre deschise ale softului. Monitorizarea va avea loc doar cînd baza de date e încărcată (funcțională). Baza de date este actualizată la încărcarea ei, ceea ce poate dura cîteva secunde.
+Cere &confirmare cînd se sortează multe itemuri
+Este arătat un dialog de confirmare înainte de a se efectua sortarea unui număr mare de itemuri (peste 1000).
+Modificatorul Tastei &Iuți pt. fereastră nouă:
+Modificatorul Tastei Iuți [Hotkey] poate fi o combinație a tastelor următoare.\nWindows Key\nControl\nAlt\nShift
+Tasta folosită în combinația de taste pt. fereastră &nouă:
+Tasta folosită în combinație cu modificatorul de mai sus pentru lansarea unei ferestre noi.
+Inactivitate
+Joasă
+Subnormală
+Normală
+Supranormală
+Înaltă
+Timp Real
+&Actualizează afișarea listei pe măsură ce este derulată
+Lista cu rezultate este actualizată pe măsură ce este derulată. Activarea opțiunii duce la o derulare ceva mai înceată.
+Derulea&ză automat conținutul listei de rezultate
+Conținutul listei este derulat [scrolled] periodic cînd aria de selectare este trasă în afara cîmpului vizual. Dezactivarea opțiunii va duce la derularea conținutului doar cînd aria de selectare e trasă în afara cîmpului vizual și cursorul mausului se mișcă.
+Arată infobulele (ponturile &flotante)
+Sînt afișate mici casete explicative la ducerea mausului peste textul opțiunilor.
+Evidențiază &rîndul peste care se află cursorul
+Rîndul din listă peste care se află cursorul este scos în evidență, fiind colorat diferit.
+&Evidențiază în lista de rezultate termenii căutați
+Termenii căutați sînt scoși în evidență prin scrierea lor cu litere groase în lista de rezultate.
+Arată în &bara de stare detalii despre itemului selectat
+Sînt arătate în bara de stare detalii (mărime, data accesării, cale) despre fila sau dosarul selectate în listă.
+Prioritatea afișării icoane&lor:
+Prioritatea firului de execuție care realizează afișarea icoanelor.
+Mărimea &max. a cașului icoanelor:
+Dimensiunea maximă a cașului [cache] icoanelor de sistem, în kilobaiți. 0 = nelimitată.
+&Prioritatea citirii informațiilor extinse:
+Prioritatea firului de execuție folosit la citirea informațiilor extinse (mărime, data modificării, atribute, tip) despre file.
+Mărimea max. a cașului in&formațiilor:
+Dimensiunea maximă a tuturor informațiilor cașate [cached] despre file, în kilobaiți. 0 = nelimitată.
+&Locul Bazei de Date:
+Specifică locul filei în care este salvată baza de date a softului.\nLasă gol cîmpul pentru salvarea filei în locul implicit pentru datele aplicațiilor locale
+Explorează dispozitivele de stocare și alege locul de salvare a bazei de date.
+Volume NTFS &Locale:
+Selectează un volum NTFS pentru a modifica felul în care este folosit de softul Everything.
+Activează jurnalul &USN
+Activează sau dezactivează jurnalul USN [Update Sequence Number - Numărul Secvenței Actualizării] pentru acest volum.
+Mărime &Maximă:
+Mărimea țintă maximă alocată pentru jurnalul modificărilor, în kilobaiți.
+&Variația Alocării:
+Mărimea alocării de memorie care este adăugată la sfîrșitul jurnalului modificărilor și înlăturată de la începutul lui, în kilobaiți.
+&Include volumul în baza de date
+Volumul de stocare selectat este inclus în baza de date a programului Everything dacă opțiunea este bifată.
+&Monitorizează schimbările de nume ale filelor
+Schimbările de nume ale filelor de pe acest volum sînt monitorizate dacă opțiunea este bifată.
+Setări pentru volumul local NTFS selectat
+Setări pentru Volumul => %s
+Selectează dosarul unde vrei să fie stocată baza de date:
+Ascultă portu&l:
+Ascultă (monitorizează) pentru conexiuni noi la portul specificat.
+&Parolă:
+Parola folosită pentru serverul ETP/FTP.\nNimic = parola e ignorată.
+Adresa parafocului serverului &ETP/FTP:
+Adresa gazdei [host] parafocului serverului ETP/FTP.\nDacă este setată, iar serverul ETP/FTP intră în modul pasiv, el va folosi valoarea adresă:port [host:port] pentru a asculta conexiunile de date.\n(nimic = activată)
+Portul Parafocului Serverului &ETP/FTP:
+Portul parafocului [firewall] serverului ETP/FTP.\nIgnorat dacă datele despre gazda [host] serverului ETP/FTP nu au fost setate.\n
+Activează jurnalizarea [logging]
+Sînt jurnalizate toate solicitările de conectare la serverul ETP/FTP și răspunsurile lui.
+&Fila de jurnalizare [log]:
+Numele filei de jurnalizare a activității serverului ETP/FTP.\nNimic = Se înregistrează în fila LogsETP_Server_Log.txt aflată în locul implicit pentru datele aplicațiilor.
+Pornește serverul ETP/FTP la lansarea Everything
+Serverul ETP/FTP este pornit automat la lansarea în execuție a softului Everything.\n
+Selectează fila de jurnalizare a activității serverului ETP/FTP.
+Mărimea maximă a filei de jurnalizare a activității serverului ETP/FTP, în kilobaiți. (0 = nelimitată)
+Mărimea stocării alocate care este înlăturată de la începutul jurnalului serverului ETP/FTP, în kilobaiți.\n
+Salvează fila de jurnalizare a serverului ETP/FTP:
+Ascultă portu&l:
+Ascultă (monitorizează) pentru conexiuni noi la portul specificat.
+&Utilizator:
+Numele de utilizator folosit la autentificarea pentru accesul de bază la server.\nNimic = numele de utilizator este ignorat.
+&Parolă:
+Parola folosită la autentificarea pentru accesul de bază la server.\nNimic = parola este ignorată.
+Activează jurna&lizarea [logging]
+Sînt jurnalizate toate solicitările de conectare la serverul HTTP și răspunsurile lui.
+&Fila de jurnalizare:
+Numele filei de jurnalizare a activității serverului HTTP.\nNimic = Se înregistrează în fila LogsHTTP_Server_Log.txt aflată în locul implicit pentru datele aplicațiilor.
+Pornește serverul HTTP odată cu softul
+Pornește serverul HTTP odată cu Everything.
+Selectează fila de jurnalizare a activității serverului HTTP.
+Mărimea maximă a filei de jurnalizare a activității serverului HTTP, în kilobaiți. (0 = nelimitată)
+Mărimea stocării alocate care este înlăturată de la începutul jurnalului HTTP, în kilobaiți.
+Selectează fila de jurnalizare a serverului HTTP
+Schimbarea limbii
+Schimbarea limbii va intra în vigoare la următoarea pornire a programului.
+Versiunea %d.%d.%d.%d este disponibilă.\n\n%s\n\nVrei să fie deschisă pagina de descărcare?
+Versiunea %d.%d.%d.%d este disponibilă.\n\nVrei s-o descarci acum?
+Softul Everything este la zi!
+Conține comenzi pentru lucrul cu Everything.
+Conține comenzi pentru editarea rezultatelor căutării.
+Conține comutatoare pentru căutare.
+Conține comenzi pentru unelte.
+Conține comenzi pentru ajutor.
+Vezi cuprinsul ajutorului.
+Selectează tot textul.
+Selectează toate itemurile din listă.
+Inversează ce itemuri sînt sau nu selectate în listă.
+Înlătură textul selectat din locul actual și îl copiază în cliplanșetă [clipboard].
+Copiază în cliplanșetă textul selectat. Folosește comanda Lipește pentru a-l pune în locul dorit.
+Deschide o fereastră nouă a softului.
+Închide fereastra curentă a softului.
+Se iau în considerare sau nu majusculele/minusculele cu care sînt scrise cuvintele.
+Se iau în considerare cuvintele în întregime sau se acceptă și potriviri parțiale în interiorul cuvintelor.
+Se iau în considerare calea completă și numele filelor sau doar numele filelor.
+Afișează informații despre program, versiunea și drepturile de autor.
+Înlătură itemurile selectate din locul curent și le copiază în cliplanșetă [clipboard].
+Copiază în cliplanșetă itemurile selectate. Pentru a le pune în alt loc, folosește comanda Lipește.
+Pune itemurile copiate sau decupate în locul selectat.
+Creează scurtături către itemurile copiate sau decupate și puse în locul selectat.
+Se face deconectarea de la serverul ETP curent.
+Pune textul copiat sau decupat în locul selectat.
+Opțiunile softului Everything.
+Se pornește un server ETP/FTP local, permițînd utilizatorilor distanți să caute și să acceseze dosarele și filele folosind un program client ETP/FTP.
+Se face conectarea la un server ETP, permițînd căutarea și accesarea dosarelor sau filelor găzduite de acesta.
+Se pornește un server HTTP local, permițînd utilizatorilor distanți să caute și să acceseze dosarele și filele folosind un explorator de internet [browser].
+Conectează la situl Everything și caută actualizări.
+Deschide situl Everything în exploratorul implicit [browser].
+Se activează folosirea expresiilor regulate pentru căutare.
+Crește mărimea fontului și a icoanelor.
+Scade mărimea fontului și a icoanelor.
+Restaurează mărimea fontului și a icoanelor la valoarea implictă folosită de sistemul de operare.
+Clichează pentru a merge pe situl Everything, de unde se poate descărca pachetul lingvistic
+&Adresă
+&Port
+&Utilizator
+Pa&rolă
+Folosește legături FTP
+Excludere
+Lista Căilor
+Lista căilor itemurilor excluse
+A&ccesează volumul de stocare
+Datele de pe acest volum sînt folosite pentru căutări, dacă opțiunea este bifată
+Selectează un Dosar de Exclus
+Înlătură Dosarul
+Înlătură calea selectată din lista de excluderi.
+Adaugă Dosar
+Adaugă un dosar la lista de excluderi.
+Extensie
+Tip
+Permite descărcarea de file
+Este permisă descărcarea de file cu ajutorul programelor client HTTP.
+Permite descărcarea de file
+Este permisă descărcarea de file cu ajutorul programelor client distante ETP/FTP.
+Găsesc filele excluse...
+Reconstruiesc indexurile filelor...
+&Exportă Rezultatele Căutării...
+Scrie căutarea
+&Utilizator:
+Numele de utilizator pentru serverul ETP/FTP.\nNimic = numele de utilizator e ignorat.
+!Creat de\nDavid Carpenter\n\n!Contribuitori\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nSacher Collado Benitez (ScB)\nMateus Scherer Cardoso\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nde4dcod3\ndis1\nalyzeedus dwadeh\nÅke Engelbrektson\nshai horn\nReza Jelodar\njeieaJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nOdyssey\nozzii\nStefano Piccardi\nrexx\nSam\nJulian Seward\nDenis Sjostrom\nHenry Spencer\nStamimail\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\nUniversity of Cambridge\n01 Vlatce\nWanderMax\nGT Wang\nSepp Winkler\nxbeta\nDmitry Yerokhin\nCarl Yuan\n\n\n\n\n\nMulțumiri pentru utilizarea Everything!
+&Acțiune
+&Valoare
+&Aplică la
+Include
+Include acest item în baza de date.\nUtilizatorul decide ce dosare și file sînt incluse.
+&Include
+Include acest item în baza de date
+Exclude
+Exclude acest item din baza de date.\nSînt incluse toate filele și dosarele, cu excepția celor excluse de utilizator.
+&Exclude
+Exclude acest item din baza de date
+Aceas&tă filă
+file și do&sare
+Aplică filtrul la file și dosare.
+d&oar la file
+Aplică filtrul doar la file. (Implicit)
+doar la dosa&re
+Aplică filtrul doar la dosare.
+dosarul specificat, &subdosarele și filele lui
+Aplică la dosarul specificat, dar și la &subdosarele și filele conținute în el. (Implicit)
+d&osarul specificat (fără subdosare și file)
+Aplică doar la dosarul specificat, fără a lua în considerare subdosarele și filele conținute.
+dosarul specificat și filele &lui (fără subdosare)
+Aplică doar la dosarul specificat și la filele conținute în el.
+I&nclude filele și dosarele ascunse
+Sînt incluse în baza de date a softului filele și dosarele ascunse [hidden], deci vor fi luate în considerare la căutări.
+Inclu&de filele și dosarele de sistem
+Sînt incluse în baza de date a softului filele și dosarele de sistem, deci vor fi luate în considerare la căutări.
+Activează lista de excludere
+Bifarea opțiunii duce la activarea listei de excludere.
+Lista de reguli care definesc ce file și dosare sînt incluse sau excluse din baza de date.\nPot fi incluse sau excluse doar file sau dosare care ar apărea în mod normal în baza de date.\nRegulile sînt aplicate în ordine de sus în jos.\n\nPentru a include doar filele și dosarele dorite, trebuie setat ca prima regulă să fie de tip includere.\n\nPentru a include toate dosarele și filele cu excepția celor avute în vedere, trebuie setat ca prima regulă să fie de tip excludere.\n\n(Nimic = Nu există file sau dosare excluse)
+Adaugă &Dosar
+Include sau exclude un dosar
+Adaugă Fi&lă
+Include sau exclude o filă
+Adaugă Filt&ru
+Filtru cu metacaractere pentru includerea sau excluderea de file și dosare
+Mută în &Sus
+Mută în &Jos
+În&lătură
+Include sau Exclude Dosarul
+Include sau Exclude Fila
+Filtru de Includere sau Excludere
+&Dosar:
+Fi&lă:
+Filt&ru:
+&Credite
+Secunde
+<i>Everything</i>
+<b>%s</b> rezultat pentru <b>
+<b>%s</b> rezultate pentru <b>
+rezultate <b>%s</b> - <b>%s</b> din <b>%s</b> pentru <b>
+Explorează dispozitivele de stocare după o filă
+Explorează dispozitivele de stocare după un dosar
+Specifică un dosar.\nPot fi folosite metacaractere (asterisc * și semn de întrebare ?).
+Specifică o filă.\nPot fi folosite metacaractere (asterisc * și semn de întrebare ?).
+Specifică un filtru pentru metacaractere.\nAsteriscul * simbolizează un zero sau mai multe caractere.\nSemnul de întrebare ? simbolizează un singur caracter.\nInclude un separator de cale pentru a face potrivirea cu căi complete
+Nu arăta lista cu rezultate cînd cîmpul de căutare este gol
+Lista cu rezultate este afișată doar atunci cînd în cîmpul de căutare a fost tastat ceva.
+Exclude filele și dosarele asc&unse
+Sînt excluse din baza de date a softului filele și dosarele ascunse [hidden].\nReconstruirea bazei de date poate fi necesară la anularea ascunderii unui dosar.
+Exclude filele și dosarele de &sistem
+Sînt excluse din baza de date a softului filele și dosarele de sistem.\nReconstruirea bazei de date poate fi necesară la înlăturarea atributului de sistem al unui dosar.
+Exportă Lista Rezultatelor
+Exportă lista de rezultate a căutării într-o filă text.
+Ajutor pentru Everything
+Dezinstalează Everything
+Baza de date nu a putut fi renumită
+Renumește baza de date
+Deschide
+Deschide dosarul conținător.
+Deschide în exploratorul de file implicit.
+Deschide dosarul conținător în exploratorul de file implicit.
+Copiază calea întreagă și numele filei în cliplanșetă.
+Copiază calea întreagă în cliplanșetă.
+Permite modificarea mărimii fontului și icoanelor afișate de soft.
+MB
+GB
+Liste de File
+MAJ/MIN
+CUVÎNT ÎNTREG
+CALE
+REGEX
+%s din %s itemuri selectate
+1 din 1 item selectat
+Tastatură
+&Comenzi:
+Lista de Comenzi
+Scurtături pt. comanda: %s
+Lista scurtăturilor de tastatură pentru comanda selectată.
+&Adaugă...
+Adaugă o scurtătură de tastatură pentru comanda selectată.
+&Editează...
+Editează scurtătura de tastatură selectată.
+În&lătură
+Înlătură scurtătura de tastatură selectată
+&Restaurează Implicitele
+Restaurează setările din această pagină la valoarea lor implicită (predefinită).
+Adaugă Scurtătură de Tastatură [Hotkey]
+Editează Scurtătura de Tastatură
+Scurtătura e &folosită:
+Specifică focalizarea dorită pentru scurtătură.\nGlobal = orice focalizare în fereastra Everything.
+Global
+În lista de rezultate
+În cîmpul de căutare
+Editor
+&Tasta iute folosită ca scurtătură:
+Creează o scurtătură nouă prin apăsarea tastelor dorite.
+&Vezi
+Conține comenzi pentru modificarea afișării.
+&Sintaxa Căutării
+Arată ajutorul pentru sintaxa căutării.
+Clic simplu pe icoana din ser&tar
+Deschide Everything printr-un singur clic pe icoana din sertar [system tray].
+Arată &icoana softului în sertar (aria de notificare)
+Arată sau ascunde icoana Everything din sertar [system tray - aria de notificare].
+Pune între &ghilimele calea copiată
+Pune ghilimele la începutul și sfîrșitul unei căi copiate din lista de rezultate folosind comanda de copiere din meniul contextual.
+Căutare Rapidă &ASCII
+Folosește comparații de un singur bait la căutarea de text ASCII.\nMaparea casetei literelor (MAJ/min) de la non-ASCII la ASCII va fi ignorată.\nDebifează opțiunea pentru a repara potrivirea nesensibilă la casetă între i și I cu punct.\nActivează Căutarea Rapidă ASCII pentru a crește performanța căutării.
+Înc&hide fereastra softului după lansarea unui rezultat
+Închide fereastra Everything după lansarea unui element din lista de rezultate prin dublu-clic sau apăsarea tastei 'Enter'.
+&Formatul mărimii:
+Afișează mărimea itemurilor în Baiți [Bytes], KB sau MB în funcție de dimensiune sau afișează mereu mărimea în Baiți sau KB.
+Automat
+Baiți
+KB
+Deschide calea cu du&blu-clic
+Deschide calea rezultatului cu clic dublu pe rîndul respectiv din coloana căilor.
+Execută într-un fir de acțiune separat
+Arată automat potrivirile de căutare din istoria căutărilor
+Sortează descrescător de la data/ora mai nouă la data/ora mai veche
+Sortează descrescător de la mărimea mai mare la mărimea mai mică
+&Memorează ultima căutare
+Memorează ultima căutare între sesiunile Everything.
+Include automat volumele detașa&bile nou apărute
+Everything va reconstrui baza de date pentru a include un volum detașabil de stocare nou apărut.
+Include automat volumele &fixe nou apărute
+Everything va reconstrui baza de date pentru a include un volum fix de stocare nou apărut.
+Arată &nr. rezultatelor selectate alături de nr. total de rezultate
+Include numărul total de rezultate la afișarea numărului de itemuri selectate. Ex: 12 din 200 itemuri selectate.
+Selectează textul căutării la clicul cu &mausul
+Selectează tot textul din cîmpul de căutare cînd acesta devine focalizat ca urmare a unui clic de maus.
+Focalizează cîmpul de căutare la &activarea ferestrei softului
+Cîmpul de căutare este focalizat cînd fereastra softului e activată.
+Dreptunghiul de &selecție:
+Afișează o mască de selecție semi-transparentă sau una de tip XOR.
+Folosește setarea implicită a sistemului
+Mască semi-transparentă
+Mască XOR
+&Restaurează Implicitele
+Restaurează setările din această pagină la valoarea lor implicită.
+Interoghez Jurnalul Modificărilor USN de pe %s (%s)
+Scanez %s (%s)
+Nu pot crea Jurnalul USN pe %s
+Nu pot șterge Jurnalul USN pe %s
+Creează o &fereastră nouă la clicul pe icoana din sertar
+Creează o fereastră nouă sau arată una existentă la deschiderea Everything prin clicarea pe icoana din sertar.
+Tasta Iute [hotkey] pentru Fereastră &Nouă:
+Apasă pe tastele dorite pentru a stabili combinația de taste folosită la crearea unei ferestre de căutare noi.\nApasă tasta Backspace pentru a șterge scurtătura.
+Tasta Iute pentru Arătarea &Ferestrei Softului:
+Apasă pe tastele dorite pentru a stabili combinația de taste folosită la restaurarea ferestrei de căutare din starea ei ascunsă sau minimizată.\nDacă nu există deja o fereastră de căutare, va fi creată una nouă.\nApasă tasta Backspace pentru a șterge scurtătura.
+Liste de &File:
+Lista listelor de file incluse în indexul Everything.
+&Adaugă...
+Adaugă o listă de file la listă.
+În&lătură
+Înlătură din listă lista de file selectată.
+&Editorul Listelor de File
+Deschide editorul listei de file din Everything pentru a crea liste noi de file sau a le modifica pe cele existente.
+Selectează Lista de File Everything
+File CSV
+Listă de File EFU Everything
+&Protocolul adreselor URL deschise cu Everything
+Deschide "Everything" la accesarea adreselor (URL) de tipul ES:
+&Expandează variabilele de mediu
+Expandează variabilele de mediu aflate între două semne % (care funcționează ca niște ghilimele).
+Mărimea &Ferestrei
+Conține comenzi pentru ajustarea mărimii ferestrei softului.
+&Auto-Ajustată
+Ajustează automat lățimea coloanelor și mărimea ferestrei.
+M&ică
+Setează mărimea ferestrei la o valoare mică.
+M&edie
+Setează mărimea ferestrei la o valoare medie.
+&Mare
+Setează mărimea ferestrei la o valoare mare.
+Potrivește cu &Diacriticele
+Comută potrivirea rezultatelor cu diacriticele din căutare sau ignorarea lor.
+DIACRITICE
+Fonturi și Culori
+Indexuri
+&Asociază cu filele EFU (*.efu)
+Filele EFU (liste de file "Everything") sînt deschise implicit cu "Everything"
+Deschide cu
+Dosare
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+Prea multe baze de date pot produce erori
+Nu am putut crea %s
+Nu am putut scrie în %s
+Opțiunile Liniei de &Comandă
+Arată ajutorul despre opțiunile liniei de comandă.
+Deschid lista de file...
+Nu am putut deschide lista de file %s
+Normală
+Evidențiere
+Sortarea Curentă
+Sortarea Curentă (Evidențiere)
+Ținta Punerii [Drop Target]
+Ținta Punerii (Evidențiere)
+Selectat
+Selectat (Evidențiere)
+Inactiv Selectat
+Inactiv Selectat (Evidențiere)
+Maus Deasupra
+Maus Deasupra (Evidențiere)
+Maus Deasupra Sortării Curente
+Maus Deasupra Sortării Curente (Evidențiere)
+Rînd Alternativ
+Rînd Alternativ (Evidențiere)
+Rînd Alternativ al Sortării Curente
+Rînd Alternativ al Sortării Curente (Evidențiere)
+&Font:
+Specifică numele fontului utilizat pentru lista de rezultate.
+&Mărime:
+Specifică mărimea fontului utilizat pentru lista de rezultate.
+(Implicit)
+Stările &Itemului:
+Lista stărilor itemului
+Setările pt. starea %s
+&Culoare de Prim-Plan:
+Culoare de &Fundal:
+St&ilul Fontului:
+Exemplu:
+Implicit
+Ales
+Gros
+AaBbCcXxYyZz
+&Restaurează Implicitele
+Restaurează setările din această pagină la valoarea lor implicită.
+Folosește culoarea de prim-plan implicită pentru starea acestui item.
+Folosește culoarea de fundal implicită pentru starea acestui item.
+Folosește stilul de font implicit pentru starea acestui item.
+Folosește culoarea de prim-plan specificată pentru starea acestui item.
+Folosește culoarea de fundal specificată pentru starea acestui item.
+Folosește stilul de font specificat pentru starea acestui item.
+Specifică culoarea de prim-plan pentru starea acestui item.
+Specifică culoarea de fundal pentru starea acestui item.
+Specifică stilul fontului pentru starea acestui item.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+david@voidtools.com
+www.voidtools.com
+http://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+http://support.voidtools.com/everything/Search_syntax
+http://support.voidtools.com/everything/Command_line_options
+http://support.voidtools.com/everything/Search_commands
+Citește &Informațiile Extinse
+Citește mărimea filelor, data modificării, data creării și atributele pentru selecția curentă.
+Citesc informațiile extinse...
+Șter&ge
+Șterge itemurile selectate.
+Renu&mește
+Renumește itemurile selectate.
+P&roprietăți
+Afișează proprietățile itemurilor selectate.
+Împ&rospătează
+Împrospătează toate informațiile extinse, cașul [cache] icoanelor și miniaturilor.
+Nu pot deschide volumul %s pentru citire...
+Exclude d&osarele de mai jos:
+&Include doar filele potrivite cu filtrele de mai jos:
+E&xclude filele potrivite cu filtrele de mai jos:
+Adaugă &Dosar...
+Explorează după un dosar de adăugat la lista de dosare excluse.
+Adaugă Fi&ltru...
+Scrie un filtru cu metacaractere [wildcards] (*) pentru dosarele de adăugat la lista de dosare excluse.
+În&lătură
+Înlătură itemul selectat din lista de dosare excluse.
+Explorează după dosar
+Lista dosarelor excluse.\nNimic = Nici un dosar nu e exclus.
+Succesiune de filtre alcătuite cu metacaractere (*) și delimitate între ele cu punct-și-virgulă (;), specificînd ce file să fie incluse.\nNimic = Sînt incluse toate filele.
+Succesiune de filtre alcătuite cu metacaractere (*) și delimitate între ele cu punct-și-virgulă (;), specificînd ce file să fie excluse.\nNimic = Nu există file excluse.
+Adaugă Filtru cu Metacaractere (*)
+Editează Filtrul cu Metacaractere
+&Filtru:
+Scrie un filtru\n* = se potrivește cu zero sau mai multe caractere\n? = se potrivește cu un singur caracter\nIncluderea unei liniuțe înclinate înapoi \\ în filtru va duce la potrivirea cu căi complete.
+Lista dosarelor incluse de pe acest volum, separate cu punct-și-virgulă (;).\nNimic = Sînt incluse toate dosarele.
+&Semne de Carte
+Conține comenzi pentru lucrul cu semne de carte.
+&Adaugă la Semnele de Carte...
+Adaugă căutarea curentă la Semnele de Carte.
+&Organizează Semnele de Carte...
+Deschide managerul semnelor de carte.
+Semn de Carte Nou
+Editează Semnul de Carte
+&Nume:
+Memorează potrivirea cu MA&J/min:
+Potrivește cu &MAJ/min
+Memorează potrivirea cu cuv. între&gi:
+Potrivește cu cuvin&te întregi
+Memorează &potrivirea cu calea:
+Potrivește cu ca&lea
+Memorează potrivirea cu &diacriticele:
+Potrivește cu d&iacriticele
+Memorează expresia &regulată:
+E&xpresie regulată
+Memorează s&ortarea:
+%s (Crescător)
+%s (Descrescător)
+&Căutare:
+&Nou...
+&Editează...
+Șter&ge
+Mută în &Sus
+Mută în &Jos
+Organizează Semnele de Carte
+&Importă...
+E&xportă...
+Importă Fila Semnelor de Carte
+Exportă Fila Semnelor de Carte
+&Macrocomandă:
+Scurtătură de &Tastatură:
+Numele acestui semn de carte
+Memorează opțiunea de potrivire cu caseta literelor pentru acest semn de carte. Bifează pentru a seta opțiunea de potrivire cu caseta pentru acest semn de carte. Debifează pentru a folosi opțiunea implicită de potrivire cu caseta.
+Potrivește cu caseta literelor (majuscule/minuscule) sau ignor-o cînd e deschis acest semn de carte.
+Memorează opțiunea de potrivire cu cuvintele întregi pentru acest semn de carte. Bifează pentru a seta opțiunea de potrivire cu cuvintele întregi pentru acest semn de carte. Debifează pentru a folosi opțiunea implicită de potrivire cu cuvintele întregi.
+Potrivește doar cu cuvintele întregi sau potrivește și cu părți de cuvinte cînd este deschis acest semn de carte.
+Memorează opțiunea de potrivire cu calea pentru acest semn de carte. Bifează pentru a seta opțiunea de potrivire cu calea pentru acest semn de carte. Debifează pentru a folosi opțiunea implicită de potrivire cu calea.
+Potrivește cu calea sau ignor-o cînd e deschis acest semn de carte.
+Memorează opțiunea de potrivire cu diacriticele pentru acest semn de carte. Bifează pentru a seta opțiunea de potrivire cu diacriticele pentru acest semn de carte. Debifează pentru a folosi opțiunea implicită de potrivire cu diacriticele.
+Potrivește cu diacriticele sau ignoră-le cînd e deschis acest semn de carte.
+Memorează opțiunea de folosire a expresiilor regulate pentru acest semn de carte. Bifează pentru a seta opțiunea de folosire a expresiei regulate pentru semnul de carte. Debifează pentru a folosi opțiunea implicită de folosire a expresiei regulate.
+Activează sau dezactivează folosirea expresiei regulate cînd acest semn de carte este deschis.
+Memorează sortarea pentru acest semn de carte. Bifează opțiunea pentru a sorta rezultatele după deschiderea semnului de carte. Debifează pentru a folosi sortarea implicită.
+Sortează rezultatele după această coloană cînd este deschis acest semn de carte.
+Setează căutarea la această valoare cînd acest semn de carte e deschis.
+Cînd tastezi această frază în cîmpul de căutare urmată de două puncte (:), ea va fi înlocuită cu căutarea acestui semn de carte.\nNimic = nici o macrocomandă.
+Apasă tastele dorite pentru a crea o scurtătură nouă dedicată acestui semn de carte.\nApasă tasta Backspace pentru a șterge scurtătura.
+Lista semnelor de carte.\nApasă tasta F2 sau dublu-clichează pentru a edita un semn de carte existent.\nApasă tasta Delete pentru a șterge un semn de carte existent.
+Creează un semn de carte nou.
+Editează semnul de carte selectat.
+Șterge semnul de carte selectat.
+Mută semnul de carte selectat cu o poziție în sus.
+Mută semnul de carte selectat cu o poziție în jos.
+Importă semnele de carte dintr-o filă cu Valori Separate prin Virgulă (CSV).
+Exportă semnele de carte într-o filă cu Valori Separate prin Virgulă (CSV).
+&Ieși
+Închide softul Everything.
+Șterge (Definitiv)
+Editează
+Deschide Selecția și Închide Everything
+Deschide Nou
+Deschide cu
+Deschide cu Comanda Implicită
+Redă
+Previzionează
+Tipărește
+Tipărește în
+Rulează ca
+Ecran Plin
+Consolă
+&Editorul Listei de File...
+Deschide editorul listei de file pentru a crea sau modifica liste de file.
+Item în Sus
+Item în Jos
+Pagină în Sus
+Pagină în Jos
+Începutul Listei
+Sfîrșitul Listei
+Extinde cu 1 Item în Sus
+Extinde cu 1 Item în Jos
+Extinde cu 1 Pagină în Sus
+Extinde cu 1 Pagină în Jos
+Extinde la Începutul Listei
+Extinde la Sfîrșitul Listei
+Focalizează cu 1 Item în Sus
+Focalizează cu 1 Item în Jos
+Focalizează cu 1 Pagină în Sus
+Focalizează cu 1 Pagină în Jos
+Focalizează Începutul Listei
+Focalizează Sfîrșitul Listei
+Extinde Focalizarea cu 1 Item în Sus
+Extinde Focalizarea cu 1 Item în Jos
+Extinde Focalizarea cu 1 Pagină în Sus
+Extinde Focalizarea cu 1 Pagină în Jos
+Extinde Focalizarea la Începutul Listei
+Extinde Focalizarea la Sfîrșitul Listei
+Focalizează Cîmpul de Căutare
+Focalizează Lista de Rezultate
+&Auto-Dimensionează Toate Coloanele
+Meniu Contextual
+Derulează la Stînga sau Miniatură la Stînga
+Derulează la Dreapta sau Miniatură la Dreapta
+Derulează Pagina la Stînga sau Focalizează Miniatură la Stînga
+Derulează Pagina la Dreapta sau Focalizează Miniatură la Dreapta
+Selectează Focalizarea
+Comută Selectarea Focalizării
+Șterge Cuvîntul Precedent
+Fereastra Everything Următoare
+Fereastra Everything Precedentă
+Sortează după Nume
+Sortează după Cale
+Sortează după Mărime
+Sortează după Extensie
+Sortează după Tip
+Sortează după Data Modificării
+Sortează după Data Creării
+Sortează după Atribute
+Comută Coloana Căii
+Comută Coloana Mărimii
+Comută Coloana Extensiei
+Comută Coloana Tipului
+Comută Coloana Datei Modificării
+Comută Coloana Datei Creării
+Comută Coloana Atributelor
+Include d&oar:
+&Explorează...
+Reconstruiește &Forțat
+Reconstruiește baza de date
+&Restaurează Implicitele
+Restaurează setările din această pagină la valoarea lor implicită.
+&Descarcă...
+Interfață Grafică
+8
+400
+0
+0
+MS Shell Dlg
+Editorul Listei de File Everything
+&Filă
+Conține comenzi pentru lucrul cu lista de file.
+&Editează
+Conține comenzi pentru modificarea listei de file.
+A&jutor
+Conține comenzi legate de ajutorul referitor la soft.
+&Nouă\tCtrl+N
+Creează o listă de file goală.
+&Deschide...\tCtrl+O
+Deschide o listă de file existentă.
+&Salvează\tCtrl+S
+Salvează lista de file curentă.
+Salvează c&a...
+Salvează lista de file curentă sub un nume specific.
+Înc&hide\tCtrl+W
+Închide editorul listei de file.
+În&lătură\tȘterge
+Înlătură selecția curentă.
+Adaugă &Dosar...
+Adaugă un dosar (inclusiv subdosarele și filele lui) la lista de file.
+Adaugă F&ile...
+Adaugă file multiple la lista de file.
+Citește &Informațiile Extinse\tCtrl+E
+Citește mărimea filelor, data modificării, data creării și atributele pentru selecția curentă.
+Selectează &Tot\tCtrl+A
+Selectează toate filele și dosarele.
+Cu&prins\tF1
+Arată sumarul secțiunii de ajutor.
+&Despre Editorul Listei de File Everything\tCtrl+F1
+Despre Editorul Listei de File Everything.
+Salvez...
+Eroare la salvarea listei de file.
+Fără Nume
+Lista de file din fila %s a fost modificată.\n\nVrei să salvezi modificările?
+Deschid...
+Eroare la deschiderea listei de file.
+Scanez...
+Selectează dosarul de adăugat la lista de file.
+Selectează filele de adăugat la lista de file.
+Sortez...
+Citesc informațiile extinse...
+Nume
+Mărime
+Extensie
+Tip
+Data Modificării
+Data Creării
+Atribute
+&Deschide Lista de File...
+Deschide o listă de file existentă.
+Închide Lista de File
+Închide o listă de file deschisă.
+A&rată Fereastra de Căutare
+&Restaurează Implicitele
+Restaurează setările din această pagină la valoarea lor implicită.
+&Restaurează Implicitele
+Restaurează setările din această pagină la valoarea lor implicită.
+Nu selecta &extensia la renumirea filei
+Nu selecta extensia filei la schimbarea numelui ei, altfel este selectat numele cu tot cu extensie.
+Sortează descrescător după &dată
+Sortează lista în ordine descendentă (coborîtoare), pornind de la data cea mai nouă.
+Sortează de&screscător după mărime
+Sortează lista în ordine descendentă, pornind de la mărimea cea mai mare.
+Atașează de marginea &biroului la mai puțin de
+Marginea ferestrei Everything se va alipi automat la marginea biroului [desktop] cînd fereastra e mutată sau redimensionată și ajunge la distanța specificată.\nFolosește tasta Shift pentru a comuta temporar această opțiune în timpul mutării sau redimensionării ferestrei de căutare.
+pixeli
+Numărul de pixeli rămași înainte ca fereastra de căutare să fie atașată automat la marginea ecranului.
+Focalizarea &listei de rezultate:
+Limitare: Focalizarea nu poate fi mutată mai sus de primul item, sau mai jos de ultimul item.\nRepetare: Mutarea focalizării mai sus de primul item va duce la derularea pînă la ultimul item, iar mutarea focalizării sub ultimul item va duce la derularea pînă la primul item.\nRepetare cu căutare: Mutarea focalizării mai sus de primul item sau mai jos de ultimul item va focaliza cîmpul de căutare.
+Limitare
+Repetare
+Repetare cu căutare
+Permite operatorii &literali
+Pot fi folosiți operatorii AND, OR, NOT [și, sau, nu].
+&Restaurează Implicitele
+Restaurează setările din această pagină la valoarea lor implicită.
+Folosește un amortizor (tampon) grafic &dublu
+Este folosit un amortizor (tampon) aflat în fundal [back buffer] pentru a evita pîlpîirea imaginii la randarea listei de rezultate.
+Culoare &alternantă a rîndurilor listei de rezultate
+Afișează cu culori de fundal diferite rîndurile ce vin unul după altul.
+&Adaugă...
+Adaugă un dosar la listă.
+În&lătură
+Înlătură din listă dosarul selectat.
+Rescanează Ac&um
+Rescanează acum dosarul selectat.
+Rescanează Tot Acu&m
+Rescanează toate dosarele acum.
+&Dosare:
+Lista de dosare incluse în indexul Everything.
+Încearcă să &monitorizezi schimbările acestui dosar
+Softul încearcă să monitorizeze schimbările făcute la acest dosar.\nSchimbările multiple care se petrec într-un interval mic de timp pot scăpa uneori acestei monitorizări.
+Rescanează la &fiecare
+Rescanează acest dosar în mod regulat la trecerea unui anumit interval de timp.
+Rescanea&ză
+Rescanează acest dosar la o anumită oră, într-o anumită zi.
+&la
+Specifică ora din zi cînd se face rescanarea.
+în fiecare zi
+în fiecare duminică
+în fiecare luni
+în fiecare marți
+în fiecare miercuri
+în fiecare joi
+în fiecare vineri
+în fiecare sîmbătă
+Specifică ziua actualizării.
+Specifică valoarea intervalului de rescanare.
+minute
+ore
+Specifică valoarea intervalului de rescanare în minute sau ore.
+&Nu rescana niciodată
+Acest dosar nu va fi rescanat niciodată, deci va trebui să clichezi pe 'Rescanează Acum' pentru a face manual rescanarea.
+Setări pentru => %s
+Setările pentru dosarul selectat
+Selectează dosarul
+Listă de File Everything
+Export...
+Deschid %s...
+Scanez %s...
+Permite &gruparea folosind paranteze rotunde
+Pot fi folosite parantezele stîngă '(' și dreaptă ')' pentru grupare.
+Comandă Personalizată 1
+Comandă Personalizată 2
+Comandă Personalizată 3
+Comandă Personalizată 4
+Comandă Personalizată 5
+Comandă Personalizată 6
+Comandă Personalizată 7
+Comandă Personalizată 8
+Comandă Personalizată 9
+Comandă Personalizată 10
+Comandă Personalizată 11
+Comandă Personalizată 12
+Creează &Scurtătură
+Creează scurtături către itemurile selectate.
+Sintaxa Expresiei &Regulate
+Arată ajutorul pentru sintaxa expresiilor regulate (regexuri).
+Sintaxa Expresiei Regulate - Everything
+\r\nSintaxa Expresiei Regulate [Regex]:\r\n\r\na|b\tSe potrivește cu a sau b\r\ngr(a|e)y\tSe potrivește cu 'gray' sau 'grey'\r\n.\tSe potrivește cu orice caracter unic\r\n[abc]\tSe potrivește cu caracterul unic a, b sau c\r\n[^abc]\tSe potrivește cu orice caracter unic, exceptînd a, b sau c\r\n[a-z]\tSe potrivește cu un caracter unic din intervalul a la z\r\n[a-zA-Z]\tSe potrivește cu un caracter unic din intervalul a la z sau A la Z\r\n^\tSe potrivește cu începutul numelui\r\n$\tSe potrivește cu sfîrșitul numelui\r\n( )\tDefinește o subexpresie marcată\r\n\\n\tSe potrivește cu ce s-a potrivit a 'n'-a subexpresie marcată, unde 'n' e o cifră de la 1 la 9\r\n\\b\tSe potrivește cu marginile cuvîntului [boundaries]\r\n*\tSe potrivește cu elementul precedent de zero sau mai multe ori\r\n?\tSe potrivește cu elementul precedent de zero ori sau o singură dată\r\n+\tSe potrivește cu elementul precedent de una sau mai multe ori\r\n*?\tSe potrivește leneș [lazy] cu elementul precedent de zero sau mai multe ori\r\n+?\tSe potrivește leneș [lazy] cu elementul precedent de una sau mai multe ori\r\n{x}\tSe potrivește cu elementul precedent de x ori\r\n{x,}\tSe potrivește cu elementul precedent de x sau mai multe ori\r\n{x,y}\tSe potrivește cu elementul precedent între x și y ori\r\n\\\tCaracterul special de scăpare [escape]\r\n
+Sintaxa Șirului de Căutare - Everything
+\r\nOperatori:\r\n\tspace\tAND\r\n\t|\tOR\r\n\t!\tNOT\r\n\t< >\tGrupare\r\n\t" "\tCaută fraza exactă.\r\n\r\nMetacaractere:\r\n\t*\tSe potrivește cu zero sau mai multe caractere.\r\n\t?\tSe potrivește cu un singur caracter.\r\n\r\nMacrocomenzi:\r\n\tquot:\tGhilimele literale (")\r\n\tapos:\tApostrof literal (')\r\n\tamp:\tAmpersand literal (&)\r\n\tlt:\tSemn 'mai mic ca' literal (<)\r\n\tgt:\tSemn 'mai mare ca' literal (>)\r\n\t#<n>:\tCaracterul Unicode literal <n> în notație zecimală.\r\n\t#x<n>:\tCaracterul Unicode literal <n> în notație hexazecimală.\r\n\taudio:\tCaută file audio.\r\n\tzip:\tCaută file comprimate (arhive).\r\n\tdoc:\tCaută file document.\r\n\texe:\tCaută file executabile.\r\n\tpic:\tCaută file imagine.\r\n\tvideo:\tCaută file video.\r\n\r\nModificatori:\r\n\tascii:\tActivează compararea rapidă a casetei literelor (MAJ/min) pentru texte ASCII.\r\n\tcase:\tPotrivește cu caseta literelor (MAJ/min).\r\n\tdiacritics:\tPotrivește cu semnele diacritice.\r\n\tfile:\tPotrivește doar cu filele.\r\n\tfolder:\tPotrivește doar cu dosarele.\r\n\tnoascii:\tDezactivează compararea rapidă a casetei (MAJ/min) pentru texte ASCII.\r\n\tnocase:\tNu potrivi cu caseta literelor (MAJ/min).\r\n\tnodiacritics:\tNu potrivi cu semnele diacritice.\r\n\tnofileonly:\tNu potrivi doar cu filele.\r\n\tnofolderonly:\tNu potrivi doar cu dosarele.\r\n\tnopath:\tNu potrivi cu calea.\r\n\tnoregex:\tDezactivează expresiile regulate (regexuri).\r\n\tnowfn:\tNu potrivi doar cu numele întreg.\r\n\tnowholefilename:\tNu potrivi doar cu numele întreg.\r\n\tnowholeword:\tNu potrivi doar cu cuvintele întregi.\r\n\tnowildcards:\tDezactivează metacaracterele.\r\n\tnoww:\tNu potrivi doar cu cuvintele întregi.\r\n\tpath:\tPotrivește cu calea și numele.\r\n\tregex:\tActivează expresiile regulate (regexuri).\r\n\tutf8:\tDezactivează compararea rapidă a casetei literelor (MAJ/min) pentru texte ASCII.\r\n\twfn:\tPotrivește cu numele întreg.\r\n\twholefilename:\tPotrivește cu numele întreg.\r\n\twholeword:\tPotrivește doar cu cuvintele întregi.\r\n\twildcards:\tActivează metacaracterele [wildcards].\r\n\tww:\tPotrivește doar cu cuvintele întregi.\r\n\r\nFuncții:\r\n\talbum:<text>\tCaută în file media după metadate ale albumului specificat.\r\n\tansicontent:<text>\tCaută în conținutul filelor ANSI după textul specificat.\r\n\tartist:<text>\tCaută în file media după metadate ale artistului specificat.\r\n\tattrib:<atribute>\tCaută după file și dosare avînd atributele specificate (vezi mai jos lista de atribute, de ex. H = ascuns [hidden]).\r\n\tattribdupe:\tGăsește filele și dosarele cu aceleași atribute.\r\n\tattributes:<atribute>\tCaută după file și dosare avînd atributele specificate.\r\n\tbitdepth:<bitdepth>\tGăsește imaginile cu numărul de biți per pixel specificat.\r\n\tchild:<nume>\tCaută după dosare care conțin un item copil (subordonat) avînd un nume care se potrivește.\r\n\tchildcount:<număr>\tCaută după dosare care conțin numărul specificat de subdosare și file.\r\n\tchildfilecount:<număr>\tCaută după dosare care conțin numărul specificat de file.\r\n\tchildfoldercount:<număr>\tCaută după dosare care conțin numărul specificat de subdosare.\r\n\tcomment:<text>\tCaută în file media după metadate comentarii.\r\n\tcontent:<text>\tCaută în conținutul filelor după textul specificat.\r\n\tcount:<max>\tLimitează numărul de rezultate la maximul specificat.\r\n\tdateaccessed:<dată>\tCaută după file și dosare accesate la data specificată.\r\n\tdatecreated:<dată>\tCaută după file și dosare create la data specificată.\r\n\tdatemodified:<dată>\tCaută după file și dosare modificate la data specificată.\r\n\tdaterun:<dată>\tCaută după file și dosare rulate la data specificată.\r\n\tda:<dată>\tCaută după file și dosare accesate la data specificată.\r\n\tdadupe:\tGăsește filele și dosarele cu aceeași dată de accesare.\r\n\tdc:<dată>\tCaută după file și dosare create la data specificată.\r\n\tdcdupe:\tGăsește filele și dosarele cu aceeași dată de creare.\r\n\tdimensions:<l>X<î>\tGăsește imaginile cu lățimea și înălțimea specificate.\r\n\tdm:<dată>\tCaută după file și dosare modificate la data specificată.\r\n\tdmdupe:\tGăsește filele și dosarele cu aceeași dată de modificare.\r\n\tdr:<dată>\tCaută după file și dosare rulate la data specificată.\r\n\tdupe:\tCaută după nume duplicate (dubluri).\r\n\tempty:\tCaută după dosare goale.\r\n\tendwith:<text>\tNume (inclusiv extensia) terminîndu-se cu textul specificat.\r\n\text:<ext1;ext2;...>\tCaută după filele avînd extensii potrivite cu cele din lista specificată de extensii delimitate cu punct-și-virgulă (;).\r\n\tfilelist:<nf1|nf2|...>\tCaută după filele avînd nume potrivite cu cele din lista specificată de nume separate cu semnul țeavă (|).\r\n\tfilelistfilename:<nume>\tCaută după file și dosare aparținînd listei de file Everything cu numele specificat.\r\n\tfrn:<frn>\tCaută după file și dosare avînd Numărul de Referință a Filei [File Reference Number] specificat.\r\n\tfsi:<index>\tCaută după file și dosare în indexul sistemului de file intern bazat pe zero.\r\n\tgenre:<text>\tCaută file media după metadate ale genului specificat.\r\n\theight:<înălțime>\tGăsește imaginile cu înălțimea în pixeli specificată.\r\n\tinfolder:<cale>\tGăsește filele și dosarele din calea specificată, excluzînd subdosarele.\r\n\tlen:<lungime>\tCaută după file și dosare care au numele de lungimea specificată.\r\n\tnamepartdupe:\tCaută după file și dosare care au aceeași parte de nume.\r\n\torientation:<tip>\tCaută după imagini cu orientarea specificată (peisaj sau portret).\r\n\tparent:<cale>\tCaută după filele și dosarele din calea specificată, excluzînd subdosarele.\r\n\tparents:<număr>\tCaută după file și dosare care au numărul specificat de dosare părinte.\r\n\trc:<dată>\tCaută după file și dosare cu data schimbării recente specificată.\r\n\trecentchange:<dată>\tCaută după file și dosare cu data schimbării recente specificată.\r\n\troot:\tCaută după file și dosare care nu au dosar părinte.\r\n\truncount:<număr>\tCaută după file și dosare cu numărul de rulări specificat.\r\n\tshell:<nume>\tCaută după un nume cunoscut de dosar înveliș [shell folder], incluzînd subdosarele și filele.\r\n\tsize:<mărime>\tCaută după file de mărimea specificată în baiți [bytes].\r\n\tsizedupe:\tCaută după mărimi duplicate.\r\n\tstartwith:<text>\tCaută după nume de file începînd cu textul specificat.\r\n\ttitle:<text>\tCaută file media care au metadate ale titlului specificat.\r\n\ttrack:<număr>\tGăsește file media care au numărul specificat de piste/piese [tracks].\r\n\ttype:<tip>\tCaută după file și dosare de tipul specificat.\r\n\tutf16content:<text>\tCaută în conținutul filei UTF-16 după textul specificat.\r\n\tutf16becontent:<text>\tCaută în conținutul filei UTF-16 Big Endian după textul specificat.\r\n\tutf8content:<text>\tCaută în conținutul filei UTF-8 după textul specificat.\r\n\twidth:<lățime>\tGăsește imaginile cu lățimea în pixeli specificată.\r\n\r\nSintaxa Funcțiilor:\r\n\tfunction:value\tEgal cu valoarea.\r\n\tfunction:<=value\tMai mic sau egal cu valoarea.\r\n\tfunction:<value\tMai mic ca valoarea.\r\n\tfunction:=value\tEgal cu valoarea.\r\n\tfunction:>value\tMai mare ca valoarea.\r\n\tfunction:>=value\tMai mare sau egal cu valoarea.\r\n\tfunction:start..end\tSe află în intervalul de valori cuprins de la început [start] la sfîrșit [end].\r\n\tfunction:start-end\tSe află în intervalul de valori cuprins de la început [start] la sfîrșit [end].\r\n\r\nSintaxa Mărimii:\r\n\tsize[kb|mb|gb]\r\n\r\nConstante de Mărime (abc size:large => găsește filele cu 'abc' în nume avînd mărimea între 1-16 MB):\r\n\tempty\r\n\ttiny\t0 KB < mărime <= 10 KB\r\n\tsmall\t10 KB < mărime <= 100 KB\r\n\tmedium\t100 KB < mărime <= 1 MB\r\n\tlarge\t1 MB < mărime <= 16 MB\r\n\thuge\t16 MB < mărime <= 128 MB\r\n\tgigantic\tsize > 128 MB\r\n\tunknown\r\n\r\nSintaxa Datei:\r\n\tyear\r\n\tmonth/year sau year/month în funcție de setările de localizare din SO\r\n\tday/month/year, month/day/year sau year/month/day în funcție de setările de localizare din SO\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMM[DD[Thh[mm[ss[.sss]]]]]\r\n\r\nConstante de Dată:\r\n\ttoday\r\n\tyesterday\r\n\ttomorrow\r\n\t<last|past|prev|current|this|coming|next><year|month|week>\r\n\t<last|past|prev|coming|next><x><years|months|weeks|hours|minutes|mins|seconds|secs>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tunknown\r\n\r\nConstante de Atribut:\r\n\tA\tArhivă [Archive]\r\n\tC\tComprimat [Compressed]\r\n\tD\tDosar [Directory]\r\n\tE\tCriptat [Encrypted]\tH\tAscuns [Hidden]\r\n\tI\tConținut neindexat [Not content indexed]\r\n\tL\tPunct de Reparsare [Reparse point]\r\n\tN\tNormal [Normal]\r\n\tO\tNeconectat [Offline]\r\n\tP\tFilă Împrăștiată [Sparse file]\r\n\tR\tDoar citire [Read only]\r\n\tS\tSistem [System]\r\n\tT\tTemporar [Temporary]\r\n\tV\tDispozitiv [Device]
+Opțiunile Liniei de Comandă - Everything
+\r\nEverything.exe [numele filei] [opțiuni]\r\n\r\nnumele filei\tDeschide lista de file specificată.\r\n\r\n-?\tArată acest ajutor.\r\n-admin\tRulează Everything ca Administrator.\r\n-admin-server-share-links\tFolosește legături care conțin \\\\Server\\C$ pentru conectarea la servere ETP.\r\n-app-data\tStochează datele în dosarul AppData.\r\n-bookmark <nume>\tDeschide un semn de carte.\r\n-case\tActivează potrivirea cu caseta literelor (MAJ/min).\r\n-choose-language\tArată pagina cu selectarea limbii.\r\n-choose-volumes\tNu indexa automat volumele.\r\n-close\tÎnchide fereastra de căutare curentă.\r\n-config <nume filă>\tNumele filei INI.\r\n-connect <utilizator:parolă@adresă:port>\tConectează la un server ETP.\r\n-console\tArată consola de debugare [debugging].\r\n-copyto <nume filă 1> <...>\tArată renumitorul multi-filă cu numele de filă specificate.\r\n-create-filelist <nume filă> <cale>\tCreează o listă de file pentru o anumită cale.\r\n-create-file-list-exclude-files <filtru>\texclude filele potrivite cu filtrul format dintr-o listă de metacaractere delimitate prin punct-și-virgulă.\r\n-create-file-list-exclude-folders <filtru>\texclude dosarele potrivite cu filtrul format dintr-o listă de metacaractere delimitate prin punct-și-virgulă.\r\n-create-file-list-include-only-files <filtru>\tinclude doar filele potrivite cu filtrul format dintr-o listă de metacaractere delimitate prin punct-și-virgulă.\r\n-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\tCreează un Jurnal USN pe volumul specificat avînd mărimea maximă specificată și variația [delta] de alocare în baiți.\r\n-db <numele filei>\tNumele filei ce conține baza de date.\r\n-debug\tArată consola de debugare.\r\n-debug-log\tJurnalizează (înregistrează) informațiile de debugare pe hardisc.\r\n-delete-usn-journal <volume>\tȘterge Jurnalul USN al volumului specificat.\r\n-details\tArată rezultatele în vederea detaliată [detail view].\r\n-diacritics\tActivează potrivirea cu diacriticele.\r\n-disable-run-as-admin\tDezactivează rularea ca Administrator.\r\n-disable-update-notification\tDezactivează notificarea la pornire despre actualizările softului.\r\n-drive-links\tFolosește legături de tipul ftp://adresă/C: pentru conectarea la servere ETP.\r\n-edit <numele filei>\tDeschide o listă de file cu editorul listelor de file.\r\n-enable-run-as-admin\tActivează rularea ca Administrator.\r\n-enable-update-notification\tActivează notificarea la pornire despre actualizările softului.\r\n-exit\tÎnchide "Everything".\r\n-first-instance\tRulează doar dacă este prima instanță de "Everything".\r\n-filelist <nume>\tDeschide o listă de file.\r\n-filename <nume>\tCaută o filă sau un dosar după nume.\r\n-filter <nume>\tSelectează un filtru de căutare.\r\n-focus-bottom-result\tFocalizează rezultatul cel mai de jos.\r\n-focus-last-run-result\tFocalizează rezultatul rulat [run] ultima dată.\r\n-focus-most-run-result\tFocalizează rezultatul rulat [run] cel mai frecvent.\r\n-focus-results\ttFocalizează lista de rezultate.\r\n-focus-top-result\tFocalizează rezultatul cel mai de sus.\r\n-ftp-links\tFolosește legături de tipul ftp://adresă/C: pentru conectarea la servere ETP.\r\n-fullscreen\tArată fereastra de căutare în ecran plin (pe tot ecranul).\r\n-h\tArată acest ajutor.\r\n-help\tArată acest ajutor.\r\n-home\tDeschide pagina vatră [home page] a căutării.\r\n-install <loc>\tInstalează Everything într-un loc nou.\r\n-install-client-service\tInstalează softul client "Everything" ca serviciu.\r\n-install-config <filename>\tInstalează fila INI specificată.\r\n-install-desktop-shortcut\tInstalează scurtătură de pe birou [desktop].\r\n-install-efu-association\tInstalează asocierea cu filele EFU.\r\n-install-folder-context-menu\tInstalează scurtătură în meniul contextual al dosarelor.\r\n-install-quick-launch-shortcut\tInstalează scurtătură în Bara de Lansare Rapidă [Quick Launch].\r\n-install-run-on-system-startup\tInstalează scurtătura "Everything" în Meniul de Pornire cu SO Windows.\r\n-install-service\tInstalează și pornește serviciul "Everything".\r\n-install-service-pipe-name <nume>\tFolosește numele specificat pentru numele țevii serviciului [service pipe name] "Everything".\r\n-install-service-security-descriptor\tSpecifică descriptorul de securitate al țevii [pipe security descriptor].\r\n-install-start-menu-shortcuts\tInstalează scurtăturile "Everything" în Meniul de Start.\r\n-install-url-protocol\tInstalează Protocolul URL.\r\n-instance <nume>\tNumele instanței Everything.\r\n-l\tDeschide baza de date locală.\r\n-language <langID>\tSetează limba conform cu ID-ul (codul de limbă) specificat.\r\n-load-delay <milisecunde>\tÎntîrzierea în milisecunde înainte de a fi deschisă baza de date.\r\n-local\tDeschide baza de date locală.\r\n-matchpath\tActivează potrivirea cu calea completă.\r\n-maximized\tMaximizează fereastra de căutare.\r\n-minimized\tMinimizează fereastra de căutare.\r\n-moveto <nume filă 1> <...>\tArată renumitorul multi-filă cu numele de filă specificate.\r\n-name-part <nume filă>\tCaută după partea din numele unei file.\r\n-newwindow\tCreează o fereastră de căutare nouă.\r\n-noapp-data\tStochează datele la locul filei executabile.\r\n-nocase\tDezactivează potrivirea cu caseta literelor (MAJ/min).\r\n-nodb\tNu salva fila bazei de date "Everything" sau deschide datele din ea.\r\n-nodiacritics\tDezactivează potrivirea cu diacriticele.\r\n-nofullscreen\tArată interfața softului într-o fereastră (nu pe tot ecranul).\r\n-nomatchpath\tDezactivează potrivirea cu calea completă.\r\n-nomaximized\tAnulează maximizarea ferestrei de căutare.\r\n-nominimized\tAnulează maximizarea ferestrei de căutare.\r\n-nonewwindow\tArată o fereastră de căutare existentă.\r\n-noontop\tDezactivează poziționarea ferestrei softului mereu deasupra celorlalte ferestre.\r\n-noregex\tDezactivează expresiile regulate (regexuri).\r\n-noverbose\tAfișează doar mesajele bazale de debugare.\r\n-nowholeword\tDezactivează potrivirea cu cuvintele întregi.\r\n-noww\tDezactivează potrivirea cu cuvintele întregi.\r\n-ontop\tActivează poziționarea ferestrei softului mereu deasupra celorlalte ferestre.\r\n-p <cale>\tCaută într-o anumită cale.\r\n-parent <cale>\tCaută file și dosare în dosarul specificat.\r\n-parentpath <cale>\tCaută în nivelul părinte al unei anumite căi.\r\n-path <cale>\tCaută într-o anumită cale.\r\n-quit\tÎnchide "Everything".\r\n-read-only\tDeschide baza de date în mod nemodificabil (doar-citire).\r\n-regex\tActivează expresiile regulate (regexuri).\r\n-reindex\tForțează reconstruirea bazei de date.\r\n-rename <nume filă 1> <...>\tArată renumitorul multi-filă cu numele de filă specificate.\r\n-s <text>\tStabilește căutarea de efectuat.\r\n-search <text>\tStabilește căutarea de efectuat.\r\n-search-file-list <nume filă>\tCaută în fila text specificată după o listă de nume de file.\r\n-select <nume filă>\tFocalizează și selectează rezultatul specificat.\r\n-server-share-links\tFolosește legături care conțin \\\\Server\\C: pentru conectarea la servere ETP.\r\n-service-pipe-name <name>\tConectează la țeava serviciului [service pipe] cu numele specificat.\r\n-sort <nume>\tSetează sortarea după numele specificat.\r\n-sort-ascending\tSortează crescător.\r\n-sort-descending\tSortează descrescător.\r\n-start-client-service\tPornește serviciul softului client Everything.\r\n-start-service\tPornește serviciul Everything.\r\n-startup\tRulează Everything în fundal.\r\n-stop-client-service\tOprește serviciul softului client Everything.\r\n-stop-service\tOprește serviciul Everything.\r\n-svc\tRulează Everything ca serviciu.\r\n-svc-pipe-name <name>\tGăzduiește serverul țeavă [pipe server] cu numele specificat.\r\n-svc-security-descriptor <sd>\tGăzduiește serverul țeavă [pipe server] cu descriptorul de securitate specificat.\r\n-thumbnail-size <size>\tSpecifică mărimea miniaturilor [thumbnails] în pixeli.\r\n-thumbnails\tArată rezultatele în vederea cu miniaturi.\r\n-toggle-window\tAscunde fereastra de căutare sau arată fereastra de căutare.\r\n-uninstall <cale>\tDezinstalează Everything de la calea specificată.\r\n-uninstall-client-service\tDezinstalează serviciul softului client "Everything".\r\n-uninstall-desktop-shortcut\tDezinstalează scurtătura de pe birou [desktop].\r\n-uninstall-efu-association\tDezinstalează asocierea cu filele EFU.\r\n-uninstall-folder-context-menu\tDezinstalează scurtătura din meniul contextual al dosarelor.\r\n-uninstall-quick-launch-shortcut\tDezinstalează scurtătura de lansare rapidă.\r\n-uninstall-run-on-system-startup\tÎnlătură scurtătura "Everything" din Meniul de Pornire cu SO Windows.\r\n-uninstall-service\tDezinstalează serviciul "Everything".\r\n-uninstall-start-menu-shortcuts\tDezinstalează scurtăturile "Everything" din Meniul de Start.\r\n-uninstall-url-protocol\tDezinstalează Protocolul URL.\r\n-uninstall-user\tDezinstalează filele utilizatorului legate de softul "Everything".\r\n-update\tSalvează baza de date pe hardisc.\r\n-url <caută [es:]>\tStabilește căutarea de efectuat la o adresă ES:\r\n-verbose\tAfișează toate mesajele de debugare.\r\n-wholeword\tActivează potrivirea doar cu cuvintele întregi.\r\n-ww\tActivează potrivirea doar cu cuvintele întregi.
+&Tasta Iute pentru Comutarea Ferestrei:
+Apasă pe tastele dorite pentru a stabili combinația de taste folosită la comutarea (afișarea/ascunderea) ferestrei de căutare.\nDacă nu există deja o fereastră de căutare, va fi creată una nouă.\nApasă tasta Backspace pentru a șterge scurtătura.
+&Filtre
+Arată sau ascunde bara filtrelor.
+S&ortează după
+Conține comenzi pentru sortarea listei de rezultate.
+Sortează &Crescător
+Sortează &Descrescător
+Arată doar &comenzile care conțin:
+Caută și afișează doar comenzile care conțin textul specificat.
+&Filtre
+Conține comenzi pentru lucrul cu filtre.
+&Adaugă la Filtre...
+Adaugă căutarea curentă la Filtre.
+&Organizează Filtrele..
+Deschide managerul filtrelor.
+Filtru Nou
+Editează Filtrul
+&Nume:
+Potrivește cu &caseta literelor (MAJ/min)
+Potrivește cu cuvintele î&ntregi
+Potrivește cu ca&lea
+Potrivește cu &diacriticele
+Expresie &regulată
+&Căutare:
+&Nou...
+&Editează...
+Șter&ge
+Mută în &Sus
+Mută în &Jos
+Organizează Filtrele
+&Importă...
+E&xportă...
+Importă Fila cu Filtre
+Exportă Fila cu Filtre
+&Macrocomandă:
+Scurtătură de &Tastatură:
+Numele acestui filtru
+Respectă sau ignoră caseta literelor (majuscule/minuscule).
+Potrivește doar cu cuvintele întregi sau potrivește și cu părți de cuvinte.
+Potrivește cu calea sau nu o lua în considerație.
+Ia în considerație sau ignoră diacriticele.
+Activează sau dezactivează folosirea expresiilor regulate.
+Caută acest text cînd filtrul este activ.
+La tastarea în cîmpul de căutare a acestei fraze urmate de două puncte (:), fraza este înlocuită de căutarea specifică filtrului.\nAnexează la macrocomandă <nume> pentru a înlocui toate aparițiile lui 'nume:' în căutarea cu parametrii trecuți către apelul macrocomenzii [macro call]\nNimic = Nici o macrocomandă.
+Apasă tastele dorite pentru a crea o scurtătură de tastatură nouă pentru acest filtru.\nApasă tasta Backspace pentru a șterge scurtătura.
+Lista de filtre.\nApasă tasta F2 sau dublu-clichează pentru a edita un filtru existent.\nApasă tasta Delete pentru a șterge un filtru existent.
+Creează un filtru nou.
+Editează filtrul selectat.
+Șterge filtrul selectat.
+Mută filtrul selectat cu o poziție în sus.
+Mută filtrul selectat cu o poziție în jos.
+Importă filtrele dintr-o filă cu Valori Separate prin Virgulă (CSV).
+Exportă filtrele într-o filă cu Valori Separate prin Virgulă (CSV).
+&Resetează
+Restaurează filtrele implicite.
+Toate Tipurile
+Audio
+Arhive
+Documente
+Executabile
+Dosare
+Imagini
+Video
+Memorează &filtrul:
+Memorează setările filtrului pentru acest semn de carte. Bifează pentru a specifica setările filtrului acestui semn de carte. Debifează pentru a fi folosite setările implicite ale filtrului.
+Specifică filtrul de utilizat la deschiderea acestui semn de carte.
+&Bara de Stare
+Arată sau ascunde bara de stare.
+Căutarea Auto-Completată
+Istorie
+Căutarea se face în timp &real (pe măsură ce se tastează)
+Cînd e activată, rezultatele căutării sînt actualizate de fiecare dată cînd parametrii căutării se schimbă, altfel căutarea e actualizată doar cînd se apasă Enter în caseta de căutare.
+Folosește pentru baza de date un nume special într-un mediu &multi-utilizator
+Pe un calculator cu mai mulți utilizatori, pentru baza de date a utilizatorului curent va fi folosit numele: "Everything.Numele Calculatorului.Numele Utilizatorului.db".
+Arată Istoria Căutărilor
+Arată Toată Istoria Căutărilor
+&Mergi la
+Conține comenzi pentru explorarea istoriei căutărilor.
+Îna&poi
+Mergi la căutarea precedentă.
+Î&nainte
+Mergi la căutarea următoare.
+Auto-Dimensionează Lista de Rezultate
+Auto-&Dimensionează Coloanele
+Istoria Căutărilor
+Activ&ează istoria căutărilor
+Activează sau dezactivează istoria căutărilor.
+&Păstrează istoria căutărilor timp de
+zile
+Păstrează istoria căutărilor pentru numărul specificat de zile înainte de a o șterge.
+&Curăță Acum
+Șterge istoria căutărilor de pe hardisc și din memorie.
+Sigur vrei să ștergi istoria căutărilor?\n\nAceastă acțiune nu va putea fi dezexecutată (reversată).
+&Restaurează Implicitele
+Restaurează setările din pagină la valoarea lor implicită.
+&Arată mereu sugestiile de căutare
+În timpul tastării unei căutări, este afișată o listă de căutări sugerate.\nSugestiile de căutare sînt arătate mereu dacă e dezactivată căutarea în timp real (pe măsură ce se tastează).\nEle pot fi arătate și cu Căutarea Auto-Completată (Ctrl+Spațiu).
+&Comprimă baza de date
+Baza de date este comprimată în momentul salvării pe hardisc.\nComprimarea trebuie activată pentru a îmbunătăți performanța la deschidere și salvare dacă sînt folosite hardiscuri lente.
+Anulezi interogarea curentă?
+Meniu Contextual
+Nu pot deschide serviciul Everything: %d
+Nu pot crea serviciul Everything: %d
+Nu pot deschide Managerul de Control al Serviciilor: %d
+Nu pot porni serviciul Everything: %d
+Nu pot opri serviciul Everything: %d
+Nu pot șterge serviciul Everything: %d
+Înlocuiește liniuțele în&clinate înainte cu liniuțele înclinate înapoi
+Liniuțele înclinate înainte / [forward slash] sînt înlocuite cu liniuțe înclinate înapoi \\ [backward slash].
+Ser&viciul Everything
+Instalează sau dezinstalează serviciul "Everything".\nServiciul Everything e necesar pentru indexarea volumelor NTFS cu un cont standard de utilizator.\nActivarea serviciului va permite TUTUROR conturilor locale de utilizator să indexeze toate filele de pe volumele NTFS.
+P&ortul serviciului:
+Specifică portul de rețea al serviciului pentru conexiunile locale [localhost].
+Setările itemului %s din meniul contextual
+Deschide (Dosare)
+Deschide (File)
+&Itemuri din meniul contextual al softului (clic-dreapta pe rezultat în listă):
+&Restaurează Implicitele
+Restaurează setările din această pagină la valoarea lor implicită.
+A&rată acest item
+Arată acest item în meniul contextual.
+Arată acest item cînd tasta Shift e apăsată
+Arată acest item în meniul contextual cînd tasta Shift e ținută a&păsată.
+Nu a&răta acest item
+Nu arăta acest item în meniul contextual.
+&Comandă:
+Comanda pentru acest item din meniul contextual\n$exec(application parameters) execută aplicația cu parametri\n$openpath(filename) deschide dosarul conținînd fila și selectează fila.\n$parent(filename) oferă dosarul părinte al elementului (filă, dosar) specificat\n$pathpart(filename) oferă partea de cale a elementului (filă, dosar) specificat\n$namepart(filename) oferă partea de nume a elementului (filă, dosar) specificat\n%1 = numele elementului selectat\n$$ = $\n$( = (\n$) = )
+Rezultate
+&Restaurează Implicitele
+Restaurează setările din această pagină la valoarea lor implicită.
+Stochează setările și datele în subdosarul %APPDATA%\\Everything
+Stochează setările și datele în subdosarul %APPDATA%\\Everything.\nDezactivează pentru a stoca setările și datele în același loc cu fila Everything.exe
+Indexul lui 
+Dosarul superior...
+%s rezultat
+%s rezultate
+%s la %s din %s rezultate
+< Precedent
+Următor >
+Leagă la &interfețele de rețea:
+Ascultă pentru conexiuni noi la interfețele specificate în lista separată cu punct-și-virgulă (;).\nNimic = Ascultă toate interfețele.
+$s?{$s - }$t
+Selec&tează...
+&Servește pagini din:
+Stabilește dosarul din care să fie deschise filele prin HTTP.\nNu este obligatoriu ca filele să existe în baza de date.\nNimic = servește filele din subdosarul 'HTTP Server' aflat în locul implicit pentru datele aplicației.
+&Explorează...
+Explorează către dosarul rădăcină al serverului HTTP.
+Pagina im&plicită:
+Setează pagina implicită.\nNimic = Arată lista volumelor.
+Selec&tează...
+Selectează pagina implicită.
+Mărime Ma&ximă:
+&Restaurează Implicitele
+Restaurează setările din această pagină la valoarea lor implicită.
+Selectează dosarul rădăcină al serverului HTTP
+Selectează Pagina Implicită
+Leagă la &interfețele de rețea:
+Ascultă pentru conexiuni noi la interfețele specificate în lista separată cu punct-și-virgulă (;).\nNimic = Ascultă toate interfețele.
+Mărime Ma&ximă:
+S&electează...
+&Restaurează Implicitele
+Restaurează setările din această pagină la valoarea lor implicită.
+Nu pot porni serverul ETP: %s
+Nu pot porni serverul HTTP: %s
+Nu mă pot conecta la serverul ETP: %s
+Deconectat de la serverul ETP: %s
+Adresa IP sau cea de domeniu a serverului ETP
+Numărul portului serverului ETP
+Nume de utilizator ETP.\nNimic = anonim
+Parola ETP.
+Tipul &Legăturii:
+Selectează formatarea căii.
+C:
+\\\\Server\\C
+\\\\Server\\C$
+ftp://host/C:
+ascultare eșuată %d
+legare eșuată %d
+conectare eșuată %d
+getaddrinfo eșuată %d
+Conexiune închisă de către server
+socket eșuat %d
+WSAStartup a eșuat %d
+WSADATA nesuportat %d %d
+primire eșuată %d
+trimitere eșuată %d
+Conectarea nu poate fi realizată.
+Nume de utilizator sau parolă greșite.
+Numele Listei de File
+Comută coloana cu numele listei de file
+Copiază ca &CSV
+Anulezi sortarea curentă?
+Anulezi citirea curentă a informațiilor extinse?
+Fereastra Softului &Deasupra
+Conține comenzi pentru a păstra această fereastră deasupra celorlalte.
+&Niciodată
+Permite altor ferestre să se suprapună peste această fereastră.
+&Mereu
+Păstrează mereu această fereastră deasupra celorlalte.
+În &Timpul Căutării
+Păstrează această fereastră deasupra celorlalte în timpul căutării.
+Nu pot deschide lista de file: %s
+%s nu a fost găsită.
+%s nu este o listă de file validă.
+&Memorează indexul:
+Memorează indexul pentru acest semn de carte. Bifează pentru a specifica indexul acestui semn de carte. Debifează pentru a lăsa indexul nemodificat.
+Bază de Date &Locală
+Deschide baza de date locală cînd este accesat semnul de carte.
+Listă de Fil&e:
+Deschide lista de file specificată cînd este accesat semnul de carte.
+Explorează...
+Selectează o listă de file.
+Ser&ver ETP:
+Conectează la serverul ETP specificat cînd este accesat semnul de carte\nutilizator:parolă@adresă:port
+Tipul Legăturii:
+Selectează formatarea căii.
+Curăță selecți&a la căutare
+Curăță selecția existentă a rezultatelor și focalizarea lor cînd parametrii de căutare se schimbă.
+Activ&ează serverul ETP/FTP
+Permite utilizatorilor distanți [remote] să caute și acceseze dosarele și filele tale folosind un program client ETP/FTP.
+Activ&ează serverul HTTP
+Permite utilizatorilor distanți [remote] să caute și acceseze dosarele și filele tale folosind un explorator de internet.
+Scurtătură utilizată a&cum de:
+Lista comenzilor alocate deja scurtăturii respective.\nAdăugarea unei scurtături noi va înlătura orice altă scurtătură existentă avînd aceeași funcție și combinație de taste.
+Rularea ca administrator a eșuat
+N-am putut actualiza serviciul Everything: %d
+Numărul Rulărilor
+Data Schimbării Recente
+Comută Coloana cu Numărul Rulărilor
+Comută Coloana cu Data Schimbării Recente
+Interoghez...
+Încarcă s&chimbările recente din Jurnalul USN
+Încarcă toate filele și dosarele din jurnalul schimbărilor USN în baza de date cu schimbările recente.\nActivarea acestei opțiuni poate îngreuna pornirea softului Everything.\nIndexarea schimbărilor recente trebuie activată în prealabil.
+baiți
+Istoria Rulărilor
+Activ&ează istoria rulărilor
+Activează sau dezactivează istoria rulărilor (executărilor) pentru elementele din lista de rezultate.\nIstoria rulărilor memorează de cîte ori a fost deschis fiecare rezultat\nApăsarea tastei Enter în cîmpul de căutare va focaliza rezultatul cu cele mai multe rulări.
+&Păstrează istoria rulărilor timp de
+zile
+Păstrează istoria rulărilor pentru numărul de zile specificat înainte de a fi ștearsă.
+&Curăță Acum
+Șterge toată istoria rulărilor de pe hardisc și din memorie.
+Sigur vrei să ștergi istoria rulărilor?\n\nAceastă acțiune nu va putea fi dezexecutată.
+Setează Numărul Rulărilor
+Numărul Rulărilor:
+Setează numărul de dăți cît a fost rulat acest item.\nSetarea la 0 va duce la înlăturarea numărului de rulări.
+Setează Numărul de Rulări...
+Setează numărul de rulări pentru itemurile selectate.
+Comută Coloana cu Data Accesării
+Vatră [Home]
+Folosește ultima valoare
+Activat
+Dezactivat
+Potrivește cu &caseta (MAJ/min):
+Potrivește cu caseta literelor (majuscule/minuscule) la deschiderea unei ferestre de căutare noi.
+Potrivește cu cu&vintele întregi:
+Potrivește cu cuvintele întregi la deschiderea unei ferestre de căutare noi.
+Potrivește cu ca&lea:
+Potrivește cu calea la deschiderea unei ferestre de căutare noi.
+Potrivește cu &diacriticele:
+Potrivește cu diacriticele la deschiderea unei ferestre de căutare noi.
+Potrivește cu expresia regulată:
+Potrivește cu expresia &regulată la deschiderea unei ferestre de căutare noi.
+&Căutare:
+Setează o căutare personalizată.
+Folosește această căutare la deschiderea unei ferestre de căutare noi.
+&Filtru:
+Folosește acest filtru la deschiderea unei ferestre de căutare noi.
+Sor&tare:
+Folosește această sortare la deschiderea unei ferestre de căutare noi.\nDoar sortările rapide vor fi utilizate pentru ultima valoare.
+&Index:
+Specifică indexul de utilizat la deschiderea unei ferestre de căutare noi.
+&Listă de File:
+Specifică lista de file de folosit la deschiderea unei ferestre de căutare noi.
+&Explorează...
+Explorează după o listă de file.
+Server &ETP:
+Conectează la un server ETP la deschiderea unei ferestre de căutare noi\nutilizator:parolă@adresă:port
+Tipul Le&găturii:
+Specifică tipul de legătură.
+Personalizat
+Bază de Date Locală
+Listă de File
+Server ETP
+&Restaurează Implicitele
+Reinstaurează valorile implicite ale setărilor din această pagină.
+&Vatră
+Deschide pagina vatră [home page] a căutării.
+Potrivește cu numele între&g la folosirea de metacaractere
+Dacă e dezactivată, potrivirea cu metacaracterele [wildcards] poate avea loc oriunde în numele filei. Folosește wholefilename: sau nowholefilename: pentru a activa sau dezactiva rapid opțiunea.
+Data Rulării
+Comută Coloana Datei Rulării
+Ru&lează ca Administrator
+Asigură că Everything rulează ca Administrator.\nServiciul "Everything" nu e necesar la rularea ca Administrator.\nAtenție: dacă opțiunea e activată, aplicațiile lansate din "Everything" vor fi rulate de asemenea ca Administrator.\nNecesită repornire.
+Comută direcția SLD/DLS
+Comută direcția textului (Stînga-La-Dreapta/Dreapta-La-Stînga) din aranjamentul grafic [layout] Everything.
+Acces refuzat: Instalează serviciul Everything sau rulează ca Administrator pentru a indexa acest volum.
+"Everything" necesită drepturi de Administrator pentru a indexa volumele NTFS. Rulează ca Administrator sau instalează serviciul Everything pentru a indexa volumele NTFS.
+Alege o variantă:
+Rulează ca &Administrator
+Instalează &serviciul "Everything"
+&Nu indexa volumele NTFS
+&Detalii
+Afișează informații despre fiecare item din fereastră.
+Miniaturi Me&dii
+Afișează itemurile folosind miniaturi medii.
+Miniaturi &Mari
+Afișează itemurile folosind miniaturi mari.
+Miniaturi &Foarte Mari
+Afișează itemurile folosind miniaturi foarte mari.
+Prioritatea afișării minia&turilor:
+Prioritatea firului de execuție care realizează afișarea miniaturilor.
+Extindere la Stînga
+Extindere la Dreapta
+Focalizează Extinderea la Stînga
+Focalizează Extinderea la Dreapta
+Fierbinte [Hot]
+Fierbinte (Evidențiat)
+Fierbinte Selectat
+Fierbinte Selectat (Evidențiat)
+Înlătu&ră
+Înlătură volumul neconectat [offline] selectat NTFS din listă.
+TB
+PB
+Prioritatea &Operatorului:
+Prioritate OR mai înaltă: A B | C D = A (B | C) D\nPrioritate AND mai înaltă: A B | C D = (A B) | (C D)
+OR > AND
+AND > OR
+Maus Deasupra Miniaturii
+Maus Deasupra Miniaturii (Evidențiat)
+Desc&hide cu clic simplu:
+Deschide un item cu clic simplu sau dublu.
+Folosește setările sistemului
+Clic simplu
+Clic dublu
+S&ubliniază titlurile icoanelor:
+Specifică cînd să se sublinieze titlurile icoanelor. Clicul simplu trebuie să fie activat.
+Folosește setările sistemului
+Mereu
+Niciodată
+Planare [Hover] cu Mausul
+Selectează un rînd între&g
+Limitele selectării itemului se extind la tot rîndul.
+Indexez %s...
+Sigur vrei să ștergi definitiv această filă?\n\n%s
+Eroare %d: n-am putut șterge definitiv:\n%s\n\nReîncerci?
+ReFS
+Înlătu&ră
+Înlătură volumul neconectat selectat ReFS din listă.
+Volume ReFS &Locale:
+Selectează un volum pentru a-i modifica valorile.
+Include d&oar:
+Lista dosarelor incluse de pe acest volum, separate cu punct-și-virgulă.\nNimic = Sînt incluse toate dosarele.
+Setări pentru volumul local ReFS selectat
+Setări pentru %s
+Include automat volumele detașa&bile nou apărute
+Everything va reconstrui baza de date pentru a include un volum detașabil de stocare nou apărut.
+Include automat volumele &fixe nou apărute
+Everything va reconstrui baza de date pentru a include un volum fix de stocare nou apărut.
+Activează jurnalul &USN
+Activează sau dezactivează jurnalul USN [Update Sequence Number - Numărul Secvenței Actualizării] pentru acest volum.
+Mărime &Maximă:
+Mărimea țintă maximă alocată pentru jurnalul schimbărilor, în kilobaiți.
+&Variația Alocării:
+Mărimea alocării de memorie care este adăugată la sfîrșitul jurnalului schimbărilor și înlăturată de la începutul lui, în kilobaiți.
+&Include volumul în baza de date
+Volumul de stocare selectat este inclus în baza de date a programului Everything dacă opțiunea este bifată.
+&Monitorizează schimbările de nume ale filelor
+Schimbările de nume ale filelor de pe acest volum sînt monitorizate dacă opțiunea este bifată.
+Acces refuzat: Instalează serviciul Everything sau rulează ca Administrator pentru a indexa acest volum.
+Include Jurnalul USN în s&chimbările recente
+Include toate filele și dosarele din Jurnalul USN de pe acest volum în schimbările recente.\nActivarea acestei opțiuni poate îngreuna pornirea softului "Everything".\nIndexarea schimbărilor recente trebuie activată în prealabil.
+&Previzionare
+Arată sau ascunde panoul de previzionare.
+Previzionare
+Arată mărimea în &bara de stare
+Arată în bara de stare mărimea totală a selecției de file. Indexarea mărimilor trebuie activată în prealabil. Activarea acestei opțiuni va reduce performanța softului Everything.
+Focalizează Rezultatul Rulat Cel Mai Mult
+Focalizează Rezultatul Rulat Cel Mai Recent
+Sortează după nume.
+Sortează după cale.
+Sortează după mărime.
+Sortează după extensie.
+Sortează după tip.
+Sortează după data modificării.
+Sortează după data creării.
+Sortează după atribute.
+Sortează după numele listei de file.
+Sortează după numărul rulărilor.
+Sortează după data ultimei schimbări.
+Sortează după data accesării.
+Sortează după data rulării.
+Sortează în ordine crescătoare (ascendentă).
+Sortează în ordine descrescătoare (descendentă).
+&Procesează notificările de actualizare a dosarului
+Rescanează dosarul, subdosarele și filele după primirea unei notificări de actualizare a dosarului.\nO notificare de actualizare a dosarului va apărea după ce au fost făcute prea multe modificări.\nActivarea opțiunii poate duce la scăderea performanței de indexare a dosarelor.
+&Monitorizează schimbările
+Redeschide lista de file dacă a fost modificată.
+Setări pentru %s
+Setări pentru lista de file selectată
+Organizează Istoria Căutărilor
+Caută:
+Filtrează lista după căutare.
+O listă a tuturor căutărilor anterioare.
+&Deschide
+Deschide selecția curentă.
+Șter&ge
+Șterge selecția curentă.
+Șterge &Tot
+Șterge toate căutările.
+&Importă...
+Importă căutările dintr-o filă CSV. Căutările existente vor fi actualizate.
+&Exportă...
+Exportă toate căutările într-o filă CSV.
+Căutare
+Numărul de Căutări
+Data Ultimei Căutări
+Importă Istoria Căutărilor
+Exportă Istoria Căutărilor
+Is&toria Căutărilor
+Deschide administratorul istoriei căutărilor.
+Indexează &mărimea filelor
+Stochează și păstrează în index informații despre mărimea filelor. Necesită %d baiți adiționali de memorie pentru fiecare filă.
+Indexează &mărimea dosarelor
+Stochează și păstrează în index informații despre mărimea dosarelor. Activarea opțiunii poate duce la scăderea performanței softului Everything. Necesită %d baiți adiționali de memorie pentru fiecare dosar.
+Indexează &data creării
+Stochează și păstrează în index informații despre data creării filelor și dosarelor. Necesită %d baiți adiționali de memorie pentru fiecare filă și dosar.
+Indexează da&ta modificării
+Stochează și păstrează în index informații despre data modificării filelor și dosarelor. Necesită %d baiți adiționali de memorie pentru fiecare filă și dosar.
+Indexează dat&a accesării
+Stochează și păstrează în index informații despre data accesării filelor și dosarelor. Necesită %d baiți adiționali de memorie pentru fiecare filă și dosar.
+Indexează &atributele
+Stochează și păstrează în index informații despre atributele filelor și dosarelor. Necesită %d baiți adiționali de memorie pentru fiecare filă și dosar.
+Sortea&ză rapid după mărime
+Permite sortarea instantanee după mărime. Necesită %d baiți adiționali de memorie pentru fiecare filă și dosar.\nPerformanța căutării cu Everything este redusă cînd se sortează după mărime.
+Sortează rapid după data creării
+Permite sortarea instantanee după data creării. Necesită %d baiți adiționali de memorie pentru fiecare filă și dosar.\nPerformanța căutării cu Everything este redusă cînd se sortează după data creării.
+S&ortează rapid după data modificării
+Permite sortarea instantanee după data modificării. Necesită %d baiți adiționali de memorie pentru fiecare filă și dosar.\nPerformanța căutării cu Everything este redusă cînd se sortează după data modificării.
+Sortează rapid după data accesării
+Permite sortarea instantanee după data accesării. Necesită %d baiți adiționali de memorie pentru fiecare filă și dosar.\nPerformanța căutării cu Everything este redusă cînd se sortează după data accesării.
+Sortează rapid după atrib&ute
+Permite sortarea instantanee după atribute. Necesită %d baiți adiționali de memorie pentru fiecare filă și dosar.\nPerformanța căutării cu Everything este redusă cînd se sortează după atribute.
+Sortează rapid după ca&le
+Permite sortarea instantanee după cale. Necesită %d baiți adiționali de memorie pentru fiecare filă și dosar.\nPerformanța căutării cu Everything este redusă cînd se sortează după cale.
+Sortează rapid după e&xtensie
+Permite sortarea instantanee după extensie. Necesită %d baiți adiționali de memorie pentru fiecare filă și dosar.\nPerformanța căutării cu Everything este redusă cînd se sortează după extensie.
+Renumește
+&Format Vechi:
+Format ce se potrivește cu numele vechi.\nPotrivirea e cu întregul nume de filă
+For&mat Nou:
+Format ce se potrivește cu numele noi.\nNumele de filă care nu se potrivesc cu formatul vechi nu vor fi afectate de formatul nou.\nSchimbarea formatului nou va genera nume de filă noi.
+Nume de Filă &Vechi:
+Lista numelor de filă originale.
+Nume de Filă &Noi:
+Lista numelor de filă generate conform formatului nou.
+Eroare %d: Nu pot renumi:\n%s\nto:\n%s\n\nReîncerci?
+<Numele de filă vechi nu se potrivește cu formatul vechi>
+<Nume de filă nou duplicat>
+Căutare &Avansată...
+Realizează căutări mai complexe, cum ar fi căutarea în conținutul filei, sau căutarea după mărime, dată ori tip.
+Căutare Avansată
+Potrivește cu MAJ/min
+Potrivește cu caseta literelor (MAJ/min) sau ignoră acest lucru.
+Potrivește cu cuvintele întregi
+Potrivește cu cuvintele în întregime sau și cu părți din ele.
+Potrivește cu diacriticele
+Potrivește cu diacriticele sau ignoră-le.
+la
+Nume de item (filă/dosar) conținînd...
+&toate aceste cuvinte:
+Folosește spații pentru a separa cuvintele.\nFolosește * pentru a se potrivi cu zero sau mai multe caractere.\nFolosește ? pentru a se potrivi cu un singur caracter.
+&exact această frază:
+Spațiile sînt incluse în căutare.
+&oricare din aceste cuvinte:
+Folosește spații pentru a separa cuvintele.
+&nici unul dintre aceste cuvinte:
+Folosește spații pentru a separa cuvintele.
+Un cuvînt sau o frază d&in filă:
+Caută în conținutul filei după un cuvînt sau o frază.
+Conținutul filelor nu e indexat. Combină cu alte filtre pentru performanță optimă.
+Tip de Conținut:
+Auto-detectare
+ANSI
+UTF-8
+UTF-16
+UTF-16 big endian
+Auto-detectarea va încerca să citească conținutul filei folosind implantul IFilter asociat.\nVa fi utilizat UTF-8 dacă nu există IFilter asociat.
+Item &localizat în:
+Limitează rezultatele la o cale specifică.
+&Explorează...
+Explorează după cale...
+Localizat în
+Include subdosarele
+Include subdosarele în locul căutat.
+&Data modificării:
+Data de început și de sfîrșit a intervalului datei modificării.\nLasă ambele nebifate pentru a căuta în toate filele.\nSetează doar data de început pentru a căuta în filele modificate pe sau după o anumită dată.\nSetează doar data de sfîrșit pentru a căuta în filele modificate pe sau înainte de o anumită dată.\nSetează atît data de început cît și cea de sfîrșit pentru a căuta într-un interval de date.
+Data modificării nu este indexată. Combină cu alte filtre pentru performanță optimă sau activează indexarea datei modificării.
+Data creării:
+Data de început și de sfîrșit a intervalului datei creării.\nLasă ambele nebifate pentru a căuta în toate filele.\nSetează doar data de început pentru a căuta în filele modificate pe sau după o anumită dată.\nSetează doar data de sfîrșit pentru a căuta în filele modificate pe sau înainte de o anumită dată.\nSetează atît data de început cît și cea de sfîrșit pentru a căuta într-un interval de date.
+Data creării nu este indexată. Combină cu alte filtre pentru performanță optimă sau activează indexarea datei creării.
+Data ultimei accesări:
+Data de început și de sfîrșit a intervalului datei accesării.\nLasă ambele nebifate pentru a căuta în toate filele.\nSetează doar data de început pentru a căuta în filele modificate pe sau după o anumită dată.\nSetează doar data de sfîrșit pentru a căuta în filele modificate pe sau înainte de o anumită dată.\nSetează atît data de început cît și cea de sfîrșit pentru a căuta într-un interval de date.
+Data accesării nu este indexată. Combină cu alte filtre pentru performanță optimă sau activează indexarea datei accesării.
+Data schimbării recente:
+Data de început și de sfîrșit a intervalului datei schimbării recente.\nLasă ambele nebifate pentru a căuta în toate filele.\nSetează doar data de început pentru a căuta în filele avînd schimbări pe sau după o anumită dată.\nSetează doar data de sfîrșit pentru a căuta în filele avînd schimbări pe sau înainte de o anumită dată.\nSetează atît data de început cît și cea de sfîrșit pentru a căuta într-un interval de date.
+&Filtru:
+Caută cu un filtru predefinit.
+&Tip:
+Caută un anumit tip de filă sau limitează căutarea doar la dosare.
+(Toate Filele și Dosarele)
+Toate Tipurile de Filă
+File Fără Extensie
+Dosare
+Dosare Goale
+Rădăcini [Roots]
+E&xtensie:
+Caută după file avînd extensiile specificate în listă.\nSepară extensiile (exceptînd punctul) cu punct-și-virgulă (;).
+&Mărime:
+Mărimea minimă și cea maximă a filelor căutate.\nLasă ambele necompletate pentru a căuta în toate filele.\nSetează doar mărimea minimă pentru a căuta file avînd mărimea egală sau mai mare ca cea specificată.\nSetează doar mărimea maximă pentru a căuta file avînd mărimea egală sau mai mică ca cea specificată.\nSetează ambele mărimi pentru a căuta file cu mărimea aflată în intervalul specificat.
+Mărimea nu este indexată. Combină cu alte filtre pentru performanță optimă sau activează indexarea mărimii.
+Baiți
+KB
+MB
+GB
+Selectează formatul mărimii.\nKB = 1024 baiți.\nMB = 1024 KB.\nGB = 1024 MB.\n
+Atri&bute:
+Arhivă
+Comprimat
+Dosar
+Criptat
+Ascuns
+Conținut Neindexat
+Punct de Reparsare [Reparse Point]
+Normal
+Neconectat
+Filă Împrăștiată [Sparse]
+Doar Citire
+Sistem
+Temporar
+Dispozitiv
+Bifează atributele dorite.\nLasă toate atributele nebifate pentru a căuta în toate filele.\n
+Această informație nu e indexată și va lua ceva timp pînă va fi culeasă, combină cu alte filtre pentru performanță optimă sau activează indexarea acestei informații.
+Se potrivește cu această expresie &regulată:
+Caută o expresie regulată bazală [basic].\n
+Lungimea nu&melui filei:
+Lungimea numelui filei în caractere.
+Include calea
+Folosește lungimea căii întregi și a numelui de filă.
+Pro&funzimea Dosarelor:
+Profunzimea socotită în numărul de dosare pornind de la dosarul rădăcină [root].
+Numărul R&ulărilor:
+De cîte ori a fost deschis itemul (fila sau dosarul) în "Everything".
+Data Rulării:
+Data de început și cea de sfîrșit pentru intervalul datei rulării.\nLasă ambele nebifate pentru a căuta în toate filele.\nSetează doar data de început pentru a căuta în filele rulate pe sau după o anumită dată.\nSetează doar data de sfîrșit pentru a căuta în filele rulate pe sau înainte de o anumită dată.\nSetează atît data de început cît și cea de sfîrșit pentru a căuta într-un interval de date.
+Dosare &cu un subdosar sau filă al căror nume conține:
+Găsește doar dosarele care conțin o filă sau un subdosar cu numele specificat.
+Dosare cu acest număr de subdosare și file:
+Găsește dosare cu numărul de subdosare și file specificat.
+Dosare cu acest număr de file:
+Găsește dosare cu numărul de file specificat.
+Dosare cu acest număr de subdosare:
+Găsește dosare cu numărul de subdosare specificat.
+Duplicat:
+Nume
+Data Modificării
+Data Creării
+Data Ultimei Accesări
+Mărime
+Atribute
+Găsește filele și dosarele duplicate (existente în mai multe exemplare).\nSînt găsite filele și dosarele duplicate din întregul index (nu din rezultatele curente).\nPentru rezultate optime folosește o opțiune de duplicare asociată cu o căutare după extensia sau tipul filei.
+Opțiunile de duplicare vor funcționa pentru informațiile care sînt indexate și au sortarea rapidă activată.
+Listă de file cu nu&mele conținînd:
+Găsește file și dosare care se află într-o listă de file indexate iar numele listei de file se potrivește cu căutarea.
+Caută o listă de &file:
+Caută o listă de file.\nSepară numele filelor cu o bară verticală (|).\nInclude în căutare o linie înclinată înapoi \\ pentru a se potrivi cu calea completă și numele filei.
+Explorează...
+Selectează o filă pentru a popula lista cu nume de file.\nFiecare linie dintr-o filă text descrie o filă.\nFiecare rînd de sub coloana 'nume de filă' dintr-o filă EFU sau CSV descrie o filă.
+Explorează după Lista de File
+Crește Mărimea Miniaturilor
+Scade Mărimea Miniaturilor
+&Donează
+Sprijină dezvoltarea viitoare a softului "Everything".
+https://www.voidtools.com/donate/
+Caută cu Everything...
+Copiază Numele în Cliplanșetă
+Copiază doar numele filei în cliplanșetă.
+Deschide Selecția și Nu Închide Everything
+Înlătură automat &volumele neconectate
+Înlătură automat din index volumele incluse în acesta care devin neconectate [offline].
+Înlătură automat &volumele neconectate
+Înlătură automat din index volumele incluse în acesta care devin neconectate [offline].
+Fierbinte [Hot] Inactiv Selectat
+Fierbinte Inactiv Selectat (Evidențiat)
+Memorează &Vederea:
+Memorează vederea (afișarea) pentru acest semn de carte. Activează opțiunea pentru a încărca vederea dorită la deschiderea semnului de carte. Dezactivează pentru a folosi vederea implicită.
+Setează vederea (afișarea) folosită la deschiderea semnului de carte.
+Detalii
+Miniaturi (%d x %d)
+Miniaturi (%d x %d) (Medii)
+Miniaturi (%d x %d) (Mari)
+Miniaturi (%d x %d) (Foarte Mari)
+Memorează &căutarea:
+Memorează căutarea pentru acest semn de carte. Activează pentru a afișa căutarea specifică acestui semn de carte. Dezactivează pentru a lăsa căutarea curentă neschimbată la deschiderea acestui semn de carte.
+E&ditează...
+Modifică dosarul sau filtrul exclus selectat.
+Deschide cel mai rulat
+Nu pot salva setările.\n\nStochez setările și datele în %APPDATA%\\Everything?
+Activează pentru a păstra istoria căutărilor pentru numărul de zile specificat.\nDezactivează pentru a păstra istoria căutărilor pe timp nelimitat.
+Activează pentru a păstra istoria rulărilor pentru numărul de zile specificat.\nDezactivează pentru a păstra istoria rulărilor pe timp nelimitat.
+Indexează &modificările recente
+Păstrează o listă cu schimbările din baza de date Everything.\nPermite căutarea și sortarea după Data Schimbării Recente.\nActivarea opțiunii poate reduce performanța Everything.\nIndexarea Datei Schimbării Recente este similară cu indexarea Datei Ultimei Modificări exceptînd faptul că doar filele modificate recent sînt indexate.\n
+Opțiuni de căutare adiționale:
+Include opțiunile de căutare adiționale (suplimentare) la sfîrșitul căutării avansate.
+&Sortează rezultatele istoriei căutării după:
+La clicarea pe butonul meniului derulant aflat în dreapta cîmpului de căutare, sînt arătate rezultatele căutării conform cu acest tip de sortare.
+Data căutării
+Numărul de căutări
+Căutare
+Înlocuiește
+O listă cu nume de filă.\nFiecare linie reprezintă o filă.\nNumărul de linii trebuie să se potrivească cu numărul inițial de file.
+În&locuiește...
+Găsește și înlocuiește textul dorit.
+Copiază în &Dosarul...
+Copiază filele selectate în alt loc.
+Mu&tă în Dosarul...
+Mută filele selectate în alt loc.
+Copiază în
+Mută în
+Previzionează
+Focalizează Previzionarea
+&Licență
+Licență - Everything
+\r\nEverything\r\n\r\n\tCopyright (c) 2005-2017 David Carpenter\r\n\t\r\n\tPermission is hereby granted, free of charge, to any person obtaining a copy of\r\n\tthis software and associated documentation files (the "Software"), to deal in \r\n\tthe Software without restriction, including without limitation the rights to \r\n\tuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\r\n\tof the Software, and to permit persons to whom the Software is furnished to do\r\n\tso, subject to the following conditions:\r\n\t\r\n\tThe above copyright notice and this permission notice shall be included in all\r\n\tcopies or substantial portions of the Software.\r\n\t\r\n\tTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR \r\n\tIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, \r\n\tFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE \r\n\tAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER \r\n\tLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, \r\n\tOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE \r\n\tSOFTWARE.\r\n\r\nPerl-Compatible Regular Expressions\r\n\r\n\tCopyright (c) 1997-2012 University of Cambridge\r\n\t\r\n\tRedistribution and use in source and binary forms, with or without\r\n\tmodification, are permitted provided that the following conditions are met:\r\n\t\r\n\t* Redistributions of source code must retain the above copyright notice,\r\n\t  this list of conditions and the following disclaimer.\r\n\t\r\n\t* Redistributions in binary form must reproduce the above copyright\r\n\t  notice, this list of conditions and the following disclaimer in the\r\n\t  documentation and/or other materials provided with the distribution.\r\n\t\r\n\t* Neither the name of the University of Cambridge nor the names of its\r\n\t  contributors may be used to endorse or promote products derived from\r\n\t  this software without specific prior written permission.\r\n\t\r\n\tTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"\r\n\tAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\r\n\tIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\r\n\tARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\r\n\tLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\r\n\tCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\r\n\tSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\r\n\tINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\r\n\tCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\r\n\tARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\r\n\tPOSSIBILITY OF SUCH DAMAGE.\r\n
+Potrivește cu &caseta literelor (MAJ/min)
+Potrivește cu caseta sau ignor-o.\nFormatul vechi generat este întotdeauna sensibil la casetă.
+Expresie &Regulată
+Activează expresiile regulate.\nFormatul vechi va fi regenerat la comutare.
+Expresii regulate pentru potrivirea cu numele de filă vechi.\nToate potrivirile din numele de filă vor fi înlocuite.\n
+Numele de filă în formatul vechi care se potrivesc cu expresia sînt înlocuite cu expresia.\nSchimbarea formatului nou va genera nume de filă noi.\n
+%s [Rescanare]
+&Vedere:
+Folosește această vedere (afișare) la deschiderea unei noi ferestre de căutare.
+Avansat&e
+Conține comenzi avansate.
+Copiază Avansat în &Dosarul...
+Copiază filele selectate în alt loc.
+&Mută Avansat în Dosarul...
+Mută filele selectate în alt loc.
+Mărimea &Tamponului:
+Mărimea tamponului (amortizorului) pentru stocarea schimbărilor făcute la acest dosar, subdosar sau file.\nSchimbările vor fi ratate dacă Everything nu e capabil să proceseze acest tampon îndeajuns de rapid.\nDispozitivele de rețea sînt limitate la 64 KB.
+Rescanează în caz de tampon &plin [full buffer]
+Rescanează întregul dosar, subdosarele și filele lui dacă tamponul schimbărilor este plin din cauza prea multor schimbări petrecute prea repede.
+Explorează după dosar
+Explorează după dosar...
+(.*?) Se potrivește cu și salvează orice număr de caractere (leneș)
+(.*)  Se potrivește cu și salvează orice număr de caractere (lacom)
+.    Orice caracter singur
+*    Zero sau mai multe ori
++    Una sau mai multe ori
+^    Începutul numelui de filă
+$    Sfîrșitul numelui de filă
+\\b   Limită a cuvîntului
+[ ]  Orice caracter din set
+[^ ] Orice caracter neinclus în set
+|    Sau
+\\    Caracter special de scăpare [escape]
+( )  Salvează potrivirea subexpresiei
+Ajutor...\tF1
+\\0   Text potrivit în formatul vechi
+\\%d   Potrivire salvată %d
+Ajutor...\tF1
+%%%d   Potrivește cu orice număr de caractere și salvează potrivirea în variabila %d
+%%   Potrivește cu un singur literal %
+%%%d   înlocuiește cu potrivirea salvată în variabila %d
+$pathpart(x)   Partea căii lui x
+$strippath(x)   Înlătură partea căii din x
+$striproot(x)   Înlătură rădăcina lui x
+$uppercase(x)   Convertește x în majuscule
+$lowercase(x)   Convertește x în minuscule
+$titlecase(x)   Convertește x în majuscule inițiale
+%%   Un singur literal %
+$$   Un singur literal $
+$(   Un singur literal (
+$)   Un singur literal )
+\0
+\0
+\0
+\0
+Deschide ultima rulare
+Hardisc Neconectat
+%S %S
+&Format vechi:
+Format pentru potrivirea cu căile și numele de filă complete vechi.\nPotrivirea se face în întregime cu căile și numele de filă
+For&mat nou:
+Format pentru căile și numele de filă noi.\nCăile și numele de filă complete care nu se potrivesc cu formatul vechi nu vor fi afectate de formatul nou.\nSchimbarea formatului nou va genera căi și nume de filă noi.
+Căi și nume de filă complete &vechi:
+Lista căilor și numelor de filă originale.
+Căi și nume de filă complete &noi:
+Lista căilor și numelor de filă noi, generate din formatul nou.
+%S %S
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0

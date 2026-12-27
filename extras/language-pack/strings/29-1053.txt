@@ -1,0 +1,3777 @@
+1053	Svenska	0	3776
+Everything
+Version %s
+Copyright © 2026 David Carpenter
+David Carpenter
+OK
+Om %s
+Är du säker på att du vill sortera %d objekt?\nAtt samla in data och sortera, kan ta flera minuter.
+Bekräfta sortering
+Det går inte att skapa USN-Journal på volym \\\\.\\%c:
+Skapa USN-Journal
+Det går inte att radera USN-Journal på partition \\\\.\\%c:
+Radera USN-Journal
+Det går inte att öppna volym \\\\.\\%c:
+Öppna USN-Journal
+Ändringar har gjorts i ETP/FTP-servern\nVill du starta om ETP/FTP-servern?
+Vill du starta om ETP/FTP-servern?
+Laddar...
+Uppdaterar...
+Frågar databasen...
+Misslyckades att läsa in databas: %s
+Sökvägen till databasen finns inte
+Databas-filen finns inte
+Kan inte öppna databasfilen
+Kan inte komprimera databasström
+Databasen är inte en giltig Everything-databas
+Det saknas stöd för databasversion %08x
+Kan inte läsa databasfilen
+Databasen behöver uppdateras
+Databasen är korrupt
+Raderar USN-Journal...
+Indexerar...
+Frågar efter USN Change Journal på %s (%c:)
+Skapar USN Change Journal på %s (%c:)
+Skannar %s (%c:)
+Fördelar mappindex...
+Sorterar FRN-index...
+Konverterar överordnade FRNs till mapphänvisningar...
+Tar bort överblivna mappar...
+Söker undantagna mappar...
+Återskapar mappindex...
+Sorterar mappnamn...
+Ställer in mappnamnförskjutningar...
+Fördelar filindex...
+Konverterar fil-FRNs till mapphänvisningar...
+Tar bort överblivna  filer...
+Sorterar filnamn...
+Beräknar avkodningsstorlek...
+Sparar till disk...
+Kunde inte hitta fillistan
+Kunde inte öppna fillistan
+Kunde inte dekomprimera fillistan
+Kunde inte öppna volym \\\\.\\%c: för läsning
+Kunde inte öppna %c:\\ för läsning
+Kunde inte undersöka eller skapa USN-Journal på \\\\.\\%c
+Kunde inte läsa volyminformation på %c:\\
+Databasadressen %s finns inte
+Kunde inte skapa Everything.db.tmp i %s för skrivning
+Kunde inte skriva till Everything.db.tmp i %s
+Kunde inte komprimera databasen
+Kunde inte ersätta Everything.db med Everything.db.tmp i %s
+Sparar till disk...
+Sorterar...
+Ansluter till ETP-server...
+Startar Winsock...
+Anslut till ETP-server
+Kunde inte ansluta till %s.\n%s
+Kunde inte starta Winsock.
+Slår upp värdnamn...
+Kunde inte läsa in lokalt värdnamn.
+Skapar socket...
+Kunde inte skapa socket.
+Slår upp %s...
+Kunde inte slå upp värdnamn.
+Värd hittas inte.
+Anslutning nekad.
+Ansluter till %s...
+Kunde inte ansluta.
+Ansluten till %s väntar på svar...
+Anslutningen återställd av servern.
+Begär datornamn...
+Väntar på svar...
+Kunde inte hämta datornamn.
+Sänder användare...
+Ogiltigt användarnamn.
+Sänder lösenord...
+Ogiltigt lösenord.
+Sänder förfrågan...
+Frågar ETP-server
+Kunde inte fråga ETP-server %s.\n%s
+Skapar tråd...
+Sök efter uppdateringar
+Kunde inte söka efter uppdateringar.\n%s
+Kunde inte skapa tråd.
+Skickar versionsförfrågan...
+Kunde inte skicka versionsförfrågan.
+Kunde inte ta emot versionsinformation.
+Information om senaste version kan inte hittas.
+Sök med Everything
+Sök
+Kapacitet
+Ledigt utrymme
+Namn
+Sökväg
+Storlek
+Senast ändrad
+Icke auktoriserad
+Fel
+Kan inte hittas
+Ändringar har gjorts i HTTP-servern\nVill du starta om HTTP-servern?
+Vill du starta om HTTP-servern?
+Lokal Disk
+Flyttbar Disk
+TXT Textfiler
+Alla Filer
+KB
+&Nytt fönster
+Starta &HTTP-server
+Starta &ETP/FTP-server
+&Anslut till ETP-server...
+&Alternativ...
+A&vsluta
+&Arkiv
+&Redigera
+&Sök
+&Verktyg
+&Hjälp
+&Kopiera hit
+&Flytta hit
+Skapa &genväg här
+Avbryt
+1 artikel markerad
+%s artiklar markerade
+1 artikel
+%s artiklar
+Hoppa till
+&Nytt Fönster
+&Stäng Fönster
+Kl&ipp ut
+&Kopiera
+&Klistra in
+Markera  &alla
+&Invertera markering
+&Zoom
+Zooma &in
+Zooma &ut
+&Återställ
+&Skiftägeskänslig
+Matcha &hela ord
+Matcha sök&väg
+&Reguljära Uttryck
+Starta &HTTP-server
+Starta &ETP/FTP-server
+&Anslut till ETP-server...
+&Koppla ifrån ETP-server
+&Alternativ...
+&Online-hjälp
+Everythings &webbsida
+Sök efter &uppdateringar...
+&Om Everything...
+Senast ändrad
+Skapad
+Senast använd
+Attribut
+Kopiera &sökväg
+Kopiera &fullständig sökväg
+&Öppna målmappen i Utforskaren
+&Öppna i Utforskaren
+&Öppna målmappen
+&Öppna
+Vill du verkligen öppna %d filer?
+Bekräfta
+Everything inställningar
+Avbryt
+Verkställ
+Allmänt
+Visa
+NTFS
+ETP/FTP
+HTTP
+Ingen
+%s\n(%s som standard)
+Aktiv
+Inaktiverad
+Tom
+&Språk:
+Välj det språk Everything skall använda för att visa text/menyer.
+Systemstandard
+Sök efter &uppdateringar vid uppstart
+Meddela när det finns tillgängliga uppdateringar från %s.
+Kör i &bakgrunden
+Alltid aktiv, avmarkering leder till att Everything avslutar när alla öppna sökfönster stängs.
+&Starta Everything vid system start
+Starta Everything automatiskt vid Windows-inloggning.
+Integrera i kontext&menyn
+Lägg till "Sök med Everything..." till högerklickmenyn för mappar.
+Genväg i startmenyn
+Visa genvägar i startmenyn.
+Skrivbordsgenväg
+Skapa genväg på skrivbordet.
+Snabbstartsgenväg
+Skapa genväg i snabbstartfältet.
+Matcha &sökväg när söksträngen innehåller sökvägsseparator
+Inkludera fil- och mappsökväg när söksträngen innehåller omvänt snedstreck.
+Skapa &nytt fönster när Everything öppnas
+Skapa nytt fönster eller öppna ett befintligt fönster när Everything öppnas.
+Tillåt flera &instanser
+Tillåt flera instanser och skapa en ny sökprocess varje gång du öppnar Everything.
+&Frigör databasen vid inaktivitet
+Databasen läses bara in när något "Everything"-fönster är öppet. Uppföljning sker endast när databasen är inläst. Databasen uppdateras när den är inläst, och kan ta några sekunder.
+&Bekräfta stor sortering
+Visa bekräftelsedialog före en stor sortering.
+&Snabbtangentredigerare för 'Nytt fönster':
+Snabbtangentredigerare, snabbtangenten kan vara en kombination av följande tangenter.\nWindowstangenten\nCtrl\nAlt\nShift
+&Snabbtangent för 'Nytt fönster':
+Snabbtangentkod.
+Vilande
+Låg
+Lägre än normal
+Normal
+Högre än normal
+Hög
+Tidskritisk
+Uppdatera skärmen direkt &efter skrollning
+Uppdatera skärmen direkt efter skrollning i översiktsfönstret. Aktivering kan förbättra skrollningsprestanda.
+Automatisk &skrollning
+Skrollar fönstret när markören dras utanför fönstret.
+Visa &knappbeskrivningar
+Visa knappbeskrivningar.
+Visa &radmarkering under muspekaren
+Markera den rad som muspekaren befinner sig över.
+Markera söktermer
+Markera söktermer med FET text i sökresultatet.
+Visa markerat objekt i statusfältet
+Visa det fullständiga fil- eller mappnamnet i statusfältet.
+Ikon&inläsningsprioritet:
+Prioritera inläsning av ikoner.
+Max ikon-&cache:
+Maximal storlek på systemets ikon-cache, i kilobyte. 0 = obegränsad.
+Filinformationsprioritet:
+Prioritet för inläsning av filinformation. Filstorlek, senast ändrad, attribut och filtyp
+Max filinfo-cache:
+Maximal storlek på filinfo-cache, i kilobyte. 0 = obegränsad.
+Databas&adress:
+Ange lagringsplats för databasfilen.\nLämna tom för att spara i AppData.
+Bläddra efter databasplats.
+Lokala NTFS-&volymer:
+Markera en volym för att ändra dess värden.
+Aktivera &USN Journal-loggning
+Slår på eller av NTFS USN Journal-loggning.\nUSN Journalen hanteras av NTFS-drivrutinen.\nUSN-Journalen krävs för att övervaka ändringar till volymen
+Max&storlek:
+Maximal målstorlek som allokeras för ändringsjournalen, i KB.\n1 KB = 1024 bytes.\nRekommenderat: 32768 KB eller större.\nÄndringar till värdet är inte nödvändigtvist omedelbar.\nUSN-Journalen kommer till slut växa eller minska till värdet.
+Allokerings&delta:
+Storlek på det minne som allokeras i slutet och tas bort i början av ändringsjournalen, i KB.\n1 KB = 1024 bytes.\nRekommenderat: 4096 KB - 8192 KB.
+&Inkludera i databasen
+Inkludera denna volym i Everything databasen.\nOm detta är avbockat så kommer Everything inte automatiskt inkludera volymen.
+&Övervaka ändringar
+Övervaka ändringar till volymen för att hålla Everything databasen uppdaterad.\nKräver USN-Journal.
+Inställningar för markerad NTFS-volym
+Inställningar för %s
+Välj en mapp för att spara databasen:
+&ETP/FTP serverport:
+ETP/FTP serverport.
+ETP/FTP-server &lösenord:
+ETP/FTP-server lösenord.\n(Tom = Inget lösenord)
+&ETP/FTP-server brandväggsvärd:
+ETP/FTP-server brandväggsvärd.\nOm detta aktiveras och ETP/FTP-servern använder 'passivt läge', använder den värd:port för att lyssna efter dataanslutning.\n(Tom = Aktiv)
+&ETP/FTP-server brandväggsport:
+ETP/FTP-server brandväggsport.\nIgnoreras om ETP/FTP-serverns datavärd inte är angiven.\n
+Aktivera ETP/FTP serverloggning
+Loggar alla ETP/FTP serveranslutningar.\n
+ETP/FTP logg&fil:
+Ange filnamn för ETP/FTP-serverns loggfil.\n(Tom = Programmappen\\Logs\\ETP_Server_Log.txt)
+Starta ETP/FTP-servern vid uppstart
+Starta ETP/FTP-server vid Everything´s programstart.\n
+Välj ETP/FTP-serverns loggfil.
+Maximal storlek på ETP/FTP-serverns loggfil, i kilobyte. Loggen kan växa sig större än detta värde, men komprimeras vid nästa ETP/FTP serverloggning.\n(0 = obegränsad)
+Storlek på det allokerade minne som tas bort i början av ETP/FTP serverloggen, i kilobyte.\n
+Spara ETP/FTP-server loggfil:
+&HTTP serverport:
+HTTP serverport.
+HTTP-server &användarnamn:
+HTTP-server användarnamn.\n(Tom = Inget användarnamn)\n
+HTTP-server &lösenord:
+HTTP-server lösenord.\n(Tom = Inget lösenord)\n
+Aktivera HTTP serverloggning
+Logga alla HTTP serveranslutningar.
+HTTP-server logg&fil:
+Ange filnamn för HTTP-serverns loggfil.\n(Tom = Programmappen\\Logs\\HTTP_Server_Log.txt)
+Starta HTTP-servern vid programstart
+Startar HTTP-server vid Everything´s uppstart.
+Välj HTTP-serverns loggfil.
+Maximal storlek på HTTP-serverns loggfil, i kilobyte. Loggen kan växa sig större än detta värde, men komprimeras vid nästa HTTP serverloggning.\n(0 = obegränsad)
+Storlek på det allokerade minne som tas bort i början av HTTP serverloggen, i kilobyte.
+Spara HTTP-serverns loggfil:
+Byt språk
+Språkbytet görs nästa gång Everything startas.
+Everything version %d.%d.%d.%d finns tillgänglig.\n\n%s\n\nVill du gå till nedladdningssidan nu?
+Version %d.%d.%d.%d finns tillgänglig.\n\nVill du ladda ner den nu?
+Everything är uppdaterad!
+Innehåller kommandon för att arbeta med Everything.
+Innehåller kommandon för att redigera sökresultat.
+Innehåller sökväxlar.
+Innehåller verktygskommandon.
+Innehåller hjälpkommandon.
+Visa hjälprubriker.
+Markerar all text.
+Markerar alla objekt.
+Växla vilka objekt som är markerade och vilka som inte är det.
+Tar bort markerad text och placerar den i Urklipp.
+Kopierar markerad text och placerar den i Urklipp. Använd 'Klistra in' för att placera texten på annan plats.
+Öppna ett nytt sökfönster.
+Stäng det här fönstret.
+Växla mellan skiftlägeskänslig, eller icke skiftlägeskänslig sökning
+Växla mellan att söka efter endast hela ord, eller att även söka i delar av ord
+Växla mellan att inkludera hela sökvägen eller endast filnamnet i sökningen.
+Visa programinformation, versionsnummer, och upphovsrätt.
+Tar bort markerade objekt och kopierar dem till Urklipp.
+Kopierar markerade objekt till Urklipp. Använd 'Klistra in' för att placera dem på annan plats.
+Klistra in det kopierade/urklippta objektet på önskad plats.
+Skapa genvägar till de objekt du har kopierat eller klippt ut, till den valda platsen.
+Koppla ifrån en ansluten ETP-server.
+Klistra in den kopierade/urklippta texten på önskad plats.
+Redigera alternativ.
+Starta en ETP/FTP-server som ger fjärranvändare tillgång till utvalda mappar och filer via en ETP/FTP-klient.
+Anslut till en ETP-server, som ger dig tillgång till utvalda mappar och filer hos en annan värddator.
+Starta en HTTP-server som ger fjärranvändare tillgång till utvalda mappar och filer via webbläsare.
+Anslut till Everything´s webbsida och sök efter uppdateringar
+Öppna Everything´s websida i din standardwebläsare.
+Aktivera Perl-kompatibel reguljära uttryck
+Öka teckensnittstorleken.
+Minska teckensnittstorleken.
+Återställ teckensnittstorleken till systemstandard.
+Öppna nedladdningssidan för språkpaket
+Värd
+Port
+Användarnamn
+Lösenord
+Tillåt FTP-länkar
+Undanta
+Sökvägslista
+Sökvägslista
+Kontrollera media
+Anslut den här volymens media
+Välj en mapp att undanta
+Ta bort mapp
+Ta bort den markerade sökvägen från undantagslistan.
+Lägg till mapp
+Lägg till en mapp i undantagslistan.
+Filtillägg
+Typ
+Tillåt HTTP-nedladdning
+Tillåter fjärrklienter att ladda ner filer via HTTP.\nEndast sökning tillåten vid inaktivering.
+Tillåt FTP-nedladdning
+Tillåter fjärrklienter att ladda ner filer via FTP.\nEndast sökning tillåten vid inaktivering.
+Registrerar undantagna filer...
+Uppdaterar filindex...
+&Exportera...
+Klar
+ETP/FTP &användarnamn:
+Användarnamn för ETP/FTP-servern.\n(Tom = valfritt användarnamn)
+!Skapad av\nvoidtools\n\n!Programmering\nDavid Carpenter\n\n!Lokalisering och Testning\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nKarl Beneder\nSacher Collado Benitez (ScB)\nEric Binet\nPoul Bundgaard\nMateus Scherer Cardoso\nQasim Chireh\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nSonam Dawa\nde4dcod3\nDinoTechno\ndis1\nDownzen\nalyzeedus dwadeh\nImre Kristoffer Eilertsen\nÅke Engelbrektson\nAbdulhamid Fadavi\nEgyed Ferenc\nChristian Arellano García\ngeogeo.gr\nIrshat Ghalip\nshai horn\nhorst.epp\njeiea\njekovcar\nReza Jelodar\nJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nTakuma Koga (koga2020)\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nNotNull\nOdyssey\nozzii\nStefano Piccardi\nMarko Puskaric\nrexx\nRicardo A. Rivas\nIgor Rückert\nJadran Rudec\nSam\nJulian Seward\nZafar Shamsiddinov\nDenis Sjostrom\nHenry Spencer\nStamimail\nsuperjohn\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\nUniversity of Cambridge\nVeikkoM\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nXisterion\nBurak Yavuz (BouRock)\nDmitry Yerokhin\nCarl Yuan\nZubair Ibn Zamir\nZbigniew Zienko\nஅனிஷ் பிரபு தி.(Anish Prabu T.), Ashwin and Aarthi\nนิติกร คำภักดี\nRasmus Jonsson\n\n\n\n\n\nTack för att du använder Everything!
+&Typ
+&Värde
+&Tillämpa på
+Inkludera
+Inkludera detta objekt i databasen.\nLåt mig välja vilka filer och mappar som skall inkluderas.
+&Inkludera
+Inkludera detta objekt i databasen
+Undanta
+Undanta detta objekt från databasen.\nInkludera alla filer och mappar utom de jag undantar.
+&Undanta
+Undanta detta objekt från databasen
+&Den här filen
+Filer och mappa&r
+Tillämpa på filer och mappar.
+Endast &filer
+Tillämpa endast på filer. (Standard)
+Endast mappa&r
+Tillämpa endast på mappar.
+Denna mapp, &undermappar och filer
+Lägg till denna mapp, &undermappar och filer. (Standard)
+Endast denna &mapp
+Tillämpa endast på denna mapp.
+Endast denna mapp och filer i denna map&p
+Tillämpa endast på denna mapp och filer i denna map&p.
+Inkludera &dolda filer och mappar
+Inkludera &dolda filer och mappar i databasen.
+Inkludera &systemfiler och mappar
+Inkludera &systemfiler och mappar i databasen.
+&Aktivera undantag
+Aktivera undantagslistan.\nManuell ombyggning av databasen kan vara nödvändigt för att hitta filer/mappar flyttade från en exkluderad mapp.
+Regeluppsättning som definierar vilka filer och mappar som inkluderas eller undantas i databasen.\nDu kan bara inkludera eller undanta filer eller mappar som vanligtvis finns i databasen.\nReglerna tillämpas i ordningen, uppifrån och ner.\n\nAnge den första regeln till typen 'Inkludera', för att inkludera endast de filer och mappar som du väljer.\n\nAnge den första regeln till typen 'Undanta', för att inkludera alla filer och mappar utom de du väljer.\n\n(Tom = Inga filer eller mappar undantas)
+Lägg till map&p
+Lägg till eller ta bort en mapp
+Lägg till fi&l
+Lägg till eller ta bort en fil
+Lägg till filte&r
+Lägge till eller ta bort ett sökfilter för filer eller mappar
+Flytta &upp
+Flytta &ner
+Ta &bort
+Inkludera eller undanta mapp
+Inkludera eller undanta fil
+Inkludera eller undanta filter
+Map&p:
+Fi&l:
+Filte&r:
+&Tack
+Sekunder
+<i>Everything</i>
+<b>%s</b> resultat för <b>
+<b>%s</b> resultat för <b>
+resultat <b>%s</b> - <b>%s</b> av <b>%s</b> för <b>
+Bläddra efter en fil
+Bläddra efter en mapp
+Specificera en mapp.\nJokertecken kan användas.
+Specificera en fil.\nJokertecken kan användas.
+Specificera ett sökfilter.\n* matchar noll eller fler tecken.\n? matchar ett tecken.\nInkludera sökvägsseparator för att matcha hela sökvägar
+Dölj resultat när sökrutan är tom
+Visa resultat endast när man skriver i sökfältet.
+Undanta &dolda filer och mappar
+Undanta dolda filer och mappar från databasen.\nOmbyggning av databasen kan vara nödvändigt för att hitta filer/mappar som har haft gömd-attributen borttagen.
+Undanta &systemfiler och mappar
+Undanta systemfiler och mappar från databasen.\nOmbyggning av databasen kan vara nödvändigt för att hitta filer/mappar som har haft system-attributen borttagen.
+Exportera resultatlista:
+Exportera resultatlistan som en textfil.
+Hjälp
+Avinstallera Everything
+Kan inte byta namn på databasen
+Byt namn på databasen
+Öppna
+Öppnar målmappen.
+Öppna i Utforskaren.
+Öppna målmappen i Utforskaren.
+Kopiera fullständiga sökvägen till urklipp.
+Kopiera bara sökvägen till urklipp.
+Inställningar för att justera teckenstorlek.
+MB
+GB
+Fillistor
+SKIFTLÄGE
+HELA ORD
+SÖKVÄG
+REGEX
+%s av %s objekt markerade
+1 av 1 objekt markerat
+Tangentbord
+&Kommandon:
+Lista över kommandon
+Genväg för %s
+Lista över tangenbordsgenvägar för det valda kommandot.
+&Lägg till...
+Lägg till en tangentbordsgenväg för det valda kommandot.
+&Redigera...
+Redigera den valda tangentbordsgenvägen.
+&Ta bort
+Ta bort den valda tangentbordsgenvägen
+&Återställ standard
+Återställ inställningarna till standardläge.
+Lägg till tangentbordsgenväg
+Redigera tangentbordsgenväg
+&Använd genväg i:
+Specificera fokusering.\nÖvergripande = valfritt fokus i Everything-fönstret.
+Global
+Resultatlista
+Sökredigering
+Redigerare
+Snabb&tangent:
+Tryck på en ny tangentbordsgenväg.
+&Visa
+Kommandon för att ändra i fönstervyn.
+Söksyntax
+Visa söksyntax-hjälp.
+Enkel&klick på ikon
+Öppna Everything med ett enkelklick, från meddelandefältet.
+Visa &Ikon i meddelandefältet
+Visar eller döljer Everything-ikon i meddelandefältet.
+&Citattecken vid sökvägskopiering
+Inkludera inledande, och avslutande, citattecken när sökvägar kopieras.
+Snabbt &ASCII-sök
+Använd enkel byte-jämförelse vid sökning efter ASCII-text.\nSkiftlägesmappning från icke-ASCII till ASCII kommer att ignoreras.\nInaktivera detta för att fixa skiftlägeskänslig matchning av i and I.\nAktivera snabbt ASCII-sök för förbättrad sökprestanda.
+&Stäng fönstret vid kommando
+Stäng programfönstret efter körning av ett kommando i resultatlistan.
+Storleks&format:
+Visa storlekar i Byte, KB eller MB beroende på aktuell storlek, eller visa alltid i Bytes eller KB.
+Auto
+bytes
+KB
+Öppna &sökväg med dubbelklick
+Öppna sökvägen i utforskare när det dubbelklickas inom sökvägskolumnen.
+Kör i en separat tråd
+Visa automatiskt resultat från sökhistorik
+Sortera efter datum/tid, med nyast överst
+Sortera efter storlek, med störst överst
+Kom ihåg senaste &sökningen
+Spara sista sökningen, mellan Everything-sessioner.
+Inkludera fl&yttbara volymer automatiskt
+Everything uppdaterar databasen när du ansluter en ny flyttbar enhet.
+Inkludera nya &lokala volymer automatiskt
+Everything uppdaterar databasen när du ansluter en ny intern enhet.
+Visa &antalet träffar med antalet markeringar
+Inkludera antalet sökresultat när antalet markerade objekt visas.
+Markera söksträngen med ett &musklick
+Markera alla text i sökfältet med ett musklick.
+Fokus på sökfältet vid akti&vering
+Sätt fokus på sökfältet när programfönstret aktiveras.
+&Markeringsrektangel:
+Visa en alfa-blandad markering eller XOR-markeringsmask.
+Använd systemstandard
+Genomskinlig mask
+XOR-mask
+Åte&rställ standard
+Återställ inställningarna till standardstatus.
+Frågar efter USN ändringsjournal på %s (%s)
+Skannar %s (%s)
+Kunde inte skapa USN-Journal på %s
+Kunde inte ta bort USN-Journal från %s
+Skapa nytt &fönster från meddelandefältet
+Skapa nytt fönster eller visa ett befintligt fönster när Everything öppnas från meddelandefältet.
+Snabbtangent '&Nytt fönster':
+Tryck en ny tangenbordsgenväg, för att öppna ett nytt sökfönster.\nTryck bakslag för att rensa.
+Snabbtangent '&Visa fönster':
+Tryck en ny tangenbordsgenväg, för att visa sökfönstret.\nOm inget befintligt fönster finns, skapas ett nytt.\nTryck bakslag för att rensa.
+&Fillistor:
+Lista över fillistor som finns i Everythings index.
+&Lägg till...
+Lägg till en fillista till listan.
+&Ta bort
+Ta bort den markerade fillistan från listan.
+List&redigerare
+Öppna listredigeraren för att skapa en ny fillista eller för att redigera befintliga listor.
+Välj fillista
+CSV/Kommaseparerade Värden
+EFU/Everything fillista
+es: URL-&protokoll
+Öppna Everything från es: URLs.
+&Expandera miljövariabler
+Expandera miljövariabler mellan % procenttecken.
+&Fönsterstorlek
+Kommandon för att justera fönsterstorleken.
+&Autoanpassa
+Anpassa kolumnbredd och fönsterstorlek automatiskt.
+&Liten
+Ange fönsterstorleken som liten.
+&Medium
+Ange fönsterstorleken som medium.
+&Stor
+Ange fönsterstorleken som stor.
+Matcha &diakritiska tecken
+Växla mellan att matcha eller att undanta diakritiska tecken.
+DIAKRITISKA TECKEN
+Tecken och färg
+Index
+EFU &filassociation
+Associera EFU-filer med "Everything"
+Öppna med
+Mappar
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+För många databas-skrivfel
+Kunde inte skapa %s
+Kunde inte skriva till %s
+Kommandoradsalternativ
+Visa hjälpen för kommandoradsalternativ.
+Öppnar fillista...
+Kunde inte öppna fillistan %s
+Normal
+Normal (Belyst)
+Aktuell sortering
+Aktuell sortering (Belyst)
+Släppmål
+Släppmål (Belyst)
+Markerad
+Markerad (Belyst)
+Inaktiv markerad
+Inaktiv markerad (Belyst)
+Pekare över rad
+Pekare över rad (Belyst)
+Pekare över rad i aktuell sortering
+Pekare över rad i aktuell sortering (Belyst)
+Alternerande radfärg
+Alternerande radfärg (Belyst)
+Aktuell sortering - Alternerande radfärg
+Aktuell sortering - Alternerande radfärg (Belyst)
+&Teckensnitt:
+Specificera teckensnittet för resultatlistan.
+&Storlek:
+Specificera teckenstorleken för resultatlistan.
+(Standard)
+&Objekt:
+Lista för objektstatus
+Inställningar för %s objektstatus
+Förgrunds&färg:
+&Bakgrundsfärg:
+Teckenst&il:
+Exempel:
+Standard
+Anpassad
+Fet
+AaBbCcÅåÄäÖö
+Åte&rställ standard
+Återställ inställningarna till programstandard
+Använd standard förgrundsfärg för det här objektet.
+Använd standard bakgrundsfärg för det här objektet.
+Använd standard teckenstil för det här objektet.
+Använd specificerad förgrundsfärg för det här objektet.
+Använd specificerad bakgrundsfärg för det här objektet.
+Använd specificerad teckenstil för det här objektet.
+Specificera förgrundsfärgen för det här objektet.
+Specificera bakgrundsfärgen för det här objektet.
+Specificera teckenstilen för det här objektet.
+https://www.voidtools.com/
+https://www.voidtools.com/download.php
+https://www.voidtools.com/download.php
+support@voidtools.com
+www.voidtools.com
+http://www.voidtools.com/everything/update.ini
+https://support.voidtools.com/everything/
+http://support.voidtools.com/everything/Search_syntax
+http://support.voidtools.com/everything/Command_line_options
+http://support.voidtools.com/everything/Search_commands
+Läs utökad &information
+Läs in filstorlek, senast ändrad, skapad och attribut för aktuell markering.
+Läser utökad information...
+&Ta bort
+Ta bort markerade objekt.
+&Byt namn
+Byt namn på markerade objekt.
+&Egenskaper
+Visa egenskaper för markerade objekt.
+&Uppdatera
+Uppdatera all utökad information.
+Kan inte öppna volym %s för läsning...
+Undanta ma&ppar:
+&Inkludera endast filer:
+&Undanta filer:
+Lägg till &mapp...
+Bläddra efter en mapp att lägga till i undantagslistan.
+Lägg till fi&lter...
+Ange ett mappfilter att lägga till i undantagslistan.
+&Ta bort
+Ta bort markerat objekt från undantagslistan.
+Bläddra efter mapp
+Lista över mappar att undanta.\nTom = Inga mappar undantas
+Semikolon-separerade (;) sökfilter för vilka filer som skall inkluderas.\nTom = Alla filer inkluderas\nHela filnamnet är matchad.\nInkludera en sökvägs-separering (\\) för att matcha hela sökvägen.\nRegex: = Reguljära uttryck.\nExempel: *.mp3;*.jpg
+Semikolon-separerade sökfilter för vilka filer som skall undantas.\nTom = Inga filer undantas\nHela filnamnet är matchad.\nInkludera en sökvägs-separering (\\) för att matcha hela sökvägen.\nRegex: = Reguljära uttryck.\nExempel: *.lnk;*.tmp;c:\\pagefile.sys
+Lägg till sökfilter
+Redigera sökfilter
+&Filter:
+Ange filter\n** = Matchar vilka tecken hur många gånger.\n* = Matchar vilka tecken förutom \\ hur många gånger.\nHela filnamnet är matchad.\nInkludera en sökvägs-separering (\\) för att matcha hela sökvägen.\nregex: = Matchar en reguljär uttryckning.
+Semikolon-separerad (;) lista över mappar på den här volymen som skall inkluderas.\nTom = Inkludera alla mappar.\nExempel: C:\\Windows;C:\\Program Files
+&Bokmärken
+Kommandon för arbete med bokmärken.
+&Lägg till bokmärke...
+Lägg till aktuell sökning till dina bokmärken.
+&Hantera bokmärken...
+Öppna bokmärkeshanteraren.
+Nytt bokmärke
+Redigera bokmärke
+&Namn:
+Matcha skiftlägeskänslighet
+Skiftläges&känslig
+Matcha h&ela ord
+Matcha &hela ord
+Matcha &sökväg
+Matcha &sökväg
+Matcha &diakritiska tecken
+Matcha d&iakritiska tecken
+Matcha &regex
+Rege&x
+Kom ihåg s&orteringsordning
+%s (Stigande)
+%s (Fallande)
+&Sök:
+&Nytt
+&Redigera
+&Ta bort
+Flytta &upp
+Flytta ne&r
+Hantera bokmärken
+&Importera...
+E&xportera...
+Importera bokmärkesfil
+Exportera bokmärkesfil
+&Makro:
+&Tangentbordsgenväg:
+Namn på bokmärket
+Kom ihåg skiftlägesinställningen för det här bokmärket. Aktivera, för att specificera skiftlägeskänslighet för det här bokmärket. Inaktivera, för standardinställning.
+Matcha eller undanta skiftlägeskänslighet när det här bokmärket öppnas.
+Kom ihåg inställningen för 'Hela ord' för det här bokmärket. Aktivera, för att specificera inställningen för 'Hela ord' för det här bokmärket. Inaktivera, för standardinställning.
+Matcha eller undanta hela ord när det här bokmärket öppnas.
+Kom ihåg sökvägsinställningen för det här bokmärket. Aktivera, för att specificera sökvägsinställningen för det här bokmärket. Inaktivera, för standardinställning.
+Matcha eller undanta sökväg när det här bokmärket öppnas.
+Kom ihåg inställningen för diakritiska tecken för det här bokmärket. Aktivera, för att specificera inställningen för diakritiska tecken för det här bokmärket. Inaktivera, för standardinställning.
+Matcha eller undanta diakritiska tecken när det här bokmärket öppnas.
+Kom ihåg regex-inställningen för det här bokmärket. Aktivera, för att specificera regex-inställningen för det här bokmärket. Inaktivera, för standardinställning.
+Aktivera eller inaktivera regex när det här bokmärket öppnas.
+Kom ihåg sorteringsordningen för det här bokmärket. Aktivera, för specificerad sortering av resultaten när det här bokmärket öppnas. Inaktivera, för standardinställning.
+Sortera resultat efter den här kolumnen när det här bokmärket öppnas.
+Ange sökinställningen till detta värde när det här bokmärket öppnas.
+Vid inmatning av denna sträng i sökfältet, följt av kolon (:), kommer strängen att bytas ut mot detta bokmärkes sökning.\nTom = Inget makro.
+Tryck en ny tangentbordsgenväg för detta bokmärke.\nTryck bakslag för att rensa.
+Bokmärkeslista.\nTryck F2 eller dubbelklicka, för att redigera ett befintligt bokmärke.\nTryck 'Delete' för att ta bort ett befintligt bokmärke.
+Skapa ett nytt bokmärke.
+Redigera det markerade bokmärket.
+Ta bort det markerade bokmärket.
+Flytta upp det markerade bokmärket en position.
+Flytta ner det markerade bokmärket en position.
+Importera bokmärken från en kommaseparerad CSV-fil.
+Exportera bokmärken till en kommaseparerad CSV-fil.
+A&vsluta
+Avsluta Everything.
+Ta bort (Permanent)
+Redigera
+Öpnna markerat och stäng Everything
+Öppna ny
+Öppna med
+Öppna med standard-verb
+Spela upp
+Förhandsgranskning
+Skriv ut
+Skriv ut till
+Kör som
+Helskärm
+Konsoll
+List&redigerare...
+Öppna Everythings redigerare för fillistor och skapa eller ändra fillistor.
+Objekt upp
+Objekt ner
+Page Up
+Page Down
+Liststart
+Listslut
+Objekt upp utökad
+Objekt ner utökad
+Page Up utökad
+Page Down utökad
+Liststart utökad
+Listslut utökad
+Fokus upp
+Fokus ner
+Fokus Page Up
+Fokus Page Down
+Fokus liststart
+Fokus listslut
+Fokus upp utökad
+Fokus ner utökad
+Fokus Page Up utökad
+Fokus Page Down utökad
+Fokus liststart utökad
+Fokus listslut utökad
+Fokus sökfält
+Fokus resultatlista
+Autoanpassa &kolumnbredd
+Kontextmeny
+Skrolla vänster
+Skrolla höger
+Skrolla sida vänster
+Skrolla sida höger
+Välj fokus
+Växla fokusering
+Ta bort föregående ord
+Nästa Everything-fönster
+Föregående Everything-fönster
+Sortera efter namn
+Sortera efter sökväg
+Sortera efter storlek
+Sortera efter filtillägg
+Sortera efter typ
+Sortera efter 'Senast ändrad'
+Sortera efter 'Skapad'
+Sortera efter 'Attribut'
+Växla sortering i sökvägskolumnen
+Växla sortering i storlekskolumnen
+Växla sortering i tilläggskolumnen
+Växla sortering i typkolumnen
+Växla sortering i Ändrad-kolumnen
+Växla sortering i Skapad-kolumnen
+Växla sortering i Attribut-kolumnen
+Inkludera &endast:
+&Bläddra...
+&Återskapa
+Ta bort och bygg om databasen
+&Återställ standard
+Återställ standardinställningar.
+&Ladda ner...
+UI
+8
+400
+0
+0
+MS Shell Dlg
+Everything Listredigerare
+&Arkiv
+Arbeta med fillistan.
+&Redigera
+Ändra fillistan.
+&Hjälp
+Hjälpmeny.
+&Ny\tCtrl+N
+Skapa en ny tom fillista.
+&Öppna...\tCtrl+O
+Öppna en befintlig fillista.
+&Spara\tCtrl+S
+Spara aktuell fillista.
+S&para som...
+Spara aktuell fillista med specificerat namn.
+S&täng\tCtrl+W
+Stäng listredigeraren.
+Ta &bort\tDelete
+Ta bort markerat.
+Lägg till &mapp...
+Lägg till en mapp, inklusive undermappar och filer, i fillistan.
+Lägg till &fil(er)...
+Lägg till filer i fillistan.
+Läs utökad &information\tCtrl+E
+Läs in, Senast ändrad, Skapad och Attribut för aktuell markering.
+Markera &alla\tCtrl+A
+Markera alla filer och mappar.
+Online-&hjälp\tF1
+Visa hjälprubriker.
+&Om Everythings Listredigerare\tCtrl+F1
+Om Everythings Listredigerare.
+Sparar...
+Kunde inte spara fillistan.
+Namnlös
+Fillistan i %s har ändrats.\n\nVill du spara ändringarna?
+Öppnar...
+Kunde inte öppna fillistan.
+Skannar...
+Välj mapp att lägga till i fillistan.
+Välj filer att lägga till i fillistan.
+Sorterar...
+Läser utökad information...
+Filnamn
+Storlek
+Filtillägg
+Typ
+Senast ändrad
+Skapad
+Attribut
+&Öppna fillista...
+Öppna en befintlig fillista.
+Stäng fillistan
+Stäng en öppnad fillista.
+&Visa sökfönstret
+&Återställ standard
+Återställ standardinställningar.
+&Återställ standard
+Återställ standardinställningar.
+Markera inte filtillägg vid &namnbyte
+Markera inte filnamntillägget vid namnbyte. Annars markeras hela filnamnet.
+Sortera &datum fallande
+Visa nyaste datumet överst.
+Sortera &storlek fallande
+Visa största storleken överst.
+&Fäst vid skärmkanterna från
+Everythings programfönster fäster vid skärmkanterna när det flyttas eller storleksändras så att det kommer innanför gränsen.\nAnvänd shift-tangenten för att temporärt åsidosätta den här funktionen.
+pixel
+Antalet pixlar som utgör gränsen för när programfönstret fäster vid skärmkanten.
+Result&listans fokus:
+Fast: Fokus kan inte flyttas ovanför det första objektet, eller under det sista.\nRepetera: Flyttas fokus över det första objektet kommer det att hoppa till sista objektet, och vice versa.\nRepetera med sök: Flyttas fokus över det första objektet, eller under det sista, kommer sökfältet i fokus.
+Fast
+Repetera
+Repetera med sök
+Tillåt &literala operatörer
+Tillåt AND, OR och NOT att användas som operatörer.
+&Återställ standard
+Återställ standardinställningar.
+&Dubbel buffert
+Använd en 'off screen' buffert när resultatlistan renderas, för att undvika flimmer.
+&Alternerande radfärg
+Visa olika bakgrundsfärg på var annan rad.
+&Lägg till...
+Lägg till en mapp i listan.
+&Ta bort
+Ta bort den markerade mappen från listan.
+&Uppdatera nu
+Uppdatera markerad mapp nu.
+Uppdatera alla &nu
+Uppdatera alla mappar nu.
+&Mappar:
+Lista över mappar att inkludera i index.
+Försök att övervaka förändringar
+Försök att övervaka lokala förändringar i den här mappen.\nEtt flertal förändringar på kort tid, kan missas.
+Uppdatera &varje
+Uppdatera mappen periodiskt, med ett specifikt tidsintervall.
+Upp&datera
+Uppdatera mappen vid en specifik tidpunkt, på en särskild dag.
+&vid
+Specificera tidpunkten för uppdatering.
+Varje dag
+Varje söndag
+Varje måndag
+Varje tisdag
+Varje onsdag
+Varje torsdag
+Varje fredag
+Varje lördag
+Specificera veckodag för uppdatering.
+Specificera tidsintervallet för uppdatering.
+Minuter
+Timmar
+Specificera tidsintervallet för uppdatering, i timmar och minuter.
+Uppdatera &aldrig
+Uppdatera aldrig den här mappen. Tryck 'Uppdatera nu' för att uppdatera manuellt.
+Inställningar för %s
+Inställningar för markerad mapp
+Välj mapp
+Everything Fillista
+Exporterar...
+Läser in %s...
+Skannar %s...
+Tillåt &parantesgruppering
+Tillåt vänsterparentes '(' och högerparentes ')' för gruppering.
+Anpassat Verb 1
+Anpassat Verb 2
+Anpassat Verb 3
+Anpassat Verb 4
+Anpassat Verb 5
+Anpassat Verb 6
+Anpassat Verb 7
+Anpassat Verb 8
+Anpassat Verb 9
+Anpassat Verb 10
+Anpassat Verb 11
+Anpassat Verb 12
+Skapa &genväg
+Skapa genväg till markerade objekt.
+&Regex-syntax
+Visa regex syntax-hjälp.
+Regex-syntax - Everything
+Regex Syntax:\r\n\r\na|b\tMatchar a eller b\r\ngr(a|e)y\tMatchar gray eller grey\r\n.\tMatchar alla enkeltecken\r\n[abc]\tMatchar enkeltecknen a, b eller c\r\n[^abc]\tMatchar alla enkeltecken utom a, b eller c\r\n[a-z]\tMatchar a single charactor in the range a to z\r\n[a-zA-Z]\tMatchar ett enkeltecken i intervallet a till z eller A till Z\r\n^\tMatchar början på filenamnet\r\n$\tMatchar slutet på filenamnet\r\n*\tMatchar föregående element noll gånger eller fler\r\n?\tMatchar föregående element noll eller en gång\r\n+\tMatchar föregående element en eller fler gånger\r\n{x}\tMatchar föregående element x gånger\r\n{x,}\tMatchar föregående element x eller fler gånger\r\n{x,y}\tMatchar föregående element mellan x och y gånger\r\n
+Sök-syntax - Everything
+Operatörer:\r\n\tspace\tAND\r\n\t|\tOR\r\n\t!\tNOT\r\n\t< >\tGruppering\r\n\t" "\tSök en exakt fras.\r\n\r\nJokertecken:\r\n\t*\tMatchar noll eller fler tecken.\r\n\t?\tMatchar ett tecken.\r\n\t*.*\tSamma som *\r\n\r\nMakron:\r\n\tquot:\tCitationstecken (")\r\n\tapos:\tApostrof (')\r\n\tamp:\tEt-tecken (&)\r\n\tlt:\tMindre än (<)\r\n\tgt:\tStörre än (>)\r\n\t#x:\tUnicode teckenkod x.\r\n\r\nModifierare:\r\n\tascii:\tAktivera snabb ASCII skiftlägesjämförelse.\r\n\tcase:\tMatcha skiftlägen.\r\n\tdiacritics:\tMatcha diakritiska tecken.\r\n\tfile:\tMatcha endast filer.\r\n\tfolder:\tMatcha endast mappar.\r\n\tnoascii:\tInaktivera snabb ASCII skiftlägesjämförelse.\r\n\tnocase:\tMatcha inte skiftlägen.\r\n\tnodiacritics:\tMatcha inte diakritiska tecken.\r\n\tnofileonly:\tTillåt inte endast filer.\r\n\tnofolderonly:\tTillåt inte endast mappar.\r\n\tnopath:\tMatcha inte sökvägar.\r\n\tnoregex:\tInaktivera regex.\r\n\tnowfn:\tMatcha inte 'Hela ord'.\r\n\tnowholefilename:\tMatcha inte hela filnamn.\r\n\tnowholeword:\tMatcha inte endast 'Hela ord'.\r\n\tnowildcards:\tInaktivera jokertecken.\r\n\tnoww:\tMatcha inte endast 'Hela ord'.\r\n\tpath:\tMatcha sökväg och filnamn.\r\n\tregex:\tAktivera regex.\r\n\tutf8:\tInaktivera snabb ASCII skiftlägesjämförelse.\r\n\twfn:\tMatcha hela filnamnet.\r\n\twholefilename:\tMatcha hela filnamnet.\r\n\twholeword:\tMatcha inte endast 'Hela ord'.\r\n\twildcards:\tAktivera jokertecken.\r\n\tww:\tMatcha endast 'Hela ord'.\r\n\r\nFunktioner:\r\n\tattrib:<attributes>\tSök filer och mappar med specificerat filattribut.\r\n\tattributes:<attributes>\tSök filer och mappar med specificerat filattribut.\r\n\tchild:<filename>\tSök mappar som innehåller ett underordnat objekt med ett matchande namn.\r\n\tchildcount:<count>\tSök mappar som innehåller specificerat antal undermappar och filer.\r\n\tchildfilecount:<count>\tSök mappar som innehåller specificerat antal filer.\r\n\tchildfoldercount:<cnt>\tSök mappar som innehåller specificerat antal undermappar.\r\n\tdateaccessed:<date>\tSök filer och mappar med specificerad 'Senast använd'.\r\n\tdatecreated:<date>\tSök filer och mappar med specificerad 'Skapad'.\r\n\tdatemodified:<date>\tSök filer och mappar med specificerad 'Senast ändrad'.\r\n\tdaterun:<date>\tSök efter filer och mappar med specificerad 'Datum körd'.\r\n\tda:<date>\tSök filer och mappar med specificerad 'Senast använd'.\r\n\tdc:<date>\tSök filer och mappar med specificerad 'Skapad'.\r\n\tdm:<date>\tSök filer och mappar med specificerad 'Senast ändrad'.\r\n\tdr:<date>\tSök efter filer och mappar med specificerad 'Datum körd'.\r\n\tdupe:\tSök duplicerade filnamn.\r\n\tempty:\tSök tomma mappar.\r\n\tendwith:<text>\tFilnamn (inklusive filtillägg) avslutad med text.\r\n\text:<list>\tSök filer med matchande filtillägg i specificerad semikolon-separerad filtilläggslista.\r\n\tfilelist:<fn1|fn2|...>\tSök en lista med filnamn.\r\n\tfilelistfilename:<name>\tSök filer och mappar tillhörande filnamn på fillistan.\r\n\tfsi:<index>\tSök filer och mappar i specificerat, nollbaserat internt filsystemindex.\r\n\tinfolder:<path>\tSök filer och mappar i specificerad sökväg, exklusive undermappar.\r\n\tlen:<length>\tSök filer och mappar som matchar specificerad filnamnslängd.\r\n\tparent:<path>\tSök filer och mappar i specificerad sökväg, exklusive undermappar.\r\n\tparents:<count>\tSök filer och mappar med specificerat antal överordnade mappar.\r\n\trc:<date>\tSök filer och mappar med specificerat 'Senast ändrad'.\r\n\trecentchange:<date>\tSök filer och mappar med specificerat 'Senast ändrad'.\r\n\troot:\tSök filer och mappar utan överordnad mapp.\r\n\truncount:<count>\tSök filer och mappar med specificerad 'Löpande uppräkning'.\r\n\tsize:<size>\tSök filer med specificerad storlek i byte.\r\n\tsizedupe:\tSök duplicerade storlekar.\r\n\tstartwith:<text>\tFilnamn som börjar med text.\r\n\ttype:<type>\tSök filer och mappar av specificerad typ.\r\n\r\nFunktions-syntax:\r\n\tfunction:value\tLika med.\r\n\tfunction:<=value\tMindre än, eller lika med.\r\n\tfunction:<value\tMindre än.\r\n\tfunction:=value\tLika med.\r\n\tfunction:>value\tStörre än.\r\n\tfunction:>=value\tStörre än, eller lika med.\r\n\tfunction:start..end\tÄr inom intervallet för värdena från start till slut.\r\n\tfunction:start-end\tÄr inom intervallet för värdena från start till slut.\r\n\r\nStorleks-syntax:\r\n\tsize[kb|mb|gb]\r\n\r\nStorlekskonstanter:\r\n\tempty\r\n\ttiny\t0 KB < storlek <= 10 KB\r\n\tsmall\t10 KB < storlek <= 100 KB\r\n\tmedium\t100 KB < storlek <= 1 MB\r\n\tlarge\t1 MB < storlek <= 16 MB\r\n\thuge\t16 MB < storlek <= 128 MB\r\n\tgigantic\tstorlek > 128 MB\r\n\tunknown\r\n\r\nDatum-syntax:\r\n\tår\r\n\tmånad/år eller år/månad, beroende på lokala inställningar\r\n\tdag/månad/år, månad/dag/år eller år/månad/dag, beroende på lokala inställningar\r\n\r\nDatumkonstanter:\r\n\tidag\r\n\tigår\r\n\timorgon\r\n\t<sista|tidigare|föregående|aktuell|denna|kommande|nästa><år|månad|vecka>\r\n\t<sista|tidigare|föregående|kommande|nästa><x><år|månader|veckor|timmar|minuter|min|sekunder|sek>\r\n\tjanuari|februari|mars|april|maj|juni|juli|augusti|september|oktober|november|december\r\n\tjan|feb|mar|apr|maj|jun|jul|aug|sep|okt|nov|dec\r\n\tsöndag|måndag|tisdag|onsdag|torsdag|fredag|lördag\r\n\tsön|mån|tis|ons|tor|fre|lör\r\n\tokänd\r\n\r\nAttributkonstanter:\r\n\tR\tSkrivskyddad\r\n\tH\tDold\r\n\tS\tSystem\r\n\tD\tMapp\r\n\tA\tArkiv\r\n\tV\tEnhet\r\n\tN\tNormal\r\n\tT\tTemporär\r\n\tP\tSparse-fil\r\n\tL\tReferenspunkt\r\n\tC\tKomprimerad\r\n\tO\tOffline\r\n\tI\tInte indexerad\r\n\tE\tKrypterad
+Kommandoradsalternativ - Everything
+Everything.exe [filnamn] [alternativ]\r\nEverything.exe [filnamn] [-alternativ]\r\n\r\nfilename\tÖppna specificerad fillista.\r\n\r\n-?\tVisa den här hjälpen.\r\n-admin\tKör Everything som Administratör.\r\n-admin-server-share-links\tAnvänd \\\\Server\\C$ länkar för ETP-anslutningar.\r\n-app-data\tLagra data i AppData.\r\n-bookmark <namn>\tÖppna ett bokmärke.\r\n-case\tAktivera skiftlägesmatchning.\r\n-choose-language\tVisa språkvalssidan.\r\n-choose-volumes\tIndexera inte volymer automatiskt.\r\n-close\tStäng aktuellt sökfönster.\r\n-config <filnamn>\tFilnamnet för ini-filen.\r\n-connect <användare:lösenord@värd:port>\tAnslut en ETP-server.\r\n-console\tVisa felsökningskonsollen.\r\n-create-filelist <filnamn> <sökväg>\tSkapa en fillista över en sökväg.\r\n-create-usn-journal <volym> <max-storlek-byte> <allokering-delta-byte>\r\n-db <filnamn>\tFilnamnet för databasen.\r\n-debug\tVisa felsökningskonsollen.\r\n-delete-usn-journal <volym>\tTa bort en USN-journal.\r\n-details\tVisa resultat i detaljerad vy.\r\n-diacritics\tAktivera matchning av diakritiska tecken.\r\n-disable-run-as-admin\tInaktivera 'Kör som administratör'.\r\n-disable-update-notification\tInaktivera uppdateringsmeddelande vid programstart.\r\n-drive-links\tAnvänd C:-länkar för ETP-anslutningar.\r\n-edit <filnamn>\tÖppna en fillista i listredigeraren.\r\n-enable-run-as-admin\tAktivera 'Kör som administratör'.\r\n-enable-update-notification\tAktivera uppdateringsmeddelande vid programstart.\r\n-exit\tAvsluta "Everything".\r\n-filelist <filnamn>\tÖppna en fillista.\r\n-filename <filnamn>\tSök en fil eller mapp efter namnet.\r\n-filter <namn>\tVälj ett sökfilter.\r\n-ftp-links\tAnvänd ftp://värd/C:-länkar för ETP-anslutningar.\r\n-fullscreen\tVisa programfönstret i helskärmsläge.\r\n-h\tVisa den här hjälpen.\r\n-help\tVisa den här hjälpen.\r\n-home\tÖppna hem-sök.\r\n-install <sökväg>\tInstallera Everything på ny plats.\r\n-install-client-service\tInstallera "Everything" som en tjänst.\r\n-install-config <filnamn>\tInstallera specificerad ini-fil.\r\n-install-desktop-shortcut\tInstallera skrivbordsgenväg.\r\n-install-efu-association\tInstallera EFU filassociation.\r\n-install-folder-context-menu\tInstallera kontextmeny.\r\n-install-quick-launch-shortcut\tInstallera snabbstartgenväg.\r\n-install-run-on-system-startup\tStarta "Everything" vid systemstart.\r\n-install-service\tInstallera och starta "Everything"-tjänsten.\r\n-install-service-port <port>\tInstallera Everything-tjänsten på specificerad port.\r\n-install-start-menu-shortcuts\tInstallera "Everything"-genvägar från Startmenyn.\r\n-install-url-protocol\tInstallera URL-protokoll.\r\n-instance <namn>\tNamnet på Everything-instansen.\r\n-load-delay <milliseconds>\tFördröjning i millisekunder för inläsning av databasen.\r\n-l\tLäs in den lokala databasen.\r\n-language <langID>\tAnge språk enligt specificerat språk-ID.\r\n-local\tLäs in den lokala databasen.\r\n-matchpath\tAktivera matchning av sökvägar.\r\n-maximized\tMaximera sökfönstret.\r\n-minimized\tMinimera sökfönstret.\r\n-newwindow\tSkapa nytt sökfönster.\r\n-noapp-data\tLagra data i programmappen.\r\n-nocase\tInaktivera skiftlägesmatchning.\r\n-nodb\tSpara inte till, eller läs in från "Everything" databasfil.\r\n-nodiacritics\tInaktivera matchning av diakritiska tecken.\r\n-nofullscreen\tVisa sökfönstret i fönsterläge.\r\n-nomatchpath\tInaktivera matchning av sökvägar.\r\n-nomaximized\tAvmaximera sökfönstret.\r\n-nominimized\tAvminimera sökfönstret.\r\n-nonewwindow\tVisa befintligt sökfönster.\r\n-noontop\tInaktivera 'Alltid överst'.\r\n-noregex\tInaktivera regex.\r\n-noverbose\tVisa endast grundläggande felmeddelanden.\r\n-nowholeword\tInaktivera matchning av 'Hela ord'.\r\n-noww\tInaktivera matchning av 'Hela ord'.\r\n-ontop\tAktivera 'Alltid överst'.\r\n-p <sökväg>\tSök en sökväg.\r\n-parent <sökväg>\tSök efter filer och mappar i specificerad mapp.\r\n-parentpath <sökväg>\tSök en sökvägs överordnade mapp.\r\n-path <sökväg>\tSök en sökväg.\r\n-quit\tAvsluta "Everything".\r\n-read-only\tLäser in databasen i skrivskyddat läge.\r\n-regex\tAktivera regex.\r\n-reindex\tTa bort och bygg om databasen.\r\n-s <text>\tAnge en söksträng.\r\n-search <text>\tAnge en söksträng.\r\n-searchfilelist <filnamn>\tSök i specificerad textfil, efter en lista med filnamn.\r\n-server-share-links\tAnvänd \\\\Server\\C:-länkar för ETP-anslutningar.\r\n-service-port <port>\tAnslut till Everything-tjänsten på en specifik port.\r\n-sort <namn>\tAnge sortering till ett specificerat namn.\r\n-sort-ascending\tSortera stigande.\r\n-sort-descending\tSortera fallande.\r\n-start-client-service\tStarta Everythings klienttjänst.\r\n-start-service\tStarta Everythings tjänst.\r\n-startup\tKör Everything i bakgrunden.\r\n-stop-client-service\tEverythings klienttjänst.\r\n-stop-service\tEverythings tjänst.\r\n-svc\tKör Everything som en tjänst.\r\n-svc-port <port>\tKör Everything-tjänsten på en specifik port.\r\n-thumbnail-size <storlek>\tSpecificera miniatyrstorlek i pixel.\r\n-thumbnails\tVisa resultat i miniatyrvy.\r\n-toggle-window\tDöljer eller visar aktuellt sökfönster i förgrunden.-uninstall <sökväg>\tAvinstallera Everything från specificerad sökväg.\r\n-uninstall-client-service\tAvinstallera "Everything" klienttjänst.\r\n-uninstall-desktop-shortcut\tAvinstallera skrivbordsgenvägen.\r\n-uninstall-efu-association\tAvinstallera EFU filassociation.\r\n-uninstall-folder-context-menu\tAvinstallera kontextmenyn.\r\n-uninstall-quick-launch-shortcut\tAvinstallera snabbstartgenvägen.\r\n-uninstall-run-on-system-startup\tTa bort "Everything" autostart.\r\n-uninstall-service\tAvinstallera "Everything"-tjänsten.\r\n-uninstall-start-menu-shortcuts\tAvinstallera "Everything" genvägar från startmenyn.\r\n-uninstall-url-protocol\tAvinstallera URL-protokollet.\r\n-uninstall-user\tAvinstallera användarfiler.\r\n-update\tSpara databasen till disk.\r\n-url <[es:]söksträng>\tAnge söksträngen som en ES: URL.\r\n-verbose\tVisa alla felmeddelanden.\r\n-wholeword\tAktivera matchning av 'Hela ord'.\r\n-ww\tAktivera matchning av 'Hela ord'.
+&Snabbtangent för sökfönster:
+Tryck en ny tangentbordsgenväg för sökfönstret.\nOm det inte finns något befintligt sökfönster, skapas ett nytt.\nTryck bakslag för att rensa.
+&Filter
+Visa filterlista.
+S&ortera efter
+Sortera i resultatlistan.
+&Stigande
+&Fallande
+Visa kommandon som innehåller:
+Sök efter kommandon som innehåller denna text.
+&Filter
+Arbeta med filter.
+&Lägg till i Filter...
+Lägg till aktuell sökning till dina filter.
+&Hantera filter...
+Öppna filterhanteraren.
+Nytt filter
+Redigera filter
+&Namn:
+Matcha &skiftläge
+Matcha &hela ord
+Matcha &sökväg
+Matcha &diakritiska tecken
+&Regex
+&Sök:
+&Nytt
+&Redigera
+&Ta bort
+Flytta &upp
+&Flytta ner
+Hantera filter
+&Importera...
+E&xportera...
+Importera filterfil
+Exportera filterfil
+&Makro:
+&Tangentbordsgenväg:
+Namn för det här filtret
+Matcha eller undanta skiftlägeskänslighet med det här filtret.
+Matcha eller undanta 'Hela ord' med det här filtret.
+Matcha eller undanta sökvägar med det här filtret.
+Matcha eller undanta diakritiska tecken med det här filtret.
+Aktivera eller inaktivera regex med det här filtret.
+Ange söksträngen till det här värdet med det här filtret.
+När den här söksträngen anges, följt av kolon(:), ersätts söksträngen med det här filtrets söksträng.\nTomt = Inget makro.
+Tryck en ny tangentbordsgenväg för det här filtret.\nTryck bakslag för att rensa.
+Filterlista.\nTryck F2 eller dubbelklicka för att redigera ett filter.\nTryck 'Delete' för att ta bort ett befintligt filter.
+Skapa ett nytt filter.
+Redigera det markerade filtret.
+Ta bort det markerade filtret.
+Flytta upp det markerade filtret en position.
+Flytta ner det markerade filtret en position.
+Importera filter från en kommaseparerad CSV-fil.
+Exportera filter till en kommaseparerad CSV-fil.
+&Återställ
+Återställ standardfiltren.
+Alla
+Ljud
+Komprimerade
+Dokument
+Körbara
+Mappar
+Bilder
+Video
+Kom ihåg &filter
+Kom ihåg filterinställningar för det här bokmärket. Aktivera, för specificering av  filterinställningar för det här bokmärket. Inaktivera, för standardinställningar.
+Specificera vilket filter som skall användas när det här bokmärket öppnas.
+Status&fält
+Visa eller dölj statusfältet.
+Komplettera söksträngen automatiskt
+Historik
+Sök i &realtid
+Uppdatera sökresultatet varje gång sökparametrarna ändras.
+&Databasnamn för flera användare
+Använd databasnamnet: "Everything.Computer.User.db".
+Visa sökhistorik
+Visa alla sökhistorik
+&Gå till
+Bläddra i sökhistoriken.
+&Tillbaka
+Gå till föregående sökning.
+&Framåt
+Gå till nästa sökning.
+Autoanpassa resultatlistan
+&Automatisk storleksanpassning av kolumner
+Sökhistorik
+&Aktivera sökhistorik
+Aktivera eller inaktivera sökhistorik.
+&Bevara sökhistoriken i
+dagar
+Bevara sökhistoriken i ett specificerat antal dagar, innan den tas bort.
+&Rensa nu
+Ta bort alla sökhistorik.
+Vill du verkligen ta bort alla sökhistorik nu?\n\nÅtgärden kan inte ångras.
+&Återställ standard
+Återställ alla inställningar på denna sida till standardinställning.
+&Visa alltid sökförslag
+Visa en lista med föreslagna söksträngar när inmatning i sökfältet.
+&Komprimera databasen
+Komprimera databasen när den sparas till disk.\nAktivera komprimering för att förbättra prestanda på långsamma hårddiskar.
+Vill du avbryta aktuell förfrågan?
+Kontextmeny
+Kan inte öppna Everything-tjänsten: %d
+Kan inte skapa Everything-tjänst: %d
+Kan inte öppna tjänsthanteraren: %d
+Kan inte starta Everything-tjänsten: %d
+Kan inte stoppa Everything-tjänsten: %d
+Kan inte ta bort Everything-tjänsten: %d
+Tillåt &snedstreck som sökvägsseparator
+Behandla snedstreck (/) som omvänt snedstreck(\\).
+Everything-tjänst
+Installera eller avinstallera Everything-tjänsten.
+Tjänstp&ort:
+Specificera tjänstens nätverksport för localhost-anslutningar.
+Inställningar för %s kontextmenyposter
+Öppna (Mappar)
+Öppna (Filer)
+Kontextmeny&poster:
+&Återställ standard
+Återställ alla inställningar på denna sida till standardinställning.
+&Visa den här posten
+Visa den här posten i kontextmenyn.
+Visa den här posten i utökade kontextmenyn
+Visa den här posten i kontextmenyn, när Shift-tangenten hålls ner.
+Visa &inte den här posten
+Visa inte den här posten i kontextmenyn.
+&Kommando:
+Kommando för den här kontextmenyposten.\n$exec(argument) Starta programmet med argument.\n$parent(filnamn) Returnerar den överordnade mappen för den specificerade filen eller mappen.\n$pathpart(filnamn) Returnerar den överordnade mappen för den specificerade filen eller mappen.\n$namepart(filnamn) Returnerar namnet på den specificerade filen eller mappen.\n%1 = Valt filnamn.\n$$ = $\n$( = (\n$) = )
+Resultat
+&Återställ standard
+Återställ alla inställningar på denna sida till standardinställning.
+Lagra inställningar och data i %APPDATA%\\Everything
+Lagra inställningar och data i %APPDATA%\\Everything.\nInaktivera datalagring i programmappen (samma mapp som Everything.exe)
+Index för 
+Upp en nivå...
+%s resultat
+%s resultat
+%s till %s av %s resultat
+< Föregående
+Nästa >
+Bind till &gränssnitt:
+Lyssna efter nya anslutningar på en specificerad semikolonseparerad lista över gränssnitt.\nTom = Lyssna på alla gränssnitt.
+$s?{$s - }$t
+V&älj...
+&Serva sidor från:
+Ange mapp att läsa in http-filer från.\nDessa filer måste inte finnas i databasen.\n(Tom = Serverfiler från undermappen HTTP Server i standardmappen för AppData.)
+&Bläddra...
+Bläddra efter HTTP-serverns root-mapp.
+&Standardsida:
+Välj standardsida.\n(Tom = Visa volymlista)
+V&älj...
+Välj standardsida.
+Maximal st&orlek:
+&Återställ standard
+Återställ alla inställningar på denna sida till standardinställning.
+Välj root-mapp för HTTP-servern
+Välj standardsida
+Bind till gränssnitt:
+Lyssna efter nya anslutningar på en specificerad semikolonseparerad lista över gränssnitt.\nTom = Lyssna på alla gränssnitt.
+Maximal st&orlek:
+V&älj...
+&Återställ standard
+Återställ alla inställningar på denna sida till standardinställning.
+Kan inte starta ETP-servern: %s
+Kan inte starta HTTP-servern: %s
+Kan inte ansluta till ETP-servern: %s
+Bortkopplad från ETP-servern: %s
+IP eller värdnamn för ETP-servern
+ETP-serverns portnummer
+ETP-användarnamn.\nTom = Anonym
+ETP-lösenord.
+&Länktyp:
+Välj sökvägsformat.
+C:
+\\\\Server\\C
+\\\\Server\\C$
+ftp://värd/C:
+lyssning misslyckades %d
+bindning misslyckades %d
+anslutning misslyckades %d
+kunde inte hämta adressinfo %d
+Anslutningen stängd av servern
+socket misslyckades %d
+WSAStartup misslyckades %d
+felaktig WSADATA %d %d
+mottagning misslyckades %d
+sändning misslyckades %d
+Anslutningen kunde inte etableras.
+Ogiltigt användarnamn eller lösenord.
+Fillistnamn
+Växla sortering i fillistkolumnen
+Kopiera markeringar till urklipp, som CSV
+Vill du avbryta aktuell sortering?
+Vill du avbryta aktuell inläsning av utökad information?
+Alltid &överst
+Visa detta fönster ovanpå andra fönster.
+&Aldrig
+Tillåta andra fönster att överlappa det här fönstret.
+&Alltid
+Visa alltid detta fönster över alla andra.
+Vid &sökning
+Visa detta fönster över alla andra, vid sökning.
+Kan inte öppna fillistan: %s
+%s hittas inte.
+%s är ingen giltig fillista.
+Kom &ihåg index
+Kom ihåg index för det här bokmärket. Aktivera, för specificering av index för det här bokmärket. Inaktivera, för att lämna index oförändrat.
+&Lokal databas
+Läs in den lokala databasen när det här bokmärket öppnas.
+&Fillista:
+Öppna specificerad fillista när det här bokmärket öppnas.
+Bläddra...
+Välj en fillista.
+ETP-ser&ver:
+Anslut till specificerad ETP-server när det här bokmärket öppnas.
+Länktyp:
+Välj sökvägsformat.
+&Rensa vid sökning
+Rensa resultat och fokus när söksträngen ändras.
+&Aktivera ETP/FTP-server
+Tillåt fjärranvändare att söka och få tillgång till dina mappar och filer, via ETP/FTP-klient.
+&Aktivera HTTP-server
+Tillåt fjärranvändare att söka och få tillgång till dina mappar och filer, via webbläsare.
+Tangentbordsgenvägen &används av:
+En lista med kommandon finns redan kopplad till tangentbordsgenvägen.\nAtt lägga till en ny tangentbordsgenväg kommer att ta bort alla befintliga kortkommandon med samma tangentkombination.
+Kunde inte köra som administratör
+Kunde inte uppdatera Everything-tjänsten: %d
+Löpande uppräkning
+Nyligen ändrad
+Växla sortering i kolumnen för 'Löpande uppräkning'
+Växla sortering i kolumnen för 'Nyligen ändrad'
+Frågar...
+Inkludera USN-Journal i nyligen gjorda &ändringar
+Inkludera alla filer och mappar, i USN-Journalen på den här volymen, i 'Nyligen ändrad'.\nAktivering kan försämra prestanda.
+B
+Körhistorik
+&Aktivera körhistorik
+Aktivera eller inaktivera körhistorik.
+&Spara körhistorik i
+dagar
+Bevara körhistoriken i ett specificerat antal dagar, före borttagning.
+&Rensa nu
+Ta bort alla körhistorik.
+Vill du verkligen ta bort alla körhistorik?\n\nDenna åtgärd kan inte ångras.
+Ange löpande uppräkning
+Löpande uppräkning:
+Ange antalet gånger det här objektet har körts.\nAnge 0 för att ta bort löpande uppräkning.
+Ange löpande uppräkning...
+Ställ in number of times this item has been run.
+Växla sortering i kolumnen för 'Senast använd'
+Hem
+Använd senaste värdet
+Aktiverad
+Inaktiverad
+Matcha &skiftläge:
+Matcha skiftläge när ett nytt sökfönster öppnas.
+Matcha &hela ord:
+Matcha hela ord när ett nytt sökfönster öppnas.
+Matcha &sökväg:
+Matcha sökväg när ett nytt sökfönster öppnas.
+Matcha &diakritiska tecken:
+Match diakritiska tecken när ett nytt sökfönster öppnas.
+Matcha &regex:
+Matcha regex när ett nytt sökfönster öppnas.
+&Sök:
+Anpassa en sökning.
+Använd den här söksträngen när ett nytt sökfönster öppnas.
+&Filter:
+Använd det här filtret när ett nytt sökfönster öppnas.
+Sor&tera:
+Använd den här sorteringen när ett nytt sökfönster öppnas.\nEndast namn, Löpande uppräkning eller Senast ändrad kommer att användas för sortering med det senaste värdet.
+&Index:
+Använd detta index när ett nytt sökfönster öppnas.
+Fil&lista:
+Använd den här fillistan när ett nytt sökfönster öppnas.
+&Bläddra...
+Bläddra efter en fillista.
+&ETP-server:
+Anslut till en ETP-server när ett nytt sökfönster öppnas.
+Län&ktyp:
+Specificera länktyp.
+Anpassat
+Lokal databas
+Fillista
+ETP-server
+&Återställ standard
+Återställ alla inställningar på denna sida till standardinställning.
+&Hem
+Öppna hemsidan.
+Matcha &hela filnamnet när jokertecken används
+Vid inaktivering kan jokerteckenmatchning förekomma var som helst i filnamnet. Använd wholefilename: eller nowholefilename: för att åsidosätta detta.
+Datum körd
+Växla "Datum körd"
+K&ör som administratör
+Kör Everything som Administratör.\nTjänsten "Everything" behövs inte vid körning som administratör.\nVarning! Vid aktivering kommer även program, som startas från "Everything", att köras som administratör.\nKräver omstart.
+Växla &LTR/RTL
+Växla textriktning i resultlistan, mellan vänster till höger och höger till vänster.
+Åtkomst nekad! Installera Everything-tjänsten, eller kör som administratör för att indexera den här volymen.
+"Everything" kräver administrativa privilegier för att indexera NTFS-volymer. Kör som administratör eller installera Everything-tjänsten för att indexera NTFS-volymer.
+Välj ett alternativ:
+Kör som &administratör
+Installera Everything-&tjänsten
+&Indexera inte NTFS-volymer
+&Detaljerad lista
+Visar information om varje objekt i fönstret.
+&Medelstora ikoner
+Visar objekt med medelstora ikoner.
+&Stora ikoner
+Visar objekt med stora ikoner..
+E&xtra stora ikoner
+Visar objekt med extra stora ikoner..
+Miniatyrinläsnings&prioritet:
+Trådens prioritet för inläsning av ikoner.
+Vänster utökad
+Höger utökad
+Fokusera vänster utökad
+Fokusera höger utökad
+Het
+Het (Färgmarkerad)
+Het markerad
+Het markerad (Färgmarkerad)
+&Ta bort
+Ta bort markerad nedkopplade NTFS-volym från listan.
+TB
+PB
+&Överordnad operatör:
+Högre OR överordnad: A B | C D = A (B | C) D\nHögre AND överordnad: A B | C D = (A B) | (C D)
+OR > AND
+AND > OR
+Hovring över miniatyr
+Hovring över miniatyr (Färgmarkerad)
+Öppna objekt med:
+Öppna ett objekt med enkel- eller dubbelklick.
+Använd systeminställning
+Enkelklick
+Dubbelklick
+Stryk under ikontitel:
+Specificera när ikontitlar skall strykas under. Öppna med enkelklick, måste aktiveras.
+Använd systeminställning
+Alltid
+Aldrig
+Vid hovring
+Helradsmarkering
+Objekt markeras över hela raden.
+Indexerar %s...
+Vill du verkligen ta bort den här filen permanent?\n\n%s
+Fel %d. Kunde inte ta bort:\n%s\n\nVill du försöka igen?
+ReFS
+&Ta bort
+Ta bort markerad nedkopplade ReFS-volym från listan.
+&Lokala ReFS-volymer:
+Markera en volym för att ändra dess värden.
+Inkludera &endast:
+Semikolonseparerad lista över mappar på denna volym, att inkludera.\nTom = Inkludera alla mappar.
+Inställningar för markerad lokal ReFS-volym
+Inställningar för %s
+Inkludera nya &flyttbara volymer automatiskt
+Everything bygger om databasen för att inkludera nya flyttbara volymer.
+Inkludera nya fa&sta volymer automatiskt
+Everything bygger om databasen för att inkludera en ny stationär volym.
+Aktivera &USN-journal
+Aktivera/Inaktivera Update Sequence Number (USN) Journal på den här volymen.
+Maximal &storlek:
+Maxstorlek för ändringsjournal i kilobyte.
+Allokerings&delta:
+Storlek på den minnesallokering som läggs till i slutet och tas bort från ändringsjournalens början, i kilobyte.
+&Inkludera i databasen
+Inkludera volymen i Everythings databas.
+&Övervka ändringar
+Övervaka ändrade filnamn på den här volymen.
+Åtkomst nekad: Installera Everything-tjänsten eller kör programmet som administratör för att indexera denna volym.
+Inkludera USN-journal i nya &ändringar
+Inkludera alla filer och mappar i USN-journalen för den här volymen, i nyaändringar.\nAktivering kan påverka "Everythings" uppstartsprestanda negativt.
+&Förhandsgranska
+Visar/Döljer förhandsgranskningspanelen.
+Förhandsgranskning
+Visa st&orlek i statusfältet
+Visar sökresultatets sammanlagda filstorlek i statusfältet. Storleksindexering måste vara aktiverat. Aktivering påverkar Everythings prestanda negativt.
+Fokusera högst antal körningar
+Fokusera senaste körning
+Sortera efter namn.
+Sortera efter sökväg.
+Sortera efter storlek.
+Sortera efter filtillägg.
+Sortera efter typ.
+Sortera efter 'Senast ändrad'.
+Sortera efter 'Skapad'.
+Sortera efter attribut.
+Sortera efter fillistnamn.
+Sortera efter antal körningar.
+Sortera efter 'Nyligen ändrad'.
+Sortera efter 'Datum senast använd'.
+Sortera efter 'Datum körd'.
+Sortera i stigande ordning.
+Sortera i fallande ordning.
+&Process update directory notifications
+Rescan the folder, subfolders and files after receiving an update directory notification.\nAn update directory nofication will occur after too many changes have been made.\nEnabling may reduce folder indexing performance.
+&Övervaka ändringar
+Uppdaterar fillistan om den har ändrats.
+Inställningar för %s
+Inställningar för markerad fillista
+Organisera sökhistorik
+Sök:
+Filtrera listan efter sökning.
+En lista över alla tidigare sökningar.
+&Öppna
+Öppna aktuell markering.
+&Ta bort
+Ta bort markerat.
+Ta bort &alla
+Ta bort alla sökningar.
+&Importera...
+Importera sökningar från en csv-fil. Befrintliga sökningar kommer att uppdateras.
+&Exportera...
+Exportera sökningar till en Kommaseparerade Värden-fil.
+Sök
+Antal sökningar
+Senaste sökningsdatum
+Importera sökhistorik
+Exportera sökhistorik
+Visa &all historik
+Öppnar sökhistorikhanteraren.
+Indexera filstorlek
+Lagra och underhåll storleksinformation för filer i index. Kräver %d byte extra minne för varje fil.
+Indexera mappstorlek
+Lagra och underhåll storleksinformation för mappar i index. Aktivering kan påverka Everythings prestanda negativt. Kräver %d byte extra minne för varje mapp.
+Indexera 'Skapad'
+Lagra och underhåll information on när filer och mappar skapats, i index. Kräver %d byte extra minne för varje fil och mapp.
+Indexera 'Senast ändrad'
+Lagra och underhåll information on när filer och mappar ändrats, i index. Kräver %d byte extra minne för varje fil och mapp.
+Indexera 'Senast använd'
+Lagra och underhåll information on när filer och mappar använts, i index. Kräver %d byte extra minne för varje fil och mapp.
+Indexera attribut
+Lagra och underhåll attributinformation för filer och mappar, i index. Kräver %d byte extra minne för varje fil och mapp.
+Snabb sortering efter storlek
+Tillåter omedelbar sortering efter storlek. Kräver %d byte extra minne för varje fil och mapp.
+Snabb sortering efter 'Skapad'
+Tillåter omedelbar sortering efter 'Skapad'. Kräver %d byte extra minne för varje fil och mapp.
+Snabb sortering efter 'Senast ändrad'
+Tillåter omedelbar sortering efter 'Senast ändrad'. Kräver %d byte extra minne för varje fil och mapp.
+Snabb sortering efter 'Senast använd'
+Tillåter omedelbar sortering efter 'Senast använd'. Kräver %d byte extra minne för varje fil och mapp.
+Snabb sortering efter attribut
+Tillåter omedelbar sortering efter 'Attribut'. Kräver %d byte extra minne för varje fil och mapp.
+Snabb sortering efter sökväg
+Tillåter omedelbar sortering efter sökväg. Kräver %d byte extra minne för varje fil och mapp.
+Snabb sortering efter filtillägg
+Tillåter omedelbar sortering efter filtillägg. Kräver %d byte extra minne för varje fil och mapp.
+Byt namn
+Gammalt for&mat:
+Format för att matcha gamla filnamn.\n%0-%9 = Matchar noll eller flera tecken och lagrar matchad sträng i variabel 0-9\n%% = Bokstavlig %
+Nytt &format:
+Format för nya filnamn.\n%0-%9 = Ersatt med lagrad variabel 0-9.\n%% = Bokstavlig %
+&Gamla filnamn:
+Lista med ursprungliga filnamn.
+&Nya filnamn:
+Lista med nya filnamn genererade från det nya formatet.
+Fel %d. Kunde inte namnändra:\n%s\ntill:\n%s\n\nVill du försöka igen?
+<Gammalt filnamn matchar inte gammalt format>
+<Dubblett på nytt filnamn>
+&Avancerat sök...
+Utför komplexa sökningar, som att söka efter filinnehåll, storlekar, datum och typ.
+Avancerat sök
+Skiftlägeskänslig
+Matcha eller ignorera skiftläge.
+Matcha hela ord
+Matcha ord var som helst, eller endast hela ord.
+Matcha diakritiska tecken
+Matcha eller ignorera accentmarkörer.
+till
+Filnamn innehållandes...
+&alla dessa ord:
+Använd mellanslag för att separera ord.\nAnvänd * för att matcha noll eller flera tecken\nAnvänd ? för att matcha ett enkeltecken.
+den &exakta frasen:
+Mellanslag inkluderas i sökningen.
+något av dessa &ord:
+Använd mellanslag för att separera ord.
+&inget av dessa ord:
+Använd mellanslag för att separera ord.
+Ett ord eller en fras &i filen:
+Söker ordet eller frasen i filinnehållet.
+Filinnehållet är inte indexerat. Kombinera med andra filter för bästa resultat.
+Innehållstyp:
+Automatisk identifiering
+ANSI
+UTF-8
+UTF-16
+UTF-16 big endian
+Automatisk identifiering försöker läsa filinnehållet med associerat IFilter.\nUTF-8 används om associerat IFilter saknas.
+&Finns i:
+Begränsar resultatet till specifik sökväg.
+Bl&äddra...
+Bläddra efter sökväg...
+Finns i
+Inkludera undermappar
+Inkluderar undermappar i den genomsökta mappen.
+&Senast ändrad:
+Start- och slutdatum för tidsstämpeln 'Senast ändrad'.\nLämna bägge fälten tomma för att genomsöka alla filer.\nAnge endast startdatum för att söka efter filer ändrade vid, eller efter ett specifikt datum.\nAnge endast slutdatum för att söka efter filer ändrade vid, eller före ett specifikt datum.\nAnge både start- och slutdatum för att söka inom ett datumintervall.
+Tidsstämpeln 'Senast ändrad', är inte indexerad. Kombinera med andra filter för bästa resultat, eller aktivera indexering av 'Senast ändrad'.
+Skapad:
+Start- och slutdatum för tidsstämpeln 'Skapad'.\nLämna bägge fälten tomma för att genomsöka alla filer.\nAnge endast startdatum för att söka efter filer skapade vid, eller efter ett specifikt datum.\nAnge endast slutdatum för att söka efter filer skapade vid, eller före ett specifikt datum.\nAnge både start- och slutdatum för att söka inom ett datumintervall.
+Tidsstämpeln 'Skapad', är inte indexerad. Kombinera med andra filter för bästa resultat, eller aktivera indexering av 'Skapad'.
+Senast använd:
+Start- och slutdatum för tidsstämpeln 'Senast använd'.\nLämna bägge fälten tomma för att genomsöka alla filer.\nAnge endast startdatum för att söka efter filer använda vid, eller efter ett specifikt datum.\nAnge endast slutdatum för att söka efter filer använda vid, eller före ett specifikt datum.\nAnge både start- och slutdatum för att söka inom ett datumintervall.
+Tidsstämpeln 'Senast använd', är inte indexerad. Kombinera med andra filter för bästa resultat, eller aktivera indexering av 'Skapad'.
+Nyligen ändrad:
+Start- och slutdatum för tidsstämpeln 'Nyligen ändrad'.\nLämna bägge fälten tomma för att genomsöka alla filer.\nAnge endast startdatum för att söka efter filer ändrade vid, eller efter ett specifikt datum.\nAnge endast slutdatum för att söka efter filer ändrade vid, eller före ett specifikt datum.\nAnge både start- och slutdatum för att söka inom ett datumintervall.
+&Filter:
+Sök med ett fördefinierat filter.
+&Typ:
+Sök efter en filtyp eller begränsa sökningen till endast mappar.
+(Alla filer och mappar)
+Alla filtyper
+Filer utan filtillägg
+Mappar
+Tomma mappar
+Rotmappar
+F&iltillägg:
+Sök efter lista med filtillägg.\nSeparera filtilläggen med semikolon (;).
+&Storlek:
+Start- och slutstorlek.\nLämna bägge fälten tomma för att genomsöka alla filer.\nAnge endast startstorlek för att söka efter filer med exakt storlek eller större.\nAnge endast slutstorlek för att söka efter filer med exakt storlek eller mindre.\nAnge både start- och slutstorlek för att söka inom ett storleksintervall.
+Storleken är inte indexerad. Kombinera med andra filter för bästa resultat, eller aktivera indexering av storlek.
+Byte
+KB
+MB
+GB
+Välj storleksformat.\nKB = 1024 bytes.\nMB = 1024 KB.\nGB = 1024 MB.\n
+Attri&but:
+Arkiv
+Komprimerad
+Mapp
+Krypterad
+Dold
+Ej innehållsindexerad
+Referenspunkt
+Normal
+Offline
+Postsegment
+Skrivskydd
+System
+Temporär
+Enhet
+Check the desired attributes.\nLeave alla attributes unchecked to search for alla files.\n
+This information is not indexed and will take some time to gather, combine with other filters for the best performance or enable indexing of this information.
+Matcha detta &reguljära uttryck:
+Sök efter ett grundläggande reguljärt uttryck.\nSe 'Hjälp -> Regex-syntax' för mer information.\n
+Filna&mnslängd:
+Längden på filnamnet i antal tecken.
+Inkludera sökväg
+Använd längden på fullständig sökväg och filnamn.
+Ma&ppnivå:
+Mappnivå räknat från rotmappen.
+Antal k&örningar:
+Det antal gånger som filen eller mappen har öppnats i "Everything".
+Senast körd:
+Start- och slutdatum för 'Senast körd'.\nLämna bägge fälten tomma för att genomsöka alla filer.\nAnge endast startdatum för att söka efter filer körda vid, eller efter ett specifikt datum.\nAnge endast slutdatum för att söka efter filer körda vid, eller före ett specifikt datum.\nAnge både start- och slutdatum för att söka inom ett datumintervall.
+Mappar med en &undermapp eller ett filnamn innehållandes:
+Söker mappar som innehåller en mapp eller fil med specificerat filnamn.
+Mappar med så här många undermappar och filer:
+Söker mappar med specificerat antal undermappar och filer.
+Mappar med så här många filer:
+Söker mappar med specificerat antal filer.
+Mappar med så här många undermappar:
+Söker mappar med specificerat antal undermappar.
+Duplicerad:
+Namn
+Senast ändrad
+Skapad
+Senast använd
+Storlek
+Attribut
+Sök duplicerade filer och mappar.\nDetta söker filer och mappar i hela index (inte aktuella result).\nSök dubbletter med filtillägg och typ, för bästa resultat.
+Dubblettalternativen fungerar endast för information som är indexerad och har snabbsortering aktiverad.
+Filnamn för fillista inneh&ållandes:
+Sök filer och mappar som finns i en indexerad fillista där fillistans filnamn matchar denna sökning.
+Sö&k efter en fillista:
+Sök efter en lista med filnamen från en textfil eller en "Everything" fillista.\nVarje fil eller mapp måste vara skrivet med fullständigt namn på en egen rad i textfiler.\nFilnamn kan innehålla omvänt snedstreck (\\) för att inkludera fullständig sökväg och filnamn.
+Bläddra...
+Bläddra efter en fillista...
+Bläddra efter fillista
+Öka miniatyrstorleken
+Minska miniatyrstorleken
+Donera
+Hjälp till och stöd framtida utveckling av "Everything".
+https://www.voidtools.com/donate/
+Sök med Everything...
+Kopiera namn till Urklipp
+Kopierar endast filnamn till Urklipp.
+Öppna markerat utan att stänga Everything
+Ta bort offline-&volymer automatiskt
+Tar automatiskt bort inkluderade volymer från index när de kopplas bort från nätet.
+Ta bort offline-&volymer automatiskt
+Tar automatiskt bort inkluderade volymer från index när de kopplas bort från nätet.
+Het inaktiv markerad
+Het inaktiv markerad (Färgmarkerad)
+Kom ihåg &vy:
+Kom ihåg vyn för det här bokmärket. Aktivera detta för att läsa in aktuell vy när bokmärket öppnas. Inaktivera för att använda standardvy.
+Ange vilken vy, bokmärket skall öppnas med.
+Detaljerad lista
+Ikoner (%d x %d)
+Ikoner (%d x %d) (Mededelstora)
+Ikoner (%d x %d) (Stora)
+Ikoner (%d x %d) (Extra stora)
+Kom ihåg &sökinställning:
+Kommer ihåg sökinställning från detta bokmärke. Aktivera för att specificera sökningen i detta bokmärke. Inaktivera för att lämna sökinställningarna oförändrade, när detta bokmärke öppnas.
+Re&digera...
+Ändra markerat, undantaget mapp eller filter.
+Öppna mest körd
+Kunde inte spara inställningar.\n\nVill du spara inställningar och data i %APPDATA%\\Everything?
+Aktivera för att spara sökhistoriken ett specificerat antal dagar.\nInaktivera för att bevara sökhistoriken för alltid.
+Aktivera för att spara körhistoriken ett specificerat antal dagar.\nInaktivera för att bevara körhistoriken för alltid.
+Indexera nyligen gjorda ändringar
+Bevara en lista över ändringar i Everythings databas.\nTillåter sökning och sortering efter 'Nyligen ändrad'.\nAktivering kan reducera Everythings prestanda.\nIndexering av 'Nyligen ändrad' liknar indexering av 'Senast ändrad' bortsett fån att endast de nyligen ändrade filerna indexeras.\n
+Fler sökalternativ:
+Inkludera fler sökalternativ i slutet av avancerat sök.
+Sortera alla sökhistorik efter:
+Vid klick i sökredigeringens rullgardinslista, visas alla sökresultat efter denna sorteringstyp.
+Sökdatum
+Antal sök
+Sök
+Ersätt
+En lista över filnamn.\nVarje rad representerar en fil.\nAntalet rader måste matcha det inledande antalet filer.
+&Ersätt...
+Sök och ersätt text.
+Kopiera till &mapp...
+Kopiera markerade filer till annan plats.
+&Flytta till mapp...
+Flytta markerade filer till annan plats.
+Kopiera till
+Flytta till
+Förhandsgranska
+Fokusera förhandsgranskning
+&Licens
+Licens - Everything
+\r\nEverything\r\n\r\n\tCopyright (c) 2005-2016 David Carpenter\r\n\t\r\n\tPermission is hereby granted, free of charge, to any person obtaining a copy of\r\n\tthis software and associated documentation files (the "Software"), to deal in \r\n\tthe Software without restriction, including without limitation the rights to \r\n\tuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\r\n\tof the Software, and to permit persons to whom the Software is furnished to do\r\n\tso, subject to the following conditions:\r\n\t\r\n\tThe above copyright notice and this permission notice shall be included in all\r\n\tcopies or substantial portions of the Software.\r\n\t\r\n\tTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR \r\n\tIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, \r\n\tFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE \r\n\tAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER \r\n\tLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, \r\n\tOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE \r\n\tSOFTWARE.\r\n\r\nPerl-Compatible Regular Expressions\r\n\r\n\tCopyright (c) 1997-2012 University of Cambridge\r\n\t\r\n\tRedistribution and use in source and binary forms, with or without\r\n\tmodification, are permitted provided that the following conditions are met:\r\n\t\r\n\t* Redistributions of source code must retain the above copyright notice,\r\n\t  this list of conditions and the following disclaimer.\r\n\t\r\n\t* Redistributions in binary form must reproduce the above copyright\r\n\t  notice, this list of conditions and the following disclaimer in the\r\n\t  documentation and/or other materials provided with the distribution.\r\n\t\r\n\t* Neither the name of the University of Cambridge nor the names of its\r\n\t  contributors may be used to endorse or promote products derived från\r\n\t  this software without specific prior written permission.\r\n\t\r\n\tTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"\r\n\tAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\r\n\tIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\r\n\tARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\r\n\tLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\r\n\tCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\r\n\tSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\r\n\tINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\r\n\tCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\r\n\tARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\r\n\tPOSSIBILITY OF SUCH DAMAGE.\r\n
+Skiftläges&känslig
+Matcha skiftläge eller ignorera det.\nDet genererade gamla formatet är alltid skiftlägeskänslig.
+&Regex
+Aktivera Regular Expression.\nGammalt format regenereras vid växling.
+Regular Expression för att matcha gamla filnamn.\nAlla träffar i filnamnet ersätts.\n
+Filnamn som matchar uttrycket i det gamla formatet, ersätts med detta uttryck.\nÄndring av det nya formatet, genererar nya filnamn.\n
+%s [Updating]
+&Vy:
+Använd denna vy när nytt sökfönster öppnas.
+Avanc&erat
+Innehåller avancerade kommandon.
+Avancerad kopiera till &mapp...
+Kopiera markerade filer till annan plats.
+Avancerad fl&ytta till &mapp...
+Flytta markerade filer till annan plats.
+Buffert&storlek:
+Buffertstorleken för att lagra ändrigar i denna mapp, undermappar och filer.\nÄndringar kommer att missas om Everything inte kan bearbeta bufferten snabbt nog.\nNätverksdiskar begränsas till 64 KB.
+Skanna om, vid full &buffert
+Skanna om hela mappen, undermappar och filer om ändringsbufferten är full, på grund av för många ändringar på för kort tid.
+Bläddra efter mapp
+Bläddra efter mapp...
+(.*?) Matcha och spara fritt antal tecken (lazy)
+(.*)  Matcha och spara fritt antal tecken (greedy)
+.    Alla enkeltecken
+*    Noll eller fler gånger
++    En eller fler gånger
+^    Början av filnamn
+$    Slutet av filnamn
+\\b   Ordgräns
+[ ]  Valfritt enkeltecken i uppsättningen
+[^ ] Alla tecken som inte finns i uppsättningen
+|    Eller
+\\    Kommentera bort specialtecken
+( )  Spara matchande underuttryck
+Hjälp...\tF1
+\\0   Text matchad i gammalt format
+\\%d   Sparad matchning %d
+Hjälp...\tF1
+%%%d   Matcha fritt antal tecken och spara matchningen i variabeln %d
+%%   Matcha en enkelbokstav %
+%%%d   ersätt med sparad matchning i variabeln %d
+$pathpart(x)   sökvägsdel av x
+$strippath(x)   Ta bort sökvägsdelen av x
+$striproot(x)   Ta bort root av x
+$uppercase(x)   Konvertera x till VERSALER
+$lowercase(x)   Konvertera x till gemener
+$titlecase(x)   Konvertera x till inledande versal i varje ord
+%%   En enkelbokstav %
+$$   En enkelbokstav $
+$(   En enkelbokstav (
+$)   En enkelbokstav )
+\0
+\0
+\0
+\0
+Öppna senast körd
+Offline-disk
+%S %S
+Gammalt &format:
+Format för att matcha gamla fullständiga sökvägar och filnamen.\nFullständig sökväg och filnamn matchas
+Nytt for&mat:
+Format för nya filnamn.\nBara filnamn som matchar det gamla formatet flyttas eller kopieras.\nFörändring av nya formatet skapar nya filnamn.
+&Gamla filnamn:
+Lista över ursprungliga sökvägar och filnamn.
+&Nya filnam:
+Lista över sökvägar och filnam genererade i det nya formatet.
+\0
+Organize Colu&mns...
+Organize Columns
+&Add...
+Select a new column type to add to the list.
+Remo&ve
+Ta bort the selected column type från the list.
+Move &Up
+Move the selected column type up one position.
+&Move Down
+Move the selected column type down one position.
+Add &Columns...
+&Sök:
+Skriv in det delvisa egenskapsnamnet för att filtrera resultat.
+Name
+Type
+Canonical Name
+Select Property
+Sort by {{NAME}}.
+Integrity Stream
+No Scrub Data
+&Match Prefix
+Match only the start of words.
+PREFIX
+Match Suffi&x
+Match only the end of words.
+SUFFIX
+I&gnore Punctuation
+Toggles the search to match or ignore punctuation marks and symbols in filnamn.
+!PUNC
+Ign&ore White-space
+Toggles the search to match or ignore white-space characters in filnamn.
+!SPACE
+Saving Everything database to disk.
+Rescanning: {{PATH}}
+Loading recent changes...
+Loading run history...
+Paste &Without Punctuation
+Hist&ory
+Contains commands for browsing search history.
+&Randomize
+Randomize the result list.
+Opens With
+Width
+Height
+Dimensions
+Aspect Ratio
+Bit Depth
+Length
+Audio Sample Rate
+Audio Channels
+Audio Bits Per Sample
+Audio Bit Rate
+Audio Format
+File Signature
+Title
+Artist
+Album
+Year
+Comment
+Track
+Genre
+Frame Rate
+Video Format
+Video Bit Rate
+Rating
+Tags
+MD5
+SHA-1
+SHA-256
+CRC-32
+Size on Disk
+Description
+Version
+Product Name
+Product Version
+Company
+Kind
+Name Length
+Full Path Length
+Subject
+Authors
+Date Taken
+Software
+Date Acquired
+Copyright
+Image ID
+Horizontal Resolution
+Vertical Resolution
+Compression
+Resolution Unit
+Color Representation
+Compressed Bits Per Pixel
+Camera Maker
+Camera Model
+F-Stop
+Exposure Time
+ISO Speed
+Exposure Bias
+Focal Length
+Max Aperture
+Aperture
+Metering Mode
+Subject Distance
+Flash Mode
+Flash Energy
+35mm Focal Length
+Lens Maker
+Lens Model
+Flash Maker
+Flash Model
+Camera Serial Number
+Contrast
+Brightness
+Light Source
+Exposure Program
+Saturation
+Sharpness
+White Balance
+Photometric Interpretation
+Digital Zoom
+Exif Version
+Latitude
+Longitude
+Altitude
+Subtitle
+Total Bit Rate
+Director
+Producer
+Writer
+Publisher
+Content Provider
+Date Encoded
+Encoded By
+Author URL
+Promotion URL
+Offline Availability
+Offline Status
+Shared With
+Owner
+Computer
+Album Artist
+Parental Rating Reason
+Composer
+Conductor
+Group Description
+Mood
+Part of Set
+Initial Key
+Beats Per Minute
+Protected
+Part of a Compilation
+Parental Rating
+Period
+People
+Category
+Content Status
+Document Content Type
+Page Count
+Word Count
+Character Count
+Line Count
+Plain Text Line Count
+Paragraph Count
+Template
+Scale
+Links Dirty
+Language
+Last Author
+Revision Number
+Version Number
+Manager
+Date Content Skapad
+Date Saved
+Date Printed
+Total Editing Time
+Original Filename
+Date Released
+Slide Count
+Note Count
+Hidden Slide Count
+Presentation Format
+Trademarks
+Display Name
+Name Length in UTF-8 Bytes
+Full Path Length in UTF-8 Bytes
+Child Count
+Child Folder Count
+Child File Count
+Child Count From Disk
+Child Folder Count From Disk
+Child File Count From Disk
+Folder Depth
+Total Size
+Total Size On Disk
+Date Changed
+Hard Link Count
+Delete Pending
+Is Directory
+Alternate Data Stream Count
+Alternate Data Stream Names
+Total Alternate Data Stream Size
+Total Alternate Data Stream Size On Disk
+Compressed Size
+Compression Format
+Compression Unit Shift
+Compression Chunk Shift
+Compression Cluster Shift
+Compression Ratio
+Reparse Tag
+Remote Protocol
+Remote Protocol Version
+Remote Protocol Flags
+Logical Bytes Per Sector
+Physical Bytes Per Sector For Atomicity
+Physical Bytes Per Sector For Performance
+Effective Physical Bytes Per Sector For Atomicity
+File Storage Info Flags
+Byte Offset For Sector Alignment
+Byte Offset For Partition Alignment
+Alignment Requirement
+Volume Serial Number
+File ID
+Frame Count
+Cluster Size
+Sector Size
+Available Free Disk Size
+Free Disk Size
+Total Disk Size
+\0
+Maximum Component Length
+File System Flags
+File System
+Orientation
+End Of File
+Short Name
+Short Full Path
+Encryption Status
+Hard Link Filenames
+Index Type
+Drive Type
+Binary Type
+Regular Expression Match 0
+Regular Expression Match 1
+Regular Expression Match 2
+Regular Expression Match 3
+Regular Expression Match 4
+Regular Expression Match 5
+Regular Expression Match 6
+Regular Expression Match 7
+Regular Expression Match 8
+Regular Expression Match 9
+Sibling Count
+Sibling Folder Count
+Sibling File Count
+Index Number
+Shortcut Target
+Out of Date
+Incur Seek Penalty
+Maker Note
+Related Sound File
+Shutter Speed
+Transcoded For Sync
+Case Sensitive Dir
+Date Indexed
+Name Frequency
+Size Frequency
+Extension Frequency
+Regular Expression Matches 1-9
+URL
+Full Path
+Parent File ID
+SHA-512
+SHA-384
+CRC-64
+First Byte
+First 2 Bytes
+First 4 Bytes
+First 8 Bytes
+First 16 Bytes
+First 32 Bytes
+First 64 Bytes
+First 128 Bytes
+Last Byte
+Last 2 Bytes
+Last 4 Bytes
+Last 8 Bytes
+Last 16 Bytes
+Last 32 Bytes
+Last 64 Bytes
+Last 128 Bytes
+Byte Order Mark
+Volume Label
+File List Full Path
+Display Full Path
+Parse Name
+Parse Full Path
+Stem
+Shell Attributes
+Is Folder
+Valid UTF-8
+Stem Length
+Extension Length
+Path Length
+Date Modified Time
+Date Skapad Time
+Date Accessed Time
+Date Modified Date
+Date Skapad Date
+Date Accessed Date
+Parent Name
+Reparse Target
+Descendant Count
+Descendant Folder Count
+Descendant File Count
+Icon
+Thumbnail
+Content
+-
+&Statistics
+Show index statistics.
+Statistics
+Paste with OR newlines
+&Ta bort Kolumn
+&Find...
+Find text in filnamn.
+Find Previous
+&Apply
+Find &Next
+Find the next file or folder that matches the current find criteria.
+Sök Kolumn Värde
+Use default show setting.
+&Go To...
+Go to a specific file or folder number.
+Advanced &Sort...
+Show the advanced sort dialog where you can select primary, secondary and tertiary sort orders.
+Properties
+Öppna "Everything" från es: URLs.\nIndeterminate = partially installed.
+Menu Bar
+Shows or hides the main menu bar. If hidden, it can be restored by right-clicking the toolbar or title bar.
+Copy as &TSV
+TXT Tab Separated Values
+T&heme
+Contains commands for changing the theme of this window.
+&User Default
+Use the system default theme.
+&Standard
+Use the standard theme.
+&Dark
+Use the dark theme.
+&Index
+Contains commands for working with indexes.
+Find Filter...
+Next Filter
+Previous Filter
+FAT
+Network Drives
+Are you sure you want to permanently delete this folder?\n\n{{FILENAME}}
+Everything Properties
+Audio
+Content
+Document
+Exif
+File
+ID3
+Index
+IPTC
+Image
+Program
+Sök
+Shortcut
+Video
+Volume
+Vorbis Comment
+XMP
+Windows Property System
+Set File &Time...
+Ställ in date modified, date created and/or the date accessed information for the selected file(s).
+Paste literal space
+Network Indexes
+&Undo
+&Undo Move
+&Undo Copy
+&Undo Delete
+&Undo Rename
+Undo the previous file action.
+Undo move of {{OLD_FILENAME}} to {{NEW_PATH}}
+Undo copy of {{OLD_FILENAME}} to {{NEW_PATH}}
+Undo delete of {{FILENAME}}
+Undo rename of {{OLD_FILENAME}} to {{NEW_FILENAME}}
+&Ångra
+&Ångra Flytt
+&Ångra Kopiera
+&Ångra Borttagning
+&Ångra Namnbyte
+Ångra föregående filhandling.
+Ångra flytt av {{NEW_FILENAME}} till {{OLD_PATH}}
+Ångra kopiering av {{NEW_FILENAME}} till {{OLD_PATH}}
+Ångra borttagning av {{FILENAME}}
+Ångra namnbyte från {{NEW_FILENAME}} till {{OLD_FILENAME}}
+Undo Hist&ory...
+Show alla undo history and optionally undo multiple actions.
+Copyright © {{YEAR}} voidtools
+Index &Journal...
+Show alla changes to the index.
+Enable Result &Omissions
+Hide omitted files and folders från the search results.
+Rensa Result Omissio&ns
+Randomize
+Content
+Close Pane
+&Update Indexes
+Monitor indexes for changes and update results.
+&Pause Updates
+Keep monitoring indexes for changes and only update results when unpaused.
+&Stop Updating
+Stop monitoring indexes for changes. Changes to FAT volumes, network drives and folder indexes can be missed while stopped.
+Up&date Indexed Properties
+Read properties från disk.
+Pause Property Inde&xing
+Stop reading properties från disk.
+&Other...
+Select a property to sort by.
+&Mix Files and Folders
+Sort files and folders together.
+Find {{NAME}} &Duplicates
+Plug-ins
+Acce&nt color:
+Define an accent color to highlight this item.
+B
+Source Date Changed
+ANSI Content
+UTF-8 Content
+UTF-16 Content
+UTF-16BE Content
+Text/Plain Content
+&Scale:
+The size of windows, controls and fonts.\nRequires restart.
+%
+(Use &default show)
+Omit
+Add the current markering to the result omission list.
+Omit Extension
+Add the extension of the currently selected file to the result omission list.
+Ta bort Result Omission
+Ta bort the current markering från the result omission list.
+Metadata
+File
+Index
+Content
+Volume
+Organize Result O&missions...
+Manage the result omission list.
+Sök
+Property System
+&Rescan
+Contains commands for rescanning FAT volumes, network drives and folder indexes.
+Rescan All
+Rescan alla FAT volumes, network drives and folder indexes.
+Preview
+Automatically run "Everything" when you log on to Windows.\nUnchecked = disabled.\nTick-checked = enabled.\nIndeterminate = partially installed.
+Hot Item
+Hot Item Parent
+Select
+Select the item: {{FILENAME}}
+Toggle Select
+Deselect
+Copy Kolumn Värde
+Copy the {{PROPERTY}} från: {{FILENAME}}
+Öppna: {{FILENAME}}
+Sök for the {{NAME}}.
+Explore: {{FILENAME}}
+Sök for the {{NAME}} från: {{FILENAME}}
+Copy the name: {{FILENAME}}
+Copy the path: {{FILENAME}}
+Copy the full path: {{FILENAME}}
+Omit: {{FILENAME}}
+Omit extension: {{EXTENSION}}
+Cut the item: {{FILENAME}}
+Copy the item: {{FILENAME}}
+Paste into: {{FILENAME}}
+Delete: {{FILENAME}}
+Rename: {{FILENAME}}
+Display the properties for: {{FILENAME}}
+Network Drive
+Advanced Rena&me...
+Rename multiple files.
+Senaste Fil Listor
+Öppna en nyligen öppnad fil lista.
+Move Filter Bar to &Left
+Move Filter Bar to &Right
+Import and Export &Inställningar...
+Backup, restore or reset inställningar.
+Find Sök History...
+Find and restore a previous search.
+Find Bookmark...
+Next Bookmark
+Previous Bookmark
+Focus Next Kolumn
+Focus Previous Kolumn
+ID
+Date
+Action
+Name
+Path
+New Name
+New Path
+Size
+Date Modified
+Date Skapad
+Date Accessed
+Attributes
+Parent Date Modified
+New Parent Date Modified
+&Run History...
+Organize the history of files and folders öppnad in Everything.
+Switch to new search tabs i&mmediately
+When opening a search in a ny flik, switch to it immediately.
+Menu
+Toolbar
+Sök Edit
+Filter Bar
+Header
+Result List
+Status Bar
+Preview
+&Debug
+Contains commands for debugging Everything.
+Copy Hot Kolumn Värde
+Copy the {{PROPERTY}} to the clipboard.
+Shows or hides the debug console.
+Previous Item
+Next Item
+Focus Previous Item
+Focus Next Item
+Previous Item Extend
+Next Item Extend
+Focus Previous Item Extend
+Focus Next Item Extend
+Copy Path With Quotes
+Copy Full Path With Quotes
+From
+To
+Date Received
+Date Sent
+Container Filenames
+Container File Count
+Associate "Everything" file lists (EFU files) with "Everything".\nUnchecked = not installed.\nTick-checked = installed.\nIndeterminate = partially installed.
+Null
+&Folders
+Shows or hides the folders sidebar.
+Custom Property 0
+Custom Property 1
+Custom Property 2
+Custom Property 3
+Custom Property 4
+Custom Property 5
+Custom Property 6
+Custom Property 7
+Custom Property 8
+Custom Property 9
+Allocation Size
+SFV CRC-32
+Sidecar MD5
+Sidecar SHA-1
+Sidecar SHA-256
+SFV Pass
+Sidecar MD5 Pass
+Sidecar SHA-1 Pass
+Sidecar SHA-256 Pass
+Alternate Data Stream ANSI
+Alternate Data Stream UTF-8
+Alternate Data Stream UTF-16
+Alternate Data Stream UTF-16BE
+Alternate Data Stream Text/Plain
+Alternate Data Stream Hex
+Perceived Type
+Content Type
+Opened By
+Target Machine
+Unable to create USN Journal on {{VOLUME}}\n\nError {{ERROR}}
+Unable to delete USN Journal on {{VOLUME}}\n\nError {{ERROR}}
+Sök in Everything
+Sök Path in Everything
+Folders Sidebar
+Filters Sidebar
+Bookmarks Sidebar
+&Window
+Next Frame
+Previous Frame
+Copy Full Path With Forward Slashes
+Filt&er Bar
+Filter&s
+Shows or hides the filter sidebar.
+Sidecar SHA-512
+Sidecar SHA-512 Pass
+(Default)
+Parent
+Preview
+Parent Path
+First 256 Bytes
+First 512 Bytes
+Last 256 Bytes
+Last 512 Bytes
+Pane
+Online
+Exp&and
+Coll&apse
+Expand or collapse the selected folder.
+Scroll Up
+Scroll Down
+Scroll Left
+Scroll Right
+Scroll Page Up
+Scroll Page Down
+Scroll Page Left
+Scroll Page Right
+Sök {{NAME}}...
+Increment Run Count
+Decrement Run Count
+Rensa Run Count
+Kolumn 0
+Kolumn 1
+Kolumn 2
+Kolumn 3
+Kolumn 4
+Kolumn 5
+Kolumn 6
+Kolumn 7
+Kolumn 8
+Kolumn 9
+Explore in Everything
+Browse to the selected folder in the folders sidebar.
+Explore Path in Everything
+Explore in Everything: {{FILENAME}}
+application/zip
+audio/flac
+audio/midi
+audio/mpeg
+audio/ogg
+audio/wav
+audio/x-ape
+image/bmp
+image/gif
+image/jpeg
+image/png
+image/tiff
+image/vnd.adobe.photoshop
+image/webp
+image/x-icon
+image/x-pcx
+image/x-tga
+text/plain
+video/avi
+video/x-flv
+video/mp4
+video/x-matroska
+application/x-msdownload
+application/pdf
+Temporarily Omit
+Temporarily omit the selected results until the search window is closed.
+Temporarily omit: {{FILENAME}}
+Sök in Everything for: {{FILENAME}}
+Öppna With Öppna Verb
+Temporarily Omit Extension
+Temporarily omit the extension från the selected item until the search window is closed.
+Parent Folders
+Contains commands for working with parent folders.
+Find Name Duplicates
+Find Size Duplicates
+Close Pane
+Zone ID
+Referrer URL
+Host URL
+Character Encoding
+&Import...
+Import filnamn från a file.
+&Export...
+Export the current list of files to a file.
+&Öppna\tEnter
+Öppna the selected item.
+Öppna Path\tCtrl+Enter
+Öppna the containing folder of the selected item.
+Cu&t\tCtrl+X
+Cut the selected filnamn to the clipboard.
+&Copy\tCtrl+C
+Copy the selected filnamn to the clipboard.
+&Paste\tCtrl+V
+Paste filnamn on the clipboard into the fil lista.
+Rena&me Entry\tF2
+Modify the path of the selected entry.
+&Tools
+Contains tool commands.
+&Update
+Rescan root folders in the fil lista.
+Calculate Folder &Size
+Calculate the size for each folder från the files in the fil lista.
+Ta bort &Duplicates
+Ta bort duplicated filnamn från the fil lista.
+Header
+Root Name
+Used Disk Size
+Volume Path
+application/x-ole-storage
+Rensa
+Delete Next Word
+Set File List Slot 0
+Set File List Slot 1
+Set File List Slot 2
+Set File List Slot 3
+Set File List Slot 4
+Set File List Slot 5
+Set File List Slot 6
+Set File List Slot 7
+Set File List Slot 8
+Set File List Slot 9
+Specify the font family name to use for the selected item.
+Specify the size of the font for the selected item.
+Refresh the search, alla extended information, icons and thumbnails.
+Ställ in search to this value when this bookmark is öppnad.\nUse $param: to reference the parameter passed to the macro.\nUse Shift + Enter to add a newline.
+Regular Expression Syntax
+Sök Syntax
+\r\nOperators:\r\n\r\n\tspace\tAND\r\n\t|\tOR\r\n\t!\tNOT\r\n\t< >\tGrouping\r\n\t" "\tEscape operator characters.\r\n\r\nWildcard matching:\r\n\r\n\t*\tMatches any character (except \\) zero or more times.\r\n\t**\tMatches any character zero or more times.\r\n\t?\tMatches any single character (except \\).\r\n\tThe whole filename is matched when using a wildcard.\r\n\r\nCharacter entities:\r\n\r\n\t&sp:\tLiteral space ( )\r\n\t&vert:\tLiteral vertical line (|)\r\n\t&excl:\tLiteral exclamation mark (!)\r\n\t&lt:\tLiteral less than (<)\r\n\t&gt:\tLiteral greater than (>)\r\n\t&quot:\tLiteral double quote (")\r\n\t&#<n>:\tLiteral Unicode character <n> in decimal.\r\n\t&#x<n>:\tLiteral Unicode character <n> in hexadecimal.\r\n\r\nMacros:\r\n\r\n\taudio:\tSearch for audio files.\r\n\tzip:\tSearch for compressed files.\r\n\tdoc:\tSearch for document files.\r\n\texe:\tSearch for executable files.\r\n\timage:\tSearch for image files.\r\n\tvideo:\tSearch for video files.\r\n\r\nModifiers:\r\n\r\n\tbinary:\tMatch as a byte stream, \\\\ = \\ \\xff = hex byte.\r\n\tcase:\tMatch case.\r\n\tdiacritics:\tMatch diacritical marks.\r\n\tendwith:\tMatch the end of the filename or property.\r\n\tfile:\tMatch files only.\r\n\tfolder:\tMatch folders only.\r\n\thex:\tConvert double hex characters to bytes.\r\n\thighlight:\tHighlight the search term.\r\n\tignorepunc:\tIgnore punctuation in the filename or property.\r\n\tignorews:\tIgnore white space in the filename or property.\r\n\tlen:\tMatch the length of the filename or property in UTF-16 characters.\r\n\tfromdisk:\tSearch for properties and content från disk.\r\n\ttonumber:\tConvert text to a number for comparison.\r\n\tpath:\tMatch the full path.\r\n\tprefix:\tMatch the start of a word.\r\n\tregex:\tEnable regular expressions.\r\n\tstartwith:\tMatch the start of the filename or property.\r\n\tsuffix:\tMatch the end of a word.\r\n\ttostring:\tConvert property to the display string for comparison.\r\n\twhole:\tMatch the whole filename or property.\r\n\tww:\tMatch whole words only.\r\n\twildcards:\tEnable content wildcards.\r\n\tDisable a modifier with the no prefix.\r\n\tModifers can be combined and used with search functions.\r\n\tPrefix a modifier with ? to enable it globally.\r\n\r\nwildcards: search modifier syntax:\r\n\r\n\t*\tMatches any character zero or more times.\r\n\t?\tMatches any single character.\r\n\t#\tMatches any single digit (0-9).\r\n\t[ ]\tMatches any one of the characters specified in the set.\r\n\t[! ]\tMatches any one character that is not specified in the set.\r\n\t\\\tEscape the following character.\r\n\r\nFunctions:\r\n\r\n\talbum:\tSearch for media files where the album property contains the specified text.\r\n\tartist:\tSearch for media files where the artist property contains the specified text.\r\n\tattrib:\tSearch for files and folders where the attributes include alla the specified flags.\r\n\tbitdepth:\tSearch for media files where the bit depth property matches the specified number.\r\n\tchild:\tSearch for folders where the filename of a child contains the specified text.\r\n\tchild-count:\tSearch for folders where the number of subfolders and files matches the specified count.\r\n\tchild-file-count:\tSearch for folders where the number of files matches the specified count.\r\n\tchild-folder-count:\tSearch for folders where the number of subfolders matches the specified count.\r\n\tcomment:\tSearch for media files where the comment property contains the specified text.\r\n\tcontent:\tSearch for files where the content contains the specified text.\r\n\tcount:\tLimit the number of results to the specified count.\r\n\tdc:\tSearch for files and folders where the date created matches the specified date.\r\n\tdepth:\tSearch for files and folders where the number of parents matches the specified count.\r\n\tdm:\tSearch for files and folders where the date modified matches the specified date.\r\n\tdupe:\tSearch for files and folders where the values of the specified property type are duplicated.\r\n\tempty:\tSearch for folders where the number of subfolders and files is zero.\r\n\text:\tSearch for files where the extension is in the specified semicolon delimited list.\r\n\tfilelist:\tSearch for files and folders where the filename is in the specified semicolon delimited list.\r\n\tfilelist-filename:\tSearch for files and folders where the filename of the owning fil lista contains the specified text.\r\n\tfrn:\tSearch for files and folders where the File Reference Number matches the specified number.\r\n\tgenre:\tSearch for media files where the genre property contains the specified text.\r\n\theight:\tSearch for media files where the height property matches the specified number in pixels.\r\n\tindex-type:\tSearch for files and folders where the index type property contains the specified text.\r\n\tlength:\tSearch for media files where the length property matches the specified duration.\r\n\tname:\tSearch for files and folders where the name part contains the specified text.\r\n\torientation:\tSearch for media files where the aspect ratio property is landscape or portrait.\r\n\tparent:\tSearch for files and folders where the parent matches the specified path.\r\n\tpath-part:\tSearch for files and folders where the path part contains the specified text.\r\n\troot:\tSearch for files and folders with no parent folder.\r\n\trun-count:\tSearch for files and folders where the run count property matches the specified number.\r\n\tsi:\tSearch the system index with the specified advanced query syntax.\r\n\tsize:\tSearch for files and folders where the size matches the specified number of bytes.\r\n\tstar-rating:\tSearch for media files where the rating property matches the specified value (1-5).\r\n\tstem:\tSearch for files and folders where the name without extension contains the specified text.\r\n\ttag:\tSearch for media files where the tag property contains the specified text.\r\n\ttitle:\tSearch for media files where the title property contains the specified text.\r\n\ttrack:\tSearch for media files where the track property matches the specified number.\r\n\ttype:\tSearch for files and folders where the type matches the specified text.\r\n\twidth:\tSearch for media files where the width property matches the specified number in pixels.\r\n\r\nFunction Syntax:\r\n\r\n\tfunction:value\tEqual to value within the specified granularity.\r\n\tfunction:<=value\tLess than or equal to value.\r\n\tfunction:<value\tLess than value.\r\n\tfunction:=value\tExactly equal to value.\r\n\tfunction:==value\tExactly equal to value.\r\n\tfunction:>value\tGreater than value.\r\n\tfunction:>=value\tGreater than or equal to value.\r\n\tfunction:!=value\tNot equal to value.\r\n\tfunction:!value\tNot equal to value with specified granularity.\r\n\tfunction:start..end\tIs in the range of values från start to end (inclusive).\r\n\tfunction:start-end\tIs in the range of values från start to end (inclusive).\r\n\tfunction:<val1 val2>\tMatches val1 AND val2\r\n\tfunction:<val1 | val2>\tMatches val1 OR val2\r\n\tfunction:val1;val2\tMatches val1 OR val2\r\n\r\nSize Syntax:\r\n\r\n\tsize[kb|mb|gb]\r\n\r\nSize Constants:\r\n\r\n\tempty\t0 bytes\r\n\ttiny\t0 KB < size <= 10 KB\r\n\tsmall\t10 KB < size <= 100 KB\r\n\tmedium\t100 KB < size <= 1 MB\r\n\tlarge\t1 MB < size <= 16 MB\r\n\thuge\t16 MB < size <= 128 MB\r\n\tgigantic\tsize > 128 MB\r\n\tunknown\r\n\r\nDuration Syntax:\r\n\r\n\t[[[DD:]HH:]MM:]SS[.sss]\r\n\t[<n><d|day|days>][<n><h|hour|hours>][<n><m|min|mins|minute|minutes>][<n><s|sec|secs|second|seconds>]\r\n\tP[n]Y[n]M[n]DT[n]H[n]M[n]S\r\n\tP[n]W\r\n\tPYYYYMMDDThhmmss\r\n\tP[YYYY]-[MM]-[DD]T[hh]:[mm]:[ss]\r\n\r\nDuration Constants:\r\n\r\n\tvery-short\tUnder 1 minute.\r\n\tshort\t1 - 5 minutes.\r\n\tmedium\t5 - 30 minutes.\r\n\tlong\t30 - 60 minutes.\r\n\tvery-long\tOver 60 minutes.\r\n\tunknown\r\n\r\nDate Syntax:\r\n\r\n\tyear\r\n\tmonth/year or year/month depending on locale inställningar\r\n\tday/month/year, month/day/year or year/month/day depending on locale inställningar\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMMDD[Thh[mm[ss[.sss]]]]]\r\n\tYYMMDD\r\n\tFILETIME (>99999999)\r\n\r\nDate Constants:\r\n\r\n\ttoday\r\n\tyesterday\r\n\t<last|current|this|coming|next><year|month|week>\r\n\t<last|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tpast[x]<year[s]|month[s]|week[s]|day[s]|hour[s]|minute[s]|min[s]|second[s]|sec[s]>\r\n\t<prev|previous>[x]<year[s]|month[s]|week[s]>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tmtd|ytd\r\n\tunknown\r\n\r\nAttribute Constants:\r\n\r\n\tA\tArchive\r\n\tC\tCompressed\r\n\tD\tDirectory\r\n\tE\tEncrypted\r\n\tH\tHidden\r\n\tI\tNot content indexed\r\n\tL\tReparse point\r\n\tM\tRecall on data access\r\n\tN\tNormal\r\n\tO\tOffline\r\n\tP\tPinned\r\n\tR\tRead only\r\n\tS\tSystem\r\n\tT\tTemporary\r\n\tU\tUnpinned\r\n\tV\tIntegrity stream\r\n\tX\tNo scrub data\r\n\r\nFilename parts:\r\n\r\n\tFull Path\tC:\\folder\\file.txt\r\n\tName\tfile.txt\r\n\tPath\tC:\\folder\r\n\tStem\tfile\r\n\tExtension\ttxt\r\n\r\nExamples:\r\n\r\n\tc:\tSearch for files and folders on the C: drive.\r\n\td:|e:\tSearch for files and folders on the D: OR E: drive.\r\n\t!f:\tSearch for files and folders NOT on the F: drive.\r\n\t\\downloads\tSearch for files and folders in a Downloads folder.\r\n\t!\\appdata\tSearch for files and folders NOT in a appdata folder.\r\n\tc:\\windows\\\tSearch for files and folders in C:\\Windows.\r\n\t"c:\\Program Files\\"\tSearch for files and folders in C:\\Program Files.\r\n\tsize:>1gb\tSearch for files and folders where the size is larger than 1 GB.\r\n\tsize:10mb..50mb\tSearch for files and folders where the size is between 10 MB and 50 MB.\r\n\tsize:<1mb\tSearch for files and folders where the size is smaller than 1 MB.\r\n\tdm:today\tSearch for files and folders where the date modified is today.\r\n\tdm:>2022\tSearch for files and folders where the date modified is after 2022.\r\n\tdm:2021-07..2022-06\tSearch for files and folders where the date modified is between July 2021 and June 2022.\r\n\tdm:<2020\tSearch for files and folders where the date modified is before 2020.\r\n\t*.mp3\tSearch for mp3 files.\r\n\text:jpg;png\tSearch for files where the extension matches jpg or png.\r\n\tattrib:h\tSearch for files and folders where the attributes contain the hidden flag.\r\n\tlength:>1hour\tSearch for media files where the length is longer than 1 hour.\r\n\tlength:10mins..30mins\tSearch for media files where the length is between 10 minutes and 30 minutes.\r\n\tlength:<1min\tSearch for media files where the length is less than 1 minute.\r\n\tcontent:abc\tSearch for files where the content contains abc.\r\n\tcontent:<abc 123>\tSearch for files where the content contains abc AND 123.\r\n\tregex:content:^foo\tSearch for files where the content starts with foo.\r\n
+Command Line Options
+\r\nSyntax:\r\n\tEverything.exe [filename] [-options]\r\n\r\nfilename:\r\nSök för specifierad fil eller mapp.\r\n\r\n\r\n\r\nSökning:\r\n\r\n\t-basename <path>\r\n\t\tSök för basnamnet (inklusive filnamnstillägg) från specifierad sökväg.\r\n\r\n\t-bookmark <name>\r\n\t\tÖppna ett bokmärke.\r\n\r\n\t-case\r\n\t-no-case\r\n\t\tSlå av eller på skiftlägesmatchning.\r\n\r\n\t-diacritics\r\n\t-no-diacritics\r\n\t\tSlå av eller på diakritmatchning.\r\n\r\n\t-explore <path-list>\r\n\t\tStäll in mappsidofält markering till den specifierad semikolon (;) avgränsad lista av sökvägar.\r\n\r\n\t-explore-expand\r\n\t\tKombinera med: -explore eller -explore-path\r\n\t\tUtöka den utforskade artikeln i mappsidofältet.\r\n\r\n\t-explore-sub-folders\r\n\t-no-explore-sub-folders\r\n\t\tKombinera med: -explore eller -explore-path\r\n\t\tSlå av eller på att söka undermappar i mappsidofältet.\r\n\r\n\t-extension <filename>\r\n\t\tSök efter filer med samma filnamnstillägg från det specifierade filnamnet.\r\n\r\n\t-filename <filename>\r\n\t\tSök efter en fil eller mapp.\r\n\r\n\t-filter <name>\r\n\t\tVälj ett sökfilter.\r\n\r\n\t-home\r\n\t\tÖppna hemsökningen.\r\n\r\n\t-ignore-punctuation\r\n\t-no-ignore-punctuation\r\n\t\tMatcha eller ignorera punktering i filnamn.\r\n\r\n\t-ignore-white-space\r\n\t-no-ignore-white-space\r\n\t\tMatcha eller ignorera tomrum i filnamn.\r\n\r\n\t-local\r\n\t\tLadda den lokala databasen.\r\n\r\n\t-match-path\r\n\t-no-match-path\r\n\t\tMatchar hela sökvägen eller bara namnet.\r\n\r\n\t-omit-results\r\n\t-no-omit-results\r\n\t\tSlå av eller på resultatutelämning.\r\n\r\n\t-path <path>\r\n\t-p <path>\r\n\t\tSök efter en sökväg.\r\n\r\n\t-path-part <filename>\r\n\t\tSök efter sökvägsdelen från ett specifierat filnamn.\r\n\r\n\t-parent <path>\r\n\t\tSök efter filer och mappar direkt i den specifierade mappen.\r\n\r\n\t-prefix\r\n\t-no-prefix\r\n\t\tMatcha början av ord.\r\n\r\n\t-regex\r\n\t-no-regex\r\n\t\tAktivera Reguljära uttryck.\r\n\r\n\t-search <text>\r\n\t-s <text>\r\n\t\tStäll in sökning.\r\n\r\n\t-search* ...\r\n\t-s* ...\r\n\t\tAnvänd resterande kommandolinje som sökningen.\r\n\t\tResterande kommandolinjen är bokstavligt behandlad.\r\n\r\n\t-search-file-list <filename>\r\n\t\tSök den specifierade textfilen för en lista av filnamn.\r\n\r\n\t-stem <filename>\r\n\t\tSök för stammen från specifierad filnamn.\r\n\r\n\t-suffix\r\n\t-no-suffix\r\n\t\tMatcha slutet av ord.\r\n\r\n\t-temp-omit-results\r\n\t-no-temp-omit-results\r\n\t\tSlå på eller av temporära resultatutelämningar.\r\n\r\n\t-whole-words\r\n\t-ww\r\n\t-no-whole-words\r\n\t-no-ww\r\n\t\tSlå av eller på att matcha hela ord.\r\n\r\n\t-url <[es:]search>\r\n\t\tStäll in sökningen från en es: länk.\r\n\r\n\r\n\r\nResultat:\r\n\r\n\t-columns <property-list>\r\n\t-add-columns <property-list>\r\n\t-remove-columns <property-list>\r\n\t\tStäll in, lägg till eller ta bort den specifierad semikolon (;) avgränsad lista av kolumner.\r\n\r\n\t-details\r\n\t\tVisa resultat i \r\n\t-select <filename>\r\n\t\tFokusera och välj det specifierade filnamn.\r\n\r\n\t-select-bottom-result\r\n\t-select-last-run-result\r\n\t-select-most-run-result\r\n\t-select-top-result\r\n\t\tFokusera och välj det specifierade resultatet.\r\n\r\n\t-sort <name>\r\n\t\tStäll in sortering till det specifierade egenskapsvärdet.\r\n\r\n\t-sort-ascending\r\n\t-sort-descending\r\n\t\tSortera i stigande eller fallande ordning.\r\n\r\n\t-secondary-sort <name>\r\n\t\tStäll in den sekundära sorteringen till det specifierade egenskapsnamnet.\r\n\r\n\t-secondary-sort-ascending\r\n\t-secondary-sort-descending\r\n\t\tStäll in den sekundära sorteringsordningen.\r\n\r\n\t-tertiary-sort <name>\r\n\t\tStäll in den tertiära sortering till det specifierade egenskapsnamnet.\r\n\r\n\t-tertiary-sort-ascending\r\n\t-tertiary-sort-descending\r\n\t\tStäll in den tertiära sorteringsordningen.\r\n\r\n\t-thumbnails\r\n\t\tVisa resultat i miniatyrbildsvy.\r\n\r\n\t-thumbnail-size <size>\r\n\t\tSpecifiera storleken på miniatyrbilder i pixlar.\r\n\r\n\r\n\r\nFönster:\r\n\r\n\t-bookmarks-sidebar\r\n\t-folders-sidebar\r\n\t-preview\r\n\t-filters-sidebar\r\n\t-no-bookmarks-sidebar\r\n\t-no-folders-sidebar\r\n\t-no-preview\r\n\t-no-filters-sidebar\r\n\t\tVisa eller göm specifierade sidofält.\r\n\r\n\t-close\r\n\t\tStäng nuvarande sökfönster.\r\n\r\n\t-close-all\r\n\t\tStäng alla sökfönster.\r\n\r\n\t-filters-bar\r\n\t-no-filters-bar\r\n\t\tVisa eller göm filtermenyn.\r\n\r\n\t-filter-bar-right-align\r\n\t-no-filter-bar-right-align\r\n\t\tVisa filtermenyn på vänstra eller högra sidan av sökfönstret.\r\n\r\n\t-filters-sidebar\r\n\t-no-filters-sidebar\r\n\t\tVisa eller göm mappsidofältet.\r\n\r\n\t-focus-folders-sidebar\r\n\t-focus-result-list\r\n\t-focus-search-edit\r\n\t\tFokusera den specifierade kontrollen.\r\n\r\n\t-fullscreen\r\n\t-no-fullscreen\r\n\t\tVisa sökfönstret i fullskärm eller inte.\r\n\r\n\t-invert-layout\r\n\t-no-invert-layout\r\n\t\tInvertera läsningsordningen.\r\n\r\n\t-maximize\r\n\t-no-maximize\r\n\t\tMaximera eller återställ sökfönstret.\r\n\r\n\t-menu\r\n\t-fullscreen-menu\r\n\t-no-menu\r\n\t-no-fullscreen-menu\r\n\t\tVisa eller göm menyn.\r\n\r\n\t-minimize\r\n\t-unminimize\r\n\t\tMinimera eller återställ sökfönstret.\r\n\r\n\t-minimize-all\r\n\t-unminimize-all\r\n\t\tMinimera eller återställ alla sökfönster.\r\n\r\n\t-new-window\r\n\t-no-new-window\r\n\t\tSkapa ett nytt sökfönster eller återanvänd ett existerande fönster.\r\n\r\n\t-new-tab\r\n\t-no-new-tab\r\n\t\tSkapa en ny flik or reuse an existing window.\r\n\r\n\t-ontop\r\n\t-no-ontop\r\n\t\tEnable or disable always on top.\r\n\r\n\t-standard-theme\r\n\t-dark-theme\r\n\t\tStäll in standard or dark theme.\r\n\r\n\t-status-bar\r\n\t-no-status-bar\r\n\t\tShow or hide the status bar.\r\n\r\n\t-toggle-window\r\n\t\tHides the current foreground search window or shows the search window.\r\n\r\n\t-x <x>\r\n\t-y <y>\r\n\t-width <width>\r\n\t-height <height>\r\n\t\tStäll in fönsterposition och storlek i skärmkoordinater.\r\n\r\n\t-zoom <percent>\r\n\t\tStäll in fönsterskalkning till specifierad procent.\r\n\r\n\r\n\r\nDatabase:\r\n\r\n\t-add-exclude-folders <folder-path-list>\r\n\t-exclude-folders <folder-path-list>\r\n\t\tLägg till eller ställ in specifierad semikolon (;) avgränsad lista of folder paths to exclude från the index.\r\n\r\n\t-add-filelists <filelist-filename-list>\r\n\t-filelists <filelist-filename-list>\r\n\t\tLägg till eller ställ in specifierad semikolon (;) avgränsad lista of filelists to index.\r\n\r\n\t-add-folders <folder-path-list>\r\n\t-folders <folder-list>\r\n\t\tLägg till eller ställ in specifierad semikolon (;) avgränsad lista of folders to index.\r\n\r\n\t-add-network-indexes <host-list>\r\n\t-network-indexes <host-list>\r\n\t\tLägg till eller ställ in specifierad semikolon (;) avgränsad lista of network indexes to index.\r\n\r\n\t-add-properties <list>\r\n\t-properties <list>\r\n\t\tLägg till eller ställ in specifierad semikolon (;) avgränsad lista of properties to index.\r\n\r\n\t-add-volumes <volume-list>\r\n\t-volumes <volume-list>\r\n\t\tLägg till eller ställ in specifierad semikolon (;) avgränsad lista of volumes to index.\r\n\r\n\t-db <filename>\r\n\t\tThe filename of the database.\r\n\r\n\t-load-delay <milliseconds>\r\n\t\tThe delay in milliseconds before loading the database.\r\n\r\n\t-monitor-pause\r\n\t-monitor-resume\r\n\t\tWatch indexes for changes, but don't update results.\r\n\t\tWhile paused, Everything will continue to watch for changes to volumes.\r\n\r\n\t-monitor-start\r\n\t-monitor-stop\r\n\t\tStart or stop watching for changes to indexes.\r\n\t\tChanges to some indexes will be missed when stopped.\r\n\r\n\t-no-auto-include\r\n\t\tDo not automatically include volumes.\r\n\r\n\t-no-db\r\n\t\tDo not save to or load från the "Everything" database file.\r\n\r\n\t-read-only\r\n\t\tLoads the database in read-only mode.\r\n\r\n\t-reindex\r\n\t\tForce a database rebuild.\r\n\r\n\t-rescan <path>\r\n\t\tRescan the FAT, network drive or folder index från the specified path.\r\n\r\n\t-rescan-all\r\n\t\tRescan alla FAT, network drive or folder indexes.\r\n\r\n\t-save-db\r\n\t-save-db-now\r\n\t\tSave the database to disk.\r\n\t\tUse -save-db-now to block until the database is saved to disk.\r\n\r\n\r\n\r\nFile List:\r\n\r\n\t-create-file-list <filename> <path-list>\r\n\t\tSkapa en fil lista från the specified semicolon delimited (;) list of paths on disk.\r\n\r\n\t-create-file-list-exclude-files <list>\r\n\t\tExclude files matching any of the semicolon (;) delimited wildcard filters.\r\n\r\n\t-create-file-list-exclude-folders <list>\r\n\t\tExclude folders matching any of the semicolon (;) delimited wildcard filters.\r\n\r\n\t-create-file-list-include-only-files <list>\r\n\t\tInclude only files matching any of the semicolon (;) delimited wildcard filters.\r\n\r\n\t-create-file-list-include-only-folders <list>\r\n\t\tInclude only folders matching any of the semicolon (;) delimited wildcard filters.\r\n\r\n\t-create-file-list-no-files\r\n\t\tDo not include files.\r\n\r\n\t-create-file-list-no-folders\r\n\t\tDo not include folders.\r\n\r\n\t-create-file-list-no-subfolders\r\n\t\tDo not traverse subfolders.\r\n\r\n\t-edit <filename>\r\n\t\tOpen a fil lista with the fil lista editor.\r\n\r\n\t-filelist <filename>\r\n\t\tOpen a fil lista.\r\n\r\n\t-filelist-editor\r\n\t\tShow the fil lista editor.\r\n\r\n\r\n\r\nETP:\r\n\r\n\t-admin-server-share-links\r\n\t\tUse \\\\Server\\C$ links for ETP connections.\r\n\r\n\t-connect <user:pass@host:port>\r\n\t\tConnect to an ETP server.\r\n\r\n\t-drive-links\r\n\t\tUse C: links for ETP connections.\r\n\r\n\t-ftp-links\r\n\t\tUse ftp://host/C: links for ETP connections.\r\n\r\n\t-server-share-links\r\n\t\tUse \\\\Server\\C: links for ETP connections.\r\n\r\n\r\n\r\nInstallation:\r\n\r\n\t-app-data\r\n\t-no-app-data\r\n\t\tStore data in %APPDATA%\\Everything or in the same location as your Everything.exe.\r\n\r\n\t-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\r\n\t\tSkapa the USN journal on the specified volume.\r\n\t\tSpecify the maximum size and delta size in bytes.\r\n\r\n\t-delete-usn-journal <volume>\r\n\t\tDelete a USN Journal.\r\n\r\n\t-enable-run-as-admin\r\n\t-disable-run-as-admin\r\n\t\tEnable or disable run as administrator.\r\n\r\n\t-enable-index-as-admin\r\n\t-disable-index-as-admin\r\n\t\tEnable or disable index as administrator.\r\n\r\n\t-enable-update-notification\r\n\t-disable-update-notification\r\n\t\tEnable or disable update notification on startup.\r\n\r\n\t-install-client-service\r\n\t-uninstall-client-service\r\n\t\tInstall or uninstall the "Everything" client as a service.\r\n\r\n\t-install-config <filename>\r\n\t\tInstall the specified ini file.\r\n\r\n\t-install-desktop-shortcut\r\n\t-uninstall-desktop-shortcut\r\n\t\tInstall or uninstall the Desktop shortcut.\r\n\r\n\t-install-efu-association\r\n\t-uninstall-efu-association\r\n\t\tInstall or uninstall EFU file association.\r\n\r\n\t-install-folder-context-menu\r\n\t-uninstall-folder-context-menu\r\n\t\tInstall or uninstall folder context menus.\r\n\r\n\t-install-language <language-id>\r\n\t\tSelect the specified language.\r\n\r\n\t-install-quick-launch-shortcut\r\n\t-uninstall-quick-launch-shortcut\r\n\t\tInstall or uninstall the Quick Launch shortcut.\r\n\r\n\t-install-run-on-system-startup\r\n\t-uninstall-run-on-system-startup\r\n\t\tStart "Everything" on system startup.\r\n\r\n\t-install-service\r\n\t-uninstall-service\r\n\t\tInstall or uninstall the "Everything" service.\r\n\r\n\t-install-service-pipe-name <name>\r\n\t\tUse the specified name for the "Everything" service pipe name.\r\n\r\n\t-install-service-security-descriptor\r\n\t\tSpecify the pipe security descriptor.\r\n\r\n\t-install-start-menu-shortcuts\r\n\t-uninstall-start-menu-shortcuts\r\n\t\tInstall or uninstall "Everything" shortcuts från the Start menu.\r\n\r\n\t-install-url-protocol\r\n\t-uninstall-url-protocol\r\n\t\tInstall or uninstall URL Protocol.\r\n\r\n\t-setup\r\n\t\tRun the Everything installer.\r\n\r\n\t-start-client-service\r\n\t-stop-client-service\r\n\t\tStart or stop the "Everything" client service.\r\n\r\n\t-start-service\r\n\t-stop-service\r\n\t\tStart or stop the "Everything" service.\r\n\r\n\t-unsetup\r\n\t\tRun the Everything uninstaller.\r\n\r\n\tInstallation commands return immediately.\r\n\r\n\r\n\r\nGeneral:\r\n\r\n\t-?\r\n\t-help\r\n\t-h\r\n\t\tShow this help.\r\n\r\n\t-add-config\r\n\t\tLoad a configuration file.\r\n\t\tRestarting "Everything" may be required to apply some inställningar.\r\n\r\n\t-admin\r\n\t\tRun "Everything" as administrator.\r\n\r\n\t-config <filename>\r\n\t\tThe filename of the ini file.\r\n\r\n\t-debug\r\n\t\tShow the debug console.\r\n\r\n\t-debug-log\r\n\t\tLog debug information to disk.\r\n\r\n\t-exit\r\n\t\tExit "Everything".\r\n\r\n\t-index-as-admin\r\n\t\tRun an additional indexing process as administrator.\r\n\r\n\t-instance <name>\r\n\t\tThe name of the "Everything" instance.\r\n\r\n\t-language <language-id>\r\n\t\tSelect the specified language.\r\n\r\n\t-rename <filename1> <...>\r\n\t-copy-to <filename1> <...>\r\n\t-move-to <filename1> <...>\r\n\t\tShow the multi-file renamer with the specified filnamn.\r\n\r\n\t-rename-list <file-list.txt>\r\n\t-copy-to-list <file-list.txt>\r\n\t-move-to-list <file-list.txt>\r\n\t\tShow the multi-file renamer with a list of filnamn från the specified text/plain fil lista.\r\n\r\n\t-restart\r\n\t\tRestart Everything.\r\n\r\n\t-restore-previous-session\r\n\t\tRestore the previous session.\r\n\r\n\t-restore-session <session.json>\r\n\t\tRestore a session från the specified JSON session file.\r\n\r\n\t-safemode\r\n\t\tStart "Everything" with plug-ins disabled.\r\n\r\n\t-startup\r\n\t\tRun "Everything" in the background.\r\n\r\n\t-svc\r\n\t\t"Everything" Service entry.\r\n\r\n\t-verbose\r\n\t-no-verbose\r\n\t\tDisplay alla debug messages or basic debug messages only.\r\n\r\n\t-wait\r\n\t\tWait for the existing Everything process to exit before returning.\r\n\t\tCombine with -exit\r\n\r\nMiddle dashes (-) in command line options can be omitted.\r\n
+Sök for this text when the filter is active.\nUse $param: to reference the parameter passed to the macro.
+Install or uninstall the "Everything" service.\nThe Everything service or admin indexing process is required to index NTFS volumes with a standard user account.\nRunning the admin indexing process is not required when installing the Everything Service.\nRunning as administrator is not required when installing the Everything Service.\nEnabling the service will allow ALL local user accounts to index alla filnamn on NTFS volumes.\nUnchecked = not installed.\nTick-checked = installed and running.\nIndeterminate = installed and not running.
+The command for this context menu item.\n<pathpart:filename> returns the path part.\n<basename:filename> returns the name part with extension.\n%1 = selected filename.
+Format to match old filnamn.\nThe whole filename is matched when using a variable.
+Auto detect will attempt to read file contents with the associated IFilter.\nFiles will be treated as text/plain if there is no associated IFilter.
+iFilter Content
+Max Child Depth
+Find Bar
+&Troubleshooting Information
+Show technical information that might be useful to solve a problem.
+Ne&w folder
+Up One Dir
+Total Child Size
+Row
+Child Occurrence Count
+Reindex Properties
+Copy {{NAME}}
+Volume Name
+Kolumn A
+Kolumn B
+Kolumn C
+Kolumn D
+Kolumn E
+Kolumn F
+Find and &Select...
+Focus previous selected
+Focus next selected
+$s?{$s - }$t$i?{ ($i)}
+Rensa Find Duplicates
+Advanced
+Ny &Flik
+Skapa en ny flik.
+&Stäng Flik
+Stäng denna flik.
+Tabs
+Allow users to search and access your files från a web browser
+Allow users to search and access your files with an ETP/FTP client
+Everything Server
+Allow remote users to access your index with "Everything"
+https://www.voidtools.com/everything/plugins/
+Descendant Occurrence Count
+Bookm&arks
+Shows or hides the bookmark sidebar.
+Toggle Ascending
+Options
+Object ID
+Birth Volume ID
+Birth Object ID
+Domain ID
+Add "Sök Everything..." to folder context menus.\nUnchecked = not installed.\nTick-checked = installed.\nIndeterminate = partially installed.
+Find and activate a filter.
+Find and open a bookmark.
+Senaste Columns
+Restore Most Recently Ta bort Kolumn
+Custom Öppna 1
+Custom Öppna 2
+Custom Öppna 3
+Custom Öppna 4
+Custom Öppna 5
+Custom Öppna 6
+Custom Öppna 7
+Custom Öppna 8
+Custom Öppna 9
+Custom Öppna 10
+Custom Öppna 11
+Custom Öppna 12
+application/vnd.rar
+application/x-7z-compressed
+Copy Kolumn Värde
+Show Folders
+Show Bookmarks
+Show Filters
+Show Preview
+Temporarily omit extension: {{EXTENSION}}
+Rensa Selection
+&Rensa Temporary Result Omissions
+Show Filter Bar
+Folder Data CRC-32
+Folder Data CRC-64
+Folder Data MD5
+Folder Data SHA-1
+Folder Data SHA-256
+Folder Data SHA-512
+Folder Data and Names CRC-32
+Folder Data and Names CRC-64
+Folder Data and Names MD5
+Folder Data and Names SHA-1
+Folder Data and Names SHA-256
+Folder Data and Names SHA-512
+Folder Names CRC-32
+Folder Names CRC-64
+Folder Names MD5
+Folder Names SHA-1
+Folder Names SHA-256
+Folder Names SHA-512
+Folder Data CRC-32 From Disk
+Folder Data CRC-64 From Disk
+Folder Data MD5 From Disk
+Folder Data SHA-1 From Disk
+Folder Data SHA-256 From Disk
+Folder Data SHA-512 From Disk
+Folder Data and Names CRC-32 From Disk
+Folder Data and Names CRC-64 From Disk
+Folder Data and Names MD5 From Disk
+Folder Data and Names SHA-1 From Disk
+Folder Data and Names SHA-256 From Disk
+Folder Data and Names SHA-512 From Disk
+Folder Names CRC-32 From Disk
+Folder Names CRC-64 From Disk
+Folder Names MD5 From Disk
+Folder Names SHA-1 From Disk
+Folder Names SHA-256 From Disk
+Folder Names SHA-512 From Disk
+Long Name
+Long Full Path
+Digital Signature Name
+Digital Signature Timestamp
+Toggle Subfolders
+Audio Track Count
+Video Track Count
+Subtitle Track Count
+Network Index Host
+&Bug Report...
+Send voidtools an anonymous bug report från your web browser.
+Copy Property
+Copy the specified property values från the current markering to the clipboard.
+Original Location
+Date Deleted
+Next Tab
+Previous Tab
+DB Everything Database
+Copy alla properties as Tab Separated Values
+Edit...
+Are you sure you want to paste into {{COUNT}} folders?
+Status
+Sök for files and folders in the selected location.
+<TEXTJOIN:" - ",TRUE,$s,$a,$d,$f>
+&Öppna searches in tabs
+Skapa en ny flik when launching Everything.exe with a search, URL or fil lista.\nSearches open in a ny flik instead of new windows.
+M3U Winamp Playlist
+M3U8 Winamp Playlist (UTF-8)
+message/rfc822
+Enable &Temporary Result Omissions
+Hide temporarily omitted files and folders från the search results until the search window is closed.
+Vorbis Comment
+QuickTime Metadata
+QuickTime Metadata
+Reset Columns
+Restore Previous Session
+Reopen the same windows and tabs från the last session.
+Recently Closed Tabs
+Contains commands for restoring nyligen closed tabs.
+Recently Closed Windows
+Contains commands for restoring nyligen closed windows.
+Restore Recently Closed Tab
+Restore Recently Closed Window
+Rensa Senaste Fil Listor
+Ta bort alla filnamn från den senaste fillist historiken.
+Ta bort alla files and folders från the temporary result omission list.
+&Verbose
+Show alla debug output or only basic debug output.
+Start Debug &Logging
+Write debug output to %TEMP%\\Everything Debug Log.txt
+S&top Debug Logging
+Stop writing debug output to %TEMP%\\Everything Debug Log.txt and open this file in your text editor.
+Conf&ig
+Öppna your Everything inställningar file in your text editor.
+Deselect All
+Skapas a new, empty folder.
+Reopen All Tabs
+Reopen alla nyligen closed tabs.
+Reopen All Windows
+Reopen alla nyligen closed windows.
+Select Tab 1
+Select Tab 2
+Select Tab 3
+Select Tab 4
+Select Tab 5
+Select Tab 6
+Select Tab 7
+Select Tab 8
+Select Tab 9
+Select Tab 10
+Image
+Re&open Closed Tab
+Sök in Everything (New Window)
+Sök in Everything (New Tab)
+Sök Path in Everything (New Window)
+Sök Path in Everything (New Tab)
+Explore in Everything (New Window)
+Explore in Everything (New Tab)
+Explore Path in Everything (New Window)
+Explore Path in Everything (New Tab)
+Parent Size
+Root Size
+JSON JavaScript Object Notation
+HTML Web Page
+Unpinned
+Pinned
+Recall on Data Access
+Select Focus Extend
+Toggle Focus Selection Extend
+Sök for {{PROPERTY}}
+Complete Word
+&Duplicate Tab
+(Empty)
+Select Random Result
+Run inde&xing process as administrator
+Run an additional Everything indexing process as an administrator to index and monitor NTFS volumes.\nThe Everything Service is not required when running the indexing process as administrator.\nRun as administrator is not required when running the indexing process as administrator.
+None
+Maximum size:
+Keep the journal smaller than this size in KB.\nEarlier items are deleted to make room for new items.\n1 KB = 1024 bytes.
+Enable journal
+Enable logging of changes to the Everything database.
+&Theme:
+Choose between a dark and standard theme.
+Ite&m:
+Select an item to view its inställningar.\nAll items inherit the (Default) inställningar.
+Size &standard:
+Show sizes with binary or decimal prefixes.\nThis setting will also affect size searches.\nJEDEC: 1 KB = 1024 bytes.\nIEC: 1 KiB = 1024 bytes.\nMetric: 1 kB = 1000 bytes.
+JEDEC
+IEC
+Metric
+MB
+ 
+Sök &delay:
+Specify the milliseconds to wait before starting your search.\n0 = No delay.
+milliseconds
+&Match prefix:
+Match prefix when opening a new search window.
+Matc&h suffix:
+Match suffix when opening a new search window.
+I&gnore punctuation:
+Ignore punctuation in filnamn when opening a new search window.
+Ign&ore white-space:
+Ignore white-space in filnamn when opening a new search window.
+Col&umns:
+Choose which columns are visible and in which order they are shown.
+Select columns...
+Select...
+Advanced Sort
+Sort by
+Then by
+(none)
+Other...
+Ascending
+Descending
+Ställ in primary sort type.
+Ställ in secondary sort type.
+Ställ in tertiary sort type.
+Sort in ascending or descending order.
+Undo History
+&Undo
+Undo the selected items.
+&Sök:
+&Action:
+All actions
+Delete
+Rename
+Move
+Copy
+Date
+Action
+Name
+Path
+New Name
+New Path
+&Öppna New Path
+Öppna &Path
+&Copy New Full Path
+Cop&y Full Path
+&Delete
+Rena&me
+Index Journal
+&Öppna Path
+Öppna the location of the currently selected item.\nThe new path is öppnad for moved files/folders.
+&Undo
+Undo this action.\nDeleted files/folders cannot be undone.
+&Delete
+Delete the selected items.\nHold down shift to permanently delete.
+E&xport...
+Export changes to a Comma Separated Values (CSV) file.
+&Sök:
+&Action:
+All actions
+Folder Skapa
+Folder Delete
+Folder Rename
+Folder Move
+Folder Modify
+File Skapa
+File Delete
+File Rename
+File Move
+File Modify
+Export Index History
+&Öppna New Path
+Öppna &Path
+&Copy New Full Path
+Cop&y Full Path
+&Copy Full Path
+Rena&me
+Index Journal
+About
+Start the "Everything" &service
+{{NAME}} (recommended)
+Run inde&xing process as administrator
+Run an additional Everything indexing process as an administrator.\nThe main Everything UI process will keep running as a standard user.
+Install and start the Everything Service.
+Run Everything as an administrator.
+Disable automatic indexing of NTFS volumes.\nManually index NTFS volumes från the Everything options.
+Match path
+Match the full path or match the name only.
+Matches this advanced &query on the system index:
+Sök the system index with the specified advanced query syntax.
+Find duplicated files and folders with the specified property.
+Combine with other filters for the best performance.
+Select...
+Click to select a new icon.
+Select...
+Click to select columns.
+Match &case:
+Match &diacritics:
+Match &whole word:
+Match &path:
+M&atch prefix:
+Match the start of words only.
+Matc&h suffix:
+Match the end of words only.
+I&gnore punctuation:
+Ignore or match punctuation.
+Ign&ore whitespace:
+Ignore or match whitespaces.
+Regular e&xpressions:
+Icon:
+&Sök:
+&Filter:
+Col&umns:
+Show only these columns when the bookmark is öppnad.
+Sor&t:
+Sort in ascending or descending order.
+&View:
+&Index:
+Öppna this index when this bookmark is selected.
+File &list:
+&ETP server:
+(No change)
+Enabled
+Disabled
+Custom
+Local database
+File List
+ETP Server
+Select columns...
+New Bookmark
+Keyboard shortcut currently used by:\n{{NAME}}
+Macro currently used by:\n{{NAME}}
+&Sök:
+Name
+Sök
+Macro
+Key
+(Separator)
+Bookmarks
+New Folder
+Bookmarks
+&Öppna
+Öppna A&ll Bookmarks
+&Öppna All Bookmarks
+Öppna in a Ne&w Tab
+Öppna in a &New Window
+&Append to Sök
+Cu&t
+&Copy
+&Paste
+&Rename
+New &Bookmark...
+New &Folder...
+New &Separator
+Coll&apse
+Exp&and
+Unable to rename bookmark folder.\n\nThe specified bookmark folder name already exists.
+Sort by &Name
+Select Bookmark
+&Sök:
+&Öppna
+Öppna A&ll Bookmarks
+Öppna in a Ne&w Tab
+Öppna in a &New Window
+&Append to Sök
+&Copy Sök
+Coll&apse
+Exp&and
+Bookmark | {{NAME}}
+Delete Bookmark
+Are you sure you want to delete this bookmark?\n\n{{NAME}}
+{{NAME}} ({{NUMBER}})
+Bookmarks
+Sök bookmarks
+Exp&and
+Coll&apse
+Expand All
+Collapse All
+&Öppna
+Öppna in a Ne&w Tab
+Öppna in a &New Window
+&Append to Sök
+&Edit...
+&Copy
+&Delete
+Rensa
+Sök
+Kolumn
+&Edit...
+Change the selected column.
+&Reset
+Restore the default columns.
+Select Columns
+Cu&t
+&Copy
+&Paste
+Öppna File List
+Import File List
+Debug Console
+Sök {{NAME}}
+Copy {{NAME}}
+New Tab
+Set Sök in this Tab
+Explore in a Ny &Flik
+Explore &Append
+&Explore
+Öppna &File List
+&Append Filename
+Sök &Whole Filename
+Sök Filename in a Ny &Flik
+Sök Filename in a New Window
+&Sök Filename
+Cancel
+Sök &Name
+Sök W&hole Name
+&Sök Text
+Sök Text in a Ny &Flik
+Sök Text without &Punctuation
+&Append Text
+Edit File List {{NUMBER}}
+Add &Folder...
+Browse for a folder to add to the fil lista.
+A&dd File(s)...
+Browse for files to add to the fil lista.
+&New...
+Skapa en new filename entry in the fil lista.
+&Edit...
+Edit the selected filename.
+Remo&ve
+Ta bort selected filnamn från the fil lista.
+&Import...
+Import filnamn från a Comma Separated Values (CSV) file.
+E&xport...
+Export alla filnamn to a Comma Separated Values (CSV) file.
+&Ta bort All
+Ta bort alla filnamn från the fil lista.
+Filename
+New Filename
+Import File List
+Export File List
+Cu&t
+&Copy
+&Paste
+Add Folder
+Add Files
+Filename:
+A full path and filename or basename.\nWildcards are supported.
+Filter | {{NAME}}
+{{NAME}} ({{NUMBER}})
+Select...
+Col&umns:
+Temporarily add these columns while this filter is active.
+Sor&t:
+Temporarily set the sort order while this filter is active.
+&View:
+Temporarily set the view while this filter is active.
+M&atch prefix
+Match only the start of filnamn.
+Matc&h suffix
+Match only the end of filnamn.
+I&gnore punctuation
+Ignore punctuation characters in filnamn.
+Ign&ore white-space
+Ignore white-space characters in filnamn.
+(No change)
+Add columns...
+Name
+Sök
+Macro
+Key
+Filters
+Cu&t
+&Copy
+&Paste
+&Rename
+Select Filter
+&Sök:
+&Activate
+&Copy Sök
+Delete Filter
+Are you sure you want to delete this filter?\n\n{{NAME}}
+Filters
+&Activate
+&Toggle
+&Edit...
+&Copy
+&Delete
+Close find bar
+Previous
+Find previous occurrence
+Next
+Find next occurrence
+Highlight &All
+Match &Case
+&Match Diacritics
+Match &Whole Words
+Reached top of results, continued från the bottom.
+Reached end of results, continued från the top.
+The following specified text was not found: {{TEXT}}
+Quick find
+Find in results
+Folders
+Subfolders
+Everything
+Collapse All
+Expand All
+Show Quick Launch shortcut.\nUnchecked = not installed.\nTick-checked = installed.\nIndeterminate = partially installed.
+New folder ({{NUMBER}})
+New folder
+Subfolders
+Explore Folder från Clipboard
+{{LABEL}} ({{PATH}})
+Go To Result
+G&o to what:
+File or folder
+Folder
+File
+Ställ in new result index.\nCan be an expression eg: 1 + 2\nUse +/- to specify an offset eg: +5
+Result number
+Folder result number
+File result number
+{{WHAT}} (1 - {{END}}):
+{{WHAT}} (0):
+Sök &for {{NAME}}
+Find &Duplicates (Including First One)
+Find Duplicates (&Except First One)
+Find Unique (&Including First Duplicate)
+Find &Unique (Not Duplicated)
+Regmatch0
+Regmatch1
+Regmatch2
+Regmatch3
+Regmatch4
+Regmatch5
+Regmatch6
+Regmatch7
+Regmatch8
+Regmatch9
+BPM
+BPP
+&Copy
+&Find...
+Find &Next
+Select &All
+Troubleshooting Information
+https://www.voidtools.com/bugreport/
+Edit List
+Add &Folder...
+Browse for a folder to add to the list.
+A&dd Files...
+Browse for files to add to the list.
+Add Fi&lter...
+Skapa en new filter.
+&Edit...
+Edit the selected item.
+Remo&ve
+Ta bort selected items från the list.
+&Import...
+Import items från a text file.
+E&xport...
+Export items to a text file.
+&Ta bort All
+Ta bort alla items från the list.
+Item
+New Filter
+Select File
+Select Folder
+Add Folder
+Add Files
+Edit Filter
+Import List
+Export List
+Cu&t
+&Copy
+&Paste
+Filter:
+Type in a wildcard filter.\n** = match any character any number of times.\n* = match any character except \\ any number of times.\nThe whole filename is matched.\nInclude a path separator (\\) to match full paths and filnamn.\nregex: = match a regular expression.
+License
+Ne&w Folder
+Sök {{NAME}}
+Invalid Character
+A macro name cannot contain a colon (:)
+ - 
+(Empty)
+Organize Result Omissions
+Filename
+Type
+Date Added
+Add &Folder...
+Browse for folders to add to the omitted result list.\nSubfolders and files are also omitted.
+A&dd File(s)...
+Browse for files to add to the omitted result list.
+Add Fi&lter...
+Add a custom filter to the omitted result list.
+&Edit...
+Edit the selected result omission.
+Remo&ve
+Ta bort the selected items från the omitted result list.
+&Import...
+Import filnamn från a CSV file.
+E&xport...
+Export result omissions to a Comma Separated Values (CSV) file.
+&Ta bort All
+Ta bort alla files, folders and filters från the omitted result list.
+&Sök:
+E&nable
+D&isable
+Öppna path
+Cu&t
+&Copy
+&Paste
+Export Omitted Results
+Import Omitted Results
+Omit Results
+Edit Omit Result Filter
+Add Omit Result Filter
+&Filter:
+Type in a wildcard filter.\n** = match any character any number of times.\n* = match any character (except \\) any number of times.\n? = match a single character.\nThe whole filename is matched.\nInclude a path separator to match full paths.\nregex: = Enable regular expressions.
+Omit files &and folders
+Match files and folders with this filter.
+&Omit folders
+Match folders only with this filter.
+Omit fil&es
+Match files only with this filter.
+Folder Filename
+Folder Filter
+File Filename
+File Filter
+File and Folder Filter
+Are you sure you want to clear alla result omissions?
+All files, folders and filters will be removed från the result omission list.\n\nThis action cannot be undone.
+&Edit...
+Re&index
+Rescan N&ow
+Ad&vanced
+&Threads
+(&Use default)
+&Multiple threads
+Separate &device thread
+&Single thread
+&Ta bort
+&Add...
+Add &Folder...
+Add Fi&lter...
+Add C&ustom...
+{{NAME}} ({{FILENAME}})
+{{LABEL}} ({{PATH}})
+{{NAME}} (Custom)
+{{NAME}} (Offline)
+{{NAME}} ({{DEFAULT}})
+...
+Öppna the List Editor.
+Manual Restart
+Exit Everything?
+Click Yes to exit Everything.\nPlease restart Everything to run as a standard user.
+{{NAME}} (User Default)
+{{CATEGORY}} | {{COMMAND}}
+{{PARENT}} | {{CATEGORY}} | {{COMMAND}}
+Unable to write to database location:\n\n{{PATH}}\n\nPlease choose another database location.
+Shortcuts for selected command
+{{COMMAND}} ({{USE_IN}})
+Automatically include new &fixed volumes
+Everything will rebuild the database to include a new fixed volume.
+Automaticall&y include new removable volumes
+Everything will rebuild the database to include a new removable volume.
+Automatically remo&ve offline volumes
+Automatically remove included volumes från the index when they go offline.
+&Local FAT/FAT32/exFAT volumes:
+&Ta bort
+Ta bort the selected offline FAT volume från the list.
+Rescan N&ow
+Rescan the selected FAT volume now.
+Rescan All &Now
+Rescan alla FAT volumes now.
+&Include in database
+Include this volume in the Everything database.\nIf unchecked, Everything will not automatically include this volume.
+Inclu&de only:
+Semicolon (;) delimited list of folders on this volume to include.\nEmpty = Include alla folders.\nExample: C:\\Windows;C:\\Program Files
+Attempt to &monitor changes
+Attempt to monitor changes made to this fat volume.\nMultiple changes that occur within a small time frame can be missed.
+Buffer si&ze:
+The size of the buffer for storing changes made to this fat volume.\nChanges will be missed if Everything is unable to process this buffer fast enough.\n1 KB = 1024 bytes.
+Rescan on full &buffer
+Rescan the entire fat volume if the change buffer is full.
+Res&can
+Rescan this fat volume at a specific time on a certain day.
+Specify the day to rescan.
+a&t
+Specify the time of day to rescan.
+Rescan &every
+Rescan this fat volume periodically at a specific time interval.
+Specify the meaning of the rescan interval time value in minutes or hours.
+Specify the rescan interval time value.
+Never re&scan
+Never rescan this fat volume, click Rescan Now to rescan manually.
+Inställningar for {{NAME}}
+Inställningar for selected local FAT volume
+Automaticall&y include new mapped network drives
+Everything will rebuild the database to include a new network drive.
+Automatically remo&ve offline mapped network drives
+Automatically remove network drives från the index when they go offline.
+Mapped networ&k drives:
+&Ta bort
+Ta bort the selected offline network drive från the list.
+Rescan N&ow
+Rescan the selected network drive now.
+Rescan All &Now
+Rescan alla network drives now.
+&Include in database
+Include this network drive in the Everything database.
+Inclu&de only:
+Semicolon delimited list of folders on this network drive to include.\nEmpty = Include alla folders.\nExample: C:\\Windows;C:\\Program Files
+Attempt to &monitor changes
+Attempt to monitor changes made to this network drive.\nMultiple changes that occur within a small time frame can be missed.
+Buffer si&ze:
+The size of the buffer for storing changes made to this network drive.\nChanges will be missed if Everything is unable to process this buffer fast enough.\n1 KB = 1024 bytes.
+Rescan on full &buffer
+Rescan the entire network drive if the change buffer is full.
+&Fast rescan
+Only rescan folders that have been modified since the last rescan.\nThe target server share MUST be on an NTFS volume or compatible volume.\nRequires Date Modified indexing.
+Res&can
+Rescan this network drive at a specific time on a certain day.
+Specify the day to rescan.
+a&t
+Specify the time of day to rescan.
+Rescan &every
+Rescan this network drive periodically at a specific time interval.
+Specify the meaning of the rescan interval time value in minutes or hours.
+Specify the rescan interval time value.
+Never re&scan
+Never rescan this network drive, click Rescan Now to rescan manually.
+Inställningar for {{NAME}}
+Inställningar for selected network drive
+Add C&ustom...
+Add a virtual folder or a path with an environment variable.
+&Index subfolders
+Recurse subfolders.
+Fast re&scan
+Only rescan folders that have been modified since the last rescan.\nFAT volumes are not supported.\nRequires Date Modified indexing.
+Add folder
+Add NTFS folder?
+This folder is already indexed under the NTFS tab.
+Scanning: {{PATH}}
+Add Custom Path
+Edit Custom Path
+&Path:
+A full path, for example:\nD:\\\n\\\\Server\nControl Panel\nftp://server/share\n%TEMP%
+&Browse...
+Browse for a folder.
+Remote Everything inde&xes:
+A&dd...
+Add a remote Everything index.
+&Ta bort
+Ta bort the selected remote Everything index.
+&Password:
+Ställ in login password.\nPasswords are case sensitive.
+&Include only:
+A list of folders to include.\nIncluded folders can be mapped to another path.\nFor example, map D:\\media to \\\\server\\media\nLeave empty to index alla files and folders.
+Add &Folder...
+Add a folder to include.\nOptionally remap the folder to a new path.
+&Edit...
+Edit the selected folder include.
+Remo&ve
+Ta bort the selected folder från the include list.
+&Monitor changes
+Monitor changes to the remote Everything index.
+Inställningar for {{NAME}}
+Inställningar for selected remote Everything index
+{{NAME}} (Login Failed)
+{{PATH}} ({{MOUNT}})
+Add remote Everything index
+Edit remote Everything index
+&Host:
+The host and port of the Everything server.\nSyntax: host:port\nhost: A host name or IP address.\nport: The server port (optional).\nThe default port is 14630
+&Username:
+The login username.
+&Password:
+The login password.\nPasswords are case sensitive.
+Unable to {{ACTION}} network index
+edit
+add
+Add include only
+Edit include only
+&Path:
+The folder path on the server that will be included.\nFor example: D:\\Media
+&Mount as:
+Ställ in Everything mount location for this path.\nLeave empty to mount to the same location as the path.\nFor example: \\\\Server\\Media
+&Properties
+A&dd...
+Add a property to index.
+&Ta bort
+Ta bort the selected property från the index.
+Include &folders
+Index the selected property for folders.
+Include fi&les
+Index the selected property for files.
+Include &only folders:
+Semicolon delimited wildcard filter list for which folders to include.\n** = match any character any number of times.\n* = match any character except \\ any number of times.\nSubfolders are included.\nInclude a backslash (\\) to match full paths and filnamn. Otherwise, match name only.\nEmpty = Include alla folders.\nregex: = Regular expressions.\nExample: C:\\Downloads;D:\\My Documents;E:\\
+&Exclude folders:
+Semicolon delimited wildcard filter list for which folders to exclude.\n** = match any character any number of times.\n* = match any character except \\ any number of times.\nInclude a backslash (\\) to match full paths and filnamn. Otherwise, match name only.\nEmpty = No folders excluded.\nregex: = Regular expressions.\nExample: C:\\Windows;D:\\Temp;E:\\
+&Include only files:
+Semicolon delimited wildcard filter list for which files to include.\n** = match any character any number of times.\n* = match any character except \\ any number of times.\nInclude a backslash (\\) to match full paths and filnamn. Otherwise, match name only.\nEmpty = Include alla files.\nregex: = Regular expressions.\nExample: *.jpg;*.png;D:\\**.gif
+E&xclude files:
+Semicolon delimited wildcard filter list for which files to exclude.\n** = match any character any number of times.\n* = match any character except \\ any number of times.\nInclude a backslash (\\) to match full paths and filnamn. Otherwise, match name only.\nEmpty = No files excluded.\nregex: = Regular expressions.\nExample: *.tmp;*.db;D:\\Images\\**(BAD)*.gif
+Exclude &not content indexed
+Exclude files and folders with the not content indexed attribute.
+Exclude re&call on data access
+Exclude files and folders with the recall on data access attribute.\nEnable to prevent downloading content från the cloud.
+Maximum si&ze:
+Properties will be ignored for files with a size larger than specified.\n0 = Include all.\n1 KB = 1024 bytes.\n1 MB = 1024 KB.\n1 GB = 1024 MB.
+Fast &sort
+Toggle fast sorting for this property type.\nWhen enabled, sorting by this property will be instant and persistent.
+Inställningar for {{NAME}}
+Inställningar for selected property
+Indexing: {{FILENAME}}
+Unable to add property
+Name and path properties are always indexed.
+Size, date created, date modified, date accessed and attributes can be indexed under the Index tab.
+Index &file content
+Index file content for the specified files.\nEverything will store content in memory.\nFor the best performance, please use content exclude filters to limit the number of files to content index.
+Include &only folders:
+Semicolon delimited wildcard filter list for which folders to include.\n** = match any character any number of times.\n* = match any character except \\ any number of times.\nSubfolders are included.\nInclude a backslash (\\) to match full paths and filnamn. Otherwise, match name only.\nEmpty = Include alla folders.\nregex: = Regular expressions.\nExample: C:\\Downloads;D:\\My Documents;E:\\
+&Exclude folders:
+Semicolon delimited wildcard filter list for which folders to exclude.\n** = match any character any number of times.\n* = match any character except \\ any number of times.\nInclude a backslash (\\) to match full paths and filnamn. Otherwise, match name only.\nEmpty = No folders excluded.\nregex: = Regular expressions.\nExample: C:\\Windows;D:\\Temp;E:\\
+&Include only files:
+Semicolon delimited wildcard filter list for which files to include.\n** = match any character any number of times.\n* = match any character except \\ any number of times.\nInclude a backslash (\\) to match full paths and filnamn. Otherwise, match name only.\nEmpty = Include alla files.\nregex: = Regular expressions.\nExample: *.docx;*.pdf;D:\\**.txt
+E&xclude files:
+Semicolon delimited wildcard filter list for which files to exclude.\n** = match any character any number of times.\n* = match any character except \\ any number of times.\nInclude a backslash (\\) to match full paths and filnamn. Otherwise, match name only.\nEmpty = No files excluded.\nregex: = Regular expressions.\nExample: *.tmp;*.db;D:\\Docs\\**(BAD)*.txt
+Exclude &not content indexed
+Exclude files and folders with the not content indexed attribute.
+Exclude re&call on data access
+Exclude files and folders with the recall on data access attribute.\nEnable to prevent downloading content från the cloud.
+Maximum si&ze:
+Content will be ignored for files with a size larger than specified.\n0 = Include all.\n1 KB = 1024 bytes.\n1 MB = 1024 KB.\n1 GB = 1024 MB.
+Text content is stored in memory.
+Set content exclude filters for the best performance.
+&Enable plug-ins
+Enable or disable loading of plug-ins.\nRequires restart.
+&Plug-ins:
+{{NAME}} ({{FILENAME}})
+&Ta bort
+Ta bort the selected plug-in.\nRequires restart.
+&Description:
+Auth&or:
+&Version:
+&Link:
+E&nable plug-in
+Enable or disable the selected plug-in.\nRequires restart.
+&Find more plug-ins...
+Öppna the voidtools plug-in webpage in your web browser.
+Settings for {{NAME}}
+Settings for selected plug-in
+(enable to show)
+Ta bort Plug-in
+Are you sure you want to remove the following plug-in?\n\n{{NAME}}\n\nThe plug-in will be permanently deleted.\nEverything will restart to remove the plug-in.
+Show only &modified inställningar
+Show alla inställningar or only modified inställningar.
+&Show inställningar containing:
+Sök for inställningar containing this text.
+&true
+&false
+E&dit...
+R&eset
+Reset the selected setting back to the default value.
+Name
+Värde
+&Restore Defaults
+Restore alla inställningar on this page to their default state.
+Select a color.
+Toggl&e
+&Copy
+Värde for {{NAME}}
+Värde for selected setting
+https://www.voidtools.com/everything/options/advanced/
+Add NTFS Volume
+Edit NTFS Volume
+Add ReFS Volume
+Edit ReFS Volume
+Add FAT Volume
+Edit FAT Volume
+Add Network Drive
+Edit Network Drive
+&UNC path:
+The network share path.\nFor example: \\\\server\\share
+&Volume name:
+The volume name or image filename.\nFor example: \\\\?\\Volume{GUID}\nClick Select... to pick an existing volume name by drive letter.
+&Mount path:
+The mount path in the Everything index.\nFor example: C:
+&Root:
+The root folder to index on this volume, relative to the volume root.\nLeave blank to index alla files and folders.\nFor example: Program Files\\Everything
+&Select...
+&Browse...
+The NTFS volume already exists.
+The ReFS volume already exists.
+The FAT volume already exists.
+The Network Drive already exists.
+Select Volume
+&Volumes:
+{{NAME}} ({{PATH}})
+Show &advanced properties
+{{VALUE}} kbps
+{{VALUE}} kHz
+{{VALUE}} fps
+{{VALUE}} dpi
+{{VALUE}} m
+{{VALUE}} bcps
+{{VALUE}} step
+f/{{VALUE}}
+1/{{VALUE}} sec
+{{VALUE}} sec
+{{VALUE}} mm
+mm:ss
+hh:mm:ss
+d:hh:mm:ss
+{{WIDTH}} x {{HEIGHT}}
+Yes
+No
+Rename
+&Location:
+&New name:
+Type in the new filename.
+&Presets
+Load or save a predefined operation.
+Match &diacritics
+Matcha eller ignorera diacritics in the old format.
+Ignore &extension
+Ignore the extension for files.\nOld format will be regenerated when toggled.
+Insert an expression into the old format. (Ctrl+Space)
+Insert an expression into the new format. (Ctrl+Space)
+The following filename is invalid or too long:\n\n{{FILENAME}}\n\nPlease choose a different filename.
+{{NAME}}   The order number of the filename
+{{NAME}}   The total number of filnamn
+{{NAME}}   Get path part
+{{NAME}}   Get basename
+{{NAME}}   Get relative path från root
+{{NAME}}   Convert to uppercase
+{{NAME}}   Convert to lowercase
+{{NAME}}   Convert to title case
+Insert Property...
+Add to Presets...
+Organize Presets...
+The file name is invalid or too long.
+A file name can't contain more than 255 characters.
+A file name can't contain any of the following characters:\n\t \\ / : * ? " < > |
+Organize Presets
+Name
+Old Format
+New Format
+&New
+Skapa en new preset.
+&Edit...
+Edit the selected preset.
+Mo&ve Up
+Move the selected preset up one position.\n(Alt + Up Arrow)
+&Move Down
+Move the selected preset down one position.\n(Alt + Down Arrow)
+&Delete
+Delete the selected preset.
+&Import
+Import presets från a Comma Separated Values (CSV) file.
+E&xport
+Export presets to a Comma Separated Values (CSV) file.
+Cu&t
+&Copy
+&Paste
+&Rename
+Import Presets
+Export Presets
+Rename Presets
+Edit Preset
+New Preset
+&Name:
+The descriptive name of this preset.
+Old &Format:
+New For&mat:
+Match &case
+Match &diacritics
+&Regular expressions
+Ignore &extension
+Run History
+&Sök:
+&Öppna
+Öppna the selected items
+Öppna &Path
+Öppna the location of the selected item.
+&Ta bort
+Ta bort the selected run history items
+&Import...
+Import run history från a CSV file.
+E&xport...
+Export run history to a CSV file.
+Ta bort &All
+Ta bort alla run history item results
+Import Run History
+Export Run History
+Run History
+Name
+Path
+Run Count
+Date Run
+&Copy
+Sök
+Edit File List Slot...
+Edit File List...
+Select Include File...
+Select Include File List...
+Select Path List...
+&Undo
+Cu&t
+&Copy
+&Paste
+Paste and Go
+&Delete
+Select &All
+&Right to left reading order
+Sök Operator
+AND\tspace
+OR\t|
+NOT\t!
+Group\t< >
+Quote\t" "
+Sök Modifier
+Match Case\tcase:
+Match Diacritics\tdiacritics:
+Match Whole Words\tww:
+Match Path\tpath:
+Match Prefix\tprefix:
+Match Suffix\tsuffix:
+Ignore Punctuation\tnopunc:
+Ignore White-space\tnows:
+Regular Expressions\tregex:
+Sök Function
+Content Sök\tcontent:
+Located in...
+Date Modified Before\tdm:<
+Date Modified After\tdm:>
+Size Smaller Than\tsize:<
+Size Larger Than\tsize:>
+Property Sök...
+Sök History
+Öppna in a Ne&w Tab
+Öppna in a &New Window
+&Copy
+Select Sök History
+&Sök:
+Sök
+Sök Count
+Last Sök Date
+&Öppna
+Öppna in a Ne&w Tab
+Öppna in a &New Window
+&Copy
+Set File Time
+Set date created
+C&ustom:
+No &change
+&Date modified
+Date &accessed
+&Now
+Set date modified
+Cus&tom:
+No c&hange
+Date c&reated
+Date acce&ssed
+N&ow
+Set date accessed
+Custo&m:
+No chan&ge
+Date cr&eated
+Date mod&ified
+No&w
+Type in an ISO 8601 date:\nYYYY-MM-DDThh:mm:ss\nThe earliest time is used for omitted information.\nFor example: {{NOW}}\nUse $property-name: to access property values från the current file.\nFor example: $date-taken:
+Unable to set file time for:\n\n{{FILENAME}}\n\nError {{ERROR}}
+The file is open in another program and the filename is invalid or too long.
+The filename is invalid or too long.
+File not found.
+Path not found.
+File already exists.
+Access denied.
+Do you want to overwrite "{{FILENAME}}"?
+Do you want to rename "{{OLD_FILENAME}}" to "{{NEW_FILENAME}}"?
+There is already a file with the same name in this location.
+Failed to overwrite existing file.
+The file was not found or the filename is invalid or too long.
+Delete
+The filename is too long.\n\nHold Shift while deleting to permanently delete this file or folder.
+The filename has a trailing dot (.)\n\nHold Shift while deleting to permanently delete this file or folder.
+Are you sure you want to permanently delete these {{COUNT}} items?
+Copy
+Move
+Overwrite existing file?
+The following file already exists:\n\n{{NEW_FILENAME}}\n\nDo you want to replace it with:\n\n{{OLD_FILENAME}}
+Unable to {{ACTION}}:\n\n{{OLD_FILENAME}}\n\nto:\n\n{{NEW_FILENAME}}\n\nError {{ERROR}}
+Unable to {{ACTION}}:\n\n{{OLD_FILENAME}}\n\nto:\n\n{{NEW_FILENAME}}\n\nError {{ERROR}}: {{MESSAGE}}
+Unable to {{ACTION}}:\n\n{{FILENAME}}\n\nError {{ERROR}}: {{MESSAGE}}
+Unable to {{ACTION}}:\n\n{{FILENAME}}\n\nError {{ERROR}}
+Unable to {{ACTION}}\n\nError {{ERROR}}: {{MESSAGE}}
+copy
+move
+rename
+delete
+permanently delete
+File Operation Error: {{ERROR}}
+{{STEM}} ({{NUMBER}}){{EXTENSION}}
+OMIT
+Results may be omitted.\nDouble click to disable result omissions.\nAlt + double click to edit omissions.
+TEMP OMIT
+Results may be temporarily omitted.\nDouble click to clear temporarily omitted results.
+DUPE
+UNIQUE
+DISTINCT
+!DISTINCT
+PAUSED
+STOPPED
+{{ACTION}}:
+Indexing properties
+Indexing properties (PAUSED)
+Indexing
+Searching content
+Searching properties
+Searching properties
+Sorting
+Reading extended file information
+Waiting for the Everything Service...
+Zoom: {{PERCENT}}%
+Building item list...
+Index cancelled.
+Cancel Index
+Pause Property Index
+Resume Property Index
+Cancel Content Sök
+Cancel Property Sök
+Cancel Property Sök
+Cancel Sort
+Cancel Read Extended File Information
+Cancel Rescan
+{{ACTION}}: {{PERCENT}}%
+{{ACTION}}: {{PERCENT}}%\n{{DETAIL}}
+ROOT
+   |   
+{{KEY}}: {{VALUE}}
+{{STATUS}} ({{JUMP_TO_LABEL}}: {{JUMP_TO_TEXT}})
+{{DB_STATUS}} {{STATUS}}
+List alla tabs
+Öppna en ny flik
+Close tab
+Close &Multiple Tabs
+Close Tabs to &Left
+Close Tabs to R&ight
+Close &Other Tabs
+New Tab
+{{COMMAND}} ({{KEY}})
+Edit Table
+A&dd Item...
+Skapa en new item.
+&Edit...
+Edit the selected item.
+Remo&ve
+Ta bort the selected items.
+&Import...
+Import items från a text file.
+E&xport...
+Export items to a text file.
+&Ta bort All
+Ta bort alla items.
+Import Table
+Export Table
+Cu&t
+&Copy
+&Paste
+New Item
+Edit Item
+&Retry
+&Skip
+Skip &All
+&Yes
+&No
+&Wait
+&Terminate
+Go back one search
+Go forward one search
+&Next
+&Back
+Select Language
+License Agreement
+I &Agree
+Install Location
+Install Options
+Install Options
+&Install
+&Finish
+Installing
+Installation Complete
+Un&install
+Uninstall
+Uninstalling
+Uninstallation Complete
+Select Inställningar Action
+Export Inställningar
+&Export
+Export Complete
+Import Inställningar
+&Import
+Import Complete
+Reset Inställningar
+&Reset
+Reset Complete
+Are you sure?\n\nCurrent inställningar will be lost.
+&Add
+Add Plug-in
+Everything {{VERSION}} Setup
+Everything {{VERSION}} Inställningar
+Unable to add plugin\n\nError {{ERROR}}
+Unable to run add plugin command:\n\n{{COMMAND}}\n\nError {{ERROR}}
+Language:
+License agreement:
+Installation &folder:
+B&rowse...
+Installation will need at least {{SIZE_IN_MB}} MB of free disk space.
+Inställningar and data location
+%&APPDATA%\\Everything
+&Installation folder
+Please make sure Everything has write permission to the installation folder before enabling.
+{{NAME}} (recommended)
+NTFS indexing
+Install the Everything &Service
+Index and monitor NTFS volumes från a service while the main program runs as a standard user.
+Run inde&xing process as administrator
+Run a separate process for indexing and monitoring NTFS volumes.
+&Run as administrator
+&Manual configuration
+Setup NTFS indexing later under Tools -> Options -> NTFS.
+Automatically index &NTFS volumes
+Automatically index FAT &volumes
+Run "Everything" on system startup for the current user.
+Add "Sök Everything..." to folder context menus for the current user.
+Skapa en Start menu shortcut for alla users.
+Skapa en Desktop shortcut for the current user.
+Skapa en Quick Launch shortcut in the taskbar for the current user.
+Öppna "Everything" från es: URLs for the current user.
+Associate EFU files (Everything Fil Listor) with "Everything" for the current user.
+Running install &script:
+Everything has been installed.
+&Run Everything
+Uninstall Everything &från:
+Running uninstall &script:
+Everything has been uninstalled.
+&Export inställningar
+&Import inställningar
+&Reset inställningar
+Sök history, run history, filters and bookmarks are not included with inställningar.
+B&rowse...
+Export &file:
+Everything has successfully exported your inställningar.
+B&rowse...
+Import &file:
+Everything has successfully imported your inställningar.
+&Restart Everything
+Everything will reset your inställningar to their default values
+Everything has reset your inställningar
+Name:
+Description:
+Author:
+Version:
+Link:
+&Restart Everything
+{{NAME}} ({{FILENAME}})
+Setup
+Setup
+Unable to run admin command.\n\nError {{ERROR}}
+Unable to run user command.\n\nError {{ERROR}}
+Select Everything Installation Folder
+Import and Export Inställningar
+Setup Plug-in
+Unable to read från:\n\n{{FILENAME}}\n\nError {{ERROR}}
+KiB
+MiB
+GiB
+TiB
+PiB
+kB
+MB
+GB
+TB
+PB
+Unable to connect to network index. Error {{ERROR}}
+Unable to resolve the network index host. Error {{ERROR}}
+Invalid username or password.
+Reached top of results, continued från the bottom.
+Reached end of results, continued från the top.
+No selected item found.
+Select File List
+Select Text File
+Reload configuration file?
+{{FILENAME}}\n\nThe Everything configuration file has been modified outside of Everything.\nDo you want to reload the modified configuration file?\n\nEverything will restart to reload the modified configuration file.
+Are you sure you want to delete alla recent fil lista history?\n\nThis action cannot be undone.
+{{TITLE}} (and 1 other tab)
+{{TITLE}} (and {{NUMBER}} other tabs)
+{{NAME}} ({{CANONICAL_NAME}})
+Migrating...
+Loading .metadata.efu...
+Loading result omissions...
+Everything database is corrupt. Click OK to exit. Restart Everything to rebuild the database. Error {{MESSAGE}}
+Connecting to {{HOST}}...
+Building index list...
+Building folder hierarchy...
+Terminate the existing Everything instance?
+Everything is still shutting down.\nIt might take a few seconds to finish.
+Timed out while waiting for Everything.exe to close.
+Unable to allocate {{SIZE}} bytes
+Subfolders and files
+Export markering only
+{{LABEL}} ({{PATH}})
+{{NAME}} ({{PATH}})
+Provides NTFS indexing and USN Journal services to the Everything search client.
+{{FILE}}({{LINE}}): {{FUNCTION}}(): Fatal error: {{MESSAGE}}
+{{KEY}} ({{USE_IN}})
+...
+INI Files
+https://www.voidtools.com/everything/beta-update.ini
+{{TITLE}} [Administrator]
+{{TITLE}} [Read-only]
+{{TITLE}} [Safe-mode]
+$s?{$s - }$a?{$a - }$d?{$d - }$f?{$f - }$t$i?{ ($i)}
+Enable Everything Server
+Enable or disable the Everything Server.
+&Bind to interfaces:
+Listen for new connections on the specified semicolon delimited list of interfaces.\nEmpty = Listen on alla interfaces.
+Por&t:
+Everything server port number
+&User Accounts:
+A list of user accounts.\nClients are required to login with one of these user account credentials.
+A&dd...
+Skapa en new user account with specific file access.
+&Ta bort
+Ta bort the selected user account.
+Inställningar for selected user account
+&Password:
+Ställ in password for the selected user account.
+&Include only:
+A list of paths to include (and optionally remap)\nEmpty = include all.
+Add &Folder...
+Skapa en new include only and optional remapping.
+&Edit...
+Edit the selected include only.
+Remo&ve
+Ta bort the selected include only.
+Enable Index Journal?
+The Index Journal is required to keep client indexes up to date.
+Increase Index Journal size to {{SIZE_IN_MB}} MB?
+An Index Journal size of at least {{SIZE_IN_MB}} MB is recommended.
+Disable Automatically include new volumes?
+Disable to prevent clients från having undesired access to new volumes.
+Unable to start Everything Server
+(empty)
+{{PATH}} ({{MOUNT}})
+Unlicensed
+Licensed to: {{NAME}}
+Valid until: {{DATE}}
+License expired: {{DATE}}
+Register...
+Enter license information.
+Change...
+Renew...
+Add User
+Edit User
+Name:
+The username to give access.\nCan be empty.
+Add Include Only
+Edit Include Only
+&Path:
+The local path of the indexed folder to include.\nFor example: D:\\Media
+Re&map to:
+Remap the local path to this new remote location.\nFor example: \\\\Server\\Media\nLeave blank for no remapping.
+Everything Server License Registration
+&Organization:
+Enter the company, enterprise or non-profit name.
+&Key:
+Enter the license key.
+Buy Site License
+Öppna the voidtools site to purchase an Everything Server Site License.
+Show Start menu shortcut.\nUnchecked = not installed.\nTick-checked = installed.\nIndeterminate = partially installed.
+Show Desktop shortcut.\nUnchecked = not installed.\nTick-checked = installed.\nIndeterminate = partially installed.
+{{NAME}} (Unlicensed)
+Automatically include fixed NTFS volumes in your index.
+Automatically include fixed FAT volumes in your index.
+Kopiera Everything 1.5a inställningar och data
+Bocka denna ruta om du vill uppgradera från Everything 1.5a för första gången.

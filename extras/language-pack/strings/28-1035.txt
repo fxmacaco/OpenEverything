@@ -1,0 +1,3777 @@
+1035	Suomi	0	1639
+Everything
+Versio %s
+Copyright © 2026 voidtools
+David Carpenter
+OK
+%s tietoja
+Oletko varma, että haluat lajitella %d kohdetta? \nTietojen haku ja lajittelu voivat kestää useita minuutteja.
+Vahvista lajittelu
+USN Journal-tiedostoa ei voi luoda asemaan \\\\.\\%c:
+Luo USN Journal-tiedosto
+USN Journal-tiedostoa ei voi poistaa osiosta \\\\.\\%c:
+Poista USN Journal
+Asemaa ei voi avata \\\\.\\%c:
+Avaa USN Journal
+Muutoksia tehty ETP/FTP-palvelimelle\nHaluaisitko käynnistä ETP/FTP-palvelimen uudelleen?
+Käynnistetäänkö ETP/FTP-palvelin uudelleen?
+Ladataan tietokantaa...
+Päivitetään tietokantaa...
+Tietokantakysely...
+Luodun tietokannan lataaminen epäonnistui: %s
+Tietokannan polkua ole olemassa
+Tietokantatiedostoa ei ole
+Tietokantatiedostoa ei voi avata lukemista varten
+Tietokantaa ei voi pakata
+Tietokanta ei ole kelvollinen Everything tietokanta
+Tietokannan versiota ei tueta %08x
+Tietokantatiedostoa ei voi lukea
+Tietokanta on vanhentunut
+Tietokanta on vioittunut
+Poistetaan USN Journal...
+Luodaan tietokanta...
+Kysellään USN Change Journal  %s (%c:)
+Luodaan USN Change Journal  %s (%c:)
+Skannataan %s (%c:)
+Kohdennetaan kansioindeksit...
+Lajitellaan kansion FRN-indeksit...
+Muunnetaan kansion pää-FRNt kansioviitteiksi...
+Poistetaan orpokansiot...
+Etsitään poissuljetut kansiot...
+Rakennetaan uudelleen kansioindeksit...
+Lajitellaan kansioiden nimet...
+Asetetaan kansionimien siirtymät...
+Kohdennetaan tiedostoindeksit...
+Muunnetaan tiedosto-FRNs kansioviitteiksi...
+Poistetaan orpokansiot...
+Lajitellaan tiedostonimet...
+Lasketaan purkukokoa...
+Tallennetaan levylle...
+Tiedostoluetteloa ei löydy
+Tiedostoluettelon %s avaaminen epäonnistui
+Tiedostoluettelopakkausta ei voitu purkaa
+Asemaa ei voitu avata \\\\.\\%c: luettavaksi
+Aseman %c:\\ avaaminen luettavaksi ei onnistunut
+USN Journal \\\\.\\%c kysely tai luonti ei onnistunut
+Aseman %c:\\ tietoja ei saatu
+Tietokannan sijaintia %s ei ole
+Everything.db.tmp kohdetta %s kirjoittamista varten ei voi luoda 
+Everything.db.tmp-tiedostoon kirjoittaminen paikassa %s ei onnistunut
+Tietokannan pakkaus epäonnistui
+Everything.db korvaaminen paikassa %s tiedostoon Everything.db.tmp epäonnistui
+Tallennetaan levylle...
+Lajitellaan...
+Yhdistetään ETP palvelimelle...
+Käynnistetään Winsock...
+Yhdistä ETP palvelimelle
+Yhdistäminen %s epäonnistui.\n%s
+Winsockin käynnistys epäonnistui.
+Haetaan isäntänimi...
+Paikallisen palvelimen nimeä ei saatu.
+Luodaan vastake (socket)...
+Vastakkeen luominen epäonnistui.
+Haetaan %s...
+Isäntähaku epäonnistui.
+Isäntää ei löytynyt.
+Yhteys hylätty.
+Yhdistetään %s...
+Yhteyden muodostaminen epäonnistui.
+Yhteys %s odottaa vastausta...
+Palvelin katkaisi yhteyden.
+Pyydetään tietokoneen nimeä...
+Odotetaan vastausta...
+Tietokoneen nimipyyntö epäonnistui.
+Lähetetään käyttäjä...
+Virheellinen käyttäjänimi.
+Lähetetään salasana...
+Virheellinen salasana.
+Lähetetään kysely...
+ETP-palvelin kysely
+ETP palvelinkysely %s epäonnistui.\n%s
+Luodaan säie...
+Tarkista päivitykset
+Päivitysten tarkistaminen epäonnistui.\n%s
+Säikeen luominen epäonnistui.
+Lähetetään versiopyyntö...
+Versiopyynnön lähettäminen epäonnistui.
+Version saanti epäonnistui.
+Uusimpia versiotietoja ei löydy.
+Everything-haku
+Haku
+Koko yhteensä
+Vapaa tila
+Nimi
+Polku
+Koko
+Muokkauspäivä
+Vahvistamaton
+Virhe
+Ei löytynyt
+HTTP-palvelimeen on tehty muutoksia\nHaluatko käynnistää HTTP-palvelimen uudelleen?
+Käynnistetäänko HTTP-palvelin uudelleen?
+Paikallinen levy
+Siirrettävä levy
+Tekstitiedostot
+Kaikki tiedostot
+Kt
+Uusi hakuikkuna
+Käynnistä &HTTP-palvelin
+Käynnistä &ETP/FTP-palvelin
+Yhdistetään ETP-palvelimeen...
+Asetukset
+Poistu
+Tiedosto
+Muokkaus
+Haku
+Työkalut
+Ohje
+Kopioi tähän
+Siirrä tähän
+Luo pikakuvake tähän
+Peruuta
+1 kohde valittu
+%s kohdetta valittu
+1 kohde
+%s kohdetta
+Siirry
+Uusi hakuikkuna
+Sulje
+Leikkaa
+Kopioi
+Liitä
+Valitse kaikki
+Käänteinen valinta
+&Zoomaus
+Lähennä
+Loitonna
+Palauta
+Sama kirjainkoko
+Koko sana
+Polku
+Käytä yleismerkkejä
+Käynnistä &HTTP-palvelin
+Käynnistä &ETP/-palvelin
+Yhdistä ETP-palvelimeen...
+Katkaise yhteys ETP-palvelimeen
+Asetukset
+Everything ohje
+Everything kotisivut
+Tarkista päivitykset...
+Tietoja Everythingistä
+Muokkauspäivä
+Luomispäivä
+Viimeksi käytetty
+Määritteet
+Kopioi polku leikepöydälle
+Kopioi koko nimi leikepöydälle
+Tutki polkua
+Tutki
+Avaa polku
+Avaa
+Haluatko varmasti avata %d tiedostoa?
+Vahvista avaus
+Everything asetukset
+Peruuta
+Käytä
+Yleiset
+Näkymä
+NTFS
+ETP/FTP
+HTTP
+Ei mitään
+%s\n(%s oletuksena)
+Käytössä
+Ei käytössä
+Tyhjä
+Kie&li:
+Aseta käyttöliittymän kieli.
+Järjestelmäoletus
+Tarkista päivitykset käynnistyksessä
+Ilmoita saatavilla olevista päivityksistä osoitteessa %s.
+Suorita taustalla
+Aina käynnissä. Poistamalla tämä käytöstä, Everything lopettaa, jos ikkunoita ei ole avoinna.
+Käynnistä Everything järjestelmäkäynnistyksessä
+"Everything" käynnistyy automaattisesti Windowsiin kirjauduttaessa. 
+Näytä kansiopikavalikot
+Lisää "Everything-haku..." kansiopikavalikkoihin.
+Käynnistä-valikon pikakuvakkeet
+Näyttää Käynnistä-valikon pikakuvakkeet.
+Työpöydän pikakuvake
+Näytä työpöydän pikakuvake.
+Pikakäynnistyskuvake
+Näytä pikakäynnistyskuvake.
+Sama polku, jos haku sisältää polkuerottimen
+Etsii täydet polut,\njos haku sisältää kenoviivan (\\).
+Luo uusi ikkuna, kun Everything käynnistyy
+Luo uuden ikkunan tai näyttää nykyisen ikkunan Everythingin käynnistyessä
+Salli useita esiintymiä
+Useiden esiintymien salliminen luo uuden hakuprosessin aina Everything suorituksessa.
+Sulje tietokanta toimettomana ollessa
+Tietokanta ladataan vain, kun jokin "Everything" ikkuna on auki. Seuranta tapahtuu vain, kun tietokanta on ladattu. Tietokanta päivitetään ladattaessa ja voi kestää muutaman sekunnin.
+Vahvista iso lajittelu
+Näyttää vahvistusvalintaikkunan ennen kuin tekee suuren lajittelun.
+Uuden ikkunan pikanäppäinmuokkaaja:
+Pikanäppäin lisäyhdistelmä. Pikanäppäimen lisäyhdistelmä voi olla joku seuraavista arvoista.\nWindows näppäin\nControl\nAlt\nShift
+Uusi ikkunan pikanäppäin:
+Pikanäppäimen virtuaalinen koodi.
+Toimeton
+Pienin
+Alle normaalin
+Normaali
+Yli normaalin
+Korkea
+Aikakriittinen
+Päivitä näyttö heti vierityksen jälkeen
+Päivittää näytön vierityksen jälkeen. Voi vähentää vieritystehokkuutta.
+Automaattinen vieritys
+Vierittää ikkunaa, kun hiiri on vedetty näkyvän alueen ulkopuolelle.
+Näytä työkaluvihjeet
+Näyttää nämä työkaluvihjeet.
+Näytä hiirellä
+Korostaa rivin kohdistimen ollessa rivin yläpuolella.
+Näytä korostetut hakuehdot
+Korostaa hakuehdot fontin lihavoinnilla.
+Näytä valittu kohde tilarivillä
+Näyttää tilarivillä valitun kansio- \ntai tiedoston koko nimen.
+Kuvakelatauksen prioriteetti:
+Kuvakkeen lataussäikeen prioriteetti.
+Suurin kuvakevälimuistin koko:
+Suurin koko järjestelmä-kuvakeindekseille välimuistiin kilotavuina. 0 = rajoittamaton.
+Lataa lisätietojen prioriteetti:
+Tiedostokoon, muokkauspäivän, tiedostomääritteiden ja tiedostotyypin lataussäikeen prioriteetti.
+Tiedoston tietovälimuistin suurin koko:
+Enimmäiskoko tiedostotietojen välimuistille kilotavuina. 0 = rajoittamaton.
+Tietokannan sijainti:
+Määrittää tietokantatiedoston sijainnin. Kaikki tietokannan tallennukset ja lataukset ovat tässä kansiossa. (Tyhjä = sovelluksen oletuskansio)
+Etsii tietokannan sijainnin.
+Paikalliset NTFS asemat:
+Valitsee aseman arvojen muuttamiseksi.
+Ota käyttöön USN Journal kirjaaminen
+Ottaa NTFS USN Journal kirjaaminen käyttöön.
+Suurin koko:
+Kohteen enimmäiskoko, jonka NTFS varaa USN:lle kilotavuina. USN voi kasvaa tätä suuremmaksi, jolloin se katkaistaan seuraavassa NTFS-tarkistuspisteessä pienemmäksi kuin tämä arvo.
+Varauksen muutos:
+Muistin varauskoko kilotavuina, joka lisätään USN loppuun ja poistetaan alusta. Muutosloki voi kasvaa suuremmaksi kuin arvojen MaximumSize ja AllocationDelta summa ennen leikkausta.
+Sisällytä tietokantaan
+Sisällyttää tämän aseman Everything-tietokantaan.
+Seuraa muutoksia
+Seuraa tiedostonimien muutoksia tässä asemassa.
+Valitun paikallisen NTFS-aseman asetukset
+%s asetukset
+Valitse tietokannan tallennuskansio:
+&ETP/FTP-palvelinportti:
+ETP/-palvelinportti.
+ETP/FTP-palvelinsalasana:
+ETP/FTP-palvelinsalasana.\n(tyhjä = no password)
+&ETP/FTP-palvelimen palomuuri-isäntä:
+ETP/FTP-palvelimen palomuuri-isäntä.\nJos tämä on määritetty ja ETP/FTP-palvelimen menee passiiviseksi, se käyttää isäntää: tietojen yhteyksien kuunteluportti. \n(tyhjä = aktiivinen)
+&ETP/FTP-palvelimen palomuurin portti:
+ETP/FTP-palvelimen palomuurin portti.\nOhitetaan, jos ETP/FTP-palvelintietoja ei ole asetettu.\n
+Käytä ETP/FTP-palvelimen kirjausta
+Kirjaa kaikki ETP/FTP-palvelinyhteydet.\n
+ETP/FTP-lokitiedosto:
+Aseta ETP/FTP-palvelin lokitiedosto.\n(Tyhjä = suoritettavaa kansio\\Logs\\ETP_Server_Log.txt)
+Suorita ETP/FTP-palvelin käynnistyksessä
+Aloita ETP/FTP-palvelin Everythingin käynnistyksessä.\n
+Valitse ETP/FTP-palvelin lokitiedosto.
+Suurin koko ETP/FTP-palvelimen lokitiedostolle, kilobytenä. Loki voi kasvaa suuremmaksi kuin tämä arvo, mutta se katkaistaan seuraavassa ETP/FTP-palvelimen lokissa pienemmäksi kuin tämä arvo. \n(0 = rajoittamaton)
+Muistin varauskoko, joka on poistettu ETP/FTP-palvelimen lokin alusta, kilotavuina..\n
+Tallenna ETP/FTP-palvelimen lokitiedosto:
+Kuunnellaan &portissa:
+Kuuntele uusia yhteyksiä määritetyssä portissa.
+&Käyttäjänimi:
+Peruskäytön todennus.\nTyhjä = Käyttäjänimi ohitettu.
+&Salasana:
+Peruskäytön todennus.\nTyhjä = Salasana ohitettu.
+Käytä &lokia
+Kirjaa kaikki HTTP-palvelimen pyynnöt ja vastaukset.
+Loki&tiedosto:
+Aseta HTTP-palvelimen lokitiedoston tiedostonimi.\nTyhjä = Kirjaa lokeihin\\HTTP_Server_Log.txt sovellustietojen oletuspaikassa.
+Suorita HTTP-palvelin käynnistyksessä
+Aloita HTTP-palvelin Everythingin käynnistyksessä.
+Valitse HTTP-palvelin lokitiedosto.
+HTTP-palvelimen lokitiedoston enimmäiskoko kilotavuina. (0 = rajoittamaton)
+HTTP-palvelinlokin alusta poistetun muistin varauksen koko kilotavuina.
+Tallenna HTTP-palvelimen lokitiedosto
+Kielen vaihto
+Muutokset kieleen tehdään seuraavassa Everything käynnistyksessä.
+Everything versio %d.%d.%d.%d saatavilla.\n\n%s\n\nHaluatko avata lataussivun nyt?
+Versio %d.%d.%d.%d saatavilla.\n\nHaluatko ladata sen nyt?
+Everything on ajan tasalla!
+Sisältää Everything-komennot.
+Sisältää hakutuloksien muokkauskomennot.
+Sisältää hakuvaihdot.
+Sisältää työkalukomennot.
+Sisältää ohjekomennot.
+Näytä ohjeaiheet.
+Valitsee koko tekstin.
+Valitsee kaikki kohteet.
+Käänteinen kohteiden valinta.
+Poistaa valitun tekstin ja kopioi sen leikepöydälle.
+Kopioi valitun tekstin Leikepöydälle. Voit laittaa sen uuteen paikkaan, käyttäen Liitä-komentoa.
+Avaa uuden hakuikkunan.
+Sulkee tämän ikkunan.
+Vaihtaa haun vastaamaan kirjainkokoa.
+Vaihtaa haun vastaamaan vain kokonaisia ​​sanoja tai sallii sanojen sisältä löytyvät vastaavuudet.
+Vaihtaa haun koskemaan koko polkua ja tiedostonimeä tai vain tiedostonimeä.
+Näyttää ohjelmatiedot, versionumeron ja tekijänoikeudet.
+Poistaa valitut kohteet ja kopioi ne leikepöydälle.
+Kopioi valitut kohteet leikepöydälle. Voit laittaa ne uuteen paikkaan käyttämällä Liitä-komentoa.
+Lisää kohteet, jotka olet kopioinut tai leikannut valittuun paikkaan.
+Luo pikakuvakkeet kohteisiin, jotka olet kopioidut tai leikatut valittuun sijaintiin.
+Katkaisee yhteyden ETP palvelimeen.
+Lisää kopioidun tai leikatun tekstin valittuun sijaintiin.
+Muokkausasetukset.
+Käynnistää ETP/FTP-palvelimen, jonka avulla etäkäyttäjät voivat etsiä ja käyttää kansioita ja tiedostoja ETP/FTP-asiakkaan kautta.
+Yhdistää ETP-palvelimeen, jonka avulla voit etsiä ja käyttää isäntäkansioita ja tiedostoja.
+Käynnistää HTTP-palvelimen, jonka avulla etäkäyttäjät voivat etsiä ja käyttää kansioita ja tiedostoja selaimen kautta.
+Yhdistää Everything sivuille ja tarkistaa ohjelmapäivitykset.
+Avaa Everything verkkosivut selaimessa.
+Ota säännölliset lausekkeet käyttöön.
+Lisää fontin kokoa.
+Vähennä fontin kokoa.
+Palauta fonttikoko työpöydän oletusfonttikokoon.
+Avaa lataussivu kielipaketille
+&Isäntä:
+&Portti:
+&Käyttäjänimi:
+&Salasana:
+Käytä FTP linkkejä
+Poissulje
+Polkuluettelo
+Polkuluettelo
+&Tarkista media
+Etsi mediaa tästä asemasta
+Valitse poissuljettava kansio
+Poista kansio
+Poista valittu polku poissuljettavien luettelosta.
+Lisää kansio
+Lisää kansio poissuljettavien luetteloon.
+Tiedostopääte
+Tyyppi
+S&alli HTTP tiedostolataus
+Salli etäasiakkaiden HTTP tiedostojen lataus.\nJos tämä on poissa käytöstä, vain haku on sallittua.
+S&alli FTP tiedostojen lataus
+Salli etäasiakkaiden FTP tiedostojen lataus.\nJos tämä on poissa käytöstä, vain haku on sallittua.
+Etsitään poissuljettuja tiedostoja...
+Rakennetaan tiedostoindeksit uudelleen...
+Vi&e...
+Valmis
+K&äyttäjänimi:
+ETP/FTP-palvelimen käyttäjänimi.\n(Tyhjä = Käyttäjänimi ohitettu)
+!Created by\nDavid Carpenter\n\n!Contributors\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nSacher Collado Benitez (ScB)\nMateus Scherer Cardoso\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nde4dcod3\ndis1\nalyzeedus dwadeh\nÅke Engelbrektson\nshai horn\nReza Jelodar\njeiea\nJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nOdyssey\nozzii\nStefano Piccardi\nrexx\nSam\nJulian Seward\nDenis Sjostrom\nHenry Spencer\nStamimail\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\nUniversity of Cambridge\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nDmitry Yerokhin\nCarl Yuan\nVeikkoM\n\n\n\n\n\nThanks for using Everything!
+&Tyyppi
+&Arvo
+&Käytä
+Sisällytä
+Sisällytä tämä kohde tieto kantaan.\nAnna minun valita, mitkä kansiot ja tiedostot sisällytetään.
+S&isällytä
+Lisää tämä kohde tietokantaan
+Poissulje
+Sulje tämä kohde pois tietokannasta.\nSisällytä kaikki tiedostot ja kansiot lukuun ottamatta tiedostoja ja kansioita, jotka jätän pois.
+Poissulj&e
+Sulje tämä kohde pois tietokannasta
+&Tämä tiedosto
+Tiedostot ja kan&siot
+Käytä tiedostoihin ja kansioihin.
+Vain tied&ostot
+Käytä vain tiedostoihin. (Oletus)
+Vain kan&siot
+Käytä vain kansioihin.
+Tämä kansio, alikan&siot ja tiedostot
+Käytä tähän kansioon, alikansioihin ja tiedostoihin. (Oletus)
+Vain tämä kansi&o
+Käytä vain tähän kansioon.
+Vain &tämä kansio ja tiedostot tässä kansiossa
+Käytä vain tähän kansioon ja tämän kansion tiedostoihin.
+Sisällytä &piilotetut tiedostot ja kansiot
+Sisällytä &piilotetut tiedostot ja kansiot tietokantaan.
+Sisällytä järje&stelmä tiedostot ja -kansiot
+Sisällytä järje&stelmä tiedostot ja -kansiot tietokantaan.
+Ota poissuljettujen luettelo käyttöön
+Ottaa poissuljettujen luettelon käyttöön.
+Säännöt, jotka määrittävät, mitä tiedostoja tai kansioita sisällytetään tai jätetään pois tietokannasta. \nVoit poistaa vain tiedostoja tai kansioita, jotka normaalisti näkyvät tietokannassa. \nSääntöjä sovelletaan järjestyksessä ylhäältä alas.\n\nSisällyttääksesi vain valitut tiedostot ja kansiot, aseta ensimmäiseksi säännöksi sisällytettävä tyyppi.\n\nSisällyttääksesi kaikki  tiedostot ja kansiot paitsi valitut tiedostot ja kansiot, aseta ensimmäiseksi säännöksi poissuljettava tyyppi.\n\n (Tyhjä = Tiedostoja tai kansioita ei  poissuljeta)
+Add Fol&der
+Sisällytä tai  poissulje kansio
+&Lisää tiedosto
+Sisällytä tai  poissulje tiedosto
+Lisää &suodatin
+Sisällytä tai  poissulje tiedostojen tai kansioiden yleismerkkisuodin
+Siirrä &ylös
+Siirrä &alas
+&Poista
+Sisällytä tai sulje kansio pois
+Sisällytä tai sulje tiedosto pois
+Sisällytä tai jätä pois suodatin
+&Kansio:
+&Tiedosto:
+&Suodatin:
+&Tekijät
+Sekuntia
+<i>Everything</i>
+<b>%s</b> tulos <b>
+<b>%s</b> tulokset <b>
+tulokset <b>%s</b> - <b>%s</b> / <b>%s</b> -> <b>
+Selaa tiedostoa
+Selaa kansiota
+Määritä kansio.\nYleismerkkejä voidaan käyttää.
+Määritä tiedosto.\nYleismerkkejä voidaan käyttää.
+Määritä yleismerkkisuodatin.\n* vastaa vähintään nolla merkkiä.\n? vastaa yhtä merkkiä.\nSisällytä polun erotin, joka vastaa kaikkia polkuja
+Piilota tulokset, jos &haku on tyhjä
+Näytä tulokset vain, kun kirjoitat haun.
+Poista &piilotetut tiedostot ja kansiot
+Jätä piilotetut tiedostot ja kansiot pois tietokannasta. \nTietokannan uudelleenrakentaminen saattaa olla tarpeen kansion piilottamisen yhteydessä.
+Jätä pois &järjestelmätiedostot ja- kansiot
+Jätä järjestelmätiedostot ja -kansiot pois tietokannasta.\nTieto kannan uudelleenrakentaminen saattaa olla tarpeen, kun järjestelmämäärite poistetaan kansiosta.
+Vie tulosluettelo
+Vie nykyinen tulosluettelo tiedostoon.
+Everything ohje
+Poista Everything asennus
+Tietokannan nimeäminen ei onnistu
+Nimeä tietokanta uudelleen
+Avaa
+Avaa sisältökansio.
+Avaa tiedosto oletusselaimessa.
+Avaa sisältökansio oletustiedostoselaimessa.
+Kopioi koko polku ja tiedostonimi leikepöydälle.
+Kopioi koko polku leikepöydälle.
+Sisältää komentoja fontin ja kuvakekoon säätämiseen.
+Mt
+Gt
+Tiedostoluettelot
+KIRJAINKOKO
+KOKO SANA
+POLKU
+REGEX
+%s / %s kohdetta valittu
+1 / 1 kohde valittu
+Näppäimistö
+&Komennot:
+Komentoluettelo
+Komennon %s pikanäppäimet
+Valitun komennon pikanäppäinluettelo.
+&Lisää...
+Lisää näppäimistöpikavalinta valitulle komennolle.
+&Muokkaa...
+Muokkaa valittua pikanäppäintä.
+&Poista
+Poista valittu pikanäppäin
+&Palauta oletukset
+Palauta kaikki tämän sivun asetukset oletustilaansa.
+Lisää pikanäppäin
+Muokkaa pikanäppäintä
+&Käytä pikanäppäintä:
+Määritä kohdistus.\nYleinen = mikä tahansa kohdistus Everything -ikkunassa.
+Yleinen
+Tulosluettelo
+Haun muokkaus
+Editori
+Pi&kanäppäin:
+Paina uutta pikanäppäintä.
+&Näkymä
+Sisältää komentoja näkymän käsittelemiseksi.
+Hakujen &syntaksi
+Näytä hakujen syntaksiohje.
+Yksi klikkaus ilmoitusalueella
+Avaa Everything ilmoitusaluekuvakkeesta yhdellä klikkauksella.
+Näytä ilmoitusaluekuvake
+Näyttää tai piilottaa Everything tehtäväpalkkikuvakkeen.
+Lainausmerkit polun kopioon
+Polkua kopioitaessa sisällyttää alku- ja loppulainausmerkit.
+Nopea ASCII haku
+Käytä yhden tavun vertailua etsittäessä \nASCII tekstiä. \nKirjainkokomääritykset ei-ASCII -> ASCII ohitetaan.\nPoista tämä, jos haluat korjata kirjain koolla ei väliä vastaavuus i ja I piste.\nOta Nopea ASCII-haku käyttöön hakusuorituksen parantamiseksi.
+&Sulje ikkuna suoritettaessa
+Sulje ikkuna tulossuorituksen jälkeen.
+Koon &muoto:
+Näytä koot tavuina, Kt tai Mt riippuen koosta tai näytä koot aina tavuina tai Kt.
+Auto
+tavua
+Kt
+Avaa &polku kaksoisnapsauttamalla polkusarakkeessa
+Avaa polku polkusarakkeessa kaksoisnapsauttamalla.
+Suorita erillisessä säikeessä
+Näytä automaattisesti hakuhistorian osumat
+Lajittele uusimmasta vanhimpaan päivämäärä/kelloaika ensiksi
+Lajittele suurimmasta pienimpään
+Mui&sta viimeisin haku
+Muista haku istuntojen välillä.
+Sisällytä uudet sii&rrettävät asemat automaattisestis
+Everything uusii tietokannan sisältäen uuden siirrettävän aseman.
+Sisällytä uudet &kiinteät asemat automaattisesti
+Everything uusii tietokannan sisältäen uuden kiinteän aseman.
+Näytä tulosten &määrä valintamäärän kanssa
+Sisällyttää tulosten lukumäärän valittujen kohteiden määrän kanssa.
+Valitse haku &hiiren klikkauksella
+Valitse kaikki hakutoiminnossa oleva teksti, kun se saa tarkennuksen hiiren napsautuksesta.
+Kohdistus hakuun &aktivoinnissa
+Kohdistaa hakumuokkaukseen Etsi-ikkunan ollessa aktivoituna.
+&Valintaruutu:
+Näyttää alfa sekoitetun tai XOR valintamaskin.
+Käytä järjestelmäoletusta
+Läpikuultava maski
+XOR maski
+&Palauta oletukset
+Palauta kaikki tämän sivun asetukset oletustilaansa.
+USN Change Journalin kysely kohteessa %s (%s)
+Skannataan %s (%s)
+USN Journal luominen ei onnistu kohteessa %s
+USN Journal poistaminen ei onnistu kohteessa %s
+Luo uusi &ikkuna ilmaisinalueelta
+Luo uuden tai näyttää nykyisen ikkunan ilmaisinalueelta ajettaessa.
+Uusi ikkuna&n pikanäppäin:
+Paina uutta pikanäppäintä luodaksesi uusi hakuikkuna.\nPaina askelpalautinta tyhjentääksesi.
+Näytä &ikkunan pikanäppäin:
+Paina uutta pikanäppäintä näyttääksesi hakuikkuna.\nJos hakuikkunaa ei ole, uusi ikkuna luodaan.\nPaina askelpalautinta tyhjentääksesi.
+&Tiedostoluettelot:
+Tiedostoluettelot, jotka sisällytetään Everything-indeksiin.
+&Lisää...
+Lisää tiedostoluettelolistalle.
+&Poista
+Poistaa valitun tiedostolistan luettelosta.
+Listaeditori
+Avaa Everything listaeditori luodaksesi uusia tiedostolistoja tai muokataksesi olemassa olevia tiedostolistoja.
+Valitse Everything-tiedostoluettelo
+CSV tiedostot
+EFU Everything-tiedostoluettelo
+URL &protokolla
+Avaa Everything kohteesta ES: URLs
+Laajenna ympäristömuuttujat
+Laajenna ympäristömuuttujat % lainausmerkkien sisällä.
+&Ikkunan koko
+Sisältää komennot ikkunan koon säätämiseen.
+&Sovita
+Automaattisäätö sarakkeiden leveyksille ja ikkunan koolle.
+&Pieni
+Asettaa ikkunakoon pieneksi.
+&Keskiväli
+Asettaa ikkunakoon keskivälille.
+&Iso
+Asettaa ikkunakoon isoksi.
+&Täsmää tarkkeet
+Näyttää tai piilottaa haun vastaamaan tai ohittamaan tarkemerkit
+TARKKEET
+Fontit ja värit
+Indeksit
+EFU tiedostokytkentä
+Kytkee EFU tiedostot "Everythingiin
+Avaa sovelluksessa
+Kansiot
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+Liian monta tietokantaa (db) aiheuttaa virheitä
+%s luonti epäonnistui
+Kirjoittaminen epäonnistui %s tiedostoon
+Komentoriviasetukset
+Näyttää ohjeen komentorivivalinnoista.
+Avataan tiedostoluetteloa...
+Tiedostoluettelon %s avaus epäonnistui
+Normaali
+Korostettu
+Nykyinen lajittelu
+Nykyinen lajittelu (korostettu)
+Pudotuskohde
+Pudotuskohde (korostettu)
+Valittu
+Valittu (korostettu)
+Valittu ei aktiivinen
+Valittu ei aktiivinen (korostettu)
+Hiiri päällä
+Hiiri päällä (korostettu)
+Nykyinen lajittelu hiiri päällä
+Nykyinen lajittelu, hiiri päällä (korostettu)
+Vuoroväriset rivit
+Vuoroväriset rivit (korostettu)
+Nykyinen lajittelu, vuoroväriset rivit
+Nykyinen lajittelu, vuoroväriset rivit (korostettu)
+&Fontti:
+Määritä tulosluettelon fonttiperhe.
+Koko:
+Määritä tulosluettelofontin koko.
+(Oletus)
+Kohteet:
+Luettelo nimikkeistä
+%s 
+Väri:
+Taustaväri:
+Fonttityyli:
+Näyte:
+Oletus
+Mukautettu
+Lihavoitu
+AaBbCcXxYyZz
+Palauta oletukset
+Palauttaa asetukset oletustilaan.
+Käytä oletusväriä tälle kohteelle.
+Käytä oletustaustaväriä tälle kohteelle.
+Käytä oletusfonttityyliä tälle kohteelle.
+Käytä määritettyä väriä tälle kohteelle.
+Käytä määritettyä taustaväriä tälle kohteelle.
+Käytä määritettyä fonttityyliä tälle kohteelle.
+Määritä väri tälle kohteelle.
+Määritä taustaväri tälle kohteelle.
+Määritä fonttityyli tälle kohteelle.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+david@voidtools.com
+www.voidtools.com
+http://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+http://support.voidtools.com/everything/Search_syntax
+http://support.voidtools.com/everything/Command_line_options
+http://support.voidtools.com/everything/Search_commands
+Lue lisätiedot
+Lukee nykyisen valinnan tiedostokoon, muokkauspäivän, luontipäivän ja määritteet.
+Luetaan lisätietoja...
+Poista
+Poistaa valitut kohteet.
+Nimeä uudelleen
+Nimeää valitut kohteet uudelleen.
+Ominaisuudet
+Näyttää valittujen kohteiden ominaisuudet.
+&Päivitä
+Päivitä kaikki laajennetut tiedot, kuvake- ja pikkukuvavälimuisti.
+Asemaa %s ei voi avata lukemiseen...
+Sulje p&ois kansiot:
+S&isällytä vain tiedostot:
+&Sulje pois tiedostot:
+Lisää &kansio...
+Selaa kansiota, joka lisätään pois jätettävien kansioluetteloon.
+&Lisää suodin...
+Lisää poissulkevaan kansioluetteloon lisättävä kansion yleismerkkisuodatin.
+&Poista
+Poista valittu kohde poissulkevasta kansioluettelosta.
+Selaa kansiota
+Luettelo ohitettavista kansioista.\nTyhjä = kansioita ei suljeta pois.
+puolipisteellä erotellut yleismerkkisuotimet sisällytettäville tiedostoille.\nTyhjä = Sisällytä kaikki tiedostot.
+puolipisteellä erotellut yleismerkkisuotimet pois suljettaville tiedostoille.\nTyhjä = ei poissuljettavia tiedostoja.
+Lisää yleismerkkimisuodatin
+Muokkaa yleismerkkimisuodatinta
+&Suodatin:
+TKirjoita suodattimeen\n* = vastaa nollaa tai enemmän merkkejä\n? = vastaa yhtä merkkiä\nMukaan lukien kenoviiva (\\) suodattimessa täsmää koko polkuun.
+puolipisteellä eroteltu luettelo tämän aseman kansioista.\nTyhjä = Sisällytä kaikki kansiot.
+Kirjanmerkit
+Komennot kirjanmerkeille.
+Lisää kirj&anmerkkeihin...
+Lisää nykyisen haun kirjanmerkkeihin.
+&Järjestä kirjanmerkit...
+Avaa kirjanmerkkien hallinnan.
+Uusi kirjanmerkki
+Muokkaa kirjanmerkkiä
+&Nimi:
+Muista sama &kirjainkoko
+S&ama kirjainkoko
+Muista koko sanan &vastaavuus
+Koko sana
+Muis&ta polku
+Po&lku
+Muista tarkkeet
+Tarkk&eet
+Muista yleisme&rkki
+Yleismer&kki
+Muista lajittelu
+%s (nouseva)
+%s (laskeva)
+Et&si:
+U&usi
+Mu&okkaa
+&Poista
+Siirrä &ylös
+Siirrä &alas
+Järjestä kirjanmerkit
+&Tuo...
+&Vie...
+Tuo kirjanmerkkitiedosto
+Vie kirjanmerkkitiedosto
+&Makro:
+Pi&kanäppäin:
+Tämän kirjanmerkin nimi
+Muista sama kirjainkoko-asetus tälle kirjanmerkille. Salli kirjainkoko-asetukset tälle kirjanmerkille. Käytöstä poistaminen palauttaa oletuksen.
+Sama kirjainkoko tai ei, kun tämä kirjanmerkki on avattu.
+Muista sama koko sanan asetus tälle kirjanmerkille. Salli määrittää koko sanan asetus tälle kirjanmerkille. Käytöstä poistaminen palauttaa oletuksen koko sanan asetuksen.
+Koko sana tai ei, kun tämä kirjanmerkki on avattu.
+Muista polku-asetus tälle kirjanmerkille. Salli määrittää polku-asetus tälle kirjanmerkille. Käytöstä poistaminen palauttaa oletuksen polku-asetukselle.
+Sama polku tai ei, kun tämä kirjanmerkki on avattu.
+Muista tarke-asetus tälle kirjanmerkille. Salli määrittää tarke-asetus tälle kirjanmerkille. Käytöstä poistaminen palauttaa oletuksen tarke-asetukselle.
+Sama tarke tai ei, kun tämä kirjanmerkki on avattu.
+Muista yleismerkki-asetus tälle kirjanmerkille. Salli määrittää yleismerkki-asetus tälle kirjanmerkille. Käytöstä poistaminen palauttaa oletuksen yleismerkki-asetukselle.
+Yleismerkit käytössä/pois, kun tämä kirjanmerkki on avattu.
+Muista lajittelu tälle kirjanmerkille. Ota tämä tuloslajittelu käyttöön avattuasi kirjanmerkkin. Poista käytöstä oletuksena.
+Lajittelee tulokset tämän sarakkeen mukaan tätä kirjanmerkkiä avattaessa.
+Aseta haku koskemaan tätä arvoa, kun tämä kirjanmerkki avataan.
+Kun kirjoitat tämän lauseen hakumuokkauksessa kaksoispisteen(:) jälkeen, lause korvataan tämän kirjanmerkin haulla.\nTyhjä = ei makroa.
+Paina uutta pikanäppäintä tälle kirjanmerkille.\nAskelpalautin poistaa merkin.
+Kirjanmerkkien luettelo.\nPaina F2 tai tuplaklikkaa muokataksesi vanhaa kirjanmerkkiä.\nPaina Poista poistaaksesi kirjanmerkin.
+Luo uusi kirjanmerkki.
+Muokkaa valittua kirjanmerkkiä.
+Poista valittu kirjanmerkki.
+Siirä valittua kirjanmerkkiä yksi paikka ylöspäin.
+Siirrä valittua kirjanmerkkiä yksi paikka alaspäin.
+Tuo kirjanmerkit CSV-tiedostosta.
+Vie kirjanmerkit CSV-tiedostoon.
+P&oistu
+Lopettaa Everythingin.
+Poista (pysyvästi)
+Muokkaa
+Avaa valinta ja sulje Everything
+Avaa uusi
+Avaa...
+Avaa oletusverbin kanssa
+Toista
+Esikatselu
+Tulosta
+Tulosta...
+Suorita
+Koko näyttö
+Konsoli
+Luetteloditori...
+Avaa Everything tiedostoluetteloeditori luodaksesi tai muokataksesi tiedostoluetteloita.
+Nimike ylös
+Nimike alas
+Sivu ylös
+Sivu alas
+Listan alku
+Listan loppu
+Laajenna nimike ylös
+Laajenna nimike alas
+Laajenna sivu ylös
+Laajenna sivu alas
+Laajenna listan alku
+Laajenna listan loppu
+Kohdistus ylös
+Kohdistus alas
+Kohdistus sivu ylös
+Kohdistus sivu alas
+Kohdistus listan alkuun
+Kohdistus listan loppuun
+Kohdistus ylös laajennuksessa
+Kohdistus alas laajennuksessa
+Kohdistus sivu ylös laajennuksessa
+Kohdistus sivu alas laajennuksessa
+Kohdistus luettelolaajennuksen alkuun
+Kohdistus luettelolaajennuksen loppuun
+Kohdistus hakumuokkaukseen
+Kohdistus tuloslistaan
+Automaattinen sarakeleveyden sovitus
+Pikavalikko
+Vieritä vasemmalle tai pikkukuvaa vasemmalle
+Vieritä oikealle tai esikatselukuvaa oikealle
+Vieritä sivua vasemmalle tai pikkukuvan kohdistus vasemmalle
+Vieritä sivua oikealle tai pikkukuvan kohdistus oikealle
+Valitse kohdistus
+Vaihda kohdistusvalinta
+Poista edellinen sana
+Seuraava Everything-ikkuna
+Edellinen Everything-ikkuna
+Lajittele nimen mukaan
+Lajittele polun mukaan
+Lajittele koon mukaan
+Lajittele päätteen mukaan
+Lajittele tyypin mukaan
+Lajittele muokkauspäivän mukaan
+Lajittele luomispäivän mukaan
+Lajittele määritteiden mukaan
+Vaihda polkusarake
+Vaihda kokosarake
+Vaihda päätesarake
+Vaihda tyyppisarake
+Vaihda muokkauspäiväsarake
+Vaihda luomispäiväsarake
+Vaihda määritesarake
+Sisällytä &vain:
+&Selaa...
+Pakota uudelleenrakennus
+Rakenna tietokanta uudelleen
+&Palauta oletukset
+Palauttaa asetukset oletustilaan.
+Lataa...
+Käyttöliittymä
+8
+400
+0
+0
+MS Shell Dlg
+Everything luetteloeditori
+&Tiedosto
+Työskentelykomennot tiedostoluettelossa.
+&Muokkaa
+Sisältää komennot tiedostoluettelon käsittelemiseen.
+O&hje
+Sisältää komennot ohjeelle.
+&Uusi\tCtrl+N
+Luo uusi tyhjä tiedostoluettelo.
+&Avaa...\tCtrl+O
+Avaa vanhan tiedostoluettelon.
+&Tallenna\tCtrl+S
+Tallenna nykyinen tiedostoluettelo.
+T&allenna nimellä...
+Tallenna nykyinen tiedostoluettelo annetulla nimellä.
+Sul&je\tCtrl+W
+Sulje tiedostoluetteloeditori.
+&Poista\tDelete
+Poista nykyinen valinta.
+&Lisää kansio...
+Lisää kansio, alikansiot ja tiedostot tiedostoluetteloon.
+Lisää &tiedosto(ja)...
+Lisää useita tiedostoja tiedostoluetteloon.
+Lue l&isätiedot\tCtrl+E
+Lue tiedostokoko, muokkauspäivä, luontipäivä ja määritteet nykyisestä valinnannasta.
+V&alitse kaikki\tCtrl+A
+Valitse kaikki tiedostot ja kansiot.
+O&hjeen aiheet\tF1
+Näytä ohjeen aiheet.
+Tietoja Everything Listaeditorista\tCtrl+F1
+Tietoja Listaeditorista.
+Tallennetaan...
+Virhe tallennettaessa tiedostoluetteloa.
+Nimetön
+Tiedostoluettelo tiedostossa %s on muuttunut.\n\nHaluatko tallentaa muutokset?
+Avataan...
+Virhe avattaessa tiedostoluetteloa.
+Skannataan...
+Valitse lisättävä kansio tiedostoluetteloon.
+Valitse lisättävät tiedostot tiedostoluetteloon.
+Lajitellaan...
+Luetaan lisätietoja...
+Tiedostonimi
+Koko
+Pääte
+Tyyppi
+Muokkauspäivä
+Luomispäivä
+Määritteet
+Avaa tied&ostoluettelo...
+Avaa olemassa olevan tiedostoluettelon.
+Sulje tiedostoluettelo
+Sulje avoin tiedostoluettelo.
+&Näytä hakuikkuna
+&Palauta oletukset
+Palauttaa asetukset oletustilaan.
+&Palauta oletukset
+Palauttaa asetukset oletustilaan.
+Älä valitse päätettä uudelleennimeämisessä
+Älä valitse tiedostonimen päätettä tiedoston uudelleennimeämisessä, muuten koko tiedostonimi valitaan.
+Lajittele ensin &päiväys laskevana
+Päivämäärät ensin uusimmasta vanhimpaan.
+Lajittele ensin &koko laskevana
+Näyttää koot ensin suurimmasta pienimpään.
+Kiinnitä työpöydän &reunaan
+Everything ikkunoiden reunat kiinnittyvät työpöydän reunoihin siirrettäessä tai muutettaessa kokoa määritellyllä alueella.\nKäytä vaihto-näppäintä vaihtaessasi väliaikaisesti tätä vaihtoehtoa.
+pikseliä
+Pikselien määrä ennen hakuikkunan kiinnittymistä työpöydän reunaan.
+Tulos&luettelon kohdistus:
+Clamp: tarkennusta ei voi siirtää ensimmäisen kohteen yläpuolelle tai alempaan kuin viimeiseen kohteeseen.\nToisto: Jos kohdistus siirretään ensimmäisen kohteen yläpuolelle, rivitetään alaosaan siirtämällä kohdistus viimeisen kohteen alapuolelle, joka rivitetään yläosaan.\nToisto haun avulla : Kohdistuksen siirtäminen ensimmäisen kohteen yläpuolelle tai viimeisen kohteen alapuolelle tarkentaa hakumuokkaukseen.
+Pito
+Kertaus
+Kertaus haussa
+Salli &literaalit operaattorit
+Salli AND, OR ja NOT operaattorit.
+&Palauta oletukset
+Palauttaa asetukset oletustilaan.
+&Kaksoispuskuri
+Käytä kaksoispuskuria tulosluettelon luontiin vilkkumisen välttämiseksi.
+Vuorottelev&a riviväri
+Näyttää rivit vuorotellen eri taustavärillä.
+&Lisää...
+Lisää kansio luetteloon.
+&Poista
+Poista valittu kansio luettelosta.
+Päivitä &nyt
+Päivitä valittu kansio.
+Päivitä k&aikki nyt
+Päivitä kaikki kansiot.
+Ka&nsiot:
+Everything indeksin kansioluettelo.
+Yritä &seurata muutoksia
+Yrittää seurata paikallisia muutoksia tässä kansiossa.\nUseat muutokset pienessä ajassa voivat hukkua johonkin?.
+&Päivitä joka
+Päivitä tämä kansio säännöllisesti tietyllä aikavälillä.
+Päi&vitä
+Päivitä tämä kansio tiettyyn aikaan tiettynä päivänä.
+&klo
+Määritä päivityksen kellonaika.
+Joka päivä
+Sunnuntaisin
+Maanantaisin
+Tiistaisin
+Keskiviikkoisin
+Torstaisin
+Perjantaisin
+Lauantaisin
+Määritä päivityspäivä.
+Määritä päivityksen aikaväli.
+minuuttia
+tuntia
+Määritä päivityksen aikaväli minuutteina tai tunteina.
+Älä &päivitä koskaan
+Älä päivitä tätä kansiota koskaan, klikkaa Päivitä päivittääksesi manuaalisesti.
+%s asetukset
+Valitun kansion asetukset
+Valitse kansio
+Everything tiedostoluettelo
+Viedään...
+Ladataan %s...
+Skannataan %s...
+Salli kaarisulkuryhmitys
+Salli vasen '(' ja oikea ')' sulkumerkkiryhmitys.
+Muokattu verbi 1
+Muokattu verbi 2
+Muokattu verbi 3
+Muokattu verbi 4
+Muokattu verbi 5
+Muokattu verbi 6
+Muokattu verbi 7
+Muokattu verbi 8
+Muokattu verbi 9
+Muokattu verbi 10
+Muokattu verbi 11
+Muokattu verbi 12
+Luo &pikakuvake
+Luo pikakuvakkeet valituille kohteille.
+Yleismer&kkien syntaksi
+Näytä yleismerkkien syntaksiohje.
+Yleismerkkien syntaksi - Everything
+\r\nRegex Syntaksi:\r\n\r\na|b\tTäsmää a tai b\r\ngr(a|e)y\tTäsmää gray tai grey\r\n.\tTäsmää yksittäiseen merkkiin\r\n[abc]\tTäsmää yksittäiseen merkkiin a, b or c\r\n[^abc]\tTäsmää yksittäiseen merkkiin paitsi a, b or c\r\n[a-z]\tTäsmää yksittäiseen merkkiin a to z\r\n[a-zA-Z]\tTäsmää yksittäiseen merkkiina to z or A to Z\r\n^\tTäsmää tiedostonimen alkuun\r\n$\tTäsmää tiedostonimen loppuun\r\n( )\tMäärittää merkityn alilausekkeen\r\n\\n\tTäsmää mitä n. merkitty alilauseke vastaa, jossa n on 1 - 9\r\n\\b\tTäsmää sanojen rajoihin\r\n*\tTäsmää edeltävään elementtiin nolla tai useampia kertoja\r\n?\tTäsmää edeltävään elementtiin nolla tai yhden kerran\r\n+\tTäsmää edeltävään elementtiin yhden tai useamman kerran\r\n*?\tVastaa väljästi edellistä elementtiä nolla tai useammin\r\n+?\tVastaa väljästi edellistä elementtiä kerran tai useammin\r\n{x}\tTäsmää edeltävään elementtiin x kertaa\r\n{x,}\tTäsmää edeltävään elementtiin x tai useampia kertoja\r\n{x,y}\tTäsmää edeltävään elementtiin x ja y kertaa\r\n\\\tEscape erikoismerkki\r\n
+Hakujen syntaksi - Everything
+Operaattorit:\r\n\tvälilyönti\tJA\r\n\t|\tTAI\r\n\t!\tEI\r\n\t< >\tSulkeet\r\n\t" "\tTarkka lause.\r\n\r\nKorvausmerkit:\r\n\t*\tVastaa nolla tai useampaa merkkiä.\r\n\t?\tVastaa yhtä merkkiä.\r\n\r\nMakrot:\r\n\tquot:\tLainausmerkki (")\r\n\tapos:\tHeittomerkki (')\r\n\tamp:\tEt-merkki (&)\r\n\tlt:\tPienempi kuin (<)\r\n\tgt:\tSuurempi kuin (>)\r\n\t#<n>:\tLiteraali Unicode-merkki <n> desimaalina.\r\n\t#x<n>:\tLiteraali Unicode-merkki <n> hexadesimaalina.\r\n\taudio:\tEtsi äänitiedostoja.\r\n\tzip:\tEtsi pakattuja tiedostoja.\r\n\tdoc:\tEtsi dokumenttitiedostoja.\r\n\texe:\tEtsi suoritettavia tiedostoja.\r\n\tpic:\tEtsi kuvatiedostoja.\r\n\tvideo:\tEtsi videotiedostoja.\r\n\r\nMuuntimet:\r\n\tascii:\tOta käyttöön nopeat ASCII-kirjainkokovertailut.\r\n\tcase:\tSama kirjainkoko.\r\n\tdiacritics:\tTäsmää tarkemerkit.\r\n\tfile:\tTäsmää vain tiedostot.\r\n\tfolder:\tTäsmää vain kansiot.\r\n\tnoascii:\tPoista käytöstä nopeat ASCII-kirjainkokovertailut.\r\n\tnocase:\tKirjainkoolla ei ole väliä.\r\n\tnodiacritics:\tTarkemerkeillä ei ole väliä.\r\n\tnofileonly:\tÄlä salli vain tiedostoja.\r\n\tnofolderonly:\tÄlä salli vain kansioita.\r\n\tnopath:\tÄlä täsmää polkuja.\r\n\tnoregex:\tPoista regex käytöstä.\r\n\tnowfn:\tÄlä täsmää koko tiedostonimeä.\r\n\tnowholefilename:\tÄlä täsmää koko tiedostonimeä.\r\n\tnowholeword:\tÄlä täsmää vain kokonaisia ​​sanoja.\r\n\tnowildcards:\tPoista yleismerkit käytöstä.\r\n\tnoww:\tÄlä täsmää vain kokonaisia ​​sanoja.\r\n\tpath:\tTäsmää polku ja tiedostonimi.\r\n\tregex:\tOta regex käyttöön.\r\n\tutf8:\tPoista käytöstä nopeat ASCII-kirjainkokovertailut.\r\n\twfn:\tTäsmää koko tiedostonimeen.\r\n\twholefilename:\tTäsmää koko tiedostonimeen.\r\n\twholeword:\tTäsmää vain kokonaisiin sanoihin.\r\n\twildcards:\tOta yleismerkit käyttöön.\r\n\tww:\tTäsmää vain kokonaisiin sanoihin.\r\n\r\nFunktiot:\r\n\talbum:<text>\tHae mediasta albumin metatietoja.\r\n\tansicontent:<text>\tHae tekstiä ANSI-tiedostosisällöstä.\r\n\tartist:<text>\tHae mediaa artistien metatiedoista.\r\n\tattrib:<attributes>\tEtsi tiedostoja ja kansioita määritetyillä tiedostomääritteillä.\r\n\tattribdupe:\tEtsi tiedostoja ja kansioita, joilla on samat määritteet.\r\n\tattributes:<attributes>\tEtsi tiedostoja ja kansioita, joissa on määritetyt tiedostomääritteet.\r\n\tbitdepth:<bitdepth>\tEtsi kuvia, joissa on määritetyt bitit pikseliä kohti.\r\n\tchild:<filename>\tEtsi kansioita, joissa on alikansio vastaavalla tiedostonimellä.\r\n\tchildcount:<count>\tEtsi kansioita, jotka sisältävät määritetyn määrän alikansioita ja tiedostoja.\r\n\tchildfilecount:<count>\tEtsi kansioita, jotka sisältävät määritetyn määrän tiedostoja.\r\n\tchildfoldercount:<n>\tEtsi kansioita, jotka sisältävät määritetyn määrän alikansioita.\r\n\tcomment:<text>\tEtsi mediasta kommenttien metatietoja.\r\n\tcontent:<text>\tHae tiedostojen sisällöstä tekstiä.\r\n\tcount:<max>\tRajoita tulosten enimmäismäärä.\r\n\tdateaccessed:<date>\tEtsi tiedostoja ja kansioita, joilla on määritetty käyttöpäivä.\r\n\tdatecreated:<date>\tEtsi tiedostoja ja kansioita, joilla on määritetty luontipäivä.\r\n\tdatemodified:<date>\tEtsi tiedostoja ja kansioita, joilla on määritetty muokkauspäivä.\r\n\tdaterun:<date>\tEtsi tiedostoja ja kansioita, joissa on määritetty suorituspäivä.\r\n\tda:<date>\tEtsi tiedostoja ja kansioita, joila on määritetty käyttöpäivä.\r\n\tdadupe:\tEtsi tiedostoja ja kansioita, joila on määritetty käyttöpäivä.\r\n\tdc:<date>\tEtsi tiedostoja ja kansioita, joilla on määritetty luontipäivä.\r\n\tdcdupe:\tEtsi tiedostoja ja kansioita, joilla on määritetty luontipäivä.\r\n\tdimensions:<w>X<h>\tEtsi määritetyn leveyden ja korkeuden kuvia.\r\n\tdm:<date>\tEtsi tiedostoja ja kansioita, joilla on määritetty muokkauspäivä.\r\n\tdmdupe:\tEtsi tiedostoja ja kansioita, joilla on määritetty muokkauspäivä.\r\n\tdr:<date>\tEtsi tiedostoja ja kansioita, joissa on määritetty suorituspäivä.\r\n\tdupe:\tEtsi toistettuja tiedostonimiä.\r\n\tempty:\tEtsi tyhjiä kansioita.\r\n\tendwith:<text>\tTiedostonimet (mukaan lukien pääte), jotka päättyvät tekstiin.\r\n\text:<ext1;ext2;...>\tEtsi tiedostoja, joilla on vastaava pääte, määritellystä puolipisteillä rajoitetusta laajennusluettelosta.\r\n\tfilelist:<fn1|fn2|...>\tEtsi tiedostonimiluetteloa määritellystä putkella (|) erotellusta tiedostoluettelosta.\r\n\tfilelistfilename:<name>\tEtsi tiedostoja ja kansioita, jotka kuuluvat tiedostoluettelon tiedostonimeen.\r\n\tfrn:<frn>\tEtsi tiedostoja ja kansioita, joilla on määritetty tiedoston viitenumero.\r\n\tfsi:<index>\tEtsi tiedostoja ja kansioita määritettystä nollapohjaisesta sisäisestä tiedostojärjestelmäindeksistä.\r\n\tgenre:<text>\tHae mediasta musiikkityyli-metatietoja.\r\n\theight:<height>\tEtsi kuvia, joilla on määritetty korkeus pikseleinä.\r\n\tinfolder:<path>\tEtsi tiedostoja ja kansioita määritetystä polusta, alikansioita lukuun ottamatta.\r\n\tlen:<length>\tEtsi tiedostoja ja kansioita, jotka vastaavat määritettyä tiedostonimen pituutta.\r\n\tnamepartdupe:\tEtsi tiedostoja ja kansioita, joilla on sama nimiosa.\r\n\torientation:<type>\tEtsi kuvia määritetyllä suuntauksella (vaaka- tai pystykuva).\r\n\tparent:<path>\tEtsi tiedostoja ja kansioita määritetystä polusta, alikansioita lukuun ottamatta.\r\n\tparents:<count>\tEtsi tiedostoja ja kansioita, joissa on määritetty lukumäärä yläkansioita.\r\n\trc:<date>\tEtsi tiedostoja ja kansioita, joilla on määritetty äskettäin muutettu päivämäärä.\r\n\trecentchange:<date>\tEtsi tiedostoja ja kansioita, joilla on määritetty äskettäin muutettu päivämäärä.\r\n\troot:\tEtsi tiedostoja ja kansioita, joissa ei ole yläkansioita.\r\n\truncount:<count>\tEtsi tiedostoja ja kansioita määritetyllä suoritusmäärällä.\r\n\tshell:<name>\tHae tunnettua kuori kansion nimeä, mukaan lukien alikansiot ja tiedostot.\r\n\tsize:<size>\tEtsi tiedostoja, joiden koko on määritetty tavuina.\r\n\tsizedupe:\tEtsi kaksoiskokoja.\r\n\tstartwith:<text>\tEtsi tiedostonimiä, jotka alkavat tekstillä.\r\n\ttitle:<text>\tHae mediasta otsikon metatietoja.\r\n\ttrack:<number>\tEtsi mediatiedostot, joissa on määritetty raidan numero.\r\n\ttype:<type>\tEtsi tiedostoja ja kansioita, joilla on määritetty tyyppi.\r\n\tutf16content:<text>\tHae UTF-16 tiedostosisällöstä tekstiä.\r\n\tutf16becontent:<text>\tHae UTF-16 Big Endian tiedostojen sisällöstä tekstiä.\r\n\tutf8content:<text>\tHae UTF-8 tiedostosisällöstä tekstiä.\r\n\twidth:<width>\tEtsi kuvia, joilla on määritetty leveys pikseleinä.\r\n\r\nFunktion syntaksi:\r\n\tfunction:value\tYhtä suuri kuin.\r\n\tfunction:<=value\tVähemmän tai yhtä suuri.\r\n\tfunction:<value\tPienempi kuin.\r\n\tfunction:=value\tYhtä suuri kuin.\r\n\tfunction:>value\tSuurempi kuin.\r\n\tfunction:>=value\tSuurempi tai yhtä suuri kuin.\r\n\tfunction:start..end\tIs arvoalueella alusta loppuun.\r\n\tfunction:start-end\tIs arvoalueella alusta loppuun.\r\n\r\nKoon syntaksi:\r\n\tkoko[kt|mt|gt]\r\n\r\nKokovakiot:\r\n\ttyhjä\r\n\tpikkuinen\t0 Kt < koko <= 10 Kt\r\n\tpieni\t10 Kt < koko <= 100 Kt\r\n\tkeskikoko\t100 Kt < koko <= 1 Mt\r\n\tsuuri\t1 Mt < koko <= 16 Mt\r\n\tvaltava\t16 Mt < koko <= 128 Mt\r\n\tjättimäinen\tkoko > 128 Mt\r\n\ttuntematon\r\n\r\nPäivämäärän syntaksi:\r\n\tvuosi\r\n\tkuukausi/vuosi tai vuosi/kuukausi aluekohtaisten asetusten mukaan\r\n\tpäivä/kuukausi/vuosi, kuukausi/päivä/vuosi tai vuosi/kuukausi/päivä aluekohtaisten asetusten mukaan\r\n\tVVVV[-KK[-PP[Ttt[:mm[:ss[.sss]]]]]]\r\n\tVVVKK[PP[Ttt[mm[ss[.sss]]]]]\r\n\r\nPäivämäärävakiot:\r\n\ttänään\r\n\teilen\r\n\thuomenna\r\n\t<viimeinen|mennyt|edellinen|nykyinen|tämä|tuleva|seuraava><vuosi|kuukausi|viikko>\r\n\t<viimeinen|mennyt|edellinen|tulossa|seuraava><x><vuotta|kuukautta|viikkoa|päivää|tuntia|minuuttia|min.|sekunti|sek.>\r\n\ttammikuu|helmikuu|maaliskuu|huhtikuu|toukokuu|kesäkuu|heinäkuu|elokuu|syyskuu|lokakuu|marraskuu|joulukuu\r\n\ttammi|helmi|huhti|touko|kesä|heinä|elo|syys|loka|marras|joulu\r\n\tsunnuntai|maanantai|tiistai|keskiviikko|torstai|perjantai|lauantai\r\n\tsun|maa|tii|kes|tor|per|lau\r\n\ttuntematon\r\n\r\nAttribuuttivakiot:\r\n\tA\tArkisto\r\n\tC\tPakattu\r\n\tD\tHakemisto\r\n\tE\tSalattu\r\n\tH\tPiilotettu\r\n\tI\tEi indeksoitua sisältöä\r\n\tL\tJäsennyspiste\r\n\tN\tNormaali\r\n\tO\tYhteydetön\r\n\tP\tJäsennystiedosto\r\n\tR\tVain luku\r\n\tS\tJärjestelmä\r\n\tT\tTilapäinen\r\n\tV\tLaite
+Komentorivin asetukset - Everything
+\r\nEverything.exe [filename] [-options]\r\n\r\nfilename\tAvaa määritetty tiedostoluettelo.\r\n\r\n-?\tNäytä tämä ohje.\r\n-admin\tSuorita "Everything" järjestelmänvalvojana.\r\n-admin-server-share-links\tUse \\\\Server\\C$ links ETP-yhteyksille.\r\n-app-data\tTallenna tiedot sovellustietoihin.\r\n-bookmark <name>\tAvaa kirjanmerkki.\r\n-case\tOta kirjainkokovastaavuus käyttöön.\r\n-choose-language\tNäytä kielenvalintasivu.\r\n-choose-volumes\tÄlä indeksoi asemia automaattisesti.\r\n-close\tSulje nykyinen hakuikkuna.\r\n-config <filename>\tIni-tiedoston tiedostonimi.\r\n-connect <user:pass@host:port>\tYhdistä ETP-palvelimeen.\r\n-console\tNäytä virheenkorjauskonsoli.\r\n-copyto <filename1> <...>\tNäytä monitiedoston uudelleennimeäjä määritetyillä tiedostonimillä.\r\n-create-file-list <filename> <path>\tLuo polun tiedostoluettelo.\r\n-create-file-list-exclude-files <list>\tsulje pois puolipisteellä eroteltu yleismerkkimensuodatin tiedostoille.\r\n-create-file-list-exclude-folders <list>\tsulje pois puolipisteellä eroteltu yleismerkkimensuodatin kansioille.\r\n-create-file-list-include-only-files <list>\tsisällytä vain puoli pisteellä eroteltu yleismerkkimensuodatin tiedostoille.\r\n-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\r\n-db <filename>\tTietokannan tiedostonimi.\r\n-debug\tNäytä virheenkorjauskonsoli.\r\n-debug-log\tKirjaa virheenkorjaustiedot levylle\r\n-delete-usn-journal <volume>\tPoista USN Journal.\r\n-details\tNäytä tulokset yksityiskohtaisesti.\r\n-diacritics\tKäytä tarkkeen täsmäytystä.\r\n-disable-run-as-admin\tPoista käytöstä Suorita järjestelmänvalvojana.\r\n-disable-update-notification\tPoista käytöstä päivitysilmoitus käynnistettäessä.\r\n-drive-links\tKäytä C: linkit ETP-yhteyksiin.\r\n-edit <filename>\tAvaa tiedostoluettelo tiedostoluetteloeditorilla.\r\n-enable-run-as-admin\tOta suoritus järjestelmänvalvojana käyttöön.\r\n-enable-update-notification\tOta päivitysilmoitus käyttöön käynnistyksessä.\r\n-exit\tLopeta "Everything".\r\n-first-instance\tSuorita vain, jos tämä on ensimmäinen esiintymä "Everything".\r\n-filelist <filename>\tAvaa tiedostoluettelo.\r\n-filename <filename>\tEtsi tiedosto tai kansio tiedostonimen perusteella.\r\n-filter <name>\tValitse hakusuodatin.\r\n-focus-bottom-result\tTarkenna tuloksen alaosaan.\r\n-focus-last-run-result\tTarkenna viimeiseen suoritukseen.\r\n-focus-most-run-result\tTarkenna eniten suorituksia.\r\n-focus-results\tTarkenna tulosluetteloon.\r\n-focus-top-result\tTarkenna huipputulokseen.\r\n-ftp-links\tKäytä ftp://host/C: linkkejä ETP-yhteyksille.\r\n-fullscreen\tNäytä hakuikkuna koko näytössä.\r\n-h\tNäytä tämä ohje.\r\n-help\tNäytä tämä ohje.\r\n-home\tAvaa kotihaku.\r\n-install <location>\tAsenna "Everything" uuteen sijaintiin.\r\n-install-client-service\ttAsenna "Everything" asiakas palveluna.\r\n-install-config <filename>\tAsenna määritetty ini-tiedosto.\r\n-install-desktop-shortcut\tAsenna työpöydän pikakuvake.\r\n-install-efu-association\tAsenna EFU -tiedostokytkentä.\r\n-install-folder-context-menu\tAsenna kansion kontekstivalikot.\r\n-install-quick-launch-shortcut\tAsenna pikakäynnistys-pikakuvake.\r\n-install-run-on-system-startup\tAsenna "Everything" järjestelmän käynnistyksestä.\r\n-install-service\tAsenna ja käynnistä "Everything" palvelu.\r\n-install-service-pipe-name <name>\tKäytä määritettyä nimeä "Everything" palveluputken nimelle.\r\n-install-service-security-descriptor\tMääritä putken turvakuvaus.\r\n-install-start-menu-shortcuts\tAsenna "Everything" pikavalinnat Käynnistä-valikosta.\r\n-install-url-protocol\tAsenna URL-protokolla.\r\n-instance <name>\tNimi "Everything" instanssille.\r\n-l\tLataa paikallinen tietokanta.\r\n-language <langID>\tAseta kieli määritettyyn kieli-tunnukseen ID.\r\n-load-delay <milliseconds>\tViive millisekunnissa ennen tietokannan lataamista.\r\n-local\tLataa paikallinen tietokanta.\r\n-matchpath\tOta täysi polkuhaku käyttöön.\r\n-maximized\tMaksimoi hakuikkuna.\r\n-minimized\tMinimoi hakuikkuna.\r\n-moveto <filename1> <...>\tNäytä monitiedoston uudelleennimeäjä määritetyillä tiedostonimillä.\r\n-name-part <filename>\tEtsi tiedostonimen nimiosaa.\r\n-newwindow\tLuo uusi hakuikkuna.\r\n-noapp-data\tTallenna tiedot suoritettavan sijaintiin.\r\n-nocase\tPoista kirjainkoon vastaavuus käytöstä.\r\n-nodb\tÄlä tallenna tai lataa "Everything" tietokantatiedostosta.\r\n-nodiacritics\tPoista käytöstä tarkehaku.\r\n-nofullscreen\tNäytä hakuikkuna ikkunassa.\r\n-nomatchpath\tPoista käytöstä polun täysi haku.\r\n-nomaximized\tPoista käytöstä hakuikkunan maksimointi.\r\n-nominimized\tPoista käytöstä hakuikkunan minimointi..\r\n-nonewwindow\tNäytä aiemmin luotu hakuikkuna.\r\n-noontop\tPoista käytöstä aina päällimmäisenä.\r\n-noregex\tPoista regex käytöstä.\r\n-noverbose\tNäytä vain virheen korjauksen perus sanomat.\r\n-nowholeword\tPoista käytöstä koko sanan haku.\r\n-noww\tPoista käytöstä koko sanan haku.\r\n-ontop\tOta käyttöön aina päällimmäisenä.\r\n-p <path>\tEtsi polkua.\r\n-parent <path>\tEtsi tiedostoja ja kansioita määritetystä kansiosta.\r\n-parentpath <path>\tEtsi polun ylätaso.\r\n-path <path>\tEtsi polkua.\r\n-quit\tLopeta "Everything".\r\n-read-only\tLataa tietokannan vain luku-tilassa.\r\n-regex\tOta Regex käyttöön.\r\n-reindex\tPakota tietokannan uudelleenmuodostus.\r\n-rename <filename1> <...>\tNäytä monitiedoston uudelleennimeäjä määritetyillä tiedostonimillä.\r\n-s <text>\tAseta haku.\r\n-search <text>\tAseta haku.\r\n-search-file-list <filename>\tEtsi määritetystä tekstitiedostosta luettelo tiedostonimistä.\r\n-select <filename>\tTarkenna ja valitse määritetty tulos.\r\n-server-share-links\tKäytä \\\\Server\\C: linkkejä ETP-yhteyksille.\r\n-service-pipe-name <name>\tyhdistä palveluputkeen määritellyllä nimellä.\r\n-sort <name>\tAseta lajittelu määritettyyn nimeen.\r\n-sort-ascending\tLajittele nousevasti.\r\n-sort-descending\tLajittele laskevasti..\r\n-start-client-service\tKäynnistä "Everything" asiakaspalvelu.\r\n-start-service\tKäynnistä "Everything" palvelu.\r\n-startup\tSuorita "Everything" taustalla.\r\n-stop-client-service\tPysäytä "Everything" asiakaspalvelu.\r\n-stop-service\tPysäytä "Everything" palvelu.\r\n-svc\tSuorita "Everything" palveluna.\r\n-svc-pipe-name <name>\tIsännöi putkipalvelinta määritettynä nimellä.\r\n-svc-security-descriptor <sd>\tIsännöi putkipalvelinta suojauskuvauksella.\r\n-thumbnail-size <size>\tMääritä pikkukuvien koko pikselinä.\r\n-thumbnails\tNäytä tulokset pikkukuvanäkymänä.\r\n-toggle-window\tPiilottaa tai näyttää nykyisen etualan hakuikkunan.\r\n-uninstall [path]\tPoista "Everything" asennus määritetystä polusta.\r\n-uninstall-client-service\tPoista "Everything" asiakaspalveluasennus.\r\n-uninstall-desktop-shortcut\tPoista työpöydän pikakuvake.\r\n-uninstall-efu-association\tPoista EFU-tiedostoyhteys.\r\n-uninstall-folder-context-menu\tPoista kansion kontekstivalikot.\r\n-uninstall-quick-launch-shortcut\tPoista pikakäynnistyspalkin pikakuvake.\r\n-uninstall-run-on-system-startup\tPoista "Everything" järjestelmän käynnistyksestä.\r\n-uninstall-service\tPoista "Everything" palvelun asennus.\r\n-uninstall-start-menu-shortcuts\tPoista "Everything" pikakuvakkeet Käynnistä-valikosta.\r\n-uninstall-url-protocol\tPoista URL-protokollan asennus.\r\n-uninstall-user\tPoista käyttäjätiedostot.\r\n-update\tTallenna tietokanta levylle.\r\n-url <[es:]search>\tMääritä haku ES: URL.\r\n-verbose\tNäytä kaikki virheenkorjaussanomat.\r\n-wholeword\tOta käyttöön täsmää kokosana.\r\n-ww\tOta käyttöön täsmää kokosana.
+Näytä tai piilota ikkunan pikanäppäin:
+Paina uutta pikanäppäintä vaihtaaksesi hakuikkuna.\nJos hakuikkunaa ei ole, uusi ikkuna luodaan. \nAskelpalautin poistaa pikanäppäimen.
+&Suodattimet
+Näytä suodatinpalkki.
+&Lajittelu
+Sisältää komentoja hakutuloksen lajittelulle.
+Nousev&a
+La&skeva
+Näytä &komennot, jotka sisältävät:
+Etsi komennot, jotka sisältävät tämän tekstin.
+&Suodattimet
+Sisältää suodatinkomennot.
+Lisää suod&attimia...
+Lisää nykyisen haun suodattimiin.
+&Järjestä su&odattimet...
+Avaa suodatinhallinnan.
+Uusi suodatin
+Muokkaa suodatinta
+&Nimi:
+Sama kirjain&koko
+Koko &sana
+&Polku
+&Tarke-vastaavuus
+Yleisme&rkki
+&Haku:
+&Uusi
+&Muokkaa
+&Poista
+Siirrä &ylös
+Siirrä &alas
+Järjestä suodattimet
+&Tuo...
+&Vie...
+Tuo suodatintiedosto
+Vie suodatintiedosto
+&Makro:
+Pi&kanäppäin:
+Tämän suodattimen nimi
+Ota tai jätä kirjainkoko huomiotta.
+Ota huomioon tai jätä koko sana huomiotta.
+Ota huomioon tai jätä polku huomiotta.
+Ota huomioon tai jätä tarke-vastaavuus huomiotta.
+Ota käyttöön tai poista yleismerkki käytöstä.
+Aseta hakuarvo käytettäessä tätä suodatinta.
+Kun kirjoitat tämän lauseen hakumuokkaukseen kaksoispisteen jälkeen(:) virke korvataan tämän suodattimen haulla.\nLiitä makro <name> -toiminnolla, kun haluat korvata kaikki nimen esiintymät: haussa makrokutsun siirtämät parametrit.\nTyhjä = ei makroa.
+Paina uutta pikanäppäintä tälle suodattimelle.\nAskelpalautin poistaa pikanäppäimen.
+Suodatinluettelo\nPaina F2 tai tuplaklikkaa muokataksesi olemassa olevaa suodatinta.\nPaina Delete poistaaksesi olemassa olevan suodattimen.
+Luo uusi suodatin.
+Muokkaa valittua suodatinta.
+Poista valittu suodatin.
+Siirrä valittu suodatin yksi paikka ylöspäin.
+Siirrä valittu suodatin yksi paikka alaspäin.
+Tuo suodattimet CSV-tiedostosta.
+Vie suodattimet CSV-tiedostoon.
+&Tyhjennä
+Palauta oletussuodattimet.
+Kaikki
+Audiot
+Pakatut
+Dokumentit
+Suoritettavat
+Kansiot
+Kuvat
+Videot
+Muista suodatin
+Muista tämän kirjanmerkin suodatusasetukset. Salli määrittää suodattimen asetukset tälle kirjanmerkille. Poista käytöstä oletuksena.
+Määritä käytettävä suodatin tätä kirjanmerkkiä avattaessa.
+Tila&rivi
+Näyttää tai piilottaa tilarivin.
+Automaattinen täydennys haku
+Historia
+Et&si kirjoitettaessa
+Kun käytössä hakutulokset päivitetään aina hakuparametrien muuttuessa muuten haku päivitetään vain, kun painat Enter haku-ruudussa.
+&Monen käyttäjän tietokannan tiedostonimi
+Käytä tietokannan tiedostonimeä: "Everything.Computer.User.db".
+Näytä hakuhistoria
+Näytä koko hakuhistoria
+&Siirry
+Sisältää komennot hakuhistorian selailuun.
+&Takaisin
+Siirry edelliseen hakuun.
+&Eteenpäin
+Siirry seuraavaan hakuun.
+Muuta tulo&sluettelon koko sopivaksi
+Muuta &sarakekoko sopivaksi
+Et&si historiasta
+Ota &hakuhistoria käyttöön
+Ota hakuhistoria käyttöön tai poista käytöstä.
+Säilytä ha&kuhistoriaa
+päivää
+Pidä hakuhistoria määritetyt päivät ennen poistamista.
+&Tyhjennä nyt
+Poista koko hakuhistoria levyltä ja muistista.
+Haluatko varmasti poistaa koko hakuhistorian? \n\nTätä toimintaa ei voi peruuttaa.
+&Palauta oletukset
+Palauttaa kaikki tämän sivun oletusasetukset.
+Näytä h&akuehdotukset aina
+Näyttää hakuehdotukset kirjoitettaessa.\nHakuehdotukset esitetään aina, jos haku kirjoitettaessa on poistettu käytöstä. \nVoit  myös näyttää hakuehdotukset Automaattisessa täydennyshaussa (Ctrl+välilyönti).
+&Pakkaa tietokanta
+Pakkaa tietokanta tallennettaessa levylle.\nKäytä pakkausta parantamaan lataus- ja tallennustehoa hitaissa kiintolevyissä.
+Peruutetaanko nykyinen kysely?
+Pikavalikko
+Everything-palvelun avaaminen ei onnistu: %d
+Everything-palvelua ei voi luoda: %d
+Palvelujen ohjauksen hallinan avaaminen ei onnistu: %d
+Everything-palvelun käynnistäminen ei onnistu: %d
+Everything-palvelun pysäyttäminen ei onnistu: %d
+Everything-palvelun poistaminen ei onnistu: %d
+Korvaa &vinoviivat kenoviivoilla
+Vinoviivat (/) korvataan kenoviivoilla (\\).
+Everything-palvelu
+Asenna tai poista "Everything"-palvelu. \nEverything-palvelua tarvitaan indeksoimaan NTFS-asemat vakiokäyttäjätilillä.\nPalvelun ottaminen käyttöön mahdollistaa kaikkien paikallisten käyttäjätunnusten indeksoida kaikki tiedostonimet NTFS-asemissa.
+Palvelinportti:
+Määritä verkkoportti, localhost-yhteyksille.
+Asetukset - %s pikavalikossa
+Avaa (kansiot)
+Avaa (tiedostot)
+Pikava&likkokohdat:
+&Palauta oletukset
+Palauta kaikki asetukset tällä sivulla oletusarvoihinsa.
+&Näytä tämä nimike
+Näytä tämä kohde pikavalikossa.
+Näytä tämä kohde, &kun vaihto-näppäin on painettuna
+Näyttää tämän kohteen pikavalikossa, kun Vaihto-näppäintä pidetään painettuna.
+Älä näytä tätä kohdetta
+Älä näytä tätä kohdetta pikavalikossa.
+&Komento:
+Komento tälle pikavalikkokohteelle.\n$exec(sovelluksen parametrit) suorittaa sovelluksen parametrien kanssa.\n$openpath (filename) avaa kansion, joka sisältää tiedostonimen ja valitse tiedosto nimi.\n$parent(filename) palauttaa määritellyn tiedoston tai kansion pääkansion.\n$pathpart(filename) palauttaa määritellyn tiedoston tai kansion pääkansion.\n$namepart(filename) palauttaa määritetyn tiedoston tai kansion nimen osan.\n%1 = valittu tiedostonimi.\n$$ = $\n$( = (\n$) = )
+Tulokset
+&Palauta oletukset
+Palauttaa kaikki asetukset tällä sivulla oletusarvoihinsa.
+Tallenna asetukset kansioon %APPDATA%\\Everything
+Tallentaa asetukset ja tiedot %APPDATA%\\Everything.\nKäytöstäpoisto tallentaa tiedot samaan paikkaan kuin Everything.exe
+Indeksi 
+Yksi hakemisto ylös...
+%s tulos
+%s tulokset
+%s -> %s / %s tulokset
+< Edellinen
+Seuraava >
+Sido rajapintoihin:
+Kuuntele uusia yhteyksiä määritetystä puolipisteillä erotellusta rajapintaluettelosta.\nTyhjä = kaikkia liittymiä kuunnellaan.
+$s?{$s - }$t
+Vali&tse...
+Palvelinsivut paikasta:
+Määritä kansio, josta haluat ladata http-tiedostot.\nNäiden tiedostojen ei tarvitse olla tietokannassa.\nTyhjä = Palvelimen tiedostoja HTTP-palvelimen alikansiosta ohjelmatietojen oletussijainnissa.
+Selaa...
+Selaa HTTP-palvelimen juurikansioon.
+&Oletussivu:
+Aseta oletussivu.\nTyhjä = Näytä asemalista.
+Valit&se...
+Valitse oletussivu.
+Suurin &koko:
+&Palauta oletukset
+Palauttaa kaikki asetukset tällä sivulla oletusarvoihinsa.
+Valitse HTTP-palvelimen juurikansio
+Valitse oletussivu
+S&ido rajapintoihin:
+Kuuntele uusia yhteyksiä määritetystä puolipisteillä erotellusta rajapintaluettelosta.\nTyhjä = kaikkia liittymiä kuunnellaan.
+Suurin &koko:
+Vali&tse...
+&Palauta oletukset
+Palauttaa kaikki asetukset tällä sivulla oletusarvoihinsa.
+ETP-palvelinta ei voi käynnistää: %s
+HTTP-palvelinta ei voi käynnistää: %s
+ETP-palvelimeen ei saada yhteyttä: %s
+Yhteys katkaistu ETP-palvelimelta: %s
+ETP-palvelimen IP tai isäntänimi 
+ETP-palvelimen portti numero
+ETP käyttäjänimi.\nTyhjä = anonyymi
+ETP salasana.
+&Linkkityyppi:
+Valitse polun muotoilu.
+C:
+\\\\Server\\C
+\\\\Server\\C$
+ftp://host/C:
+kuuntelu epäonnistui %d
+sidonta epäonnistui %d
+yhteys epäonnistui %d
+getaddrinfo epäonnistui %d
+Palvelin sulki yhteyden
+socket epäonnistui %d
+WSAStartup epäonnistui %d
+Unsupported WSADATA %d %d
+recv epäonnistui %d
+send epäonnistui %d
+Yhteyttä ei voi muodostaa.
+Virheellinen käyttäjänimi tai salasana.
+Tiedostoluettelon tiedostonimi
+Vaihda tiedostoluettelon tiedostonimisaraketta
+Kopioi &CSV-muodossa
+Peruutetaanko nykyinen lajittelu?
+Peruutetaanko laajennetun tiedon luku?
+&Päällimmäisenä
+Komennot, joilla tämä ikkuna pidetään muiden ikkunoiden päällä.
+&Ei koskaan
+Salli muiden ikkunoiden olla päällekkäin tämän ikkunan kanssa.
+&Aina
+Pidä tämä ikkuna aina muiden ikkunoiden päällä.
+&Haun aikana
+Pidä etsinnässä tämä ikkuna muiden ikkunoiden päällä.
+Tiedostoluetteloa ei voi avata: %s
+%s ei löydy.
+%s ei ole kelvollinen tiedostoluettelo.
+&Muista indeksi:
+Muista tämän kirjanmerkin indeksi. Ota käyttöön, jos haluat määrittää indeksin tälle kirjanmerkille. Poista käytöstä, jos haluat jättää indeksin ennallaan.
+Paika&llinen tietokanta
+Lataa paikallinen tietokanta, kun avaat tämän kirjanmerkin.
+Ti&edostoluettelo:
+Avaa määritetyn tiedostoluettelon, kun avaat tämän kirjanmerkin.
+Selaa...
+Valitse tiedostoluettelo.
+ETP-&palvelin:
+Yhdistä määritettyyn ETP-palvelimeen, kun avaat tämän kirjanmerkin.\nusername:password@host:port
+Linkkityyppi:
+Valitse polun muotoilu.
+Poista valinta etsittäessä
+Tyhjennä tulosvalinta ja kohdistus, kun hakuparametrit muuttuvat.
+Käytä &ETP/FTP-palvelinta
+Etäkäyttäjät voivat etsiä ja käyttää kansioitasi ja tiedostojasi ETP/FTP-asiakkaana.
+Käytä HTTP-palv&elinta
+Etäkäyttäjät voivat etsiä ja käyttää kansioitasi ja tiedostojasi selaimella.
+Pikanäppäin tällä &hetkellä käytössä:
+Luettelo jo liitetyistä pikanäppäinkomennoista. \nLisättäessä uusi näppäinyhdistelmä poistetaan nykyiset pikanäppäimet, joilla on sama käyttöalue ja avain.
+Suoritus järjestelmänvalvojana ei onnistunut
+Ei voi päivittää Everything-palvelua: %d
+Suoritusmäärä
+Vastikään muutettu päivämäärä
+Vaihda suoritusmääräsarake
+Näytä tai piilota viimeksi muutettu sarake
+Kysely...
+Lataa viimeisimmät &muutokset USN journalista
+Lataa kaikki tiedostot ja kansiot USN-muutospäiväkirjasta viimeisimpään muutostietokantaan.Käyttö saattaa vähentää "Everything" käynnistystehokkuutta..
+tavua
+Suoritushistoria
+Käytä Suorita-komennon historiaa
+Ota suoritushistoria käyttöön tai poista käytöstä.\nSuoritushistoria muistaa kuinka monta kertaa tulos avattiin.\nPainamalla enter hakumuokkauksesta keskittää tuloksen korkeimpaan suoritusmäärään
+Säilytä &suoritushistoria 
+päivää
+Säilyttää suoritushistorian tietyn määrän päiviä ennen poistamista.
+Tyhjennä &nyt
+Poista kaikki suoritushistoriat levyltä ja muistista.
+Haluatko varmasti poistaa kaikki suoritushistoriat?\n\nTätä toimintaa ei voi peruuttaa.
+Aseta suorituslukema
+Suorituslukema:
+Määrittää, montako kertaa tämä nimike on suoritettu.\nAsettamalla lukemaksi 0 poistetaan suoritusmäärä.
+Aseta suorituslukema...
+Määrittää, montako kertaa tämä nimike on suoritettu.
+Vaihda käyttöpäivämääräsarake
+Aloitus
+Käytä viimeistä
+Käytössä
+Ei käytössä
+Sama &kirjainkoko:
+Sama kirjainkoko avattaessa uusi hakuikkuna.
+Koko &sana:
+Koko sana avattaessa uusi hakuikkuna.
+&Polku:
+Sama polku avattaessa uusi hakuikkuna.
+Tarkemerkit:
+Vastaavat tarkemerkit avattaessa uusi hakuikkuna.
+&Säännöllinen lauseke:
+Vastaavat säännölliset lausekkeet avattaessa uusi hakuikkuna.
+Et&si:
+Aseta mukautettu haku.
+Käytä tätä hakua, kun uusi hakuikkuna avataan.
+Suoda&tin:
+Käytä tätä suodatinta, kun uusi hakuikkuna avataan.
+Laji&ttelu:
+Käytä tätä tyyppiä avattaessa uutta hakuikkunaa.\nVain nopeaa lajittelua käytetään viimeiseen arvoon.
+&Indeksi:
+Määritä käytettävä suodatin, kun uusi hakuikkuna avataan.
+Tiedosto&luettelo:
+Määritä käytettävä tiedostoluettelo, kun uusi hakuikkuna avataan.
+&Selaa...
+Selaa tiedostoluetteloa.
+&ETP-palvelin:
+Yhdistä ETP-palvelimeen, kun uusi hakuikkuna avataan.\nusername:password@host:port
+Lin&kkityyppi:
+Määritä linkkityyppi.
+Mukailtu
+Paikallinen tietokanta
+Tiedostoluettelo
+ETP-palvelin
+&Palauta oletukset
+Palauttaa kaikki tämän sivun oletusasetukset.
+&Alkuun
+Avaa kotietsintä.
+Vastaa koko tiedostonimeä käytettäessä yleismerkkejä
+Jos ei käytössä, yleismerkkiosuma voi esiintyä missä tahansa tiedostonimessä. Käytä wholefilename: tai nowholefilename: ohittaaksesi.
+Suorituspäivä
+Vaihda suorituspäivä saraketta
+Suorita järjestelmä&nvalvojana
+Varmista, että Everything on käynnissä järjestelmänvalvojatilassa.\n"Everything"-palvelua ei tarvita, kun käynnissä järjestelmänvalvojatilassa.\nVaroitus: kun käytössä, sovellukset toimivat "Everything"sta  järjestelmänvalvojatilassa.\nVaatii uudelleenkäynnistyksen.
+Vaihda &LTR/RTL
+Vaihda tekstin suunta tulosluettelossa vasemmalta oikealle ja oikealta vasemmalle.
+Käyttö estetty: Asenna Everything-palvelu tai suorita järjestelmänvalvojana tämän aseman indeksoimiseksi.
+"Everything" vaatii järjestelmänvalvojan oikeudet indeksoida NTFS-asemia. Suorita järjestelmänvalvojana tai asenna Everything-palvelu indeksoimaan NTFS-asemat.
+Valitse vaihtoehto:
+Suorit&a järjestelmänvalvojana
+A&senna "Everything" palvelu
+&Älä indeksoi NTFS-asemia
+&Yksityiskohdat
+Näyttää tiedot jokaisesta ikkunan kohteesta.
+&Keskikokoiset pikkukuvat
+Näyttää kohteet käyttämällä keskikokoisia pikkukuvia.
+&Suuret pikkukuvat
+Näyttää kohteet käyttämällä suuria pikkukuvia.
+Erittäin suuret pikkukuvat
+Näyttää kohteet käyttämällä erittäin suuria pikkukuvia.
+La&taa pikkukuvaprioriteetti:
+Pienoiskuvien lataamiseen käytettävän säikeen prioriteetti.
+Vasen laajennus
+Oikea laajennus
+Tarkennus vasempaan laajennukseen
+Tarkennus oikeaan laajennukseen
+Hot
+Hot (Korostettu)
+Hot valittu
+Hot valittu (Korostettu)
+&Poista
+Poista valitut NTFS-verkkoasemat luettelosta.
+Tt
+Pt
+&Operaattorin etusija:
+Korkeampi TAI etusija: A B | C D = A (B | C) D\nKorkeampi JA etusija: A B | C D = (A B) | (C D)
+TAI > JA
+JA > TAI
+Pikkukuvien hiiriosoitin
+Pikkukuvien hiiriosoitin (korostettu)
+&Avaus yhdellä napsautuksella:
+Avaa kohde yhdellä tai kaksoisnapsautuksella.
+Käytä järjestelmäasetuksia
+Yksi napsaus
+Kaksoisnapsaus
+&Alleviivaa k&uvakkeiden otsikot:
+Määritä, milloin kuvakkeiden otsikot korostetaan. Yhden napsautuksen avaus on oltava käytössä.
+Käytä järjestelmäasetuksia
+Aina
+Ei koskaan
+Leijunta
+&Koko rivin valinta
+Kohteen valintarajat ulottuvat koko riville.
+Indeksoidaan %s...
+Haluatko varmasti poistaa tämän tiedoston pysyvästi?\n\n%s
+Virhe %d: ei voi poistaa pysyvästi:\n%s\n\nYritätkö uudelleem?
+ReFS
+&Poista
+Poista valittu ReFS -verkkoasema luettelosta.
+&Paikalliset ReFS -asemat:
+Valitse asema, jonka arvoja haluat muokata.
+Sisällytä &vain:
+puolipisteellä rajattu luettelo tämän aseman sisällytettävistä kansioista.\nTyhjä = Sisällytä kaikki kansiot.
+Valitun paikallisen ReFS-aseman asetukset
+Asetukset kohteelle %s
+Sisällytä automaattisesti uudet sii&rrettävät asemat
+Everything luo tietokannan uudelleen sisällyttääkseen siihen uuden siirrettävän aseman.
+Sisällytä uudet &kiinteät asemat automaattisesti
+Everything rakentaa tietokannan uudelleen siten, että siihen sisältyy uusi kiinteä asema.
+Käytä &USN Journalia
+Ota käyttöön tai poista käytöstä Update Sequence Number (USN) Journal tässä asemassa.
+Mak&simi koko:
+Muutospäiväkirjan tavoitemaksimikoko kilotavuina.
+Allokointi &delta:
+Muistin varauskoko, joka lisätään loppuun ja poistetaan muutoskirjauksen alusta kilotavuina.
+S&isällytä tietokantaan
+Sisällytä tämä asema Everything tietokantaan.
+Tarkkailu&muutokset
+Seuraa tämän aseman tiedostonimien muutoksia.
+Pääsy evätty: Asenna Everything palvelu tai suorita ylläpitäjänä tämän tilavuuden indeksoimiseksi.
+Sisällytä USN Journal äskettäisiin muutoksiin
+Sisällytä kaikki tiedostot ja kansiot USN Journalissa viimeisimmissä muutoksissa tässä asemassa. Käyttö voi vähentää "Everything" käynnistysominaisuuksia.\nIndeksin viimeaikaiset muutokset on otettava käyttöön.
+&Esikatselu
+Näyttää tai piilottaa esikatseluruudun.
+Esikatselu
+Näytä &koko tilapalkissa
+Näytä tiedostojen kokonaisvalinnan koko tilarivillä. Koon indeksointi on oltava käytössä.   Käyttäminen vähentää Everythingin suorituskykyä
+Tarkenna korkeimpaan ajotulokseen
+Tarkenna viimeisimpään ajotulokseen
+Nimen mukaan.
+Polun mukaan.
+Koon mukaan.
+Päätteen mukaan.
+Tyypin mukaan.
+Muokkauspäivän mukaan.
+Luontipäivän mukaan.
+Attribuuttien mukaan.
+Tiedostoluettelon mukaan.
+Suoritusmäärän mukaan.
+Äskettäin muutetun päivämäärän mukaan.
+Käyttöpäivän mukaan.
+Suorituspäivän mukaan.
+Nousevassa järjestyksessä.
+Laskevassa järjestyksessä.
+&Käsittele päivityshakemiston ilmoitukset
+Skannaa kansio, alikansiot ja tiedostot uudelleen päivityshakemistoilmoituksen jälkeen.\nPäivityshakemistoilmoitus tapahtuyu, kun niihin on tehty liian monta muutosta.\nKäyttö voi vähentää kansioiden indeksointisuoritusta.
+Seuraa &muutoksia
+Lataa tiedostoluettelo uudelleen, jos sitä on muokattu.
+Asetukset kohteelle %s
+Valitun tiedostoluettelon asetukset
+Järjestä hakuhistoria
+Haku:
+Suodata luettelo haun mukaan.
+Luettelo kaikista aikaisemmista hauista.
+&Avaa
+Avaa nykyinen valinta.
+&Poista
+Poista nykyinen valinta.
+Poista k&aikki
+Poista kaikki haut.
+&Tuo...
+Tuo haut CSV-tiedostosta. Aiemmat haut päivitetään.
+&Vie...
+Vie kaikki hakut csv-tiedostoon.
+Etsi
+Hakumäärä
+Viimeinen hakupäivämäärä
+Tuo hakuhistoria
+Vie hakuhistoria
+Näytä koko histori&a
+Avaa hakuhistorianhallinnan.
+Indeksitiedo&ston koko
+Säilytä ja ylläpidä indeksitiedostojen kokotietoja. Edellyttää ylimääräistä %d tavua muistia kullekin tiedostolle.
+Indeksikansion &koko
+Tallenna ja säilytä kokotiedot hakemistossa oleville kansioille. Mahdollistaminen voi vähentää Everything suorituskykyä. Vaatii %d lisätavua muistia kutakin kansiota varten.
+Indeksin &luontipäivämäärä
+Säilytä ja ylläpidä indeksin sisältämien tiedostojen ja kansioiden luontipäivämäärät. Edellyttää ylimääräistä %d tavua muistia kullekin tiedostolle ja kansiolle.
+Indeksin &muokkauspäivä
+Säilytä ja ylläpidä indeksin sisältämien tiedostojen ja kansioiden muokkaustiedot. Edellyttää ylimääräistä %d tavua muistia kullekin tiedostolle ja kansiolle.
+Indeksin käyttöpäivä
+Tallentaa ja ylläpitää hakemiston tiedostojen ja kansioiden käyttötietoja. Vaatii %d tavua lisämuistia kutakin tiedostoa ja kansiota varten.
+Indeksin &attribuutit
+Tallentaa ja ylläpitää indeksissä olevien tiedostojen ja kansioiden attribuuttitietoja. Edellyttää ylimääräistä %d tavua muistia kullekin tiedostolle ja kansiolle.
+Pikalaj&ittelu koon mukaan 
+Pikalajittelu koon mukaan. Vaatii %d lisätavua muistia kutakin tiedostoa ja kansiota varten.\nEverything etsinnän suorituskyky pienenee tämän lajittelun aikana.
+Pikalajittelu luonti&päivän mukaan
+Salli pikalajittelu luontipäivämäärän mukaan. Vaatii jokaiselle tiedostolle ja kansiolle %d ylimääräistä muistitavua.\nEverything hakusuoritus vähenee, kun lajittelu suoritetaan päivämäärän mukaan.
+Pikalajittelu mu&okkauspäivän mukaan
+Pikalajittelu muutospäivän mukaan. Vaatii %d lisätavua muistia kutakin tiedostoa ja kansiota varten.\nEverything haun suorituskyky vähenee, kun lajittelu suoritetaan muutospäivän mukaan.
+Pikalajittelu &käyttöpäivän mukaan
+Pikalajittelu käyttöpäivän mukaan. Vaatii %d lisätavua kutakin tiedostoa ja kansiota kohden.\nEverything hakusuorituskyky heikkenee, kun lajitellaan käyttöpäivän mukaan.
+Pikalajittelu attribuuttien m&ukaan
+Pikalajittelu määritteiden mukaan. Vaatii %d lisätavua kutakin tiedostoa ja kansiota varten.\nEverything etsinnän suorituskyky vähenee määritteiden lajittelun yhteydessä.
+Pikalajittelu &polun mukaan
+Pikalajittelu polun mukaan. Vaatii %d lisätavua muistia kutakin tiedostoa ja kansiota varten.\nEverything etsinnän suorituskyky vähenee, kun lajittelu tapahtuu polun mukaan.
+Pikalajittelu &päätteen mukaan
+Pikalajittelu tunnisteen mukaan. Vaatii %d lisätavua muistia kutakin tiedostoa ja kansiota varten.\nEverything etsinnän suorituskyky pienenee, kun lajittelet laajennuksen mukaan.
+Nimeä uudelleen
+Vanha &formaatti:
+Muotoile vastaamaan vanhoja tiedostonimiä.\n
+Uusi for&maatti:
+Muoto uusille tiedostonimille.\n
+Vanhat tied&ostonimet:
+Luettelo alkuperäisistä tiedostonimistä.
+Uudet tiedosto&nimet:
+Luettelo uusista tiedostonimistä, jotka on luotu uudesta formaatista.
+Virhe %d: Ei voitu uudelleennimetä:\n%s\n->:\n%s\n\nYritetäänkö uudelleen?
+<Vanha tiedostonimi ei vastaa vanhaa muotoa>
+<Kaksinkertainen uusi tiedostonimi>
+Edistynyt h&aku...
+Suorita monimutkaisempia hakuja, kuten tiedostojen sisällön, kokojen, päivämäärien ja tyyppien haku.
+Edistynyt haku
+Sama kirjainkoko
+Täsmää tai ohita kirjainkoko.
+Täsmää kokonaiset sanat
+Täsmää sanat missä tahansa tai täsmää vain kokonaisia sanoja.
+Täsmää tarkemerkit
+Täsmää tai jätä huomiotta korostusmerkit.
+->
+Tiedostonimet, jotka sisältävät...
+Ka&ikki nämä sanat:
+Käytä välilyöntejä sanojen erottamiseen.\nKäytä * vastaamaan nolla tai useampaa merkkiä\nKäytä ? vastaamaan yhtä merkkiä.
+Tämä tarkka laus&e:
+Välilyönnit sisältyvät hakuun.
+Mikä tahansa näistä san&oista:
+Käytä välilyöntejä sanojen erottamiseen.
+Ei mikään &näistä sanoista:
+Käytä välilyöntejä sanojen erottamiseen.
+Sana ta&i lause tiedostossa:
+Etsi sanan tai lauseen sisältöä.
+Tiedoston sisältöä ei ole indeksoitu. Yhdistä muiden suodattimien kanssa parhaan suorituskyvyn saavuttamiseksi.
+Sisältötyyppi:
+Automaattinen tunnistus
+ANSI
+UTF-8
+UTF-16
+UTF-16 big endian
+Automaattinen tunnistus yrittää lukea tiedoston sisältöä liitetyn IFilter-suodattimen avulla.\nUTF-8 käytetään, jos liitettyä IFilter-suodatinta ei ole.
+&Sijainti:
+Rajoita tulokset tiettyyn polkuun.
+&Selaa...
+Selaa polkua...
+Sijaiten
+Sisällytä alikansiot
+Sisällytä alikansiot etsityssä sijainnissa.
+Muokkaus&päivä:
+Muokkauspäivien alkamis- ja päättymispäivien välinen alue.\\nJätä molemmat valitsematta, jos haluat etsiä kaikista tiedostoista.\nMääritä vain alkamispäivä, jos haluat etsiä tietyn päivämäärän tai sen jälkeen muokattuja tiedostoja.\nMääritä vain päättymispäivä, milloin tiedostoja on muokattu tiettynä päivänä tai sitä ennen.\nAseta molemmat päivämäärät etsiäksesi alkamis- ja päättymispäivien rajoissa.
+Muokkauspäivää ei ole indeksoitu. Yhdistä muihin suodattimiin parhaan suorituskyvyn saamiseksi tai ota käyttöön muokkaukkauspäivän indeksointi.
+Luontipäivä:
+Luontipäivän alkamis- ja päättymispäivämäärä.\nJätä molemmat valitsematta, jos haluat etsiä kaikkia tiedostoja.\nMääritä vain alkamispäivä, jos haluat etsiä tietyn päivämäärän aikana tai sen jälkeen luotuja tiedostoja.\nMääritä vain päättymispäivä, jolloin voit etsiä tiettynä päivänä tai enen sitä luotuja tiedostoja.\nAseta molemmat päivämäärät etsiäksesi alkamis- ja päättymispäivien rajoissa.
+Luontipäivää ei ole indeksoitu. Yhdistä muiden suodattimien kanssa parhaan suorituskyvyn saavuttamiseksi tai päivämäärän luomiseksi.
+Viimeinen käyttöpäivä:
+Käyttöpäivän aloitus-ja lopetusalue.\nJätä molemmat valitsematta, jos haluat etsiä kaikista tiedostoista.\nMääritä vain alkamispäivä, jos haluat etsiä tiedostoja, joita käytetty tiettynä päivänä tai sen jälkeen.\nMääritä vain päättymispäivä, jolloin tiedostoja voi hakea tietyltä päivältä tai sitä ennen.\nAseta molemmat alkamis- ja päättymispäivä, jolloin voit etsiä päivämääräalueiden rajoissa.
+Käyttöpäivää ei ole indeksoitu. Yhdistä muiden suodattimien kanssa parhaan suorituskyvyn saavuttamiseksi tai ota käyttöön päivämäärän mukainen indeksointi.
+Äskettäinen muokkauspäivämäärä:
+Muutospäivän aloitus-ja lopetusalue.\nJätä molemmat valitsematta, jos haluat etsiä kaikista tiedostoista.\nMääritä vain alkamispäivä, jos haluat etsiä tiedostoja, joita on muutettu tiettynä päivänä tai sen jälkeen.\nMääritä vain päättymispäivä, jolloin tiedostoja voi hakea tietyltä päivältä tai sitä ennen.\nAseta molemmat alkamis- ja päättymispäivä, jolloin voit etsiä päivämääräalueiden rajoissa..
+&Suodatin:
+Hae ennalta määritetyllä suodattimella.
+&Tyyppi:
+Etsi tiedostotyyppiä tai rajoita haku vain kansioihin.
+(Kaikki tiedostot ja kansiot)
+Kaikki tiedostotyypit
+Tiedostot ilman päätettä
+Kansiot
+Tyhjät kansiot
+Juuret
+&Tiedostopääte:
+Etsi pääteluettelosta.\nEritota päätteet (lukuun ottamatta pistettä) puoli pisteellä (;).
+&Koko:
+Pienin ja suurin koko.\nJätä molemmat tyhjiksi hakeaksesi kaikki tiedostot.\nJätä vain vähimmäiskoko, jolloin voit etsiä tiedostoja, joiden koko on tarkalleen sama tai suurempi.\nJätä vain maksimikoko, jolloin etsitään tiedostoja, joiden koko on tarkalleen sama tai pienempi.\nMääritä sekä pienin että enimmäiskoko, kun haluat etsiä kokoja rajoitetusti alueelta..
+Kokoa ei ole indeksoitu. Yhdistä muihin suodattimiin parhaan suorituskyvyn saavuttamiseksi tai ota indeksointi käyttöön.
+Tavua
+Kt
+Mt
+Gt
+Valitse koon muoto.\nKt = 1024 tavua.\nMt = 1024 Kt.\nGt = 1024 Mt.\n
+Attri&buutit:
+Arkisto
+Pakattu
+Hakemisto
+Salattu
+Piilotettu
+Sisältöä ei indeksoitu
+Jäsennyspiste
+Normaali
+Yhteydetön
+Jäsennystiedosto
+Vain luku
+Järjestelmä
+Tilapäinen
+Laite
+Valitse halutut määritteet.Jätä kaikki määritteet ruksaamatta, jos haluat hakea kaikkia tiedostoja.\n
+Näitä tietoja ei ole indeksoitu ja niiden kerääminen kestää vähän aikaa. Yhdistäminen muihin suodattimiin antaa parhaan suorituskyvyn tai salli näiden tietojen indeksointi.
+Täsmää tähän säännölliseen lausekkeeseen:
+Etsi säännöllistä lauseketta.\n
+Tiedostoni&men pituus:
+Tiedostonimen pituus merkkeinä.
+Sisällytä polku
+Käytä koko polun ja tiedostonimen pituutta.
+Kansion sy&vyys:
+Kansioiden syvyys juurikansiosta.
+Ajo&jen määrä:
+Kuinka monta kertaa tiedosto tai kansio on avattu "Everything" -ohjelmassa.
+Päivittäiset ajot:
+Suorituspäivän alkamis-ja päättymispäivä.\nJätä molemmat valitsematta etsiäksesi kaikki tiedostot.\nAseta vain alkamispäivä, jolloin etsitään tiedostoja, jotka on ajettu tiettynä päivänä tai sen jälkeen.\nJätä vain päättymispäivä tiettynä päivänä tai sitä ennen ajettujen tiedostojen etsimiselle.\nAseta sekä alkamis- että päättymispäivä jolloin voit etsiä päiväalueelta.
+Kansiot, joissa on &alikansio tai tiedostonimi ja jotka sisältävät:
+Etsi vain kansioita, jotka sisältävät tiedoston tai alikansion määritellyllä tiedostonimellä.
+Kansiot, joissa on näin paljon alikansioita ja tiedostoja:
+Etsi kansioita, joissa on määritelty alikansioiden ja tiedostojen lukumäärä.
+Kansiot, joissa on näin monta tiedostoa:
+Etsi kansioita, joissa on tietty määrä tiedostoja.
+Kansiot, joissa on näin paljon alikansioita:
+Etsi kansioita, joissa on määritelty alikansioiden lukumäärä.
+Kaksoiskappaleet:
+Nimi
+Muokkauspäivä
+Luontipäivä
+Viimeisin käyttöpäivä
+Koko
+Attribuutit
+Etsi kaksoiskappaleet ja -kansiot.\nLöytää päällekkäiset tiedostot ja kansiot koko indeksissä (ei nykyisiä tuloksia).\nParhaat tulokset saat käyttämällä yhtä päällekkäisyyttä, jossa on tiedostopääte- tai tyyppihaku.
+Kaksoiskappaleasetukset toimivat vain indeksoiduille ja pikalajitteluille.
+Tiedostoluettelon nimi &sisältäen:
+Etsi tiedostoja ja kansioita, jotka ovat indeksoidussa tiedostoluettelossa ja tiedostoluettelon nimi vastaa tätä hakua.
+Etsi tiedosto&nimien luetteloa:
+Etsi tiedostonimiluetteloa.\nErota tiedostonimet pystysuoralla viivalla (|).\nSisällytä kenoviiva (\\) koko polun ja tiedostonimen täsmäämiseksi.
+Selaa...
+Valitse tiedosto, joka täyttää tiedostonimien luettelon.\nTxt-tiedoston jokainen rivi kuvaa tiedoston nimeä.Kaikki efu- tai csv-tiedoston tiedostonimisarakkeen rivi kuvaa tiedoston nimeä.
+Selaa tiedostoluetteloa
+Lisää pienoiskuvan kokoa
+Vähennä pienoiskuvan kokoa
+&Lahjoita
+Auta tukemaan "Everything" tulevaa kehitystä .
+https://www.voidtools.com/donate/
+Everything haku...
+Kopioi nimi leikepöydälle
+Kopioi vain tiedostonimen osa leikepöydälle.
+Avaa valinta äläkä sulje Everything sovellusta
+Poista yhteydetön-asemat automaattisesti
+Poista automaattisesti sisällytetyt asemat indeksistä, kun ne ovat yhteydetön-tilassa.
+Poista automaattisesti yhteydetön-asemat
+Poista automaattisesti sisällytetyt asemat indeksistä, kun ne ovat yhteydetön-tilassa.
+Hot passiivinen valittu
+Hot passiivinen valittu (Korostettu)
+Muista &näkymä:
+Muistakaa näkymä kirjanmerkille. Valitse tämä ladataksesi nykyisen näkymän kirjanmerkkiä avattaessa. Poista käytöstä oletusnäkymän käyttö.
+Aseta näkymä kirjanmerkin avaamisen yhteydessä.
+Tiedot
+Pikkukuvat (%d x %d)
+Pikkukuvat (%d x %d) (Keskikoko)
+Pikkukuvat (%d x %d) (Suuri)
+Pikkukuvat (%d x %d) (Erittäin suuri)
+Mui&sta haku:
+Muista tämän kirjan merkin haku. Ota käyttöön, jos haluat määrittää tämän kirjanmerkin haun. Poista käytöstä, jos haluat jättää haun ennalleen avattaessa tätä kirjanmerkkiä.
+&Muokkaa...
+Muokkaa valittua poissuljettua kansiota tai suodatinta.
+Avaa eniten ajettu
+Asetuksia ei voi tallentaa.\n\nTallennetaanko asetukset ja tiedot kohteeseen %APPDATA%\\Everything?
+Ota käyttöön, jos haluat pitää hakuhistorian määritettyjen päivien ajan.\nPoista käytöstä, jolloin haku historia pysyy ikuisesti.
+Ota käyttöön, jos haluat pitää suoritushistorian määritetyjen päivien ajan.\nPoista käytöstä pitääksesi suoritushistoria ikuisesti.
+Indeksoi viimeaikaiset &muutokset
+Pidä luettelo kaikista tietokannassa tehdyistä muutoksista.\nSallii haun ja lajittelun viimeisimmän ajankohdan mukaan.\nAktivoiminen saattaa heikentää Everything suorituskykyä.\nNykyisten muutosten indeksointi on samanlainen kuin muutospäivien indeksointi, paitsi että vain äskettäin muokatut tiedostot indeksoidaan.\n
+Lisää hakuvaihtoehtoja:
+Sisällytä lisävaihtoehtoja laajennetun haun lopussa.
+Lajittele kaikki haku hi&storian tulokset:
+Kun napsautat haku-muokkauksen pudotuspainiketta, näyttää kaikki hakutulokset tämän lajittelutyypin mukaan.
+Etsitty päivämäärä
+Hakujen määrä
+Haku
+Korvaa
+Lista tiedostonimistä.\nKukin rivi edustaa yhtä tiedostoa.\nRivien lukumäärän on vastattava tiedostojen alkuperäistä lukumäärää.
+Ko&rvaa...
+Etsi ja korvaa tekstiä.
+Kopioi &kansioon...
+Kopioi valitut tiedostot toiseen sijaintiin.
+&Siirrä kansioon...
+Siirrä valitut tiedostot toiseen sijaintiin.
+Kopioi
+Siirrä
+Esikatselu
+Tarkenna esikatselu
+&Lisenssi
+Lisenssi - Everything
+\r\nEverything\r\n\r\n\tCopyright (c) 2005-2018 David Carpenter\r\n\t\r\n\tLupa myönnetään maksutta kaikille henkilöille, jotka hankittavat kopion tästä \r\n\tohjelmistosta ja siihen liittyvistä dokumentointitiedostoista (\tohjelmistoa rajoituksetta, mukaan lukien rajoituksetta oikeudet käyttää, kopioida, \r\n\tmuokata, yhdistää, julkaista, jakaa, alilisensoida ja/tai myydä kopioita ohjelmistosta ja sallia, \r\n\tettä henkilöt, joille ohjelmisto on toimitettu, voivat tehdä niin seuraavin edellytyksin:\r\n\t\r\n\tEdellä mainittu tekijän oikeus ilmoitus ja tämä lupailmoitus on sisällytettävä\r\n\tohjelmiston kaikkiin kopioihin tai olennaisiin osiin.\r\n\t\r\n\tOHJELMISTO TOIMITETAAN "SELLAISENAAN" ILMAN MINKÄÄNLAISTA SUORAA \r\n\tTAI EPÄSUORAA TAKUUTA, MUKAAN LUKIEN RAJOITUKSETTOMAT TAKUUT \r\n\tSOVELTUVUUDESTA KAUPAN KÄYNNIN KOHTEEKSI, SOPIVUUDESTA TIETTYYN \r\n\tTARKOITUKSEEN JA LOUKKAAMATTOMUUDESTA. KIRJOITTAJAT TAI TEKIJÄNOIKEUKSIEN \r\n\tHALTIJAT EIVÄT MISSÄÄN TAPAUKSESSA OLE VASTUUSSA MISTÄÄN VÄITTEESTÄ, \r\n\tVAHINGOISTA TAI MUUSTA VASTUUSTA, OLIPA KYSE SOPIMUS-, VAHINGONKORVAUS-\r\n\tTAI MUUNLAISESTA TOIMITUKSESTA, JOKA SYNTYY OHJELMISTON\r\n\tKÄYTÖSSÄ TAI MUUN TOIMINNAN YHTEYDESSÄ.\r\n\r\nPerl-yhteensopivat säännölliset lausekkeet\r\n\r\n\tCopyright © 1997-2012 University of Cambridge\r\n\t\r\n\tUudelleenjako ja käyttö lähde- ja binaarimuodossa, muutoksilla \r\n\ttai ilman, sallitaan, jos seuraavat ehdot täyttyvät:\r\n\t\r\n\t* Lähdekoodin uudelleenjakeluissa on säilytettävä edellä mainittu \r\n\t  tekijänoikeusilmoitus, tämä ehtoluettelo ja seuraava vastuuvapauslauseke.\r\n\t\r\n\t* Binäärimuotoisissa uudelleenjakeluissa on oltava kopio yllä olevasta \r\n\t  tekijänoikeusilmoituksesta, tämä ehtoluettelo ja seuraava vastuuvapauslauseke dokumentaatiossa \r\n\t  ja/tai muussa jakelun mukana olevassa materiaalissa.\r\n\t\r\n\t* Cambridgen yliopiston nimeä ja sen osallistujien nimiä ei saa käyttää \r\n\t  tämän ohjelmiston kautta johdettujen tuotteiden tukemiseksi tai \r\n\t  edistämiseksi ilman erityistä kirjallista lupaa.\r\n\t\r\n\tTÄMÄN OHJELMISTON TARJOAA TEKIJÄN OIKEUKSIEN HALTIJAT JA AVUSTAJAT \r\n\t"SELLAISENAAN" JA KAIKKI SUORAT TAI OLETETUT TAKUUT, MUKAAN LUKIEN, MUTTA \r\n\tEI RAJOITTUEN, OLETETUT TAKUUT SOVELTUVUUDESTA KAUPAN KÄYNNIN KOHTEEKSI \r\n\tJA SOPIVUUDESTA TIETTYYN TARKOITUKSEEN. TEKIJÄN OIKEUDEN OMISTAJA TAI \r\n\tTIETOLÄHTEET EIVÄT MISSÄÄN TAPAUKSESSA OLE VASTUUSSA MISTÄÄN SUORISTA, \r\n\tEPÄSUORISTA, SATUNNAISISTA, ERITYISISTÄ, ESIMERKILLISISTÄ TAI VÄLILLISISTÄ \r\n\tVAHINGOISTA (MUKAAN LUKIEN MUUN MUASSA KORVAAVIEN TAVAROIDEN TAI \r\n\tPALVELUJEN HANKINTA; KÄYTÖN MENETYS, TIEDOT TAI VOITOT; TAI LIIKETOIMINNAN \r\n\tKESKEYTYMINEN), JOKA MITEN TAHANSA ON AIHEUTTANUT JA MISSÄ TAHANSA \r\n\tLAKITEORIASSA, OLIPA KYSEESSÄ SOPIMUS, ANKARA VASTUU TAI VAHINGON KORVAUS \r\n\t(MUKAAN LUKIEN HUOLIMATTOMUUS TAI MUU), JOKA SYNTYY MILLÄÄN TAVALLA \r\n\tTÄMÄN OHJELMISTON KÄYTÖSTÄ, VAIKKA OLISI ILMOITETTU TÄLLAISEN \r\n\tVAHINGON MAHDOLLISUUDESTA.\r\n
+Sama kirjain&koko
+Sama kirjainkoko tai ei.\nVanha luotu formaatti on aina kirjainkoosta riippuvainen.
+&Regex
+Ota käyttöön säännölliset lausekkeet.\nVanha formaatti muodostetaan uudelleen, kun vaihdetaan.
+Säännöllinen lauseke vastaamaan vanhoja tiedostonimiä.\n
+Tiedostotunnukset, jotka vastaavat lauseketta vanhassa muodossa, korvataan tällä lausekkeella.\n
+%s [Uusi skannaus]
+&Näkymä:
+Käytä tätä näkymää, kun avaat uuden hakuikkunan.
+Edis&tynyt
+Sisältää edistyneitä komentoja.
+Kehittynyt kopio &kansioon...
+Kopioi valitut tiedostot toiseen sijaintiin.
+Kehittynyt &siirto kansioon...
+Siirrä valitut tiedostot toiseen sijaintiin.
+Pu&skurin koko:
+Tähän kansioon, alikansioon ja tiedostoihin tehtyjen muutosten tallennuspuskurin koko.\nMuutokset jäävät tekemättä, jos Everything ei pysty käsittelemään puskuria riittävän nopeasti.\nVerkkoasemat rajoittuvat 64 Kt:hen.
+Skannaa uudelleen täydellä &puskurilla
+Skannaa uudelleen koko kansio, alikansiot ja tiedostot, jos muutospuskuri on täynnä, koska liian monta muutosta tapahtui liian nopeasti.
+Selaa kansiota
+Selaa kansiota...
+(.*?) Täsmää ja tallenna mikä tahansa määrä merkkejä (hidas)
+(.*)  Täsmää ja tallenna mikä tahansa määrä merkkejä (nopea)
+.    Mikä tahansa yksittäinen merkki
+*    Nolla kertaa tai useammin
++    Yhden tai useamman kerran
+^    Tiedostonimen alku
+$    Tiedostonimen loppu
+\\b   Sanan raja
+[ ]  Mikä tahansa joukon merkki
+[^ ] Mikä tahansa joukkoon kuulimaton merkki
+|    Tai
+\\    Escape erikoismerkki
+( )  Tallenna alilausekkeen vastaavuus
+Ohje...\tF1
+\\0   Teksti vastaa vanhaa muotoa
+\\%d   Tallennettu vastaavuus %d
+Ohje...\tF1
+%%%d   Vastaa mitä tahansa merkkien määrää ja tallenna vastaavuus muuttujassa %d
+%%   Vastaa yhtä kirjainta %
+%%%d   korvaa tallennetulla vastaavuudella muuttujassa %d
+$pathpart(x)   Polun osa x:sta
+$strippath(x)   Poista polun osa x:sta
+$striproot(x)   Poista juuri x:sta
+$uppercase(x)   Muunna x isoiksi kirjaimiksi
+$lowercase(x)   Muunna x pieniksi kirjaimiksi
+$titlecase(x)   Muunna x otsikkomuotoon
+%%   Kirjaimellinen %
+$$   Kirjaimellinen $
+$(   Kirjaimellinen (
+$)   Kirjaimellinen )
+\0
+\0
+\0
+\0
+Avaa viimeinen suoritus
+Poiskytketty levy
+%S %S
+Vanha &formaatti:
+Muoto, joka täsmää vanhoihin kokonaisiin polkuihin ja tiedostonimiin.\nKoko polku ja tiedostonimi täsmäävät
+Uusi for&maatti:
+Formaatti uusille poluille ja tiedostonimille.\nKokonaiset polt ja tiedostonimet, jotka eivät vastaa vanhaa muotoa, ei suoriteta uudessa muodossa.\nUuden formaatin muuttaminen luo uusia kokonaisia polkuja ja tiedostonimiä.
+&Vanhat täydet polut ja tiedostonimet:
+Luettelo alkuperäisistä täydellisistä poluista ja tiedostonimistä.
+&Uudet kokonaiset polut ja tiedostonimet:
+Luettelo uusista täydellisistä poluista ja tiedostonimistä, jotka on luotu uudesta formaatista.
+%S %S
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0

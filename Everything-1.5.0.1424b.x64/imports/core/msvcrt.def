@@ -1,0 +1,22 @@
+LIBRARY msvcrt.dll
+EXPORTS
+_strnicmp
+acos
+asin
+atan
+atan2
+cos
+cosh
+exp
+fmod
+log
+log10
+memcmp
+memcpy
+memset
+pow
+sin
+sinh
+sqrt
+tan
+tanh

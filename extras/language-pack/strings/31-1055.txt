@@ -1,0 +1,3777 @@
+1055	Türkçe	0	3776
+Everything
+Sürüm %s
+Telif Hakkı © 2026 David Carpenter
+David Carpenter
+Tamam
+%s Hakkında
+%d öğeyi sıralamak istediğinize emin misiniz?\nVeriyi toplama ve sıralama birkaç dakika alabilir.
+Sırlamayı onayla
+\\\\.\\%c: birimi üzerinde USN Günlüğü oluşturulamıyor
+USN Günlüğü Oluştur
+\\\\.\\%c: bölümü üzerinde USN Günlüğü silinemiyor
+USN Günlüğünü Sil
+\\\\.\\%c: birimi açılamıyor
+USN Günlüğünü Aç
+Değişiklikler ETP/FTP sunucusu için yapıldı\nETP/FTP sunucusunu yeniden başlatmak ister misiniz?
+ETP/FTP sunucusu yeniden başlatılsın mı?
+Yükleniyor...
+Güncelleniyor...
+Veritabanını sorgula...
+Oluşturulan veritabanını yükleme başarısız: %s
+Veritabanı yolu mevcut değil
+Veritabanı mevcut değil
+Okuma için veritabanı dosyası açılamıyor
+Veritabanı akışı sıkıştırılamıyor
+Veritabanı geçerli bir Everything veritabanı değil
+Desteklenmeyen veritabanı sürümü %08x
+Veritabanı dosyası okunamıyor
+Veritabanı güncel değil
+Veritabanı bozuk
+USN Günlüğü siliniyor...
+İndeksleniyor...
+%s (%c:) üzerinde USN Değiştirme Günlüğü sorgulanıyor
+%s (%c:) üzerinde USN Değiştirme Günlüğü oluşturuluyor
+%s (%c:) taranıyor
+Klasör indeksleri ayrılıyor...
+Klasör FRN indeksleri sıralanıyor...
+Klasör ana FRN'leri klasör işaretçilerine dönüştürülüyor...
+Artık klasörler kaldırılıyor...
+Hariç tutulan klasörler bulunuyor...
+Klasör indeksleri yeniden oluşturuluyor...
+Klasör adları sıralanıyor...
+Klasör adı karşılıkları ayarlanıyor...
+Dosya indeksleri ayrılıyor...
+Dosya FRN'leri klasör işaretçilerine dönüştürülüyor...
+Artık dosyalar kaldırılıyor...
+Dosya adları sıralanıyor...
+Kod çözme boyutu hesaplanıyor...
+Diske kaydediliyor...
+Dosya listesi bulunamadı
+Dosya listesini açma başarısız
+Dosya listesi sıkıştırma akışını ayıklama başarısız
+Okuma için \\\\.\\%c: birimini açma başarısız
+Okuma için %c:\\ birimini açma başarısız
+\\\\.\\%c üzerinde USN Günlüğünü sorgulama veya oluşturma başarısız
+%c:\\ üzerinden birim bilgisini alma başarısız
+Veritabanı konumu %s mevcut değil
+Yazma için %s içinde Everything.db.tmp dosyası oluşturma başarısız
+%s içinde Everything.db.tmp dosyasını yazma başarısız
+Veritabanını sıkıştırma başarısız
+%s içinde Everything.db dosyasını Everything.db.tmp ile değiştirme başarısız
+Diske kaydediliyor...
+Sıralanıyor...
+ETP Sunucusuna bağlanıyor...
+Winsock başlatılıyor...
+ETP Sunucusuna Bağlan
+%s sunucusuna bağlanma başarısız.\n%s
+Winsock başlatma başarısız.
+Anamakine adı alınıyor...
+Yerel anamakine adını alma başarısız.
+Soket oluşturuluyor...
+Soket oluşturma başarısız.
+%s aranıyor...
+Anamakine arama başarısız.
+Anamakine bulunamadı.
+Bağlantı reddedildi.
+%s sunucusuna bağlanılıyor...
+Bağlanma başarısız.
+%s sunucusuna bağlanma yanıt bekliyor...
+Bağlantı sunucu tarafından sıfırlandı.
+Bilgisayar adı isteniyor...
+Yanıt bekliyor...
+Bilgisayar adı isteği başarısız oldu.
+Kullanıcı adı gönderiliyor...
+Geçersiz kullanıcı adı.
+Parola gönderiliyor...
+Geçersiz parola.
+Sorgu gönderiliyor...
+ETP sunucusunu sorgula
+%s ETP sunucusunu sorgulama başarısız.\n%s
+İş parçacığı oluşturuluyor...
+Güncellemeleri denetle
+Güncellemeler denetlenemiyor: %s
+İş parçacığı oluşturma başarısız.
+Sürüm isteği gönderiliyor...
+Sürüm isteği gönderme başarısız.
+Sürüm alma başarısız.
+En son sürüm bilgisi bulunamadı.
+Her Şeyi Ara
+Ara
+Toplam Boyut
+Boş Alan
+Ad
+Yol
+Boyut
+Değiştirilme Tarihi
+Yetkisiz
+Hata
+Bulunamadı
+HTTP sunucusunda değişiklikler yapıldı\nHTTP sunucusunu yeniden başlatma ister misiniz?
+HTTP sunucusu yeniden başlatılsın mı?
+Yerel Disk
+Kaldırılabilir Disk
+TXT Metin Dosyaları
+Tüm Dosyalar
+KB
+&Yeni Pencere
+&HTTP Sunucusunu Başlat
+&ETP/FTP Sunucusunu Başlat
+ETP Sunucusuna &Bağlan...
+&Seçenekler...
+Çı&kış
+&Dosya
+Dü&zen
+A&rama
+&Araçlar
+&Yardım
+Buraya &Kopyala
+Buraya &Taşı
+Buraya &Kısayol Oluştur
+İptal
+1 öğe seçildi
+%s öğe seçildi
+1 öğe
+%s öğe
+Şuraya atla
+&Yeni Pencere
+Pencereyi Ka&pat
+K&es
+K&opyala
+&Yapıştır
+&Tümünü Seç
+Seçimi Tersine Ç&evir
+&Yakınlaştırma
+Y&akınlaştır
+&Uzaklaştır
+&Sıfırla
+Büyük/Küçük Harf &Eşleştir
+&Bütün Kelimeleri Eşleştir
+Y&olu Eşleştir
+Dü&zenli İfadeler
+&HTTP Sunucusunu Başlat
+&ETP/FTP Sunucusunu Başlat
+ETP Sunucusuna &Bağlan...
+ETP Sunucusundan Bağlantıyı &Kes
+&Seçenekler...
+Everything &Yardım
+Everything &Web Sitesi
+Güncellemeleri &Denetle...
+Everything &Hakkında
+Değiştirilme Tarihi
+Oluşturulma Tarihi
+Erişim Tarihi
+Öznitelikler
+Yolu Kopyala
+Tam Yolu Kopyala
+Yolu Keşfet
+Keşfet
+Yolu Aç
+&Aç
+%d dosyayı açmak istediğinize emin misiniz?
+Açmayı onayla
+Everything Seçenekleri
+İptal
+Uygula
+Genel
+Görünüm
+NTFS
+ETP/FTP Sunucusu
+HTTP Sunucusu
+Hiçbiri
+%s\n(varsayılan olarak %s)
+Etkinleştirildi
+Etkisizleştirildi
+Boş
+&Dil:
+Everything'in metni görüntülemek için kullanacağı dili ayarlar.\nYeniden başlatma gerekir.
+Kullanıcı Varsayılanı
+Başlangıçta &güncellemeleri denetle
+%s adresinde güncellemeler mevcut olduğunda bana bildirir.
+Arka &planda çalıştır
+Her zaman çalışır, bunu etkisizleştirmek, hiç açık pencere olmadığında Everything'ten çıkacaktır.
+&Sistem başlangıcında Everything'i başlat
+Windows'a oturum açtığınızda "Everything" otomatik olarak çalıştırır.\nEverything sistem başlangıcında çalışmazsa lütfen yönetici olarak çalıştır seçeneğinin etkisizleştirildiğinden emin olun.
+Her Şeyi Ara klasör bağlam &menüsü öğesini göster
+Klasör bağlam menülerine "Her Şeyi Ara..." seçeneği ekler.
+Başla&t menüsü kısayolu
+Başlat menüsü kısayollarını gösterir.
+&Masaüstü kısayolu
+Masaüstü kısayolunu gösterir.
+&Hızlı Başlatma kısayolu
+Hızlı Başlatma kısayolunu gösterir.
+Bir arama terimi bir yol ayıracı içerdiğinde &yolu eşleştir
+Bir arama terimi bir ters eğik çizgi (\\) içerdiğinde tam yolları arar.
+Everything çalışıyorken &yeni bir pencere oluştur
+Everything çalışıyorken yeni bir pencere oluştur veya varolan bir pencereyi gösterir.
+Birden çok &kopyanın çalışmasına izin ver
+Everything'i çalıştırmış olsanız da yeni bir arama işlemi oluşturan birden çok &kopyanın çalışmasına izin verir.
+Devre dışı olduğunda veritabanını &yükleme
+Veritabanı sadece herhangi bir "Everything" penceresi açık olduğunda yüklenir. İzleme sadece veritabanı yüklendiğinde gerçekleşir. Veritabanı, yüklendiğinde güncellenir ve birkaç saniye sürebilir.
+Büyük sıralamayı &onayla
+Büyük bir sıralama yapmadan önce bir onay ileti penceresi gösterir.
+Yeni pencere &Kısayol Tuşu değiştiricisi:
+Kısayol tuşu değiştiricisi birleşimi.\nKısayol tuşu değiştiricisi aşağıdaki değerlerin bir birleşimi olabilir.\nWindows Tuşu\nCtrl\nAlt\nÜst Karakter
+Yeni pencere Kısayol &tuşu:
+Kısayol tuşu sanal tuş kodu.
+Boşta
+En düşük
+Normalin altında
+Normal
+Normalin üstünde
+En yüksek
+Süre Önemli
+Kaydırmadan sonra görüntüyü hemen &güncelle
+Kaydırmadan sonra görüntüyü günceller. Bunu etkinleştirmek kaydırma performansını azaltabilir.
+Otomatik olarak kaydırma &görünümü
+İmleç görünür alanın dışına sürüklendiğinde belirli aralıklarla pencereyi kaydırır.
+&Araç ipuçlarını göster
+Bu araç ipuçlarını görüntüler.
+&Fare üzerindeyken satırı göster
+İmleç üzerindeyken satırı vurgular.
+&Vurgulanan arama terimlerini göster
+Arama terimlerini sonuçlarda kalın yaparak vurgular.
+&Durum çubuğunda seçilen öğeyi göster
+Durum çubuğunda seçilen klasör veya dosya için ayrıntıları gösterir.
+&Simge yükleme önceliği:
+Simgeleri yüklemek için iş parçacığı önceliği.
+En fazla simge önbelleği &boyutu:
+Önbelleklemek için en fazla sistem simgesi indeksi boyutu, kilobayt olarak. 0 = sınırsız.
+Genişletilmiş bil&gi yükleme önceliği:
+Genişletilmiş bilgileri yüklemek için iş parçacığı önceliği.
+En fazla dosya bilgisi önbelleği &boyutu:
+Önbelleklemek için en fazla dosya bilgisi boyutu, kilobayt olarak. 0 = sınırsız.
+Veritabanı &konumu:
+Veritabanı dosyasının konumunu belirler.\nYerel uygulama verileri için veritabanı dosyasını varsayılan konumunda saklamak için boş bırakın.
+Veritabanı konumuna göz atar.
+&Yerel NTFS birimleri:
+Değerlerini değiştirmek için bir birim seçer.
+&USN Günlüğünü etkinleştir
+Bu birimdeki Güncelleştirme Sıralama Numarası (USN) Günlüğünü etkinleştirir veya etkisizleştirir.\nUSN Günlüğü, NTFS sürücüsü tarafından yönetilir.\nUSN Günlüğü'nün bu birime yapılan değişiklikleri izlemesi gerekir.
+En fazla &boyut:
+KB olarak değiştirme günlüğünün en fazla hedef boyutu.\n1 KB = 1024 bayt.\nÖnerilen: 32768 KB veya daha büyük.\nBu değerin değiştirilmesi hemen olmayabilir.\nUSN Günlüğü sonunda istenen boyuta büyüyecek veya küçülecektir.
+Ayrılan &delta:
+KB olarak değiştirme günlüğü başlangıcından kaldırılan ve sonuna eklenen bellek ayrımının boyutu.\n1 KB = 1024 bayt.\nÖnerilen: 4096 KB - 8192 KB.
+Veritabanına &dahil et
+Bu birimi Everything veritabanına dahil eder.\nEğer işareti kaldırıldıysa, Everything bu birimi otomatik olarak dahil etmeyecek.
+Değişiklikleri &izle
+Everything indeksini güncel tutmak için bu birimde yapılan değişiklikleri izler.\nUSN Günlüğü gerektirir.
+Seçilen yerel NTFS birimi için ayarlar
+%s için ayarlar
+Veritabanını saklamak istediğiniz klasörü seçin:
+Şu &b.noktasında dinle:
+Belirtilen bağlantı noktasındaki yeni bağlantıları dinler.
+&Parola:
+ETP/FTP sunucusu parolası.\nBoş = Parola yoksayılır.
+&ETP/FTP Sunucusu G.Duvarı Anamakinesi:
+ETP/FTP sunucusu güvenlik duvarı anamakinesi.\nEğer bu ayarlanırsa ve ETP/FTP sunucusu pasif kipe girerse, veri bağlantılarını dinlemek için anamakine:b.noktası kullanılacak.\n(boş = aktif)
+&ETP/FTP Sunucusu G.Duvarı B.Noktası:
+ETP/FTP sunucusu güvenlik duvarı bağlantı noktası.\nETP/FTP sunucusu veri anamakinesi ayarlı değilse yoksayılır.\n
+&Günlüklemeyi etkinleştir
+Tüm ETP/FTP sunucusu bağlantılarını, istekleri ve yanıtlarını günlükler.
+Günlük &dosyası:
+ETP/FTP sunucusu günlük dosyasının dosya adını ayarlar.\nBoş = Uygulama verileri için varsayılan konumdaki Logs\\ETP_Server_Log.txt dosyasına günlükler.
+Başlangıçta ETP/FTP sunucusunu başlat
+Everything başlangıcında ETP/FTP sunucusunu başlatır.\n
+ETP/FTP sunucusu günlük dosyasını seçin.
+ETP sunucusu günlük dosyasının en fazla boyutu, KB olarak. (0 = sınırsız)\n1 KB = 1024 bayt.
+ETP/FTP sunucusu günlüğünün başlangıcından itibaren kaldırılan bellek ayırma boyutu, kilobayt olarak.\n
+ETP/FTP sunucusu günlük dosyasını kaydet:
+Şu &b.noktasında dinle:
+Belirtilen bağlantı noktasındaki yeni bağlantıları dinler.
+&Kullanıcı adı:
+Temel erişim kimlik doğrulama kullanıcı adı.\nBoş = Kullanıcı adı yoksayılır.
+&Parola:
+Temel erişim kimlik doğrulama parolası.\nBoş = Parola yoksayılır.
+&Günlüklemeyi etkinleştir
+Tüm HTTP sunucusu istekleri ve yanıtlarını günlükler.
+Günlük &dosyası:
+HTTP sunucusu günlük dosyasının dosya adını ayarlar.\nBoş = Uygulama verileri için varsayılan konumdaki Logs\\HTTP_Server_Log.txt dosyasına günlükler.
+Başlangıçta HTTP sunucusunu başlat
+Everything başlangıcında HTTP sunucusunu başlatır.
+HTTP sunucusu günlük dosyasını seçin.
+HTTP sunucusu günlük dosyasının en fazla boyutu, KB olarak. (0 = sınırsız)\n1 KB = 1024 bayt.
+HTTP sunucusu günlüğünün başlangıcından itibaren kaldırılan bellek ayırma boyutu, kilobayt olarak.
+HTTP Sunucusu Günlük Dosyasını seçin
+Dil değiştirme
+Dil değişikliği bir sonraki sefer Everything bağlatıldığında yapılacaktır.
+Everything %d.%d.%d.%d sürümü mevcut.\n\n%s\n\nİndirme sayfasını şimdi açmak ister misiniz?
+Sürüm %d.%d.%d.%d mevcut.\n\nŞimdi indirmek ister misiniz?
+Everything güncel!
+Everything ile çalışan komutları içerir.
+Arama sonuçlarını düzenleyen komutları içerir.
+Arama geçişlerini içerir.
+Araç komutlarını içerir.
+Yardım komutlarını içerir.
+Yardım konularını görüntüler.
+Tüm metni seçer.
+Tüm öğeleri seçer.
+Seçilen ve seçilmeyen öğeleri tersine çevirir.
+Seçilen metinleri kaldırır ve Panoya kopyalar.
+Seçilen metinleri Pano içine kopyalar. Yeni bir konum içine koymak için Yapıştır komutunu kullanın.
+Yeni bir arama penceresi açar.
+Bu pencereyi kapatır.
+Aramayı büyük/küçük harf eşleştirmek veya yoksaymak için değiştirir.
+Aramayı sadece bütün kelimeleri eşleştirmek için değiştirir veya eşleşmelerin kelimeler içinde bulunmasını sağlar.
+Aramayı tam yolla veya sadece adla eşleştirmek için değiştirir.
+Program bilgisini, sürüm numarasını ve telif hakkını görüntüler.
+Seçilen öğeleri kaldırır ve bunları Panoya kopyalar.
+Seçilen öğeleri Pano içine kopyalar. Bunları yeni bir konum içine koymak için Yapıştır komutunu kullanın.
+Kopyaladığınız veya kestiğiniz öğeleri seçilen konum içine ekler.
+Kopyaladığınız veya kestiğiniz öğeler için seçilen konum içinde kısayollar oluşturur.
+Bağlı bir ETP sunucusundan bağlantıyı keser.
+Kopyaladığınız veya kestiğiniz metni seçilen konum içine ekler.
+Seçenekleri düzenler.
+Bir ETP/FTP istemcisi ile klasörlerinize ve dosyalarınıza erişmek ve aramak için uzak kullanıcılara izin veren bir ETP/FTP sunucusu başlatır.
+Anamakine klasörlerine ve dosyalarına erişmenize ve aramanıza izin veren bir ETP sunucusuna bağlanır.
+Bir web tarayıcısı ile klasörlerinize ve dosyalarınıza erişmek ve aramak için uzak kullanıcılara izin veren bir HTTP sunucusu başlatır.
+Everything web sitesine bağlanır ve program güncellemelerini denetler.
+Web tarayıcınızda Everything web sitesini açar.
+Perl Uyumlu Düzenli ifadeleri etkinleştirir.
+Yazı tipi ve simge boyutunu arttırır.
+Yazı tipi ve simge boyutunu azaltır.
+Yazı tipi ve simge boyutunu varsayılan masaüstü yazı tipi ve simge boyutuna geri yükler.
+Dil paketi için indirme sayfasını açar
+&Anamakine:
+&B.noktası:
+&Kullanıcı adı:
+&Parola:
+FTP bağlantılarını kullan
+Hariç Tutulanlar
+Yol Listesi
+Yol listesi
+Ortamı &denetle
+Bu birimin ortamına erişir
+Hariç Tutulacak bir Klasör seçin
+Klasörü Kaldır
+Seçilen yolu hariç tutulanlar listesinden kaldırır.
+Klasör Ekle
+Hariç tutulanlar listesine bir klasör ekler.
+Uzantı
+Tür
+Dosya indirmeye &izin ver
+HTTP istemcilerin dosyaları indirmesine izin verir.
+Dosya indirmeye &izin ver
+Uzak ETP/FTP istemcilerin dosyaları indirmesine izin verir.
+Hariç tutulan dosyalar bulunuyor...
+Dosya indeksleri yeniden oluşturuluyor...
+&Dışa Aktar...
+Hazır
+&Kullanıcı adı:
+ETP/FTP sunucusu kullanıcı adı.\nBoş = Kullanıcı adı yoksayılır.
+voidtools tarafından\n!oluşturuldu\n\n!Programlayan\nDavid Carpenter\n\n!Yerelleştirme ve Deneme\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nSacher Collado Benitez (ScB)\nEric Binet\nPoul Bundgaard\nMateus Scherer Cardoso\nQasim Chireh\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nSonam Dawa\nde4dcod3\nDinoTechno\ndis1\nDownzen\nalyzeedus dwadeh\nImre Kristoffer Eilertsen\nÅke Engelbrektson\nAbdulhamid Fadavi (hamid56)\nEgyed Ferenc\nChristian Arellano García\ngeogeo.gr\nIrshat Ghalip\nGregor\nshai horn\nhorst.epp\njeiea\njekovcar\nReza Jelodar\nJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nTakuma Koga (koga2020)\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nNotNull\nOdyssey\nozzii\nStefano Piccardi\nMarko Puskaric\nrexx\nRicardo A. Rivas\nIgor Rückert\nJadran Rudec\nSam\nJulian Seward\nZafar Shamsiddinov\nDenis Sjostrom\nHenry Spencer\nStamimail\nsuperjohn\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\ntuska\nUniversity of Cambridge\nVeikkoM\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nXisterion\nBurak Yavuz (BouRock)\nDmitry Yerokhin\nCarl Yuan\nZubair Ibn Zamir\nZbigniew Zienko\nИгорь Федоренко\nஅனிஷ் பிரபு தி.(Anish Prabu T.), Ashwin and Aarthi\nนิติกร คำภักดี\n\n\n\n\n\nEverything'i kullandığınız için teşekkürler!
+&Tür
+&Değer
+Şuna &Uygula
+Dahil Et
+Bu öğeyi veritabanına dahil eder.\nHangi klasör ve dosyaların dahil edileceğini seçmeme izin verir.
+&Dahil Et
+Bu öğeyi veritabanına dahil eder
+Hariç Tut
+Bu öğeyi veritabanından hariç tutar.\nHariç tuttuğum dosya ve klasörler hariç tüm dosya ve klasörleri dahil eder.
+Hariç &Tut
+Bu öğeyi veritabanından hariç tutar
+&Bu dosya
+Dosyalar ve klasör&ler
+Dosya ve klasörlere uygular.
+Sadece d&osyalar
+Sadece dosyalara uygular. (Varsayılan)
+Sadece &klasörler
+Sadece klasörlere uygular.
+Bu klasör, &alt klasörler ve dosyalar
+Bu klasör, alt klasörler ve dosyalara uygular. (Varsayılan)
+Sad&ece bu klasör
+Sadece bu klasörlere uygular.
+Sadece bu klasördeki bu klasör ve dos&yalar
+Sadece bu klasördeki bu klasör ve dosyalara uygular.
+&Gizli dosyaları ve klasörleri dahil et
+Veritabanındaki gizli dosyaları ve klasörleri dahil eder.
+&Sistem dosyalarını ve klasörlerini dahil et
+Veritabanındaki sistem dosyalarını ve klasörlerini dahil eder.
+Hariç tutulanlar listesini &etkinleştir
+Hariç tutulanlar listesini etkinleştirir.\nİndeksi yeniden oluşturmadan dosyaları/klasörleri hızla hariç tutmak için Sonuçları Atla'yı kullanın.\nHariç tutulan bir klasörden taşınan dosyaları/klasörleri bulmak için veritabanını el ile yeniden oluşturmak gerekebilir.
+Veritabanına dahil edilen veya hariç tutulan klasörleri veya dosyaları tanımlayan kurallar listesi.\nSadece veritabanında normal olarak görünen dosyaları veya klasörleri dahil edebilir veya hariç tutabilirsiniz.\nKurallar en üstten en alta doğru sırayla uygulanır.\n\nSadece seçtiğim dosyaları ve klasörleri dahil etmek için ilk kuralı bir dahil etme türüne ayarlayın.\n\nSeçtiğim dosyalar ve klasörler hariç tüm dosyaları ve klasörleri dahil etmek için ilk kuralı bir hariç tutma türüne ayarlayın.\n\n(Boş = Hiçbir dosya veya klasör hariç tutulmaz)
+Kla&sör Ekle
+Bir klasörü dahil eder veya hariç tutar
+D&osya Ekle
+Bir dosya dahil eder veya hariç tutar
+Süz&geç Ekle
+Dosyalar ve klasörler için bir joker karakter süzgeci dahil eder veya hariç tutar
+Y&ukarı taşı
+&Aşağı taşı
+Ka&ldır
+Klasörü Dahil Et veya Hariç Tut
+Dosyayı Dahil Et veya Hariç Tut
+Süzgeci Dahil Et veya Hariç Tut
+Kla&sör:
+D&osya:
+Sü&zgeç:
+&Katkıda Bulunanlar
+Saniye
+<i>Her Şey</i>
+<b>%s</b> sonucun biçimi <b>
+<b>%s</b> sonucun biçimi <b>
+sonuçlar <b>%s</b> - <b>%s</b> / <b>%s</b> biçimi <b>
+Bir dosyaya göz atar
+Bir klasöre göz atar
+Bir klasör belirler.\nJoker karakterler kullanılabilir.
+Bir dosya belirler.\nJoker karakterler kullanılabilir.
+Bir joker karakter süzgeci belirler.\n* sıfır veya daha fazla karakterle eşleşir.\n? bir karakterle eşleşir.\nTam yola karşılık gelmesi için bir yol ayırıcı dahil edin
+Arama boş olduğunda sonuçları &gizle
+Aramaya yazdığınızda sadece sonuçları görüntüler.
+&Gizli dosya ve klasörleri hariç tut
+Gizli dosya özniteliğine sahip dosya ve klasörleri veritabanından hariç tutar.\nGizli özniteliği kaldırılmış dosyaları/klasörleri bulmak için veritabanını yeniden oluşturmak gerekebilir.
+&Sistem dosya ve klasörlerini hariç tut
+Sistem dosyası özniteliğine sahip dosya ve klasörleri veritabanından hariç tutar.\nSistem özniteliği kaldırılmış dosyaları/klasörleri bulmak için veritabanını yeniden oluşturmak gerekebilir.
+Sonuç Listesini Dışa Aktar
+Sonuçları bir dosyaya aktarır.
+Everything Yardım
+Everything'i Kaldır
+Veritabanı yeniden adlandırılamıyor
+Veritabanını yeniden adlandır
+Aç
+İçerdiği klasörü açar.
+Varsayılan dosya tarayıcısında açar.
+İçerdiği klasörü varsayılan dosya tarayıcısında açar.
+Tam yolu panoya kopyalar.
+Yolu panoya kopyalar.
+Yazı tipi ve simge boyutunu ayarlamak için komutları içerir.
+MB
+GB
+Dosya Listeleri
+BÜYÜK/KÜÇÜK HARF
+BÜTÜN KELİME
+YOL
+DÜZENLİ İFADE
+%s / %s nesne seçildi
+1 / 1 nesne seçildi
+Klavye
+&Komutlar:
+Komutlar listesi
+%s komutu için kısayollar
+Seçilen komut için klavye kısayolları listesi.
+&Ekle...
+Seçilen komuta bir klavye kısayolu ekler.
+&Düzenle...
+Seçilen klavye kısayolunu düzenler.
+K&aldır
+Seçilen klavye kısayolunu kaldırır
+Varsayılanları &Geri Yükle
+Bu sayfadaki tüm ayarları varsayılan durumuna geri yükler.
+Klavye Kısayolu Ekle
+Klavye Kısayolunu Düzenle
+Kısayolu şunda &kullan:
+Gereken odaklamayı belirler.\nGenel = Everything penceresindeki herhangi bir imleç odaklaması.
+Genel
+Sonuç Listesi
+Arama Düzenleme
+Düzenleyici
+Kısayol &tuşu:
+Yeni bir klavye kısayoluna basın.
+&Görünüm
+Görünümü değiştirmek için komutlar içerir.
+&Arama Sözdizimi
+Arama sözdizimi yardımını gösterir.
+Tepsi simgesine tek &tıklamayla aç
+Tek tıklama ile tepsi simgesinden Everything'i açar.
+Tepsi &simgesi göster
+Görev çubuğu bildirim alanında Everything simgesini gösterir veya gizler.
+Yolu çift tır&naklı kopyala
+Yolu kopyalarken bir başlangıç çift tırnağı ve bir bitiş çift tırnağını dahil eder.
+Hızlı &ASCII araması
+ASCII metin aranırken tek baytlık karşılaştırmalar kullanır.\nASCII olmayan metinden ASCII olana büyük küçük harf eşleşmeleri yoksayılacaktır.\ni ve noktasız I büyük/küçük harf duyarsızlığı eşleştirmesini düzeltmek için bunu etkisizleştirin.\nArama performansını iyileştirmek için Hızlı ASCII aramasını etkinleştirin.
+Çalıştırıldığında pencereyi &kapat
+Bir sonuç çalıştırıldıktan sonra pencereyi kapatır.
+Boyut &biçimi:
+Boyuta bağlı olarak boyutları Bayt, KB veya MB olarak görüntüler veya boyutları her zaman Bayt veya KB olarak görüntüler.
+Otomatik
+bayt
+KB
+Yol sütununa çift tıklamayla y&olu aç
+Yol sütununa çift tıklayarak bir yol açar.
+Ayrı bir iş parçacığı olarak çalıştır
+Otomatik olarak arama geçmişi eşleşmelerini göster
+Önce en yeni tarih/saatten en eskisine doğru sırala
+Önce en büyük boyuttan en küçüğe doğru sırala
+Son &aramayı hatırla
+Everything oturumları arasındaki aramayı hatırlar.
+Yeni &kaldırılabilir birimleri otomatik olarak dahil et
+Everything yeni bir kaldırılabilir birimi dahil etmek için veritabanını yeniden oluşturacak.
+Yeni &sabit birimleri otomatik olarak dahil et
+Everything yeni bir sabit birimi dahil etmek için veritabanını yeniden oluşturacak.
+Sonuç sayısını seçim &sayısı ile göster
+Seçilen öğelerin sayısını görüntülerken sonuç sayısını da dahil eder.
+&Fare tıklamasında arama alanını seç
+Bir fare tıklamasıyla imleç odaklandığında arama düzenleme alanında tüm metni seçer.
+&Etkinleştiğinde imleci arama alanına odakla
+Arama penceresi etkinleştiğinde arama düzenleme alanına imleci odaklar.
+&Seçme dörtgeni:
+Bir alfa karışımlı seçim maskesi veya bir XOR seçim maskesi görüntüler.
+Sistem varsayılanını kullan
+Yarı saydam maske
+XOR maske
+Varsayılanları &Geri Yükle
+Bu sayfadaki tüm ayarları varsayılan durumuna geri yükler.
+%s (%s) üzerinde USN Değiştirme Günlüğü sorgulanıyor
+%s (%s) taranıyor
+%s üzerinde USN Günlüğü oluşturulamıyor
+%s üzerinde USN Günlüğü silinemiyor
+Sistem tepsisinden yeni bir pencere &oluştur
+Everything, sistem tepsisinden açılırken yeni bir pencere oluşturur veya varolan bir pencereyi gösterir.
+&Yeni pencere Kısayol Tuşu:
+Yeni bir arama penceresi oluşturmak için yeni bir klavye kısayoluna basın.\nTemizlemek için Backspace tuşuna basın.
+Pencereyi &göster Kısayol Tuşu:
+Arama penceresini göstermek için yeni bir klavye kısayoluna basın.\nEğer bir arama penceresi mevcut değilse, yeni bir pencere oluşturulur.\nTemizlemek için Backspace tuşuna basın.
+&Dosya listeleri:
+Everything indeksine dahil etmek için dosya listeleri listesi.
+&Ekle...
+Listeye bir dosya listesi ekler.
+&Kaldır
+Seçilen dosya listesini listeden kaldırır.
+Dosya Listesi &Düzenleyici
+Yeni dosya listelerini oluşturmak veya varolan dosya listelerini değiştirmek için Everything dosya listesi düzenleyiciyi açar.
+Everything Dosya Listesini Seçin
+CSV Virgülle Ayrılmış Değerler
+EFU Everything Dosya Listesi
+es: URL &protokolü
+es: URL'lerinden "Everything"i açar.
+Çevre değişkenlerini &genişlet
+% alıntıları içindeki çevre değişkenlerini genişletir.
+&Pencere Boyutu
+Pencere boyutunun ayarlanması için komutları içerir.
+Otomatik &Sığdır
+Sütun genişliklerini ve pencere boyutunu otomatik ayarlar.
+&Küçük
+Pencere boyutunu küçük olarak ayarlar.
+&Orta
+Pencere boyutunu orta olarak ayarlar.
+&Büyük
+Pencere boyutunu büyük olarak ayarlar.
+Aksanları &Eşleştir
+Aksan işaretlerini eşleştirmek veya yoksaymak için aramayı değiştirir.
+AKSANLAR
+Yazı Tipleri ve Renkler
+İndeksler
+EFU &dosyası ilişkilendirme
+"Everything" dosya listelerini (EFU dosyaları) "Everything" ile ilişkilendirir
+Birlikte Aç
+Klasörler
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+Çok fazla VT oluşturma hatası
+%s oluşturulamıyor
+%s için yazılamıyor
+&Komut Satırı Seçenekleri
+Komut satırı seçeneklerinde yardımı gösterir.
+Dosya listesi açılıyor...
+%s dosya listesini açma başarısız
+Normal
+Normal (Vurgulanmış)
+Şu Anki Sıralama
+Şu Anki Sıralama (Vurgulanmış)
+Hedefi Kaldır
+Hedefi Kaldır (Vurgulanmış)
+Seçilmiş
+Seçilmiş (Vurgulanmış)
+Etkin Olmayan Seçilmiş
+Etkin Olmayan Seçilmiş (Vurgulanmış)
+Fareyle Üzerine Gelinen Satır
+Fareyle Üzerine Gelinen Satır (Vurgulanmış)
+Şu Anki Sıralı Fareyle Üzerine Gelinen Satır
+Şu Anki Sıralı Fareyle Üzerine Gelinen Satır (Vurgulanmış)
+Başka Satır
+Başka Satır (Vurgulanmış)
+Şu Anki Sıralı Başka Satır
+Şu Anki Sıralı Başka Satır (Vurgulanmış)
+&Yazı Tipi:
+Sonuç listesinde kullanmak için yazı tipi ailesi adını belirler.
+&Boyut:
+Sonuç listesi yazı tipinin boyutunu belirler.
+(Varsayılan)
+Öğ&e durumları:
+Öğe durumları listesi
+%s öğe durumu için ayarlar
+Ön plan &rengi:
+&Arka plan rengi:
+Yazı &tipi stili:
+Örnek:
+Varsayılan
+Özel
+Kalın
+AaBbCcXxYyZz
+Varsayılanları &Geri Yükle
+Bu sayfadaki tüm ayarları varsayılan durumuna geri yükler.
+Bu öğe durumu için varsayılan ön plan rengini kullanır.
+Bu öğe durumu için varsayılan arka plan rengini kullanır.
+Bu öğe durumu için varsayılan yazı tipi stilini kullanır.
+Bu öğe durumu için belirlenmiş ön plan rengini kullanır.
+Bu öğe durumu için belirlenmiş arka plan rengini kullanır.
+Bu öğe durumu için belirlenmiş yazı tipi stilini kullanır.
+Bu öğe durumu için ön plan rengini belirler.
+Bu öğe durumu için arka plan rengini belirler.
+Bu öğe durumu için yazı tipi stilini belirler.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+support@voidtools.com
+www.voidtools.com
+https://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+https://support.voidtools.com/everything/Search_syntax
+https://support.voidtools.com/everything/Command_line_options
+https://support.voidtools.com/everything/Search_commands
+Genişletilmiş &Bilgileri Oku
+Şu anki seçim için dosya boyutu, değiştirilme tarihi, oluşturulma tarihi ve öznitelikleri okur.
+Genişletilmiş bilgiler okunuyor...
+&Sil
+Seçilen öğeleri siler.
+Ye&niden Adlandır
+Seçilen öğeleri yeniden adlandırır.
+Ö&zellikler
+Seçilen öğelerin özelliklerini görüntüler.
+&Yenile
+Tüm genişletilmiş bilgileri, simge ve küçük resimleri yeniler.
+Okuma için %s birimi açılamıyor...
+Hariç tutulan &klasörler:
+Sadece &dahil edilen dosyalar:
+Hariç tutulan &dosyalar:
+Klasör &Ekle...
+Hariç tutulan klasör listesine eklemek için bir klasöre göz atar.
+Sü&zgeç Ekle...
+Hariç tutulan klasör listesine eklemek için bir klasör joker karakter süzgeci girin.
+&Kaldır
+Hariç tutulan klasör listesinden seçilen öğeyi kaldırır.
+Klasöre Gözat
+Hariç tutulacak klasörler listesi.\nBoş = Klasörler hariç tutulmaz.
+Dahil edilecek dosyalar için noktalı virgülle (;) sınırlandırılmış joker karakter süzgeçlerinin listesi.\nBoş = Tüm dosyalar dahil.\nBütün dosya adı eşleştirilir.\nTam yolla eşleşmesi için bir yol ayırıcı (\\) ekleyin.\nregex: = Düzenli ifadeler.\nÖrnek: *.mp3;*.jpg
+Hariç tutulacak dosyalar için noktalı virgülle (;) sınırlandırılmış joker karakter süzgeçlerinin listesi.\nBoş = Dosyalar hariç tutulmaz.\nBütün dosya adı eşleştirilir.\nTam yolla eşleşmesi için bir yol ayırıcı (\\) ekleyin.\nregex: = Düzenli ifadeler.\nÖrnek: *.lnk;*.tmp;c:\\pagefile.sys
+Joker karakter süzgeci ekle
+Joker karakter süzgecini düzenle
+&Süzgeç:
+Bir joker karakter süzegeci yazın.\n** = herhangi bir karakteri istediğiniz sayıda eşleştirir.\n* = \\ dışında herhangi bir karakterle istediğiniz sayıda eşleştirir.\nBütün dosya adı eşleştirilir.\nTam yolla eşleşmesi için bir yol ayırıcı (\\) ekleyin.\nregex: = düzenli bir ifadeyle eşleştirir.
+Bu birimdeki dahil edilecek, noktalı virgülle (;) sınırlandırılmış klasörlerin listesi.\nBoş = Tüm klasörler dahil.\nÖrnek: C:\\Windows;C:\\Program Files
+Y&er İşaretleri
+Yer işaretleriyle çalışmak için komutları içerir.
+Yer İşaretlerine Ekle...
+Şu anki aramayı Yer İşaretlerinize ekler.
+Yer İşaretlerini Düzenle...
+Yer işaretleri yöneticisini açar.
+Yeni Yer İşareti
+Yer İşaretini Düzenle
+&Ad:
+Bü&yük/küçük harf eşleştirmeyi hatırla:
+Büyük/küçük harf eşleş&tir
+Bütün k&elime eşleştirmeyi hatırla:
+Bütün ke&limeyi eşleştir
+Y&ol eşleştirmeyi hatırla:
+&Yolu eşleştir
+&Aksanları eşleştirmeyi hatırla:
+&Aksanları eşleştir
+&Düzenli ifadeyi hatırla:
+Düzenli i&fade
+Sırala&mayı hatırla:
+%s (Artan)
+%s (Azalan)
+&Ara:
+&Yeni...
+&Düzenle...
+&Sil
+Y&ukarı Taşı
+Aşağı &Taşı
+Yer İşaretlerini Düzenleyin
+İç&e Aktar...
+Dışa Ak&tar...
+Yer İşaretleri Dosyasını İçe Aktarın
+Yer İşaretleri Dosyasını Dışa Aktarın
+&Makro:
+&Klavye kısayolu:
+Bu yer işaretinin adı
+Bu yer işareti için büyük/küçük harf eşleştirme ayarını hatırlar. Bu yer işaretinin büyük/küçük harf eşleştirme ayarını belirlemek için etkinleştirin. Varsayılan büyük/küçük harf eşleştirme ayarını kullanmak için etkisizleştirin.
+Bu yer işareti açıldığında büyük/küçük harf eşleştirir veya yoksayar.
+Bu yer işareti için bütün kelime eşleştirme ayarını hatırlar. Bu yer işaretinin bütün kelime eşleştirme ayarını belirlemek için etkinleştirin. Varsayılan bütün kelime eşleştirme ayarını kullanmak için etkisizleştirin.
+Bu yer işareti açıldığında bütün kelimeleri eşleştirir veya yoksayar.
+Bu yer işareti için yol eşleştirme ayarını hatırlar. Bu yer işaretinin yol eşleştirme ayarını belirlemek için etkinleştirin. Varsayılan yol eşleştirme ayarını kullanmak için etkisizleştirin.
+Bu yer işareti açıldığında yolu eşleştirir veya yoksayar.
+Bu yer işareti için aksanları eşleştirme ayarını hatırlar. Bu yer işareti için aksanları eşleştirme ayarını belirlemek amacıyla etkinleştirin. Varsayılan aksanları eşleştirme ayarını kullanmak için etkisizleştirin.
+Bu yer işareti açıldığında aksanları eşleştirir veya yoksayar.
+Bu yer işareti için düzenli ifade ayarını hatırlar. Bu yer işaretinin düzenli ifade ayarını belirlemek için etkinleştirin. Varsayılan düzenli ifade ayarını kullanmak için etkisizleştirin.
+Bu yer işareti açıldığında düzenli ifadeleri etkinleştirir veya etkisizleştirir.
+Bu yer işareti için sıralamayı hatırlar. Yer işaretini açtıktan sonra sonuçları sıralamak için bunu etkinleştirin. Varsayılan sıralamayı kullanmak için etkisizleştirin.
+Bu yer işareti açıldığında sonuçları bu sütuna göre sıralar.
+Bu yer işareti açıldığında aramayı bu değere ayarlar.
+Bu yer işaretindeki aramayla değiştirmek için arama kutusuna bu ifadeyi ve ardından iki nokta üst üste (:) yazın.\nBoş = Makro yok.
+Bu yer işareti için yeni bir klavye kısayoluna basın.\nTemizlemek için Backspace tuşuna basın.
+Yer işaretleri listesi.\nVarolan bir yer işaretini düzenlemek için çift tıklayın veya F2 tuşuna basın.\nVarolan bir yer işaretini silmek için Delete (Del) tuşuna basın.
+Yeni bir yer işareti oluşturur.
+Seçilen yer işaretini düzenler.
+Seçilen yer işaretini siler.
+Seçilen yer işaretini bir seviye yukarı taşır.\n(Alt + Yukarı Ok)
+Seçilen yer işaretini bir seviye aşağı taşır.\n(Alt + Aşağı Ok)
+Yer işaretlerini Virgülle Ayrılmış Değerler (CSV) dosyasından aktarır.
+Yer işaretlerini Virgülle Ayrılmış Değerler (CSV) dosyasına aktarır.
+Çı&kış
+Everything'den çıkar.
+Sil (Kalıcı olarak)
+Düzenle
+Seçimi Aç ve Everything'i Kapat
+Yeni Aç
+Birlikte Aç
+Varsayılan Eylem İle Aç
+Oynat
+Önizle
+Yazdır
+Şuna Yazdır
+Farklı Çalıştır
+Tam Ekran
+&Konsol
+Dosya Listesi &Düzenleyici...
+Dosya listelerini oluşturmak veya değiştirmek için Everything dosya listesi düzenleyiciyi açar.
+Öğe Yukarı
+Öğe Aşağı
+Sayfa Yukarı
+Sayfa Aşağı
+Liste Başı
+Liste Sonu
+Öğeyi Yukarı Genişlet
+Öğeyi Aşağı Genişlet
+Sayfayı Yukarı Genişlet
+Sayfayı Aşağı Genişlet
+Liste Başına Genişlet
+Liste Sonuna Genişlet
+İmleci Yukarı Odakla
+İmleci Aşağı Odakla
+İmleci Sayfa Yukarı Odakla
+İmleci Sayfa Aşağı Odakla
+İmleci Liste Başına Odakla
+İmleci Liste Sonuna Odakla
+Yukarı Odaklamayı Genişlet
+Aşağı Odaklamayı Genişlet
+Sayfayı Yukarı Odaklamayı Genişlet
+Sayfayı Aşağı Odaklamayı Genişlet
+Liste Başına Odaklamayı Genişlet
+Liste Sonuna Odaklamayı Genişlet
+İmleci Arama Düzenleme Alanına Odakla
+İmleci Sonuç Listesi Alanına Odakla
+&Tüm Sütunları Sığdırmak için Boyutlandır
+Bağlam Menüsü
+Sola veya Küçük Resimi Sola Kaydır
+Sağa veya Küçük Resimi Sağa Kaydır
+Sayfayı Sola veya Küçük Resim Odağını Sola Kaydır
+Sayfayı Sağa veya Küçük Resim Odağını Sağa Kaydır
+Odaklama Yerini Seçin
+Odaklama Yeri Seçimini Değiştir
+Önceki Kelimeyi Sil
+Sonraki Pencere
+Önceki Pencere
+Ada Göre Sırala
+Yola Göre Sırala
+Boyuta Göre Sırala
+Uzantıya Göre Sırala
+Türe Göre Sırala
+Değiştirilme Tarihine Göre Sırala
+Oluşturulma Tarihine Göre Sırala
+Özniteliklere Göre Sırala
+Yol Sütununu Değiştir
+Boyut Sütununu Değiştir
+Uzantı Sütununu Değiştir
+Tür Sütununu Değiştir
+Değiştirme Tarihi Sütununu Değiştir
+Oluşturma Tarihi Sütununu Değiştir
+Öznitelikler Sütununu Değiştir
+Sadece şunları d&ahil et:
+&Gözat...
+Yeniden Oluşturmaya &Zorla
+Veritabanını yeniden oluşturur
+Varsayılanları &Geri Yükle
+Bu sayfadaki tüm ayarları varsayılan durumuna geri yükler.
+İ&ndir...
+Arayüz
+8
+400
+0
+0
+MS Shell Dlg
+Everything Dosya Listesi Düzenleyici
+&Dosya
+Dosya listesi ile çalışmak için komutları içerir.
+Dü&zen
+Dosya listesini değiştirmek için komutları içerir.
+Yardı&m
+Yardım için komutları içerir.
+&Yeni\tCtrl+N
+Boş bir dosya listesi oluşturur.
+&Aç...\tCtrl+O
+Varolan bir dosya listesi açar.
+&Kaydet\tCtrl+S
+Şu anki dosya listesini kaydeder.
+Farklı K&aydet...
+Şu anki dosya listesini belirli bir dosya adına kaydeder.
+Ka&pat\tCtrl+W
+Dosya listesi düzenleyiciyi kapatır.
+&Kaldır\tSil
+Şu anki seçimi kaldırır.
+Klasör &Ekle...
+Alt klasörleri ve dosyaları içeren bir klasörü dosya listesine ekler.
+Do&sya(ları) Ekle...
+Çoklu dosyaları dosya listesine ekler.
+Genişletilmiş &Bilgileri Oku\tCtrl+E
+Şu anki seçim için dosya boyutu, değiştirilme tarihi, oluşturulma tarihi ve öznitelikleri okur.
+Tümünü &Seç\tCtrl+A
+Tüm dosyaları ve klasörleri seçer.
+&Yardım Konuları\tF1
+Yardım Konularını gösterir.
+Everything Dosya Listesi Düzenleyici &Hakkında\tCtrl+F1
+Everything Dosya Listesi Düzenleyici Hakkında.
+Kaydediliyor...
+Dosya listesi kaydedilirken hata.
+Başlıksız
+%s dosyasındaki dosya listesi değişti.\n\nDeğişiklikleri kaydetmek istiyor musunuz?
+Açılıyor...
+Dosya listesi açılırken hata.
+Taranıyor...
+Dosya listesine eklemek için bir klasör seçin.
+Dosya listesine eklemek için dosyaları seçin.
+Sıralanıyor...
+Genişletilmiş bilgiler okunuyor...
+Dosya Adı
+Boyut
+Uzantı
+Tür
+Değiştirilme Tarihi
+Oluşturulma Tarihi
+Öznitelikler
+Dosya Listesini &Aç...
+Varolan bir dosya listesini açar.
+Dosya Listesini Kapat
+Açık bir dosya listesini kapatır.
+Pencereyi &Göster
+Va&rsayılanları Geri Yükle
+Bu sayfadaki tüm ayarları varsayılan durumuna geri yükler.
+Va&rsayılanları Geri Yükle
+Bu sayfadaki tüm ayarları varsayılan durumuna geri yükler.
+Yeniden adlandırılırken &uzantıyı seçme
+Bir dosyayı yeniden adlandırırken dosya adlarının uzantısını seçmeyin, aksi halde bütün dosya adı seçilir.
+&Tarihi önce büyükten küçüğe sırala
+Önce en yeniden en eski tarihe sıralar.
+&Boyutu önce büyükten küçüğe sırala
+Önce en büyükten en küçük boyuta sıralar.
+Masaüstü ke&narlarına
+Everything penceresi kenarlıkları, belirlenen aralıkta taşındığında veya boyutlandırıldığında masaüstü kenarlarına yaslanacak.\nArama penceresi taşınırken veya boyutlandırılırken bu seçeneği geçici olarak değiştirmek için üst karakter tuşunu kullanın.
+piksel yasla
+Arama penceresinin masaüstü kenarlarına yaslanmadan önceki piksel sayısı.
+Sonuç &listesi alanı odaklama:
+Kenetle: İmleç odağı ilk öğenin yukarısına veya son öğenin aşağısına hareket ettirilemez.\nTekrarla: Odağı ilk öğenin yukarısına hareket ettirmek, imleci en alttaki öğeye kaydıracak, odağı son öğenin altına hareket ettirmek, imleci en üstteki öğeye kaydıracak.\nAramayı tekrarla: Odağı ilk öğenin yukarısına veya son öğenin aşağısına hareket ettirmek imleci arama düzenleme alanına odaklayacak.
+Kenetle
+Tekrarla
+Aramayı tekrarla
+Değişmez iş&leticilere izin ver
+<boşluk> = AND, | = OR ve ! = NOT.\nEtkinleştirmek, işleticiler olarak kullanılan AND, OR ve NOT değişmezlerine izin verir.
+Va&rsayılanları Geri Yükle
+Bu sayfadaki tüm ayarları varsayılan durumuna geri yükler.
+Çift ara&bellek
+Titremeyi önlemek için sonuç listesini hareketlendirirken kapalı bir ekran arabelleği kullanır.
+Satır rengini &değiştir
+Her değişen satır için farklı arka plan renklerini görüntüler.
+&Ekle...
+Listeye bir klasör ekler.
+&Kaldır
+Listeden seçilen klasörü kaldırır.
+Şimdi &Yeniden Tara
+Seçilen klasörü hemen yeniden tarar.
+Tümünü Şi&mdi Yeniden Tara
+Tüm klasörleri hemen yeniden tarar.
+&Klasörler:
+Everything indeksine dahil edilecek klasörler listesi.
+Değişikleri &izlemeyi dene
+Bu klasöre yapılan değişiklikleri izlemeyi dener.\nKüçük bir zaman diliminde meydana gelen çoklu değişiklikler kaçırılabilir.
+Yeniden tara; &her
+Bu klasörü belirli bir zaman aralığında düzenli aralıklarla yeniden tarar.
+Yeniden &tara
+Bu klasörü belli bir günde belirli bir zamanda yeniden tarar.
+saa&t
+Yeniden taramak için günün bir saatini belirler.
+Her Gün
+Her Pazar
+Her Pazartesi
+Her Salı
+Her Çarşamba
+Her Perşembe
+Her Cuma
+Her Cumartesi
+Yeniden taramak için günü belirler.
+Yeniden tarama aralığı zamanı değerini belirler.
+Dakikada
+Saatte
+Yeniden tarama aralığı zamanı değerinin dakika veya saat olarak anlamını belirler.
+Asla ye&niden tarama
+Bu klasörü asla yeniden tarama, el ile yeniden taramak için Şimdi Yeniden Tara düğmesine tıklayın.
+%s için ayarlar
+Seçilen klasör için ayarlar
+Klasör seç
+Everything Dosya Listesi
+Dışa aktarılıyor...
+%s yükleniyor...
+%s taranıyor...
+&Parantez gruplamasına izin ver
+Gruplama için sol paranteze '(' ve sağ paranteze ')' izin verir.
+Özel Eylem 1
+Özel Eylem 2
+Özel Eylem 3
+Özel Eylem 4
+Özel Eylem 5
+Özel Eylem 6
+Özel Eylem 7
+Özel Eylem 8
+Özel Eylem 9
+Özel Eylem 10
+Özel Eylem 11
+Özel Eylem 12
+&Kısayol Oluştur
+Seçilen öğelere kısayollar oluşturur.
+&Düzenli İfade Sözdizimi
+Düzenli ifade sözdizimi yardımını gösterir.
+Düzenli İfade Sözdizimi - Everything
+\r\nDüzenli İfade Sözdizimi:\r\n\r\na|b\ta veya b eşleşir\r\ngr(a|e)y\tgray veya grey eşleşir\r\n.\tHerhangi bir tek karakterle eşleşir\r\n[abc]\tTek bir a, b veya c karakteriyle eşleşir\r\n[^abc]\ta, b veya c hariç herhangi bir tek karakterle eşleşir\r\n[a-z]\ta ile z aralığında tek bir karakterle eşleşir\r\n[a-zA-Z]\ta ile z veya A ile Z aralığında tek bir karakterle eşleşir\r\n^\tDosya adının başıyla eşleşir\r\n$\tDosya adının sonuyla eşleşir\r\n( )\tİşaretlenmiş bir alt ifadeyi tanımlar\r\n\\1 - \\9\tEşleşmiş kaçıncı işaretlenmiş alt ifadeyle eşleşir\r\n*\tÖnce gelen öğeyle sıfır veya çok defa eşleşir\r\n?\tÖnce gelen öğeyle sıfır veya bir defa eşleşir\r\n+\tÖnce gelen öğeyle bir veya çok defa eşleşir\r\n*?\tÖnce gelen öğeyle sıfır veya çok defa geç eşleşir\r\n+?\tÖnce gelen öğeyle bir veya çok defa geç eşleşir\r\n{x}\tÖnce gelen öğeyle x defa eşleşir\r\n{x,}\tÖnce gelen öğeyle x veya çok defa eşleşir\r\n{x,y}\tÖnce gelen öğeyle x ve y defa arasında eşleşir\r\n\\\tAtlatma özel karakteri\r\n\\Q...\\E\tDeğişmez dizi ...\r\n\\a\tAlarm, yani BEL karakteri (hex 07)\r\n\\cx\t"Control-x", burada x herhangi bir ASCII karakteridir\r\n\\e\tAtlatma karakteri (hex 1B)\r\n\\f\tForm iletletme (hex 0C)\r\n\\n\tSatır ilerletme (hex 0A)\r\n\\r\tSatır başı karakteri (hex 0D)\r\n\\t\tSekme (hex 09)\r\n\\0dd\t0dd sekizlik kodlu karakter\r\n\\ddd\tddd sekizlik kodlu veya geriye başvuru içeren karakter\r\n\\o{ddd..}\tddd.. sekizlik kodlu karakter\r\n\\xhh\thh hex kodlu karakter\r\n\\x{hhh..}\thhh.. hex kodlu karakter\r\n\\d\tHerhangi bir ondalık rakam\r\n\\D\tOndalık rakam olmayan herhangi bir karakter\r\n\\h\tHerhangi bir yatay boşluk karakteri\r\n\\H\tYatay boşluk karakteri olmayan herhangi bir karakter\r\n\\s\tHerhangi bir boşluk karakteri\r\n\\S\tBoşluk karakteri olmayan herhangi bir karakter\r\n\\v\tHerhangi bir dikey boşluk karakteri\r\n\\V\tDikey boşluk karakteri olmayan herhangi bir karakter\r\n\\w\tHerhangi bir "kelime" karakteri\r\n\\W\tHerhangi bir "kelime olmayan" karakter\r\n\\p{xx}\txx özelliğine sahip bir karakter\r\n\\P{xx}\txx özelliği olmayan bir karakter\r\n\\X\tUnicode genişletilmiş grafik kümesi\r\n\\b\tKelime sınırları eşleşir\r\n\\B\tKelime sınırında olmadığında eşleşir\r\n\\A\tKonunun başlangıcında eşleşir\r\n\\Z\tKonunun sonunda eşleşir aynı zamanda konunun sonundaki yeni satırdan önce de eşleşir\r\n\\z\tYalnızca konunun sonunda eşleşir\r\n\\G\tKonudaki ilk eşleşen konumda eşleşir\r\n
+Arama Sözdizimi - Everything
+\r\nİşleticiler:\r\n\tboşluk\tAND\r\n\t|\tOR\r\n\t!\tNOT\r\n\t< >\tGruplama\r\n\t" "\tTam bir ifade arar.\r\n\r\nJoker karakterler:\r\n\t*\tSıfır veya daha fazla karakterle eşleşir.\r\n\t?\tBir karakterle eşleşir.\r\n\r\nMakrolar:\r\n\tquot:\tDeğişmez çift tırnak (")\r\n\tapos:\tDeğişmez kesme işareti (')\r\n\tamp:\tDeğişmez ve işareti (&)\r\n\tlt:\tDeğişmez küçüktür işareti (<)\r\n\tgt:\tDeğişmez büyüktür işareti (>)\r\n\t#<n>:\tOndalık olarak değişmez evrensel kod karakteri <n>.\r\n\t#x<n>:\tOnaltılık olarak değişmez evrensel kod karakteri <n>.\r\n\taudio:\tSes dosyalarını ara.\r\n\tzip:\tSıkıştırılmış dosyaları ara.\r\n\tdoc:\tBelge dosyalarını ara.\r\n\texe:\tÇalıştırılabilir dosyaları ara.\r\n\tpic:\tResim dosyalarını ara.\r\n\tvideo:\tGörüntü dosyalarını ara.\r\n\r\nDeğiştiriciler:\r\n\tascii:\tHızlı ASCII büyük küçük harf karşılaştırmalarını etkinleştir.\r\n\tcase:\tBüyük/küçük harf eşleştir.\r\n\tdiacritics:\tAksan işaretlerini eşleştir.\r\n\tfile:\tSadece dosyaları eşleştir.\r\n\tfolder:\tSadece klasörleri eşleştir.\r\n\tnoascii:\tHızlı ASCII büyük küçük harf karşılaştırmalarını etkisizleştir.\r\n\tnocase:\tBüyük/küçük harf eşleştirme.\r\n\tnodiacritics:\tAksan işaretlerini eşleştirme.\r\n\tnofileonly:\tSadece dosyalara izin verme.\r\n\tnofolderonly:\tSadece klasörlere izin verme.\r\n\tnopath:\tYolu eşleştirme.\r\n\tnoregex:\tDüzenli ifadeleri etkisizleştir.\r\n\tnowfn:\tBütün dosya adını eşleştirme.\r\n\tnowholefilename:\tBütün dosya adını eşleştirme.\r\n\tnowholeword:\tSadece bütün kelimeleri eşleştirme.\r\n\tnowildcards:\tJoker karakterleri etkisizleştir.\r\n\tnoww:\tSadece bütün kelimeleri eşleştirme.\r\n\tpath:\tYolu ve dosya adını eşleştir.\r\n\tregex:\tDüzenli ifadeyi etkinleştir.\r\n\tutf8:\tHızlı ASCII büyük küçük harf karşılaştırmalarını etkisizleştir.\r\n\twfn:\tBütün dosya adını eşleştir.\r\n\twholefilename:\tBütün dosya adını eşleştir.\r\n\twholeword:\tSadece bütün kelimeleri eşleştir.\r\n\twildcards:\tJoker karakterleri etkinleştir.\r\n\tww:\tSadece bütün kelimeleri eşleştir.\r\n\r\nİşlevler:\r\n\talbum:<metin>\tAlbüm üst verileri için ortam arar.\r\n\tansicontent:<metin>\tMetin için ANSI dosya içeriği arar.\r\n\tartist:<metin>\tSanatçı üst verileri için ortam arar.\r\n\tattrib:<öznitelikler>\tBelirtilen dosya öznitelikleri ile dosyaları ve klasörleri arar.\r\n\tattribdupe:\tAynı öznitelikleri olan dosyaları ve klasörleri bulur.\r\n\tattributes:<öznitelikler>\tBelirtilen dosya öznitelikleri ile dosyaları ve klasörleri arar.\r\n\tbitdepth:<bitderinliği>\tPiksel başına belirtilmiş bit'leri olan resimleri bulur.\r\n\tchild:<dosyaadı>\tEşleşen alt dosya adlarını içeren klasörleri arar.\r\n\tchildcount:<sayı>\tBelirtilen alt klasör ve dosya sayısını içeren klasörleri arar.\r\n\tchildfilecount:<sayı>\tBelirtilen dosya sayısını içeren klasörleri arar.\r\n\tchildfoldercount:<sayı>\tBelirtilen alt klasör sayısını içeren klasörleri arar.\r\n\tcomment:<metin>\tYorum üst verileri için ortam arar.\r\n\tcontent:<metin>\tMetin için dosya içeriğini arar.\r\n\tcount:<enfazla>\tSonuç sayısını en fazlaya sınırlar.\r\n\tdateaccessed:<tarih>\tBelirtilen erişim tarihi olan dosyaları ve klasörleri arar.\r\n\tdatecreated:<tarih>\tBelirtilen oluşturma tarihi olan dosyaları ve klasörleri arar.\r\n\tdatemodified:<tarih>\tBelirtilen değiştirme tarihi olan dosyaları ve klasörleri arar.\r\n\tdaterun:<tarih>\tBelirtilen çalıştırma tarihi olan dosyaları ve klasörleri arar.\r\n\tda:<tarih>\tBelirtilen erişim tarihi olan dosyaları ve klasörleri arar.\r\n\tdadupe:\tErişim tarihi aynı olan dosyaları ve klasörleri bulur.\r\n\tdc:<tarih>\tBelirtilen oluşturma tarihi olan dosyaları ve klasörleri arar.\r\n\tdcdupe:\tOluşturma tarihi aynı olan dosyaları ve klasörleri bulur.\r\n\tdimensions:<g>X<y>\tBelirtilen genişlik ve yükseklikte olan resimleri bulur.\r\n\tdm:<tarih>\tBelirtilen değiştirme tarihi olan dosyaları ve klasörleri arar.\r\n\tdmdupe:\tDeğiştirme tarihi aynı olan dosyaları ve klasörleri bulur.\r\n\tdr:<tarih>\tBelirtilen çalıştırma tarihi olan dosyaları ve klasörleri arar.\r\n\tdupe:\tÇoğaltılmış dosya adlarını arar.\r\n\tempty:\tBoş klasörleri arar.\r\n\tendwith:<metin>\tDosya adları (uzantıları dahil) metin ile bitenler.\r\n\text:<liste>\tBelirtilen noktalı virgülle sınırlandırılmış uzantı listesi içinde eşleşen uzantılar ile dosyaları arar.\r\n\tfilelist:<fn1|fn2|...>\tBelirtilen boru (|) karakteriyle sınırlandırılmış dosya listesi içindeki dosya adlarının bir listesini arar.\r\n\tfilelistfilename:<ad>\tDosya listesi dosya adına ait olan dosyaları ve klasörleri arar.\r\n\tfrn:<frn>\tBelirtilen Dosya Kaynak Numarısı olan dosyaları ve klasörleri arar.\r\n\tfsi:<indeks>\tBelirtilen sıfıra dayalı dahili dosya sistemi indeksindeki dosyaları ve klasörleri arar.\r\n\tgenre:<metin>\tTarz üst verileri için ortam arar.\r\n\theight:<yükseklik>\tPiksel olarak belirtilen yükseklikte olan resimleri bulur.\r\n\tinfolder:<yol>\tAlt klasörler hariç, belirtilen yoldaki dosyaları ve klasörleri arar.\r\n\tlen:<uzunluk>\tBelirtilen dosya adları uzunluğuyla eşleşen dosyaları ve klasörleri arar.\r\n\tnamepartdupe:\tAynı ad kısmına sahip olan dosyaları ve klasörleri arar.\r\n\torientation:<türü>\tBelirtilen yönde (yatay vey dikey) olan resimleri arar.\r\n\tparent:<yol>\tAlt klasörler hariç, belirtilen yoldaki dosyaları ve klasörleri arar.\r\n\tparents:<sayı>\tBelirtilen ana klasör sayısı olan dosyaları ve klasörleri arar.\r\n\trc:<tarih>\tBelirtilen en son değiştirme tarihi olan dosyaları ve klasörleri arar.\r\n\trecentchange:<tarih>\tBelirtilen en son değiştirme tarihi olan dosyaları ve klasörleri arar.\r\n\troot:\tAna klasörleri olmayan dosyaları ve klasörleri arar.\r\n\truncount:<sayı>\tBelirtilen çalıştırma sayısı olan dosyaları ve klasörleri arar.\r\n\tshell:<ad>\tAlt klasörler ve dosyalar dahil, bilinen bir kabuk klasör adını arar.\r\n\tsize:<boyut>\tBayt olarak belirtilen boyutu olan dosyaları arar.\r\n\tsizedupe:\tÇoğaltılmış boyutları arar.\r\n\tstartwith:<metin>\tMetin ile başlayan dosya adlarını arar.\r\n\ttitle:<metin>\tBaşlık üst verileri için ortam arar.\r\n\ttrack:<sayı>\tBelirtilen iz numarası olan ortam dosyalarını bulur.\r\n\ttype:<türü>\tBelirtilen türü olan dosyaları ve klasörleri arar.\r\n\tutf16content:<metin>\tMetin için UTF-16 dosya içeriğini arar.\r\n\tutf16becontent:<metin>\tMetin için UTF-16 Big Endian dosya içeriğini arar.\r\n\tutf8content:<metin>\tMetin için UTF-8 dosya içeriğini arar.\r\n\twidth:<genişlik>\tPiksel olarak belirtilen genişlikte olan resimleri bulur.\r\n\r\nİşlev Sözdizimi:\r\n\tfunction:value\tDeğere eşit.\r\n\tfunction:<=value\tDeğerden küçük veya eşit.\r\n\tfunction:<value\tDeğerden küçük.\r\n\tfunction:=value\tDeğere eşit.\r\n\tfunction:>value\tDeğerden büyük.\r\n\tfunction:>=value\tDeğerden büyük veya eşit.\r\n\tfunction:start..end\tBaşlangıçtan bitişe değerlerin aralığı.\r\n\tfunction:start-end\tBaşlangıçtan bitişe değerlerin aralığı.\r\n\r\nBoyut Sözdizimi:\r\n\tsize[kb|mb|gb]\r\n\r\nBoyut Sabitleri:\r\n\tempty\r\n\ttiny\t0 KB < boyut <= 10 KB\r\n\tsmall\t10 KB < boyut <= 100 KB\r\n\tmedium\t100 KB < boyut <= 1 MB\r\n\tlarge\t1 MB < boyut <= 16 MB\r\n\thuge\t16 MB < boyut <= 128 MB\r\n\tgigantic\tboyut > 128 MB\r\n\tunknown\r\n\r\nTarih Sözdizimi:\r\n\tyear\r\n\tmonth/year veya year/month yerel ayarlara bağlı\r\n\tday/month/year, month/day/year veya year/month/day yerel ayarlara bağlı\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMM[DD[Thh[mm[ss[.sss]]]]]\r\n\r\nTarih Sabitleri:\r\n\ttoday\r\n\tyesterday\r\n\ttomorrow\r\n\t<last|past|prev|current|this|coming|next><year|month|week>\r\n\t<last|past|prev|coming|next><x><years|months|weeks|hours|minutes|mins|seconds|secs>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tunknown\r\n\r\nÖznitelik Sabitleri:\r\n\tA\tArşiv\r\n\tC\tSıkıştırılmış\r\n\tD\tDizin\r\n\tE\tŞifrelenmiş\r\n\tH\tGizli\r\n\tI\tİndekslenen içerik yok\r\n\tL\tYeniden çözümleme noktası\r\n\tN\tNormal\r\n\tO\tÇevrimdışı\r\n\tP\tSeyrek dosya\r\n\tR\tSalt okunur\r\n\tS\tSistem\r\n\tT\tGeçici\r\n\tV\tAygıt
+Komut Satırı Seçenekleri - Everything
+\r\nEverything.exe [dosyaadı] [seçenekler]\r\n\r\nfilename\tBelirtilen dosya listesini açar.\r\n\r\n-?\tBu yardımı gösterir.\r\n-admin\tEverything'i Yönetici olarak çalıştırır.\r\n-admin-server-share-links\tETP bağlantıları için \\\\Sunucu\\C$ bağlantılarını kullanır.\r\n-app-data\tVeriyi uygulama verilerinde depolar.\r\n-bookmark <name>\tYer imi açar.\r\n-case\tBüyük/küçük harf eşleşmesini etkinleştirir.\r\n-choose-language\tDil seçim sayfasını gösterir.\r\n-choose-volumes\tBirimleri otomatik olarak indekslemez.\r\n-close\tŞu anki arama penceresini kapatır.\r\n-config <dosyaadı>\tini dosyasının dosya adı.\r\n-connect <kull:paro@makine:bnoktası>\tETP sunucusuna bağlanır.\r\n-console\tHata ayıklama konsolunu gösterir.\r\n-copyto <dosyaadı1> <...>\tBelirtilen dosya adları olan çoklu dosya yeniden adlandırıcıyı gösterir.\r\n-create-filelist <dosyaadı> <yol>\tYolun dosya listesini oluşturur.\r\n-create-file-list-exclude-files <liste>\tDosyalar için noktalı virgülle sınırlandırılmış joker karakter süzgeci hariç tutar.\r\n-create-file-list-exclude-folders <liste>\tKlasörler için noktalı virgülle sınırlandırılmış joker karakter süzgeci hariç tutar.\r\n-create-file-list-include-only-files <liste>\tDosyalar için sadece noktalı virgülle sınırlandırılmış joker karakter süzgeci dahil eder.\r\n-create-usn-journal <birim> <en-fazla-bayt-boyutu> <ayrılan-delta-bayt>\r\n-db <dosyaadı>\tVeritabanının dosya adı.\r\n-debug\tHata ayıklama konsolunu gösterir.\r\n-debug-log\tHata ayıklama bilgilerini diske günlükler.\r\n-delete-usn-journal <birim>\tUSN Günlüğünü siler.\r\n-details\tAyrıntılı görünümde sonuçları gösterir.\r\n-diacritics\tAksanları eşleştirmeyi etkinleştirir.\r\n-disable-run-as-admin\tYönetici olarak çalıştır'ı etkisizleştirir.\r\n-disable-update-notification\tBaşlangıçta güncelleme bildirimini etkisizleştirir.\r\n-drive-links\tETP bağlantıları için C: bağlantılarını kullanır.\r\n-edit <dosyaadı>\tDosya listesi düzenleyici ile bir dosya listesi açar.\r\n-enable-run-as-admin\tYönetici olarak çalıştır'ı etkinleştirir.\r\n-enable-update-notification\tBaşlangıçta güncelleme bildirimini etkinleştirir.\r\n-exit\t"Everything"den çıkar.\r\n-first-instance\tBu sadece "Everything"in ilk kopyası ise çalıştırır.\r\n-filelist <dosyaadı>\tBir dosya listesi açar.\r\n-filename <dosyaadı>\tBir dosya veya klasörü dosya adına göre arar.\r\n-filter <ad>\tBir arama süzgeci seçer.\r\n-focus-bottom-result\tEn alttaki sonuca odaklanır.\r\n-focus-last-run-result\tSon çalıştırılan sonuca odaklanır.\r\n-focus-most-run-result\tEn çok çalıştırılan sonuca odaklanır.\r\n-focus-results\tSonuç listesine odaklanır.\r\n-focus-top-result\tEn üstteki sonuca odaklanır.\r\n-ftp-links\tETP bağlantıları için ftp://anamakine/C: bağlantılarını kullanır.\r\n-fullscreen\tArama penceresini tam ekran gösterir.\r\n-h\tBu yardımı gösterir.\r\n-help\tBu yardımı gösterir.\r\n-home\tAna aramayı açar.\r\n-install <konum>\t"Everything"'i yeni bir konuma yükler.\r\n-install-client-service\t"Everything" istemsicini bir hizmet olarak yükler.\r\n-install-config <dosyaadı>\tBelirtilen ini dosyasını yükler.\r\n-install-desktop-shortcut\tMasaüstü kısayolunu yükler.\r\n-install-efu-association\tEFU dosya ilişkilendirmesini yükler.\r\n-install-folder-context-menu\tKlasör bağlam menülerini yükler.\r\n-install-quick-launch-shortcut\tHızlı Çalıştır kısayolunu yükler.\r\n-install-run-on-system-startup\tSistem başlangıcından "Everything"i yükler.\r\n-install-service\t"Everything" hizmetini yükler ve başlatır.\r\n-install-service-pipe-name <ad>\t"Everything" hizmeti hattı adı için belirtilen adı kullanır.\r\n-install-service-security-descriptor\tHat güvenlik tanımlayıcısını belirler.\r\n-install-start-menu-shortcuts\tBaşlangıç menüsünden "Everything" kısayollarını yükler.\r\n-install-url-protocol\tURL Protokolünü yükler.\r\n-instance <ad>\t"Everything" kopyasının adı.\r\n-l\tYerel veritabanını yükler.\r\n-language <dilKİMLİĞİ>\tDili belirtilen dil KİMLİĞİNE ayarlar.\r\n-load-delay <milisaniye>\tVeritabanı yüklenmeden önce milisaniye olarak gecikme.\r\n-local\tYerel veritabanını yükler.\r\n-matchpath\tTam yolu eşleştirmeyi etkinleştirir.\r\n-maximized\tArama penceresi ekranı kaplar.\r\n-minimized\tArama penceresi simge durumuna küçülür.\r\n-moveto <filename1> <...>\tShow the multi-file renamer with the specified filenames.\r\n-name-part <filename>\tSearch for the name part of a filename.\r\n-newwindow\tYeni bir arama penceresi oluşturur.\r\n-noapp-data\tVeriyi yürütülebilir konumda depolar.\r\n-nocase\tBüyük/küçük harf eşleştirmeyi etkisizleştirir.\r\n-nodb\t"Everything" veritabanı dosyasına kaydetmez veya yüklemez.\r\n-nodiacritics\tAksanları eşleştirmeyi etkisizleştirir.\r\n-nofullscreen\tArama penceresini bir pencerede gösterir.\r\n-nomatchpath\tTam yolu eşleştirmeyi etkisizleştirir.\r\n-nomaximized\tArama penceresinin ekranı kaplamasını kaldırır.\r\n-nominimized\tArama penceresinin simge durumuna küçülmesini kaldırır.\r\n-nonewwindow\tVarolan bir arama penceresini gösterir.\r\n-noontop\tHer zaman üstteyi etkisizleştirir.\r\n-noregex\tDüzenli ifadeyi etkisizleştirir.\r\n-noverbose\tSadece temel hata ayıklama iletilerini görüntüler.\r\n-nowholeword\tBütün kelimeyi eşleştirmeyi etkisizleştirir.\r\n-noww\tBütün kelimeyi eşleştirmeyi etkisizleştirir.\r\n-ontop\tHer zaman üstteyi etkinleştirir.\r\n-p <yol>\tBir yol arar.\r\n-parent <yol>\tBelirtilen klasörde dosyaları ve klasörleri arar.\r\n-parentpath <yol>\tAna yolu arar.\r\n-path <yol>\tYolu arar.\r\n-quit\t"Everything"den çıkar.\r\n-read-only\tVeritabanını salt okunur kipte yükler.\r\n-regex\tDüzenli ifadeyi etkinleştirir.\r\n-reindex\tVeritabanını yeniden oluşturmaya zorlar.\r\n-rename <dosyaadı1> <...>\tBelirtilen dosya adları olan çoklu dosya yeniden adlandırıcısını gösterir.\r\n-rescan-all\tTüm klasör indekslerini yeniden tarar.\r\n-s <metin>\tAramayı ayarlar.\r\n-search <metin>\tAramayı ayarlar.\r\n-search-file-list <dosyaadı>\tDosya adlarının bir listesi için belrtilen metin dosyasını arar.\r\n-select <dosyaadı>\tBelirtilen sonuca odaklanır ve seçer.\r\n-server-share-links\tETP bağlantıları için \\\\Sunucu\\C: bağlantılarını kullanır.\r\n-service-pipe-name <ad>\tBelirtilen ad ile hizmet hattına bağlanır.\r\n-sort <adı>\tBelirtilen adda sıralamayı ayarlar.\r\n-sort-ascending\tArtan olarak sıralar.\r\n-sort-descending\tAzalan olarak sıralar.\r\n-start-client-service\t"Everything" istemci hizmetini başlatır.\r\n-start-service\t"Everything" hizmetini başlatır.\r\n-startup\t"Everything"i arka planda çalıştırır.\r\n-stop-client-service\t"Everything" istemci hizmetini durdurur.\r\n-stop-service\t"Everything" hizmetini durdurur.\r\n-svc\t"Everything"i bir hizmet olarak çalıştırır.\r\n-svc-pipe-name <ad>\tBelirtilen ad ile hat sunucusunu barındırır.\r\n-svc-security-descriptor <sd>\tGüvenlik tanımlayıcısı ile hat sunucusunu barındırır.\r\n-thumbnail-size <boyut>\tPiksel olarak küçük resimlerin boyutunu belirler.\r\n-thumbnails\tKüçük resim görünümünde sonuçları gösterir.\r\n-toggle-window\tŞu anki ön plan arama penceresini gizler veya arama penceresini gösterir.\r\n-uninstall <yol>\tBelirtilen yoldan "Everything"i kaldırır.\r\n-uninstall-client-service\t"Everything" istemci hizmetini kaldırır.\r\n-uninstall-desktop-shortcut\tMasaüstü kısayolunu kaldırır.\r\n-uninstall-efu-association\tEFU dosya ilişkilendirmesini kaldırır.\r\n-uninstall-folder-context-menu\tKlasör bağlam menülerini kaldırır.\r\n-uninstall-quick-launch-shortcut\tHızlı Çalıştır kısayolunu kaldırır.\r\n-uninstall-run-on-system-startup\tSistem başlangıcından "Everything"i kaldırır.\r\n-uninstall-service\t"Everything" hizmetini kaldırır.\r\n-uninstall-start-menu-shortcuts\tBaşlangıç menüsünden "Everything" kısayollarını kaldırır.\r\n-uninstall-url-protocol\tURL Protokolünü kaldırır.\r\n-uninstall-user\tKullanıcı dosyalarını kaldırır.\r\n-update\tVeritabanını diske kaydeder.\r\n-url <[es:]search>\tES: URL biçiminde arama ayarlar.\r\n-verbose\tTüm hata ayıklama iletilerini görüntüler.\r\n-wholeword\tBütün kelimeyi eşleştirmeyi etkinleştirir.\r\n-ww\tBütün kelimeyi eşleştirmeyi etkinleştirir.
+Pencere Kısayol Tuşunu &değiştir:
+Arama penceresini değiştirmek için yeni bir klavye kısayoluna basın.\nEğer bir arama penceresi mevcut değilse, yeni bir pencere oluşturulur.\nTemizlemek için Backspace tuşuna basın.
+&Süzgeçler
+Süzgeç çubuğunu gösterir veya gizler.
+&Sıralama Şekli
+Sonuç listesini sıralama için komutları içerir.
+&Artan
+A&zalan
+Şunları içeren &komutları göster:
+Bu metni içeren komutları arar.
+&Süzgeçler
+Süzgeçlerle çalışan komutları içerir.
+Süzgeçlere Ekle...
+Şu anki aramayı süzgeçlerinize ekler.
+Süzgeçleri Düzenle...
+Süzgeçler yöneticisini açar.
+Yeni Süzgeç
+Süzgeci Düzenleyin
+&Ad:
+Büyük/küçük &harf eşleştir
+Bütün &kelimeleri eşleştir
+&Yolu eşleştir
+&Aksanları eşleştir
+&Düzenli ifadeler
+&Ara:
+&Yeni...
+&Düzenle...
+&Sil
+Y&ukarı Taşı
+&Aşağı Taşı
+Süzgeçleri Düzenleyin
+İç&e Aktar...
+Dışa A&ktar...
+Süzgeçler Dosyasını İçe Aktarın
+Süzgeçler Dosyasını Dışa Aktarın
+&Makro:
+&Klavye kısayolu:
+Bu süzgecin adı
+Büyük/küçük harfi eşleştirir veya yoksayar.
+Bütün kelimeleri eşleştirir veya yoksayar.
+Yolu eşleştirir veya yoksayar.
+Aksanları eşleştirir veya yoksayar.
+Düzenli ifadeleri etkinleştirir veya etkisizleştirir.
+Süzgeç etkin olduğunda bu metni arar.
+Bu süzgeçten yapılan aramayla değiştirmek için arama kutusuna bu ifadeyi ve ardından iki nokta üst üste (:) yazın.\nBoş = Makro yok.
+Bu süzgeç için yeni bir klavye kısayoluna basın.\nTemizlemek için Backspace tuşuna basın.
+Süzgeçler listesi.\nVarolan bir süzgeci düzenlemek için çift tıklayın veya F2 tuşuna basın.\nVarolan bir süzgeci silmek için Delete (Del) tuşuna basın.
+Yeni bir süzgeç oluşturur.
+Seçilen süzgeci düzenler.
+Seçilen süzgeci siler.
+Seçilen süzgeci bir seviye yukarı taşır.\n(Alt + Yukarı Ok)
+Seçilen süzgeci bir seviye aşağı taşır.\n(Alt + Aşağı Ok)
+Süzgeçleri Virgülle Ayrılmış Değerler (CSV) dosyasından aktarır.
+Süzgeçleri Virgülle Ayrılmış Değerler (CSV) dosyasına aktarır.
+&Sıfırla
+Varsayılan süzgeçleri geri yükler.
+Her Şey
+Ses
+Sıkıştırılmış
+Belge
+Çalıştırılabilir
+Klasör
+Resim
+Görüntü
+&Süzgeci hatırla:
+Bu yer işareti için süzgeç ayarlarını hatırlar. Bu yer işaretine süzgeç ayarını belirlemek için etkinleştirin. Varsayılan süzgeç ayarını kullanmak için etkisizleştirin.
+Bu yer işaretini açarken kullanmak için süzgeci belirleyin.
+Durum Ç&ubuğu
+Durum çubuğunu gösterir veya gizler.
+Aramayı Otomatik Tamamla
+Geçmiş
+Yazdığım gibi &ara
+Etkinleştirildiğinde arama parametreleri her defasında değiştirildiğinde arama sonuçları güncellenir aksi halde arama sadece arama kutusunda Enter tuşuna basıldığında güncellenir.
+Çoklu &kullanıcı veritabanı dosya adı
+Şu veritabanı dosya adını kullan: "Everything.Bilgisayar.Kullanicisi.db".
+Arama Geçmişini Göster
+Tüm Arama Geçmişini Göster
+Şuraya &Git
+Arama geçmişine gözatmak için komutları içerir.
+Geri
+Önceki aramaya gider.
+İleri
+Sonraki aramaya gider.
+Tüm Sütunları &Pencereye Sığdırmak için Boyutlandır
+Sütunu Sığdırmak için &Boyutlandır
+Arama Geçmişi
+Arama geçmişini &etkinleştir
+Arama geçmişini etkinleştirir veya etkisizleştirir.
+Arama &geçmişini
+gün tut
+Silinmeden önce belirtilen gün sayısı kadar arama geçmişini saklar.
+Şimdi &Temizle
+Diskteki ve bellekteki tüm arama geçmişini temizler.
+Tüm arama geçmişini silmek istediğinize emin misiniz?\n\nBu eylem geri alınamaz.
+Varsayılanları &Geri Yükle
+Bu sayfadaki tüm ayarları varsayılan durumuna geri yükler.
+Her zaman &arama önerilerini göster
+Arama içine yazarken önerilen aramaların bir listesini görüntüler.\nEğer yazdığım gibi ara seçeneği etkisizleştirilmişse arama önerileri her zaman gösterilir.\nAyrıca Aramayı Otomatik Tamamla (Ctrl+Boşluk Tuşu) seçeneği ile arama önerilerini gösterebilirsiniz.
+Veritabanını &sıkıştır
+Diske kaydederken veritabanını sıkıştırır.\nYavaş sabit sürücülerde yükleme ve kaydetme performansını iyileştirmek için sıkıştırmayı etkinleştirin.
+Şu anki sorgu iptal edilsin mi?
+Bağlam Menüsü
+Everything hizmeti açılamıyor: %d
+Everything hizmeti oluşturulamıyor: %d
+Hizmet Denetim Yöneticisi açılamıyor: %d
+Everything hizmeti başlatılamıyor: %d
+Everything hizmeti durdurulamıyor: %d
+Everything hizmeti silinemiyor: %d
+İ&leri eğik çizgileri ters eğik çizgilerle değiştir
+İleri eğik çizgiler (/) ters eğik çizgilerle (\\) değiştirilir.
+Everything Hiz&meti
+"Everything" hizmetini yükler veya kadırır.\nEverything hizmetinin NTFS birimlerini standart bir kullanıcı hesabı ile indekslemesi gerekir.\nHizmeti etkinleştirmek, TÜM yerel kullanıcı hesaplarının NTFS birimlerindeki tüm dosya adlarını indekslemesine izin verecek.
+Hizmet bağlantı n&oktası:
+Yerel ağ bağlantıları için hizmet ağ bağlantı noktasını belirler.
+%s bağlam menüsü öğesi için ayarlar
+Aç (Klasörler)
+Aç (Dosyalar)
+Bağlam menüsü öğ&eleri:
+Varsayılanları &Geri Yükle
+Bu sayfadaki tüm ayarları varsayılan durumuna geri yükler.
+Bu öğeyi &göster
+Bağlam menüsünde bu öğeyi gösterir.
+Üst Karakter &tuşuna basıldığında bu öğeyi göster
+Üst Karakter tuşuna basılı tutulduğunda bu öğeyi bağlam menüsünde gösterir.
+Bu öğeyi göst&erme
+Bağlam menüsünde bu öğeyi göstermez.
+&Komut:
+Bu bağlam menüsü öğesi için komut.\n$exec(uygulama parametreleri) uygulamayı parametrelerle çalıştırır.\n$openpath(dosya adı) dosya adını içeren klasörü açar ve dosya adını seçer.\n$parent(dosya adı) belirtilen dosya veya klasörün ana klasörünü döndürür.\n$pathpart(dosya adı) belirtilen dosya veya klasörün yolunun kısmını döndürür.\n$namepart(dosya adı) belirtilen dosya veya klasörün adının kısmını döndürür.\n%1 = seçilen dosya adı.\n$$ = $\n$( = (\n$) = )
+Sonuçlar
+Varsayılanları &Geri Yükle
+Bu sayfadaki tüm ayarları varsayılan durumuna geri yükler.
+Ayarları ve verileri %APPDATA%\\Everything klasöründe sakla
+Ayarları ve verileri %APPDATA%\\Everything klasöründe saklar.\nEverything.exe ile aynı yerde ayarları ve verileri saklamak için etkisizleştirin
+İndeks: 
+Bir dizin yukarı...
+%s sonuç
+%s sonuç
+%s ile %s arası, %s toplam sonuç
+< Önceki
+Sonraki >
+Şu arayüzlere &bağla:
+Belirlenmiş noktalı virgülle (;) sınırlandırılmış arayüz listesindeki yeni bağlantıları dinler.\nBoş = Tüm arayüzleri dinler.
+$s?{$s - }$t
+S&eç...
+&Sayfaların sunulduğu yer:
+Http dosyalarının yükleneceği klasörün yerini ayarlar.\nBu dosyaların veritabanında olması gerekmez.\nBoş = Uygulama verileri için varsayılan konumdaki alt klasör HTTP Sunucusundan gelen sunucu dosyaları.
+&Gözat...
+HTTP sunucusu kök klasörü için gözatın.
+&Varsayılan sayfa:
+Varsayılan sayfayı ayarlar.\nBoş = Birim listesini gösterir.
+S&eç...
+Varsayılan sayfayı seçer.
+En fazla bo&yut:
+Varsayılanları &Geri Yükle
+Bu sayfadaki tüm ayarları varsayılan durumuna geri yükler.
+HTTP sunucusu kök klasörü seçin
+Varsayılan Sayfayı seçin
+Şu arayüzlere &bağla:
+Belirlenmiş noktalı virgülle (;) sınırlandırılmış arayüz listesindeki yeni bağlantıları dinler.\nBoş = Tüm arayüzleri dinler.
+En fazla bo&yut:
+S&eç...
+Varsayılanları &Geri Yükle
+Bu sayfadaki tüm ayarları varsayılan durumuna geri yükler.
+ETP sunucusu başlatılamıyor: %s
+HTTP sunucusu başlatılamıyor: %s
+ETP sunucusuna bağlanamıyor: %s
+ETP sunucusundan bağlantı kesildi: %s
+ETP sunucusunun IP'si veya anamakine adı
+ETP sunucusu bağlantı noktası numarası
+ETP kullanıcı adı.\nBoş = adsız
+ETP parolası.
+&Bağlantı türü:
+Yol biçimlendirmesini seçin.
+C:
+\\\\Sunucu\\C
+\\\\Sunucu\\C$
+ftp://anamakine/C:
+dinleme başarısız oldu %d
+bağlama başarısız oldu %d
+bağlantı başarısız oldu %d
+adres bilgisi alma başarısız oldu %d
+Bağlantı sunucu tarafından kapatıldı
+soket başarısız oldu %d
+WSABaşlatma başarısız oldu %d
+Desteklenmeyen WSADATA %d %d
+alma başarısız oldu %d
+gönderme başarısız oldu %d
+Bağlantı kurulamadı.
+Geçersiz kullanıcı adı veya parola.
+Dosya Listesi Adı
+Dosya Listesi Dosya Adı Sütununu Değiştir
+&CSV olarak kopyala
+Şu anki sıralama iptal edilsin mi?
+Genişletilmiş bilgileri şu an okuma iptal edilsin mi?
+En Üs&tte
+Bu pencereyi diğer pencerelerin en üstünde tutması için komutları içerir.
+&Asla
+Diğer pencerelere bu pencerenin üstüne gelmesine izin verir.
+&Her Zaman
+Bu pencereyi her zaman diğer pencerelerin en üstünde tutar.
+Arama &Yaparken
+Arama yaparken bu pencereyi diğer pencerelerin en üstünde tutar.
+Dosya listesi açılamıyor: %s
+%s bulunamadı.
+%s geçerli bir dosya listesi değil.
+İndeksi &hatırla:
+Bu yer işareti için indeksi hatırlar. Bu yer işareti indeksini belirlemek için etkinleştirin. İndeksi değiştirmeden bırakmak için etkisizleştirin.
+&Yerel veritabanı
+Bu yer işareti açılırken yerel veritabanını yükler.
+Dosya list&esi:
+Bu yer işareti açılırken belirtilen dosya listesini açar.
+&Gözat...
+Bir dosya listesi seçin.
+ETP Su&nucusu:
+Bu yer işareti açılırken belirtilen ETP sunucusuna bağlanır.\nkullanıcıadı:parola@anamakine:b.noktası
+Bağlantı &türü:
+Yol biçimlendirmesini seçin.
+Arama alanında s&eçimi temizle
+Arama parametreleri değiştiğinde sonuç seçimini temizler ve imleci alana odaklar.
+ETP/FTP sunucusunu &etkinleştir
+Bir ETP/FTP istemcisi ile klasörlerinizi ve dosyalarınızı aramak ve erişmek için uzak kullanıcılara izin verir.
+HTTP sunucusunu &etkinleştir
+Bir web tarayıcısı ile klasörlerinizi ve dosyalarınızı aramak ve erişmek için uzak kullanıcılara izin verir.
+Şu anda kısa&yol tuşunu kullanan:
+Kısayol tuşuna zaten atanmış bir komutlar listesi.\nYeni bir kısayol tuşu eklemek, aynı kapsamı ve tuşu olan herhangi bir varolan kısayol tuşunu kaldıracak.
+Yönetici olarak çalıştır başarısız
+Everything hizmeti güncellenemiyor: %d
+Çalıştırma Sayısı
+En Son Değiştirme Tarihi
+Çalıştırma Sayısı Sütununu Değiştir
+En Son Değiştirme Tarihi Sütununu Değiştir
+Sorgulanıyor...
+USN Günlüğünü Son &Değişiklikler veritabanına yükle
+USN değişme günlüğünden gelen tüm dosyaları ve klasörleri son değişen veritabanı içine yükler.\nEtkinleştirmek "Everything" başlangıç performansını düşürebilir.İndeks son değişiklikleri etkinleştirilmek zorundadır.\nUSN Günlüğü gerektirir.
+bayt
+Çalıştırma Geçmişi
+Çalıştırma geçmişini et&kinleştir
+Çalıştırma geçmişini etkinleştirir veya etkisizleştirir.\nÇalıştırma geçmişi, bir sonucun kaç kez açıldığını hatırlar.\nArama düzenlemede enter tuşuna basmak en yüksek çalıştırma sayısı olan sonuca odaklanacak.
+Ç&alıştırma geçmişini
+gün tut
+Silinmeden önce belirtilen gün sayısı kadar çalıştırma geçmişini saklar.
+Şimdi &Temizle
+Tüm çalıştırma geçmişini diskte ve bellekte siler.
+Tüm çalıştırma geçmişini silmek istediğinize emin misiniz?\n\nBu eylem geri alınamaz.
+Çalıştırma Sayısını Ayarlayın
+Çalıştırma sayısı:
+Bu öğenin kaç defa çalıştırıldığı sayısını ayarlar.\nÇalıştırma sayısını kaldırmak için 0'a ayarlayın.
+Çalıştırma Sayısını Ayarla...
+Seçilen öğeler için çalıştırma sayısını ayarlar.
+Erişim Tarihi Sütununu Değiştir
+Giriş
+(Son değeri kullan)
+Etkinleştirildi
+Etkisizleştirildi
+Büyük/küçük harf &eşleştir:
+Yeni bir arama penceresi açılırken büyük/küçük harf eşleştirir.
+Bütün ke&limeleri eşleştir:
+Yeni bir arama penceresi açılırken bütün kelimeleri eşleştirir.
+&Yolu eşleştir:
+Yeni bir arama penceresi açılırken yolu eşleştirir.
+&Aksanları eşleştir:
+Yeni bir arama penceresi açılırken aksanları eşleştirir.
+Düzenli i&fadeler:
+Yeni bir arama penceresi açarken düzenli ifadeleri etkinleştirir veya etkisizleştirir.
+&Ara:
+Özel bir arama ayarlar.
+Yeni bir arama penceresi açılırken bu aramayı kullanır.
+&Süz:
+Yeni bir arama penceresi açılırken bu süzgeci kullanır.
+Sır&ala:
+Yeni bir arama penceresi açılırken bu sıralamayı kullanır.\nSadece hızlı sırlamalar en son değer için kullanılacaktır.\nHızlı sıralamalar, İndeksler seçenek sayfasından etkinleştirilebilir.
+İn&deks:
+Yeni bir arama penceresi açılırken kullanmak için indeksi belirler.
+Dosya &listesi:
+Yeni bir arama penceresi açılırken kullanmak için dosya listesi belirler.
+&Gözat...
+Bir dosya listesine göz atar.
+&ETP sunucusu:
+Yeni bir arama penceresi açılırken bir ETP sunucusuna bağlanır.\nkullanıcıadı:parola@anamakine:b.noktası
+Bağla&ntı türü:
+Bağlantı türünü belirler.
+Özel
+Yerel veritabanı
+Dosya listesi
+ETP sunucu
+Varsayılanları &Geri Yükle
+Bu sayfadaki tüm ayarları varsayılan durumuna geri yükler.
+Giriş
+Giriş aramasını açar.
+Joker karkaterler kullanırken &bütün dosya adını eşleştir
+Eğer etkisizleştirilmişse, joker karakter eşleşmeleri dosya adındaki herhangi bir yerde meydana gelebilir. Geçersiz kılmak için wholefilename: veya nowholefilename: kullanın.
+Çalıştırma Tarihi
+Çalıştırma Tarihi Sütununu Değiştir
+Yö&netici olarak çalıştır
+Everything başlatılırken Everything'i yönetici olarak çalıştırır.\nEtkinleştirme, Everything başlatılırken kullanıcı hesabı denetimi istemini gösterebilir.\nYönetici olarak çalıştırılırken "Everything" hizmeti gerekli değildir.\nUyarı: Etkinleştirildiğinde, "Everything"den çalışan Uygulamalar aynı zamanda yönetici olarak çalışacaktır.\nYeniden başlatma gerekir.\nİşareti kaldırılmış = standart kullanıcı olarak çalıştırır.\nİşaretlenmiş = yönetici olarak çalıştırır.\nBelirsiz = standart kullanıcı olarak çalıştırır. ("Everything" yükseltilmiş yetkilerle başlatıldığından şu anda yönetici olarak çalışıyor.)
+&LTR/RTL yönünü değiştir
+Everything'in metin yönü düzenini değiştirir.
+Erişim reddedildi: Bu birimi indekslemek için Everything hizmetini yükleyin veya yönetici olarak çalıştırın.
+"Everything", sistem NTFS birimlerini indekslemek için yönetimsel yetkiler gerektirir. NTFS birimleri indekslemek için Everything hizmetini yükleyin veya yönetici olarak çalıştırın.
+Bir seçenek seçin:
+Yönetici olarak ç&alıştır
+"Everything" &hizmetini yükle
+Sistem NTFS birimlerini in&deksleme yok
+&Ayrıntılar
+Penceredeki her öğe hakkında bilgileri görüntüler.
+&Orta Boy Küçük Resimler
+Öğeleri orta boy küçük resimleri kullanarak görüntüler.
+&Büyük Boy Küçük Resimler
+Öğeleri büyük boy küçük resimleri kullanarak görüntüler.
+Ç&ok Büyük Boy Küçük Resimler
+Öğeleri çok büyük boy küçük resimleri kullanarak görüntüler.
+&Küçük resim yükleme önceliği:
+Küçük resimleri yüklemek için iş parçacığının önceliği.
+Sol Uzatma
+Sağ Uzatma
+Sol Uzatmaya Odakla
+Sağ Uzatmaya Odakla
+Yeni
+Yeni (Vurgulanmış)
+Yeni Seçilmiş
+Yeni Seçilmiş (Vurgulanmış)
+&Kaldır
+Seçilen çevrimdışı NTFS birimini listeden kaldırır.
+TB
+PB
+İş&letici üstünlüğü:
+Yüksek OR üstünlüğü: A B | C D = A (B | C) D\nYüksek AND üstünlüğü: A B | C D = (A B) | (C D)
+OR > AND
+AND > OR
+Fareyle Üzerine Gelinen Küçük Resim
+Fareyle Üzerine Gelinen Küçük Resim (Vurgulanmış)
+Tek tıklamayla &açma:
+Bir öğeyi tek tıklama veya çift tıklama ile açar.
+Sistem ayarlarını kullan
+Tek tıklama
+Çift tıklama
+&Altı çizili simge başlıkları:
+Simge başlıklarının altının ne zaman çizileceğini belirler.\nTek tıklamayla açma etkinleştirilmek zorundadır.
+Sistem ayarlarını kullan
+Her zaman
+Asla
+Üzerine gelince
+&Tam satır seçimi
+Öğe seçimini bütün satıra uzatır.
+%s indeksleniyor...
+Bu dosyayı kalıcı olarak silmek istediğinize emin misiniz?\n\n%s
+Hata %d: kalıcı olarak silinemiyor:\n%s\n\nYeniden denensin mi?
+ReFS
+&Kaldır
+Seçilen çevrimdışı ReFS birimini listeden kaldırır.
+&Yerel ReFS birimleri:
+Değerini değiştirmek için bir birim seçer.
+&Sadece şunları dahil et:
+Bu birimde dahil edilecek, noktalı virgülle (;) sınırlandırılmış klasörlerin listesi.\nBoş = Tüm klasörler dahildir.\nÖrnek: C:\\Windows;C:\\Program Files
+Seçilen yerel ReFS birimi için ayarlar
+%s için ayarlar
+Otomatik olarak yeni &kaldırılabilir birimleri dahil et
+Everything, yeni bir kaldırılabilir birimi dahil etmek için veritabanını yeniden oluşturacak.
+Otomatik olarak yeni &sabit birimleri dahil et
+Everything, yeni bir sabit birimi dahil etmek için veritabanını yeniden oluşturacak.
+&USN Günlüğünü etkinleştir
+Bu birimdeki Güncelleştirme Sıralama Numarası (USN) Günlüğünü etkinleştrir veya etkisizleştirir.\nUSN Günlüğü, ReFS sürücüsü tarafından yönetilir.\nUSN Günlüğünün bu birimde yapılan değişiklikleri izlemesi gerekir.
+En fazla &boyut:
+KB olarak değiştirme günlüğünün en fazla hedef boyutu.\n1 KB = 1024 bayt.Önerilen: 32768 KB veya daha büyük.\nBu değerin değiştirilmesi hemen olmayabilir.\nUSN Günlüğü sonunda istenen boyuta büyüyecek veya küçülecektir.
+Ayrılan &delta:
+KB olarak değiştirme günlüğü başlangıcından kaldırılan ve sonuna eklenen bellek ayrımının boyutu.\n1 KB = 1024 bayt.Önerilen: 4096 KB - 8192 KB.
+Veritabanına &dahil et
+Bu birimi Everything veritabanına dahil eder.\nEğer işareti kaldırıldıysa, Everything bu birimi otomatik olarak dahil etmeyecektir.
+Değişiklikleri &izle
+Everything indeksini güncel tutmak için bu birimde yapılan değişiklikleri izler.\nUSN Günlüğü gerektirir.
+Erişim reddedildi: Bu birimi indekslemek için Everything hizmetini yükleyin veya yönetici olarak çalıştırın.
+USN Günlüğünü Son &Değişiklikler veritabanına yükle
+USN değişiklik günlüğündeki tüm dosya ve klasörleri son değişiklik veritabanına yükler.\nEtkinleştirmek "Everything" başlangıç performansını düşürebilir.İndeks son değişiklikleri etkinleştirilmek zorundadır.\nUSN Günlüğü gerektirir.
+Ön&izleme
+Önizleme bölmesini gösterir veya gizler.
+Önizleme
+Durum çubuğunda toplam &boyutu göster
+Durum çubuğunda toplam dosya seçim boyutunu gösterir. Boyut indeksleme etkinleştirilmek zorundadır. Etkinleştirmek Everything'in arama performansını düşürecektir.
+En Yüksek Çalıştırma Sayısı Sonucuna Odaklan
+Son Çalıştırma Sonucuna Odaklan
+Ada göre sıralar.
+Yola göre sıralar.
+Boyuta göre sıralar.
+Uzantıya göre sıralar.
+Türe göre sıralar.
+Değiştirilme tarihine göre sıralar.
+Oluşturulma tarihine göre sıralar.
+Özniteliklere göre sıralar.
+Dosya listesi dosya adına göre sıralar.
+Çalıştırma sayısına göre sıralar.
+En son değiştirilme tarihine göre sıralar.
+Erişim tarihine göre sıralar.
+Çalıştırma tarihine göre sıralar.
+Artan düzene göre sıralar.
+Azalan düzene göre sıralar.
+Dizin güncelleme bildirimlerini &işle
+Bir dizin güncelleme bildirimi aldıktan sonra klasörleri, alt klasörleri ve dosyaları yeniden tarar.\nBir dizin güncelleme bildirimi, çok fazla değişiklik yapıldıktan sonra meydana gelecektir.\nEtkinleştirmek klasör indeksleme performansını düşürebilir.
+Değişiklikleri &izle
+Dosya listesi değiştirilmişse yeniden yükler.
+%s için ayarlar
+Seçilen dosya listesi için ayarlar
+Arama Geçmişini Düzenleyin
+&Ara:
+Listeyi aramaya göre süzer.
+Önceki tüm aramaların bir listesi.
+&Aç
+Şu anki seçimi açar.
+&Sil
+Şu anki seçimi siler.
+&Tümünü Sil
+Tüm sonuçları siler.
+İç&e Aktar...
+Arama geçmişini Virgülle Ayrılmış Değerler (CSV) dosyasından aktarır. Varolan aramalar güncellenecektir.
+&Dışa Aktar...
+Arama geçmişini Virgülle Ayrılmış Değerler (CSV) dosyasına aktarır.
+Ara
+Arama Sayısı
+Son Arama Tarihi
+Arama Geçmişini İçe Aktarın
+Arama Geçmişini Dışa Aktarın
+Arama Geçmişini Düzenle
+Arama geçmişi yöneticisini açar.
+Dosya &boyutunu indeksle
+Dosyalar için boyut bilgilerini saklar ve korur. Her dosya için ilave %d bayt bellek gerekir.
+Klasör b&oyutunu indeksle
+Klasörler için boyut bilgilerini saklar ve korur. Etkinleştirmek Everything'in performansını düşürebilir. Her klasör için ilave %d bayt bellek gerekir.
+Oluşturulma &tarihini indeksle
+İndeksteki dosyalar ve klasörler için oluşturulma tarihi bilgilerini saklar ve korur. Her dosya ve klasör için ilave %d bayt bellek gerekir.
+Değiştirilme tari&hini indeksle
+İndeksteki dosyalar ve klasörler için değiştirilme tarihi bilgilerini saklar ve korur. Her dosya ve klasör için ilave %d bayt bellek gerekir.
+Erişim ta&rihini indeksle
+İndeksteki dosyalar ve klasörler için erişim tarihi bilgilerini saklar ve korur. Her dosya ve klasör için ilave %d bayt bellek gerekir.
+Ö&znitelikleri indeksle
+İndeksteki dosyalar ve klasörler için öznitelik bilgilerini saklar ve korur. Her dosya ve klasör için ilave %d bayt bellek gerekir.
+Hızlı &boyut sıralama
+Anlık boyuta göre sıralamayı sağlar. Her dosya ve klasör için ilave %d bayt bellek gerekir.
+Hızlı &oluşturulma tarihi sıralama
+Anlık oluşturulma tarihine göre sıralamayı sağlar. Her dosya ve klasör için ilave %d bayt bellek gerekir.
+Hızlı &değiştirilme tarihi sıralama
+Anlık değiştirilme tarihine göre sıralamayı sağlar. Her dosya ve klasör için ilave %d bayt bellek gerekir.
+Hızlı &erişim tarihi sıralama
+Anlık erişim tarihine göre sıralamayı sağlar. Her dosya ve klasör için ilave %d bayt bellek gerekir.
+Hızlı ö&znitelikleri sıralama
+Anlık özniteliklere göre sıralamayı sağlar. Her dosya ve klasör için ilave %d bayt bellek gerekir.
+Hızlı &yol sıralama
+Anlık yola göre sıralamayı sağlar. Her dosya ve klasör için ilave %d bayt bellek gerekir.\nYola göre sıralarken Everything'in arama performansı azalır.
+Hızlı &uzantı sıralama
+Anlık uzantıya göre sıralamayı sağlar. Her dosya ve klasör için ilave %d bayt bellek gerekir.
+Yeniden Adlandırın
+Eski &biçim:
+Eski dosya adlarıyla eşleşecek biçim.\nBütün dosya adı eşleştirilir
+Yeni biçi&m:
+Yeni dosya adları için biçim.\nSadece eski biçimle eşleşen dosya adları yeniden adlandırılır.\nYeni biçimi değiştirmek yeni dosya adları oluşturacak.
+&Eski dosya adları:
+Orijinal dosya adlarının listesi.
+&Yeni dosya adları:
+Yeni biçimden oluşturulan yeni dosya adlarının listesi.
+Hata %d: Yeniden adlandırılamıyor:\n%s\nşuna:\n%s\n\nYeniden denensin mi?
+<Eski dosya adı eski biçimle eşleşmiyor>
+<Çoğaltılmış yeni dosya adı>
+&Gelişmiş Ara...
+Dosya içeriğini, boyutunu, tarihini ve türünü aramak gibi daha karmaşık aramaları yapar.
+Gelişmiş Arama
+Büyük/küçük harf eşleştir
+Büyük/küçük harf eşleştirir veya yoksayar.
+Bütün kelimeleri eşleştir
+Herhangi bir yerdeki kelimeleri eşleştirir veya sadece bütün kelimeleri eşleştirir.
+Aksanları eşleştir
+Aksan işaretlerini eşleştirir veya yoksayar.
+>
+Dosya adlarının içerdiği...
+&tüm şu kelimeler:
+Kelimeleri ayırmak için boşlukları kullanın.\nSıfır veya daha fazla karakter eşleştirmek için * kullanın\nTek bir karakter eşleştirmek için ? kullanın.
+tam şu &ifade:
+Boşluklar aramaya dahildir.
+şu kelimelerin herhangi &biri:
+Kelimeleri ayırmak için boşlukları kullanın.
+şu kelimelerin &hiçbiri:
+Kelimeleri ayırmak için boşlukları kullanın.
+&Dosyadaki bir kelime veya ifade:
+Kelime veya ifade için dosya içeriklerini arar.\nDosya içeriği indekslenmez.\nEn iyi performans için diğer süzgeçlerle birleştirir.
+Dosya içeriği indekslenmedi.\nEn iyi performans için diğer süzgeçler ile birleştirin.
+İçerik türü:
+Otomatik algıla
+ANSI
+UTF-8
+Unicode
+Unicode big endian
+Otomatik algılama, dosya içeriklerini ilişkilendirilen ISüzgeci ile okumaya çalışacak.\nİlişkilendirilmiş ISüzgeci yoksa UTF-8 kullanılacaktır.
+&Bulunduğu yer:
+Sonuçları belirli bir klasöre sınırlar.
+&Gözat...
+Bir klasör için göz atar.
+Bulunduğu Yer
+Alt klasörleri dahil et
+Aranan yerdeki alt klasörleri dahil eder.
+&Değiştirilme tarihi:
+Değiştirilme tarihi aralığı için başlangıç ve bitiş tarihi.\nTüm dosyaları aramak için her ikisinide işaretlenmeden bırakın.\nBelirli bir tarihte veya sonrasında değiştirilen dosyaları aramak için sadece başlangıç tarihini ayarlayın.\nBelirli bir tarihte veya öncesinde değiştirilen dosyaları aramak için sadece bitiş tarihini ayarlayın.\nBir tarih aralığında aramak için hem başlangıç hem de bitiş tarihini ayarlayın.
+Değiştirilme tarihi indekslenmedi.\nEn iyi performans için diğer süzgeçler ile birleştirin veya değiştirme tarihi indekslemeyi etkinleştirin.
+Oluşturulma tarihi:
+Oluşturulma tarihi aralığı için başlangıç ve bitiş tarihi.\nTüm dosyaları aramak için her ikisinide işaretlemeden bırakın.\nBelirli bir tarihte veya sonrasında oluşturulan dosyaları aramak için sadece başlangıç tarihini ayarlayın.\nBelirli bir tarihte veya öncesinde oluşturulan dosyaları aramak için sadece bitiş tarihini ayarlayın.\nBir tarih aralığında aramak için hem başlangıç hem de bitiş tarihini ayarlayın.
+Oluşturulma tarihi indekslenmedi.\nEn iyi performans için diğer süzgeçler ile birleştirin veya oluşturma tarihi indekslemeyi etkinleştirin.
+Son erişim tarihi:
+Erişim tarihi aralığı için başlangıç ve bitiş tarihi.\nTüm dosyaları aramak için her ikisinide işaretlemeden bırakın.\nBelirli bir tarihte veya sonrasında erişilen dosyaları aramak için sadece başlangıç tarihini ayarlayın.\nBelirli bir tarihte veya öncesinde erişilen dosyaları aramak için sadece bitiş tarihini ayarlayın.\nBir tarih aralığında aramak için hem başlangıç hem de bitiş tarihini ayarlayın.
+Erişim tarihi indekslenmedi.\nEn iyi performans için diğer süzgeçler ile birleştirin veya erişim tarihi indekslemeyi etkinleştirin.
+En son değiştirilme tarihi:
+En son değiştirilme tarihi aralığı için başlangıç ve bitiş tarihi.\nTüm dosyaları aramak için her ikisinide işaretlemeden bırakın.\nBelirli bir tarihte veya sonrasında en son değiştirilen dosyaları aramak için sadece başlangıç tarihini ayarlayın.\nBelirli bir tarihte veya öncesinde en son değiştirilen dosyaları aramak için sadece bitiş tarihini ayarlayın.\nBir tarih aralığında aramak için hem başlangıç hem de bitiş tarihini ayarlayın.
+&Süzgeç:
+Ön tanımlı bir süzgeç ile arar.
+&Tür:
+Bir dosya türünü arar veya aramayı sadece klasöre sınırlandırır.
+(Tüm Dosyalar ve Klasörler)
+Tüm Dosya Türleri
+Uzantısı olmayan dosyalar
+Klasörler
+Boş Klasörler
+Kökler
+&Uzantı:
+Nokta içermeyen uzantıların noktalı virgülle (;) sınırlandırılmış listesini arar.
+&Boyut:
+En az ve en fazla boyut.\nTüm dosyaları aramak için her ikisinide boş bırakın.\nDosyaları tam boyutu veya daha büyüğü ile aramak için sadece en az boyutu ayarlayın.\nDosyaları tam boyutu veya daha küçüğü ile aramak için sadece en fazla boyutu ayarlayın.\nBir boyut aralığında aramak için hem en az hem de en fazla boyutu ayarlayın.
+Boyut indekslenmemiş.\nEn iyi performans için diğer süzgeçler ile birleştirin veya boyutu indekslemeyi etkinleştirin.
+bayt
+KB
+MB
+GB
+Boyut biçimini seçer.\nKB = 1024 bayt.\nMB = 1024 KB.\nGB = 1024 MB.
+Ö&znitelikler:
+Arşiv
+Skıştırılmış
+Dizin
+Şifrelenmiş
+Gizli
+İçerik İndekslenmemiş
+Yeniden Çözümleme Noktası
+Normal
+Çevrimdışı
+Seyrek Dosya
+Salt Okunur
+Sistem
+Geçici
+Aygıt
+İstenen öznitelikleri işaretleyin.\nTüm dosyaları aramak için tüm öznitelikleri işaretlemeden bırakın.
+Bu bilgiler indekslenmemiş ve toplanması biraz zaman alacak.\nEn iyi performans için diğer süzgeçler ile birleştirin veya bu bilgileri indekslemeyi etkinleştirin.
+Bu &düzenli ifadeyle eşleştir:
+Düzenli bir ifade arar.\n
+Dosya adı uzu&nluğu:
+Karakter olarak dosya adının uzunluğu.
+Yolu dahil et
+Tam yolun uzunluğunu arar.
+Klasör de&rinliği:
+Kök klasörden itibaren klasör sayısı derinliği.
+Ç&alıştırma sayısı:
+"Everything"te dosya veya klasörün kaç sefer açıldığı.
+Çalıştırma tarihi:
+Çalıştırma tarihi aralığı için başlangıç ve bitiş tarihi.\nTüm dosyaları aramak için her ikisinide işaretlemeden bırakın.\nBelirli bir tarihte veya sonrasında çalıştırılan dosyaları aramak için sadece başlangıç tarihini ayarlayın.\nBelirli bir tarihte veya öncesinde çalıştırılan dosyaları aramak için sadece bitiş tarihini ayarlayın.\nBir tarih aralığında aramak için hem başlangıç hem de bitiş tarihini ayarlayın.
+&Alt klasör altındaki veya dosya adının içerdiği klasörler:
+Sadece belirtilen dosya adına sahip bir dosyayı veya alt klasörü içeren klasörleri bulur.
+Şu kadar alt klasörü ve dosyası olan klasörler:
+Belirtilen sayıda alt klasör ve dosyası olan klasörleri bulur.
+Şu kadar dosyası olan klasörler:
+Belirtilen sayıda dosyası olan klasörleri bulur.
+Şu kadar alt klasörü olan klasörler:
+Belirtilen sayıda alt klasörü olan klasörleri bulur.
+Çoğaltılmış:
+Ad
+Değiştirilme tarihi
+Oluşturulma tarihi
+Son erişim tarihi
+Boyut
+Öznitelikler
+Çoğaltılmış dosyaları ve klasörleri bulur.\nBu, bütün indekste çoğaltılmış dosyaları ve klasörleri bulur (şu anki sonuçlarda değil).\nEn iyi sonuç için bir uzantı veya bir tür araması ile tek çoğaltma seçeneği kullanın.
+Çoğaltılmış seçenekleri sadece indekslenen bilgiler için çalışacaktır ve hızlı sıralama etkinleştirilir.
+Dosya listesi dosya adı şunu içeri&yorsa:
+Bu arama ile eşleşen dosya listesi dosya adının olduğu, indekslenmiş bir dosya listesindeki dosyaları ve klasörleri bulur.
+Dosya adları listesini a&ra:
+Belirtilen dosyadan dosya adlarının listesini arar.
+Gözat...
+Bir dosya listesine göza tar.
+Dosya Listesi Seçin
+Küçük Resim Boyutunu Artır
+Küçük Resim Boyutunu Azalt
+&Bağış
+"Everything"in gelecekteki geliştirmelerini desteklemeye yardım edin.
+https://www.voidtools.com/donate/
+Her Şeyi Ara...
+Adı Kopyala
+Adı panoya kopyalar.
+Seçimi Aç ve Everything'i Kapatma
+Çevrimdışı birimleri otomatik olarak &kaldır
+İndeksten dahil olan birimleri çevrimdışı olduklarında otomatik olarak kaldırır.
+Çevrimdışı birimleri otomatik olarak &kaldır
+İndeksten dahil olan birimleri çevrimdışı olduklarında otomatik olarak kaldırır.
+Yeni Etkin Olmayan Seçilmiş
+Yeni Etkin Olmayan Seçilmiş (Vurgulanmış)
+&Görünümü hatırla:
+Bu yer işareti için görünümü hatırlar. Bunu, yer işareti açılırken şu anki görünümü yüklemesi için etkinleştirin. Varsayılan görünümü kullanmak için etkisizleştirin.
+Bu yer işareti açıkken görünümü ayarlar.
+Ayrıntılar
+Küçük Resimler (%d x %d)
+Küçük Resimler (%d x %d) (Orta)
+Küçük Resimler (%d x %d) (Büyük)
+Küçük Resimler (%d x %d) (Çok Büyük)
+&Aramayı hatırla:
+Bu yer işareti için aramayı hatırlar. Bu yer işaretini aramayı belirlemek için etkinleştirin. Bu yer işareti açılırken aramanın değişmeden kalması için etkisizleştirin.
+&Düzenle...
+Seçilmiş hariç tutulan klasör veya süzgeci değiştirir.
+En Çok Çalıştırılanı Aç
+Ayarlar kaydedilemiyor.\n\nAyarlar ve veriler %APPDATA%\\Everything klasöründe saklansın mı?
+Belirli gün sayısı için arama geçmişini tutmayı etkinleştirir.\nArama geçmişini devamlı tutmak için etkisizleştirin.
+Belirli gün sayısı için çalıştırma geçmişini tutmayı etkinleştirir.\nÇalıştırma geçmişini devamlı tutmak için etkisizleştirin.
+Son d&eğişiklikleri indeksle
+Değişikliklerin bir listeini Everything veritabanında tutar.\nEn son değiştirme tarihine göre aramayı ve sırlamayı sağlar.\nEtkinleştirmek Everything'in performansını düşürebilir.\nSon değişiklikleri indeksleme, sadece en son değiştirilmiş dosyaları indeksleme hariç, Değiştirme Tarihi indeksleme ile benzerdir.
+İlave arama seçenekleri:
+Gelişmiş aramanın sonuna ilave arama seçeneklerini dahil eder.
+Tüm arama geçmişi &sonuçlarını:
+Arama düzenleme alanındaki aşağı açılır düğmeye tıkladığınızda, bu sıralama türüne göre tüm arama sonuçlarını gösterir.
+Arandığı tarihe göre sırala
+Arama sayısına göre sırala
+Aramaya göre sırala
+Değiştirin
+Dosya adları listesi.\nHer satır bir dosyayı temsil eder.\nSatır sayısı dosyaların ilk sayısı ile eşleşmek zorundadır.
+&Değiştir...
+Metni bulur ve değiştirir.
+Klasöre &Kopyala...
+Seçilen dosyaları başka bir yere kopyalar.
+Klasöre &Taşı...
+Seçilen dosyaları başka bir yere taşır.
+Şuraya Kopyalayın
+Şuraya Taşıyın
+Önizle
+Odaklı Önizle
+&Lisans
+Lisans - Everything
+\r\nEverything\r\n\r\n\tTelif Hakkı (c) 2026 David Carpenter\r\n\t\r\n\tHiçbir ücret talep edilmeden burada işbu yazılımın bir kopyasını ve belgelendirme dosyalarını\r\n\t("Yazılım") elde eden herkese verilen izin; kullanma, kopyalama, değiştirme, birleştirme,\r\n\tyayımlama, dağıtma, alt lisanslama, ve/veya yazılımın kopyalarını satma eylemleri de\r\n\tdahil olmak üzere ve bununla kısıtlama olmaksızın, yazılımın sınırlama olmadan\r\n\tticaretini yapmak için verilmiş olup, bunları yapmaları için yazılımın sağlandığı\r\n\tkişilere aşağıdakileri yapmak koşuluyla sunulur:\r\n\t\r\n\tYukarıdaki telif hakkı bildirimi ve işbu izin bildirimi Yazılımın tüm kopyalarına\r\n\tveya önemli parçalarına eklenmelidir.\r\n\t\r\n\tYAZILIM "HİÇBİR DEĞİŞİKLİK YAPILMADAN" ESASINA BAĞLI OLARAK, TİCARETE ELVERİŞLİLİK, \r\n\tÖZEL BİR AMACA UYGUNLUK VE İHLAL OLMAMASI DA DAHİL VE BUNUNLA KISITLI OLMAKSIZIN \r\n\tAÇIKÇA VEYA ÜSTÜ KAPALI OLARAK HİÇBİR TEMİNAT OLMAKSIZIN SUNULMUŞTUR. \r\n\tHİÇBİR KOŞULDA YAZARLAR VEYA TELİF HAKKI SAHİPLERİ HERHANGİ BİR İDDİAYA, \r\n\tHASARA VEYA DİĞER YÜKÜMLÜLÜKLERE KARŞI, YAZILIMLA VEYA KULLANIMLA VEYA \r\n\tYAZILIMIN BAŞKA BAĞLANTILARIYLA İLGİLİ, BUNLARDAN KAYNAKLANAN VE BUNLARIN SONUCU \r\n\tBİR SÖZLEŞME DAVASI, HAKSIZ FİİL VEYA DİĞER EYLEMLERDEN SORUMLU DEĞİLDİR.\r\n\r\nPerl Uyumlu Düzenli İfadeler\r\n\r\n\tTelif Hakkı (c) 1997-2012 Cambridge Üniversitesi\r\n\t\r\n\tDeğişiklik yapılarak veya yapılmaksızın, yeniden dağıtmak veya kaynak ve ikili biçimlerde\r\n\tkullanmak, aşağıdaki koşullar yerine getirildiği takdirde serbesttir:\r\n\t\r\n\t* Kaynak kodun yeniden dağıtımı; yukarıdaki telif hakkı uyarısını,\r\n\t  şartlar listesini ve aşağıdaki ret yazısını muhafaza etmelidir.\r\n\t\r\n\t* İkili biçimde yeniden dağıtımında; yukarıdaki telif hakkı uyarısı, şartlar listesi\r\n\t  ve aşağıdaki ret yazısı dağıtımla birlikte gelen belgelendirmede ve/veya\r\n\t  diğer materyallerde tekrarlanmalıdır.\r\n\t\r\n\t* Ne Cambridge Üniversitesi ne de onun katkıda bulunanların isimleri,\r\n\t  önceden belirli yazılı izni olmaksızın bu yazılımdan türetilen ürünleri\r\n\t  desteklemek veya tanıtmak için kullanılabilir.\r\n\t\r\n\tİŞBU YAZILIM TELİF HAKKI SAHİPLERİ VE KATKIDA BULUNANLAR TARAFINDAN "OLDUĞU GİBİ"\r\n\tSAĞLANMIŞTIR VE TİCARETE ELVERİŞLİLİK VE ÖZEL BİR AMACA UYGUNLUK İÇİN KAPALI BİR\r\n\tTAAHHÜT DE DAHİL OLMAK ÜZERE VE BUNUNLA KISITLI OLMAKSIZIN HER TÜRLÜ AÇIK YA DA\r\n\tKAPALI TAAHHÜT REDDEDİLMİŞTİR. HİÇBİR KOŞULDA TELİF HAKKI SAHİPLERİ VE\r\n\tKATKIDA BULUNANLAR; HER NE SEBEPLE OLUŞMUŞSA VE SÖZLEŞMEDE, KUSURSUZ\r\n\tSORUMLULUKTA, VEYA TAZMİNAT YÜKÜMLÜLÜĞÜNDE OLMAK ÜZERE HANGİ YÜKÜMLÜLÜK\r\n\tKURAMINDA YER ALIRSA ALSIN, İŞBU YAZILIMIN KULLANIMIYLA ORTAYA ÇIKAN DOĞRUDAN,\r\n\tDOLAYLI, TESADÜFİ, ÖZEL, CEZAİ VEYA BİR SEBEP SONUCUNDA OLUŞAN (YEDEK PARÇA VEYA\r\n\tHİZMETLERİN TEMİNİ; KULLANIM, VERİ VEYA RANDIMAN KAYBI; YA DA İŞ KESİNTİSİ DE DAHİL\r\n\tOLMAK ÜZERE VE BUNUNLA KISITLI KALMAKSIZIN) HERHANGİ BİR ZARAR İÇİN, BU GİBİ\r\n\tHASARLARIN OLASILIĞI HAKKINDA UYARILMIŞ OLSALAR BİLE, SİZE KARŞI SORUMLU DEĞİLLERDİR.\r\n
+Büyük/küçük &harf eşleştir
+Eski biçimde büyük/küçük harf eşleştirir veya yoksayar.\nOluşturulan eski biçim her zaman büyük/küçük harf duyarlıdır.
+Düzenli i&fadeler
+Düzenli ifadeleri etkinleştirir.\nDeğiştirildiğinde eski biçim yeniden oluşturulacaktır.
+Eski dosya adları ile eşleşen düzenli ifade.\nDosya adlarındaki tüm eşleşmeler değiştirilecektir.
+Eski biçimdeki ifadeyle eşleşen dosya adları bu ifade ile değiştirilir.\n
+%s [Yeniden taranıyor]
+&Görüntüle:
+Yeni bir arama penceresi açılırken bu görüntülemeyi kullanır.
+G&elişmiş
+Gelişmiş komutları içerir.
+&Klasöre Gelişmiş Kopyala...
+Seçilen dosyaları başka bir yere kopyalar.
+Klasöre Gelişmiş &Taşı...
+Seçilen dosyaları başka bir yere taşır.
+Arabellek &boyutu:
+Bu klasör, alt klasör ve dosyalara yapılan değişiklikleri saklamak için arabellek boyutu.\nEverything bu arabelleği yeteri kadar hızlı işleyemezse değişiklikler kaybedilecektir.\nAğ sürücüleri 64 KB ile sınırlıdır.\n1 KB = 1024 bayt.
+Tam &arabelleği yeniden tara
+Değiştirme arabelleği dolarsa bütün klasör, alt klasör ve dosyaları yeniden tarar.
+Klasöre gözat
+Klasöre gözat...
+(.*?) Herhangi bir sayıda karakterle eşleşir ve kaydeder (yavaş)
+(.*)  Herhangi bir sayıda karakterle eşleşir ve kaydeder (hızlı)
+.    Herhangi bir tek karakter
+*    Sıfır veya daha çok kez
++    Bir veya daha çok kez
+^    Dosya adının başlangıcı
+$    Dosya adının sonu
+\\b   Kelime sınırı
+[ ]  Kümedeki herhangi bir karakter
+[^ ] Kümede olmayan herhangi bir karakter
+|    Veya
+\\    Özel atlatma karakteri
+( )  Alt ifade eşleşmesini kaydeder
+Yardım...\tF1
+\\0   Eski biçimde eşleşen metin
+\\%d   Kaydedilen %d eşleşme
+Yardım...\tF1
+%%%d   Herhangi bir sayıda karakterle eşleşir ve eşleşmeyi değişken %d olarak kaydeder
+%%   Tek bir değişmezle eşleşir %
+%%%d   değişken %d olarak kaydedilmiş eşleşme ile değiştirilir
+$pathpart(x)   x değerinin yol kısmı
+$strippath(x)   x değerinin yol kısmını kaldırır
+$striproot(x)   x değerinin kökünü kaldırır
+$uppercase(x)   x değerini büyük harfe dönüştürür
+$lowercase(x)   x değerini küçük harfe dönüştürür
+$titlecase(x)   x değerini başlık biçimine dönüştürür
+%%   Tek bir değişmez %
+$$   Tek bir değişmez $
+$(   Tek bir değişmez (
+$)   Tek bir değişmez )
+\0
+\0
+\0
+\0
+Son Çalıştırılanı Aç
+Çevrimdışı Disk
+%S %S
+Eski &biçim:
+Eski dosya adlarıyla eşleşen biçim.\nBir değişken kullanırken dosya adının tamamı eşleştirilir.
+Yeni biçi&m:
+Yeni dosya adları için biçim.\nSadece eski biçimle eşleşen dosya adları taşınır veya kopyalanır.\nYeni biçimin değiştirilmesi yeni dosya adları oluşturacaktır.
+&Eski dosya adları:
+Orijinal tam yol ve dosya adlarının listesi.
+&Yeni dosya adları:
+Yeni biçimden oluşturulan yeni tam yol ve dosya adlarının listesi.
+%S %S
+Sütu&nları Düzenle...
+Sütunları Düzenleyin
+&Ekle...
+Listeye eklemek için yeni bir sütun türü seçer.
+&Kaldır
+Seçilen sütun türünü listeden kaldırır.
+&Yukarı Taşı
+Seçilen sütun türünü bir konum yukarı taşır.
+&Aşağı Taşı
+Seçili sütun türünü bir konum aşağı taşır.
+&Sütunları Ekle...
+&Ara:
+Sonuçları süzmek için kısmi özellik adını yazın.
+Ad
+Tür
+Kurallı Ad
+Özellik Seçin
+{{NAME}} göre sıralar.
+Bütünlük Akışı
+Sürtüşen Veri Yok
+Öneki &Eşleştir
+Sadece kelimelerin başlangıcını eşleştirir.
+PREFIX
+So&neki Eşleştir
+Sadece kelimelerin sonunu eşleştirir.
+SUFFIX
+Noktalama İşaretini &Yoksay
+Aramayı, dosya adlarındaki noktalama işaretlerini ve sembollerini eşleşecek veya yok sayacak şekilde değiştirir.
+!PUNC
+B&oşluğu Yoksay
+Aramayı, dosya adlarındaki boşluk karakterleriyle eşleşecek veya yok sayacak şekilde değiştirir.
+!SPACE
+Everything veritabanı diske kaydediliyor.
+Yeniden taranıyor: {{PATH}}
+Son değişiklikler yükleniyor...
+Çalıştırma geçmişi yükleniyor...
+&Noktalama İşaretleri Olmadan Yapıştır
+&Geçmiş
+Arama geçmişine göz atmak için komutlar içerir.
+&Rastgele Yap
+Sonuç listesini rastgele hale getirir.
+Şununla Açar:
+Genişlik
+Yükseklik
+Boyutlar
+En Boy Oranı
+Bit Derinliği
+Uzunluk
+Ses Örnek Hızı
+Ses Kanalları
+Örnek Başına Ses Biti
+Ses Bit Hızı
+Ses Biçimi
+Dosya İmzası
+Başlık
+Saantçı
+Albüm
+Yıl
+Yorum
+Parça
+Tarz
+Kare Hızı
+Görüntü Biçimi
+Görüntü Bit Hızı
+Derecelendirme
+Etiketler
+MD5
+SHA-1
+SHA-256
+CRC-32
+Diskteki Boyut
+Açıklama
+Sürüm
+Ürün Adı
+Ürün Sürümü
+Şirket
+Çeşit
+Ad Uzunluğu
+Tam Yol Uzunluğu
+Konu
+Yazarlar
+Çekildiği Tarih
+Yazılım
+Alındığı Tarih
+Telif Hakkı
+Resim Kimliği
+Yatay Çözünürlük
+Dikey Çözünürlük
+Sıkıştırma
+Çözünürlük Birimi
+Renk Temsili
+Piksel Başına Sıkıştırılmış Bit Sayısı
+Kamera Üreticisi
+Kamera Modeli
+Diyafram Açıklığı
+Pozlama Süresi
+ISO Hızı
+Pozlama Sapması
+Odak Uzaklığı
+En Fazla Diyafram Açıklığı
+Diyafram Açıklığı
+Işık Ölçüm Modu
+Özne Mesafesi
+Flaş Modu
+Flaş Enerjisi
+35mm Odak Uzaklığı
+Lens Üreticisi
+Lens Modeli
+Flaş Oluşturucu
+Flaş Modeli
+Kamera Seri Numarası
+Karşıtlık
+Parlaklık
+Işık Kaynağı
+Pozlama Programı
+Doygunluk
+Keskinlik
+Beyaz Dengesi
+Fotometrik Yorumlama
+Dijital Yakınlaştırma
+Exif Sürümü
+Enlem
+Boylam
+Yükseklik
+Altyazı
+Toplam Bit Hızı
+Yönetmen
+Yapımcı
+Yazar
+Yayıncı
+İçerik Sağlayıcı
+Kodlandığı Tarih
+Kodlayan
+Yazar URL'si
+Promosyon URL'si
+Çevrimdışı Kullanılabilirlik
+Çevrimdışı Durum
+Paylaşıldığı
+Sahibi
+Bilgisayar
+Albüm Sanatçısı
+Ebeveyn Derecelendirmesi Nedeni
+Besteci
+Orkestra Şefi 
+Grup Açıklaması
+Ruh Hali 
+Setin Parçası
+İlk Anahtar
+Dakikadaki Vuruş Sayısı
+Korumalı
+Bir Derlemenin Parçası
+Ebeveyn Derecelendirmesi
+Dönem
+İnsanlar
+Kategori
+İçerik Durumu
+Belge İçerik Türü
+Sayfa Sayısı
+Kelime Sayısı
+Karakter Sayısı
+Satır Sayısı
+Düz Metin Satır Sayısı
+Paragraf Sayısı
+Şablon
+Ölçek
+Bağlantılar Kötü
+Dil
+Son Yazar
+Düzeltme Numarası
+Sürüm Numarası
+Müdür
+İçeriğin Oluşturulma Tarihi
+Kaydedilme Tarihi
+Basım Tarihi
+Toplam Düzenleme Süresi
+Orijinal Dosya Adı
+Çıkış Tarihi
+Slayt Sayısı
+Not Sayısı
+Gizli Slayt Sayısı
+Sunum Biçimi
+Ticari Markalar
+Görüntü adı
+UTF-8 Bayt olarak Ad Uzunluğu
+UTF-8 Bayt olarak Tam Yol Uzunluğu
+Alt Sayısı
+Alt Klasör Sayısı
+Alt Dosya Sayısı
+Diskten Alt Sayı
+Diskten Alt Klasör Sayısı
+Diskten Alt Dosya Sayısı
+Klasör Derinliği
+Toplam Boyut
+Diskteki Toplam Boyut
+Değiştirilme Tarihi
+Sabit Bağlantı Sayısı
+Bekleyenleri Sil
+Dizin
+Alternatif Veri Akışı Sayısı
+Alternatif Veri Akışı Adları
+Toplam Alternatif Veri Akış Boyutu
+Diskteki Toplam Alternatif Veri Akışı Boyutu
+Sıkıştırılmış Boyut
+Sıkıştırma Biçimi
+Sıkıştırma Birimi Kaydırma
+Sıkıştırma Parçası Kaydırma
+Sıkıştırma Kümesi Kaydırma
+Sıkıştırma Oranı
+Yeniden Ayrıştırma Etiketi
+Uzak Protokol
+Uzak Protokol Sürümü
+Uzak Protokol İşaretleri
+Sektör Başına Mantıksal Bayt
+Atomiklik İçin Sektör Başına Fiziksel Bayt
+Performans İçin Sektör Başına Fiziksel Bayt
+Atomiklik İçin Sektör Başına Etkili Fiziksel Bayt
+Dosya Depolama Bilgi İşaretleri
+Sektör Hizalaması için Bayt Karşılığı
+Bölüm Hizalaması İçin Bayt Karşılığı
+Hizalama Gereksinimi
+Birim Seri Numarası
+Dosya Kimliği
+Kare Sayısı
+Küme Boyutu
+Sektör Boyutu
+Kullanılabilir Boş Disk Boyutu
+Boş Disk Boyutu
+Toplam Disk Boyutu
+\0
+En Fazla Bileşen Uzunluğu
+Dosya Sistemi İşaretleri
+Dosya Sistemi
+Yönelim
+Dosya Sonu
+Kısa Ad
+Kısa Tam Yol
+Şifreleme Durumu
+Sabit Bağlantı Dosya Adları
+İndeks Türü
+Sürücü Türü
+İkili Türü
+Düzenli  İfade Eşleşmesi 0
+Düzenli  İfade Eşleşmesi 1
+Düzenli  İfade Eşleşmesi 2
+Düzenli  İfade Eşleşmesi 3
+Düzenli  İfade Eşleşmesi 4
+Düzenli  İfade Eşleşmesi 5
+Düzenli  İfade Eşleşmesi 6
+Düzenli  İfade Eşleşmesi 7
+Düzenli  İfade Eşleşmesi 8
+Düzenli  İfade Eşleşmesi 9
+Kardeş Sayısı
+Kardeş Klasör Sayısı
+Kardeş Dosya Sayısı
+İndeks Numarası
+Kısayol Hedefi
+Geçmiş Tarih
+Arama Cezası Alma
+Yapımcı Notu
+İlgili Ses Dosyası
+Pozlama Hızı
+Eşitleme  için Kod Dönüştürme
+Büyük/Küçük Harfe Duyarlı Dizin
+İndekslendiği Tarih
+Ad Sıklığı
+Boyut Sıklığı
+Uzantı Sıklığı
+Düzenli  İfade Eşleşmesi 1-9
+URL
+Tam Yol
+Ana Dosya Kimliği
+SHA-512
+SHA-384
+CRC-64
+İlk Bayt
+İlk 2 Bayt
+İlk 4 Bayt
+İlk 8 Bayt
+İlk 16 Bayt
+İlk 32 Bayt
+İlk 64 Bayt
+İlk 128 Bayt
+Son Bayt
+Son 2 Bayt
+Son 4 Bayt
+Son 8 Bayt
+Son 16 Bayt
+Son 32 Bayt
+Son 64 Bayt
+Son 128 Bayt
+Bayt Sırası İşareti
+Birim Etiketi
+Dosya Listesi Tam Yol
+Görüntüleme Tam Yolu
+Ayrıştırma Adı
+Ayrıştırma Tam Yolu
+Kök
+Kabuk Öznitelikleri
+Klasör
+Geçerli UTF-8
+Kök Uzunluğu
+Uzantı Uzunluğu
+Yol Uzunluğu
+Değiştirilme Tarihi Saati
+Oluşturulma Tarihi Saati
+Erişim Tarihi Saati
+Değiştirilme Tarihi Günü
+Oluşturulma Tarihi Günü
+Erişim Tarihi Günü
+Ana Klasör Adı
+Yeniden Ayrıştırma Hedefi
+En Alt Sayısı
+En Alt Klasör Sayısı
+En Alt Dosya Sayısı
+Simge
+Küçük Resim
+İçerik
+-
+İ&statistikler
+İndeks istatistiklerini gösterir.
+İstatistikler
+OR yeni satırlarıyla yapıştır
+&Sütunu Kaldır
+&Bul...
+Dosya adlarındaki metni bulur.
+Öncekini Bul
+&Uygula
+&Sonrakini Bul
+Şu anki bulma ölçütüyle eşleşen sonraki dosya veya klasörü bulur.
+Arama Sütunu Değeri
+Varsayılan gösterme ayarını kullanır.
+Şuna &Git...
+Belirli bir dosya veya klasör numarasına gider.
+Gelişmiş &Sırala...
+Birincil, ikincil ve üçüncül sıralama düzenlerini seçebileceğiniz gelişmiş sıralama ileti penceresini göster.
+Özellikler
+es: URL'lerden "Everything"i açar.\nBelirsiz = kısmen yüklü.
+Menü Çubuğu
+Ana menü çubuğunu gösterir veya gizler. Eğer gizlenmişse, araç çubuğuna veya başlık çubuğuna sağ tıklanarak geri yüklenebilir.
+&TSV olarak Kopyala
+TXT Sekmesiyle Ayrılmış Değerler
+T&ema
+Bu pencerenin temasını değiştirmek için komutlar içerir.
+K&ullanıcı Varsayılanı
+Sistemin varsayılan temasını kullanır.
+&Standart
+Standart temayı kullanır.
+&Koyu
+Koyu temayı kullanır.
+İnd&eks
+İndekslerle çalışmak için komutları içerir.
+Süzgeç Bul...
+Sonraki Süzgeç
+Önceki Süzgeç
+FAT
+Ağ Sürücüleri
+Bu klasörü kalıcı olarak silmek istediğinize emin misiniz?\n\n{{FILENAME}}
+Everything Özellikleri
+Ses
+İçerik
+Belge
+Exif
+Dosya
+ID3
+İndeks
+IPTC
+Resim
+Program
+Arama
+Kısayol
+Görüntü
+Birim
+Vorbis Açıklaması
+XMP
+Windows Özellik Sistemi
+Dosya &Zamanını Ayarla...
+Seçilen dosya(lar) için değiştirilme tarihi, oluşturulma tarihi ve/veya erişilen tarih bilgilerini ayarlar.
+Gerçek alanı yapıştır
+Ağ İndeksleri
+&Geri Al
+Taşımayı &Geri Al
+Kopyalamayı &Geri Al
+Silmeyi &Geri Al
+Yeniden Adlandırmayı &Geri Al
+Önceki dosya eylemini geri alır.
+{{OLD_FILENAME}} dosyasının {{NEW_PATH}} konumuna taşınmasını geri alır
+{{OLD_FILENAME}} dosyasının kopyasını {{NEW_PATH}} konumuna geri alır
+{{FILENAME}} dosyasının silinmesini geri alır
+{{OLD_FILENAME}} dosyasının {{NEW_FILENAME}} olarak yeniden adlandırılmasını geri alır
+&Yinele
+Taşımayı &Yinele
+Kopyalamayı &Yinele
+Silmeyi &Yinele
+Yen.Adlandırmayı &Yinele
+Önceki dosya eylemini yineler.
+{{NEW_FILENAME}} dosyasının {{OLD_PATH}} konumuna taşınmasını yeniler
+{{NEW_FILENAME}} dosyasının {{OLD_PATH}} konumuna kopyalanmasını yeniler
+{{FILENAME}} dosyasının silinmesini yeniler
+{{NEW_FILENAME}} dosyasının {{OLD_FILENAME}} adına yeniden adlandırmasını yineler
+Geri Alma &Geçmişi...
+Tüm geri alma geçmişini gösterir ve isteğe bağlı olarak birden çok eylemi geri alır.
+Telif hakkı © {{YEAR}} voidtools
+İndeks &Günlüğü...
+İndeksteki tüm değişiklikleri gösterir.
+S&onuç Çıkarmaları Etkinleştir
+Çıkarılan dosya ve klasörleri arama sonuçlarından gizler.
+Sonuç Çıkar&maları Temizle
+Rasgele
+İçerik
+Bölmeyi Kapat
+İndeksleri &Güncelle
+Değişiklikler için indeksleri izler ve sonuçları günceller.
+Güncellemeleri &Duraklat
+Değişiklikler için indeksleri izlemeye devam eder ve sonuçları sadece duraklatılmadığında günceller.
+Güncellemeyi D&urdur
+Değişiklikler için indeksleri izlemeyi durdurur. FAT birimlerinde, ağ sürücülerinde ve klasör indekslerinde yapılan değişiklikler durdurulduğunda gözden kaçabilir.
+İndekslenmiş Özellikleri Gü&ncelle
+Özellikleri diskten okur.
+Özellik İnde&kslemeyi Duraklat
+Diskten özellikleri okumayı durdurur.
+&Diğer...
+Sıralamak için bir özellik seçer.
+Dosyaları ve Klasörleri &Karıştır
+Dosyaları ve klasörleri birlikte sıralar.
+{{NAME}} &Kopyalarını Bul
+Eklentiler
+V&urgu rengi:
+Bu öğeyi vurgulamak için bir vurgu rengi tanımlar.
+B
+Kaynak Değiştirme Tarihi
+ANSI İçerik
+UTF-8 İçerik
+UTF-16 İçerik
+UTF-16BE İçerik
+Metin/Düz İçerik
+Ö&lçek:
+Pencerelerin, denetimlerin ve yazı tiplerinin boyutu.\nYeniden başlatma gerekir.
+%
+(&Varsayılan göstermeyi kullan)
+Çıkar
+Şu anki seçimi sonuç çıkarma listesine ekler.
+Uzantıyı Çıkar
+Şu anda seçili olan dosyanın uzantısını sonuç çıkarma listesine ekler.
+Sonuç Çıkarmayı Kaldır
+Şu anki seçimi sonuç çıkarma listesinden kaldırır.
+Üstveri
+Dosya
+İndeks
+İçerik
+Birim
+Sonuç Çıkar&maları Düzenle...
+Sonuç çıkarma listesini yönetir.
+Arama
+Özellik Sistemi
+&Yeniden Tara
+FAT birimlerini, ağ sürücülerini ve klasör indekslerini yeniden taramak için komutlar içerir.
+Tümünü Yeniden Tara
+Tüm FAT birimlerini, ağ sürücülerini ve klasör indekslerini yeniden tarar.
+Önizleme
+Windows'a oturum açtığınızda "Everything" otomatik olarak çalıştırılır.\nİşaretlenmemiş = etkisizleştirildi.\nOnay kutusu işaretlenmiş = etkinleştirildi.\nBelirsiz = kısmen yüklü.
+Yeni Öğe
+Yeni Öğe Üst Klasörü
+Seç
+Şu öğeyi seç: {{FILENAME}}
+Seçimi Değiştir
+Seçimi Kaldır
+Sütun Değerini Kopyala
+{{PROPERTY}} özelliğini şu dosyadan kopyala: {{FILENAME}}
+Aç: {{FILENAME}}
+{{NAME}} için arar.
+Keşfet: {{FILENAME}}
+{{NAME}} dosyasını şu dosyada ara: {{FILENAME}}
+Adı kopyala: {{FILENAME}}
+Yolu kopyala: {{FILENAME}}
+Tam yolu kopyala: {{FILENAME}}
+Çıkar: {{FILENAME}}
+Uzantıyı çıkar: {{EXTENSION}}
+Öğeyi kes: {{FILENAME}}
+Öğeyi kopyala: {{FILENAME}}
+İçine yapıştır: {{FILENAME}}
+Sil: {{FILENAME}}
+Yeniden adlandır: {{FILENAME}}
+Şunun için özellikleri görüntüle: {{FILENAME}}
+Ağ Sürücüsü
+Gelişmiş Yeniden Adlan&dır...
+Birden çok dosyayı yeniden adlandırır.
+Son Dosya Listeleri
+En son açılmış bir dosya listesini açar.
+Süzgeç Çubuğunu S&ola Taşı
+Süzgeç Çubuğunu &Sağa Taşı
+Ayarları İçe ve Dışa &Aktar...
+Ayarları yedekler, geri yükler veya sıfırlar.
+Arama Geçmişini Bul...
+Önceki bir aramayı bulur ve geri yükler.
+Yer İşaretini Bul...
+Sonraki Yer İşareti
+Önceki Yer İşareti
+Sonraki Sütuna Odaklan
+Önceki Sütuna Odaklan
+Kimlik
+Tarih
+Eylem
+Ad
+Yol
+Yeni Ad
+Yeni Yol
+Boyut
+Değiştirilme Tarihi
+Oluşturulma Tarihi
+Erişim Tarihi
+Öznitelikler
+Ana Değiştirilme Tarihi
+Yeni Ana Değiştirilme Tarihi
+Çalıştı&rma Geçmişi...
+Everything'de açılan dosya ve klasörlerin geçmişini düzenler.
+He&men yeni arama sekmelerine geç
+Yeni bir sekmede bir arama açarken, hemen o sekmeye geçer.
+Menü
+Araç Çubuğu
+Ara Düzenleme
+Süzgeç Çubuğu
+Başlık
+Sonuç Listesi
+Durum Çubuğu
+Önizleme
+&Hata Ayıklama
+Everything'de hata ayıklamak için komutlar içerir.
+En Yeni Sütun Değerini Kopyala
+{{PROPERTY}} öğesini panoya kopyalar.
+Hata ayıklama konsolunu gösterir veya gizler.
+Önceki Öğe
+Sonraki Öğe
+Önceki Öğeye Odaklan
+Sonraki Öğeye Odaklan
+Önceki Öğe Genişletme
+Sonraki Öğe Genişletme
+Önceki Öğe Genişletmeye Odaklan
+Sonraki Öğe Genişletmeye Odaklan
+Yolu Tırnaklarla Kopyala
+Tam Yolu Tırnaklarla Kopyala
+Kimden
+Kime
+Alınma Tarihi
+Gönderilme Tarihi
+Kapsayıcı Dosya Adları
+Kapsayıcı Dosya Sayısı
+"Everything" dosya listelerini (EFU dosyaları) "Everything" ile ilişkilendirir.\nİşaretlenmemiş = yüklü değil.\nOnay kutusu işaretlenmiş = yüklü.\nBelirsiz = kısmen yüklü.
+Boş
+&Klasörler
+Klasörler kenar çubuğunu gösterir veya gizler.
+Özel Özellik 0
+Özel Özellik 1
+Özel Özellik 2
+Özel Özellik 3
+Özel Özellik 4
+Özel Özellik 5
+Özel Özellik 6
+Özel Özellik 7
+Özel Özellik 8
+Özel Özellik 9
+Ayrılmış Boyutu
+SFV CRC-32
+Sidecar MD5
+Sidecar SHA-1
+Sidecar SHA-256
+SFV Geçişi
+Sidecar MD5 Geçişi
+Sidecar SHA-1 Geçişi
+Sidecar SHA-256 Geçişi
+Alternatif Veri Akışı ANSI
+Alternatif Veri Akışı UTF-8
+Alternatif Veri Akışı UTF-16
+Alternatif Veri Akışı UTF-16BE
+Alternatif Veri Akışı Text/Plain
+Alternatif Veri Akışı Hex
+Algılandığı Türü
+İçerik Türü
+Açan
+Hedef Makine
+{{VOLUME}} üzerinde USN Günlüğü oluşturulamıyor\n\nHata {{ERROR}}
+{{VOLUME}} üzerindeki USN Günlüğü silinemiyor\n\nHata {{ERROR}}
+Everything İçinde Ara
+Everything'de Yolu Ara
+Klasörler Kenar Çubuğu
+Süzgeçler Kenar Çubuğu
+Yer İşaretleri Kenar Çubuğu
+&Pencere
+Sonraki Çerçeve
+Önceki Çerçeve
+Tam Yolu İleri Eğik Çizgilerle Kopyala
+Süzg&eç Çubuğu
+&Süzgeçler
+Süzgeç kenar çubuğunu gösterir veya gizler.
+Sidecar SHA-512
+Sidecar SHA-512 Geçişi
+(Varsayılan)
+Üst Klasör
+Önizleme
+Ana Klasör Yolu
+İlk 256 Bayt
+İlk 512 Bayt
+Son 256 Bayt
+Son 512 Bayt
+Bölme
+Çevrimiçi
+&Genişlet
+&Daralt
+Seçilen klasörü genişletir veya daraltır.
+Yukarı Kaydır
+Aşağı Kaydır
+Sola Kaydır
+Sağa Kaydır
+Sayfayı Yukarı Kaydır
+Sayfayı Aşağı Kaydır
+Sayfayı Sola Kaydır
+Sayfayı Sağa Kaydır
+{{NAME}} Ara...
+Çalıştırma Sayısını Artır
+Çalıştırma Sayısını Azalt
+Çalıştırma Sayısını Temizle
+Sütun 0
+Sütun 1
+Sütun 2
+Sütun 3
+Sütun 4
+Sütun 5
+Sütun 6
+Sütun 7
+Sütun 8
+Sütun 9
+Everything İçinde Keşfet
+Klasörler kenar çubuğunda, seçilen klasöre göz atar.
+Everything'de Yolu Keşfet
+Everything içinde keşfet: {{FILENAME}}
+uygulama/zip
+ses/flac
+ses/midi
+ses/mpeg
+ses/ogg
+ses/wav
+ses/x-ape
+resim/bmp
+resim/gif
+resim/jpeg
+resim/png
+resim/tiff
+resim/vnd.adobe.photoshop
+resim/webp
+resim/x-icon
+resim/x-pcx
+resim/x-tga
+metin/plain
+görüntü/avi
+görüntü/x-flv
+görüntü/mp4
+görüntü/x-matroska
+uygulama/x-msdownload
+uygulama/pdf
+Geçici Olarak Çıkar
+Arama penceresi kapatılıncaya kadar seçilen sonuçları geçici olarak çıkarır.
+Geçici olarak çıkar: {{FILENAME}}
+Everything'te şunun için ara: {{FILENAME}}
+Açmak Fiili İle Aç
+Uzantıyı Geçici Olarak Çıkar
+Arama penceresi kapatılıncaya kadar uzantıyı seçilen öğeden geçici olarak çıkarır.
+Üst Klasörler
+Üst klasörlerle çalışmak için komutlar içerir.
+Ad Kopyalarını Bul
+Boyut Kopyalarını Bul
+Bölmeyi Kapat
+Bölge Kimliği
+Yönlendiren URL'si
+Anamakine URL'si
+Karakter Kodlama
+İçe &Aktar...
+Dosya adlarını bir dosyadan içe aktarır.
+&Dışa Aktar...
+Dosyaların şu anki listesini bir dosyaya aktarır.
+&Aç\tEnter
+Seçilen öğeyi açar.
+Yolu Aç\tCtrl+Enter
+Seçilen öğenin bulunduğu klasörü açar.
+Ke&s\tCtrl+X
+Seçilen dosya adlarını pano için keser.
+&Kopyala\tCtrl+C
+Seçilen dosya adlarını panoya kopyalar.
+&Yapıştır\tCtrl+V
+Panodaki dosya adlarını dosya listesine yapıştırır.
+Girişi Ye&niden Adlandır\tF2
+Seçilen girişin yolunu değiştirir.
+&Araçlar
+Araç komutlarını içerir.
+&Güncelle
+Dosya listesindeki kök klasörleri yeniden tarar.
+Klasör &Boyutunu Hesapla
+Dosya listesindeki dosyalardan gelen her klasörün boyutunu hesaplar.
+K&opyaları Kaldır
+Çoğaltılmış dosya adlarını dosya listesinden kaldırır.
+Başlık
+Kök Adı
+Kullanılan Disk Boyutu
+Birim Yolu
+uygulama/x-ole-storage
+Temizle
+Sonraki Kelimeyi Sil
+Dosya Listesi Yuvası 1'i Ayarla
+Dosya Listesi Yuvası 2'yi Ayarla
+Dosya Listesi Yuvası 3'ü Ayarla
+Dosya Listesi Yuvası 4'ü Ayarla
+Dosya Listesi Yuvası 5'i Ayarla
+Dosya Listesi Yuvası 6'yı Ayarla
+Dosya Listesi Yuvası 7'yi Ayarla
+Dosya Listesi Yuvası 8'i Ayarla
+Dosya Listesi Yuvası 9'u Ayarla
+Dosya Listesi Yuvası 10'u Ayarla
+Seçilen öğe için kullanılacak yazı tipi ailesinin adını belirler.
+Seçilen öğenin yazı tipi boyutunu belirler.
+Aramayı, tüm genişletilmiş bilgileri, simgeleri ve küçük resimleri yeniler.
+Bu yer işareti açıldığında aramayı bu değere ayarlar.\nMakroya aktarılan parametreye başvurmak için $param: kullanın.\nYeni satır eklemek için Üst Karakter + Enter tuşlarını kullanın.
+Düzenli İfade Sözdizimi
+Arama Sözdizimi
+\r\nİşleticiler:\r\n\r\n\tspace\tVE\r\n\t|\tVEYA\r\n\t!\tDEĞİL\r\n\t< >\tGruplandırma\r\n\t" "\tAtlatma işleticisi karakterleri.\r\n\r\nJoker karakter eşleştirme:\r\n\r\n\t*\tHerhangi bir karakterle (\\ hariç) sıfır veya daha fazla eşleşir.\r\n\t**\tHerhangi bir karakterle sıfır veya daha fazla eşleşir.\r\n\t?\tHerhangi bir tek karakterle eşleşir (\\ hariç).\r\n\tJoker karakter kullanıldığında dosya adının tamamı eşleştirilir.\r\n\r\nKarakter varlıkları:\r\n\r\n\t&sp:\tDeğişmez boşluk ( )\r\n\t&vert:\tDeğişmez dikey çizgi (|)\r\n\t&excl:\tDeğişmez ünlem işareti (!)\r\n\t&lt:\tDeğişmez küçüktür işareti (<)\r\n\t&gt:\tDeğişmez büyüktür işareti (>)\r\n\t&quot:\tDeğişmez çift tırnak (")\r\n\t&#<n>:\tOndalık sayı cinsinden değişmez Unicode karakteri <n>.\r\n\t&#x<n>:\tOnaltılı sayı cinsinden değişmez Unicode karakteri <n>.\r\n\r\nMakrolar:\r\n\r\n\taudio:\tSes dosyalarını ara.\r\n\tzip:\tSıkıştırılmış dosyaları ara.\r\n\tdoc:\tBelge dosyalarını ara.\r\n\texe:\tYürütülebilir dosyaları ara.\r\n\timage:\tResim dosyalarını ara.\r\n\tvideo:\tVideo dosyalarını ara.\r\n\r\nDeğiştiriciler:\r\n\r\n\tbinary:\tBayt akışı olarak eşleştir, \\\\ = \\ \\xff = onaltılık bayt.\r\n\tcase:\tBüyük/küçük harfi eşleştir.\r\n\tdiacritics:\tAksan işaretlerini eşleştir.\r\n\tendwith:\tDosya adının sonunu veya özelliğini eşleştir.\r\n\tfile:\tSadece dosyaları eşleştir.\r\n\tfolder:\tSadece klasörleri eşleştir.\r\n\thex:\tÇift onaltılık karakterleri bayta dönüştür.\r\n\thighlight:\tArama terimini vurgula.\r\n\tignorepunc:\tDosya adı veya özellikte noktalama işaretlerini yoksay.\r\n\tignorews:\tDosya adı veya özellikte boşlukları yoksay.\r\n\tlen:\tDosya adının veya özelliğin uzunluğunu UTF-16 karakterleri olarak eşleştir.\r\n\tfromdisk:\tÖzellikleri ve içeriği diskten ara.\r\n\ttonumber:\tKarşılaştırma için metni sayıya dönüştür.\r\n\tpath:\tTam yolu eşleştir.\r\n\tprefix:\tBir kelimenin başlangıcını eşleştir.\r\n\tregex:\tDüzenli ifadeleri etkinleştir.\r\n\tstartwith:\tDosya adının veya özelliğinin başlangıcıyla eşleştir.\r\n\tsuffix:\tBir kelimenin sonunu eşleştir.\r\n\ttostring:\tKarşılaştırma için özelliği görüntüleme dizgisine dönüştür.\r\n\twhole:\tDosya adının veya özelliğinin tamamını eşleştir.\r\n\tww:\tSadece bütün kelimeleri eşleştir.\r\n\twildcards:\tİçerik joker karakterlerini etkinleştir.\r\n\tÖnek içermeyen bir değiştiriciyi etkisizleştirin.\r\n\tDeğiştiriciler arama işlevleriyle birleştirilebilir ve kullanılabilir.\r\n\tGenel olarak etkinleştirmek için bir değiştiricinin önüne ? koyun.\r\n\r\njoker karakterler: arama değiştirici sözdizimi:\r\n\r\n\t*\tHerhangi bir karakterle sıfır veya daha fazlasını eşleşir.\r\n\t?\tHerhangi bir tek karakterle eşleşir.\r\n\t#\tHerhangi bir tek rakamla (0-9) eşleşir.\r\n\t[ ]\tKümede belirtilen karakterlerden herhangi biriyle eşleşir.\r\n\t[! ]\tKümede belirtilmeyen herhangi bir karakterle eşleşir.\r\n\t\\\tArdındaki karakteri atlatır.\r\n\r\nİşlevler:\r\n\r\n\talbum:\tAlbüm özelliğinin belirtilen metni içerdiği ortam dosyalarını ara.\r\n\tartist:\tSanatçı özelliğinin belirtilen metni içerdiği ortam dosyalarını ara.\r\n\tattrib:\tÖzniteliklerin belirtilen tüm işaretleri içerdiği dosya ve klasörleri ara.\r\n\tbitdepth:\tBit derinliği özelliğinin belirtilen sayıyla eşleştiği ortam dosyalarını ara.\r\n\tchild:\tAlt dosya adının belirtilen metni içerdiği klasörleri ara.\r\n\tchild-count:\tAlt klasör ve dosya sayısının belirtilen sayıyla eşleştiği klasörleri ara.\r\n\tchild-file-count:\tDosya sayısının belirtilen sayıyla eşleştiği klasörleri ara.\r\n\tchild-folder-count:\tAlt klasör sayısının belirtilen sayıyla eşleştiği klasörleri ara.\r\n\tcomment:\tYorum özelliğinin belirtilen metni içerdiği medya dosyalarını ara.\r\n\tcontent:\tİçeriğin belirtilen metni içerdiği dosyaları ara.\r\n\tcount:\tSonuç sayısını belirtilen sayıyla sınırla.\r\n\tdc:\tOluşturulma tarihinin belirtilen tarihle eşleştiği dosya ve klasörleri ara.\r\n\tdepth:\tÜst öğe sayısının belirtilen sayıyla eşleştiği dosya ve klasörleri ara.\r\n\tdm:\tDeğiştirilme tarihinin belirtilen tarihle eşleştiği dosya ve klasörleri ara.\r\n\tdupe:\tBelirtilen özellik türünün değerlerinin kopyalandığı dosya ve klasörleri ara.\r\n\tempty:\tAlt klasör ve dosya sayısının sıfır olduğu klasörleri ara.\r\n\text:\tUzantının belirtilen noktalı virgülle ayrılmış listede olduğu dosyaları ara.\r\n\tfilelist:\tDosya adının belirtilen noktalı virgülle ayrılmış listede olduğu dosya ve klasörleri ara.\r\n\tfilelist-filename:\tSahip olunan dosya listesinin dosya adının belirtilen metni içerdiği dosya ve klasörleri ara.\r\n\tfrn:\tDosya Başvuru Numarasının belirtilen numarayla eşleştiği dosya ve klasörleri ara.\r\n\tgenre:\tTür özelliğinin belirtilen metni içerdiği ortam dosyalarını ara.\r\n\theight:\tYükseklik özelliğinin piksel olarak belirtilen sayıyla eşleştiği ortam dosyalarını ara.\r\n\tindex-type:\tİndeks türü özelliğinin belirtilen metni içerdiği dosya ve klasörleri ara.\r\n\tlength:\tUzunluk özelliğinin belirtilen süre ile eşleştiği ortam dosyalarını ara.\r\n\tname:\tAd bölümünün belirtilen metni içerdiği dosya ve klasörleri ara.\r\n\torientation:\tEn boy oranı özelliğinin yatay veya dikey olduğu ortam dosyalarını ara.\r\n\tparent:\tÜst öğenin belirtilen yolla eşleştiği dosya ve klasörleri ara.\r\n\tpath-part:\tYol bölümünün belirtilen metni içerdiği dosya ve klasörleri ara.\r\n\troot:\tÜst klasörü olmayan dosya ve klasörleri ara.\r\n\trun-count:\tÇalıştırma sayısı özelliğinin belirtilen sayıyla eşleştiği dosya ve klasörleri ara.\r\n\tsi:\tBelirtilen gelişmiş sorgu sözdizimine sahip sistem indeksini ara.\r\n\tsize:\tBoyutun belirtilen bayt sayısıyla eşleştiği dosya ve klasörleri ara.\r\n\tstar-rating:\tDerecelendirme özelliğinin belirtilen değerle (1-5) eşleştiği ortam dosyalarını ara.\r\n\tstem:\tUzantısı olmayan adın belirtilen metni içerdiği dosya ve klasörleri ara.\r\n\ttag:\tEtiket özelliğinin belirtilen metni içerdiği ortam dosyalarını ara.\r\n\ttitle:\tBaşlık özelliğinin belirtilen metni içerdiği ortam dosyalarını ara.\r\n\ttrack:\tİz özelliğinin belirtilen metni içerdiği ortam dosyalarını ara.\r\n\ttype:\tTürün belirtilen metinle eşleştiği dosya ve klasörleri ara.\r\n\twidth:\tGenişlik özelliğinin piksel olarak belirtilen sayıyla eşleştiği ortam dosyalarını ara.\r\n\r\nİşlev Sözdizimi:\r\n\r\n\tfunction:value\tBelirtilen ayrıntı düzeyi dahilindeki değere eşittir.\r\n\tfunction:<=value\tDeğerden küçük veya ona v.\r\n\tfunction:<value\tDeğerden küçüktür.\r\n\tfunction:=value\tTam olarak değere eşittir.\r\n\tfunction:==value\tTam olarak değere eşittir.\r\n\tfunction:>value\tDeğerden büyüktür.\r\n\tfunction:>=value\tDeğerden büyüktür veya değere eşittir.\r\n\tfunction:!=value\tDeğere eşit değildir.\r\n\tfunction:!value\tBelirtilen ayrıntı düzeyine sahip değere eşit değildir.\r\n\tfunction:start..end\tBaştan sona (dahil) değer aralığındadır.\r\n\tfunction:start-end\tBaştan sona (dahil) değer aralığındadır.\r\n\tfunction:<değ1 değ2>\tdeğ1 VE değ2 ile eşleşir\r\n\tfunction:<değ1 | değ2>\tdeğ1 VEYA değ2 ile eşleşir\r\n\tfunction:değ1;değ2\tdeğ1 VEYA değ2 ile eşleşir\r\n\r\nBoyut Sözdizimi:\r\n\r\n\tsize[kb|mb|gb]\r\n\r\nBoyut Sabitleri:\r\n\r\n\tempty\t0 bayt\r\n\ttiny\t0 KB < boyut <= 10 KB\r\n\tsmall\t10 KB < boyut <= 100 KB\r\n\tmedium\t100 KB < boyut <= 1 MB\r\n\tlarge\t1 MB < boyut <= 16 MB\r\n\thuge\t16 MB < boyut <= 128 MB\r\n\tgigantic\tboyut > 128 MB\r\n\tunknown\r\n\r\nSüre Sözdizimi:\r\n\r\n\t[[[GG:]SS:]DD:]SS[.sss]\r\n\t[<n><g|gun|gun>][<n><s|saat|saat>][<n><d|dak|dak|dakika|dakika>][<n><s|san|san|saniye|saniye>]\r\n\tP[n]Y[n]A[n]GT[n]S[n]D[n]S\r\n\tP[n]H\r\n\tPYYYYAAGGTssaass\r\n\tP[YYYY]-[AA]-[GG]T[ss]:[dd]:[ss]\r\n\r\nSüre Sabitleri:\r\n\r\n\tvery-short\t1 dakikadan az.\r\n\tshort\t1 - 5 dakika.\r\n\tmedium\t5 - 30 dakika.\r\n\tlong\t30 - 60 dakika.\r\n\tvery-long\t60 dakikadan fazla.\r\n\tunknown\r\n\r\nTarih Sözdizimi:\r\n\r\n\tyıl\r\n\tyerel ayarlara bağlı olarak ay/yıl veya yıl/ay\r\n\tYerel ayarlara bağlı olarak gün/ay/yıl, ay/gün/yıl veya yıl/ay/gün\r\n\tYYYY[-AA[-GG[Tss[:dd[:ss[.sss]]]]]]\r\n\tYYYYAAGG[Tss[dd[ss[.sss]]]]]\r\n\tYYAAGG\r\n\tDOSYA ZAMANI (>99999999)\r\n\r\nTarih Sabitleri:\r\n\r\n\tbugün\r\n\tdün\r\n\t<son|şu anki|bu|gelecek|sonraki><yıl|ay|hafta>\r\n\t<son|gelecek|sonraki><x><yıl|ay|hafta|gün|saat|dakika|dak|saniye|san>\r\n\tgeçmiş<yıl|ay|hafta|gün|saat|dakika|dak|saniye|san>\r\n\t<önc|önceki><yıl|ay|hafta>\r\n\tocak|şubat|mart|nisan|mayıs|haziran|temmuz|ağustos|eylül|ekim|kasım|aralık\r\n\toca|şub|mar|nis|may|haz|tem|ağu|eyl|eki|kas|ara\r\n\tpazar|pazartesi|salı|çarşamba|perşembe|cuma|cumartesi\r\n\tpaz|pts|sal|çar|per|cum|cts\r\n\tmtd|ytd\r\n\tunknown\r\n\r\nÖznitelik Sabitleri:\r\n\r\n\tA\tArşiv\r\n\tC\tSıkıştırılmış\r\n\tD\tDizin\r\n\tE\tŞifrelenmiş\r\n\tH\tGizli\r\n\tI\tİçerik indekslenmedi\r\n\tL\tYeniden ayrıştırma noktası\r\n\tM\tVeri erişiminde geri çağırma\r\n\tN\tNormal\r\n\tO\tÇevrimdışı\r\n\tP\tSabitlendi\r\n\tR\tSalt okunur\r\n\tS\tSistem\r\n\tT\tGeçici\r\n\tU\tSabitleme kaldırıldı\r\n\tV\tBütünlük akışı\r\n\tX\tArındırma verisi yok\r\n\r\nDosya adı parçaları:\r\n\r\n\tFull Path\tC:\\klasör\\dosya.txt\r\n\tName\tdosya.txt\r\n\tPath\tC:\\klasör\r\n\tStem\tdosya\r\n\tExtension\ttxt\r\n\r\nÖrnekler:\r\n\r\n\tc:\tC: sürücüsündeki dosya ve klasörleri ara.\r\n\td:|e:\tD: VEYA E: sürücüsündeki dosya ve klasörleri ara.\r\n\t!f:\tF: sürücüsünde OLMAYAN dosya ve klasörleri ara.\r\n\t\\downloads\tİndirilenler klasöründeki dosya ve klasörleri ara.\r\n\t!\\appdata\tAppdata klasöründe OLMAYAN dosya ve klasörleri ara.\r\n\tc:\\windows\\\tC:\\Windows içinde dosya ve klasörleri ara.\r\n\t"c:\\Program Files\\"\tC:\\Program Files içinde dosya ve klasörleri ara.\r\n\tsize:>1gb\tBoyutu 1 GB'tan büyük olan dosya ve klasörleri ara.\r\n\tsize:10mb..50mb\tBoyutu 10 MB ile 50 MB arasında olan dosya ve klasörleri ara.\r\n\tsize:<1mb\tBoyutu 1 MB'tan küçük olan dosya ve klasörleri ara.\r\n\tdm:today\tDeğiştirilme tarihinin bugün olduğu dosya ve klasörleri ara.\r\n\tdm:>2022\tDeğiştirilme tarihinin 2022'den sonra olduğu dosya ve klasörleri ara.\r\n\tdm:2021-07..2022-06\tDeğiştirilme tarihinin Temmuz 2021 ile Haziran 2022 arasında olduğu dosya ve klasörleri ara.\r\n\tdm:<2020\tDeğiştirilme tarihinin 2020'den önce olduğu dosya ve klasörleri ara.\r\n\t*.mp3\tMP3 dosyalarını ara.\r\n\text:jpg;png\tUzantının jpg veya png ile eşleştiği dosyaları ara.\r\n\tattrib:h\tÖzniteliklerin gizli işareti içerdiği dosya ve klasörleri ara.\r\n\tlength:>1hour\tUzunluğu 1 saatten uzun olan ortam dosyalarını ara.\r\n\tlength:10mins..30mins\tUzunluğu 10 dakika ile 30 dakika arasında olan ortam dosyalarını ara.\r\n\tlength:<1min\tUzunluğu 1 dakikadan kısa olan ortam dosyalarını ara.\r\n\tcontent:abc\tİçeriğin abc içerdiği dosyaları ara.\r\n\tcontent:<abc 123>\tİçeriğin abc VE 123 içerdiği dosyaları ara.\r\n\tregex:content:^foo\tİçeriğin foo ile başladığı dosyaları ara.\r\n
+Komut Satırı Seçenekleri
+\r\nSözdizimi:\r\n\tEverything.exe [dosyaadı] [-seçenekler]\r\n\r\ndosyaadı:\r\n\tBelirtilen dosya veya klasörü ara.\r\n\r\n\r\n\r\nArama:\r\n\r\n\t-basename <yol>\r\n\t\tBelirtilen yoldan temel adı (uzantı dahil) ara.\r\n\r\n\t-bookmark <name>\r\n\t\tBir yer işareti aç.\r\n\r\n\t-case\r\n\t-no-case\r\n\t\tBüyük/küçük harf eşleşmesini etkinleştir veya etkisizleştir.\r\n\r\n\t-diacritics\r\n\t-no-diacritics\r\n\t\tAksanlar eşleşmesini etkinleştir veya etkisizleştir.\r\n\r\n\t-explore <yol-listesi>\r\n\t\tKlasör kenar çubuğu seçimini, belirtilen noktalı virgülle (;) ayrılmış yol listesine ayarla.\r\n\r\n\t-explore-expand\r\n\t\tŞunlarla birleşir: -explore veya -explore-path\r\n\t\tKlasör kenar çubuğunda keşfedilen öğeyi genişlet.\r\n\r\n\t-explore-sub-folders\r\n\t-no-explore-sub-folders\r\n\t\tŞunlarla birleşir: -explore veya -explore-path\r\n\t\tKlasör kenar çubuğunda alt klasörleri aramayı etkinleştir veya etkisizleştir.\r\n\r\n\t-extension <dosyaadı>\r\n\t\tBelirtilen dosya adından aynı uzantıya sahip dosyaları ara.\r\n\r\n\t-filename <dosyaadı>\r\n\t\tBir dosya veya klasörü ara.\r\n\r\n\t-filter <ad>\r\n\t\tBir arama süzgeci seç.\r\n\r\n\t-home\r\n\t\tAna aramayı aç.\r\n\r\n\t-ignore-punctuation\r\n\t-no-ignore-punctuation\r\n\t\tDosya adlarındaki noktalama işaretlerini eşleştir veya yoksay.\r\n\r\n\t-ignore-white-space\r\n\t-no-ignore-white-space\r\n\t\tDosya adlarındaki boşlukları eşleştir veya yoksay.\r\n\r\n\t-local\r\n\t\tYerel veritabanını yükle.\r\n\r\n\t-match-path\r\n\t-no-match-path\r\n\t\tTam yolu veya yalnızca adı eşleştir.\r\n\r\n\t-omit-results\r\n\t-no-omit-results\r\n\t\tSonuç çıkarmaları etkinleştir veya etkisizleştir.\r\n\r\n\t-path <yol>\r\n\t-p <yol>\r\n\t\tBir yol ara.\r\n\r\n\t-path-part <dosyaadı>\r\n\t\tBelirtilen dosya adından yol bölümünü ara.\r\n\r\n\t-parent <yol>\r\n\t\tDosyaları ve klasörleri doğrudan belirtilen klasörde ara.\r\n\r\n\t-prefix\r\n\t-no-prefix\r\n\t\tKelimelerin başlangıcını eşleştir.\r\n\r\n\t-regex\r\n\t-no-regex\r\n\t\tDüzenli ifadeleri etkinleştir.\r\n\r\n\t-search <metin>\r\n\t-s <metin>\r\n\t\tAramayı ayarla.\r\n\r\n\t-search* ...\r\n\t-s* ...\r\n\t\tKalan komut satırını arama olarak ayarla.\r\n\t\tKalan komut satırı değişmez olarak davranır.\r\n\r\n\t-search-file-list <dosyaadı>\r\n\t\tDosya adlarının listesi için belirtilen metin dosyasını ara.\r\n\r\n\t-stem <dosyaadı>\r\n\t\tBelirtilen dosya adından kökü ara.\r\n\r\n\t-suffix\r\n\t-no-suffix\r\n\t\tKelimelerin sonunu eşleştir.\r\n\r\n\t-temp-omit-results\r\n\t-no-temp-omit-results\r\n\t\tGeçici sonuç çıkarmaları etkinleştir veya etkisizleştir.\r\n\r\n\t-whole-words\r\n\t-ww\r\n\t-no-whole-words\r\n\t-no-ww\r\n\t\tBütün kelimelerle eşleşmeyi etkinleştir veya etkisizleştir.\r\n\r\n\t-url <[es:]arama>\r\n\t\tAramayı bir es: URL'sinden ayarla.\r\n\r\n\r\n\r\nSonuçlar:\r\n\r\n\t-columns <özellik-listesi>\r\n\t-add-columns <özellik-listesi>\r\n\t-remove-columns <özellik-listesi>\r\n\t\tBelirtilen noktalı virgülle (;) ayrılmış sütun listesini ayarla, ekle veya kaldır.\r\n\r\n\t-details\r\n\t\tSonuçları ayrıntılı görünümde göster.\r\n\r\n\t-select <dosyaadı>\r\n\t\tBelirtilen sonuca odaklan ve seç.\r\n\r\n\t-select-bottom-result\r\n\t-select-last-run-result\r\n\t-select-most-run-result\r\n\t-select-top-result\r\n\t\tBelirtilen sonuca odaklan ve seç.\r\n\r\n\t-sort <ad>\r\n\t\tSıralamayı belirtilen özellik adına ayarla.\r\n\r\n\t-sort-ascending\r\n\t-sort-descending\r\n\t\tArtan veya azalan düzende sırala.\r\n\r\n\t-secondary-sort <ad>\r\n\t\tİkincil sıralamayı belirtilen özellik adına ayarla.\r\n\r\n\t-secondary-sort-ascending\r\n\t-secondary-sort-descending\r\n\t\tİkincil sıralama düzenini ayarla.\r\n\r\n\t-tertiary-sort <ad>\r\n\t\tÜçüncül sıralamayı belirtilen özellik adına ayarla.\r\n\r\n\t-tertiary-sort-ascending\r\n\t-tertiary-sort-descending\r\n\t\tÜçüncül sıralama düzenini ayarla.\r\n\r\n\t-thumbnails\r\n\t\tSonuçları küçük resim görünümünde göster.\r\n\r\n\t-thumbnail-size <boyut>\r\n\t\tKüçük resimlerin boyutunu piksel olarak belirle.\r\n\r\n\r\n\r\nPencere:\r\n\r\n\t-bookmarks-sidebar\r\n\t-folders-sidebar\r\n\t-preview\r\n\t-filters-sidebar\r\n\t-no-bookmarks-sidebar\r\n\t-no-folders-sidebar\r\n\t-no-preview\r\n\t-no-filters-sidebar\r\n\t\tBelirtilen kenar çubuğunu göster veya gizle.\r\n\r\n\t-close\r\n\t\tŞu anki arama penceresini kapat.\r\n\r\n\t-close-all\r\n\t\tTüm arama pencerelerini kapat.\r\n\r\n\t-filters-bar\r\n\t-no-filters-bar\r\n\t\tSüzgeç çubuğunu göster veya gizle.\r\n\r\n\t-filter-bar-right-align\r\n\t-no-filter-bar-right-align\r\n\t\tSüzgeç çubuğunu arama düzenlemesinin solunda veya sağında göster.\r\n\r\n\t-filters-sidebar\r\n\t-no-filters-sidebar\r\n\t\tSüzgeçler kenar çubuğunu göster veya gizle.\r\n\r\n\t-focus-folders-sidebar\r\n\t-focus-result-list\r\n\t-focus-search-edit\r\n\t\tBelirtilen denetlemeye odaklan.\r\n\r\n\t-fullscreen\r\n\t-no-fullscreen\r\n\t\tArama penceresini tam ekran veya normal pencere olarak göster.\r\n\r\n\t-invert-layout\r\n\t-no-invert-layout\r\n\t\tOkuma sırasını tersine çevir.\r\n\r\n\t-maximize\r\n\t-no-maximize\r\n\t\tArama penceresini büyüt veya geri yükle.\r\n\r\n\t-menu\r\n\t-fullscreen-menu\r\n\t-no-menu\r\n\t-no-fullscreen-menu\r\n\t\tMenüyü göster veya gizle.\r\n\r\n\t-minimize\r\n\t-unminimize\r\n\t\tArama penceresini simge durumuna küçült veya simge durumuna küçültmeyi kaldır.\r\n\r\n\t-minimize-all\r\n\t-unminimize-all\r\n\t\tTüm arama pencerelerini simge durumuna küçült veya simge durumuna küçültmeyi kaldır.\r\n\r\n\t-new-window\r\n\t-no-new-window\r\n\t\tYeni bir arama penceresi oluştur veya varolan bir pencereyi yeniden kullan.\r\n\r\n\t-new-tab\r\n\t-no-new-tab\r\n\t\tYeni bir sekme oluştur veya varolan bir pencereyi yeniden kullan.\r\n\r\n\t-ontop\r\n\t-no-ontop\r\n\t\tHer zaman üstte özelliğini etkinleştir veya etkisizleştir.\r\n\r\n\t-standard-theme\r\n\t-dark-theme\r\n\t\tStandart veya koyu temayı ayarla.\r\n\r\n\t-status-bar\r\n\t-no-status-bar\r\n\t\tDurum çubuğunu göster veya gizle.\r\n\r\n\t-toggle-window\r\n\t\tŞu anki ön plan arama penceresini gizler veya arama penceresini gösterir.\r\n\r\n\t-x <x>\r\n\t-y <y>\r\n\t-width <genişlik>\r\n\t-height <yükseklik>\r\n\t\tPencere konumunu ve boyutunu ekran koordinatlarında ayarla.\r\n\r\n\t-zoom <yüzde>\r\n\t\tPencere ölçeklendirmesini belirtilen yüzdeye ayarla.\r\n\r\n\r\n\r\nVeritabanı:\r\n\r\n\t-add-exclude-folders <klasör-yolu-listesi>\r\n\t-exclude-folders <klasör-yolu-listesi>\r\n\t\tİndeks dışında tutulacak klasör yollarının, belirtilen noktalı virgülle (;) ayrılmış listesini ekle veya ayarla.\r\n\r\n\t-add-filelists <dosyalistesi-dosyaadı-listesi>\r\n\t-filelists <dosyalistesi-dosyaadı-listesi>\r\n\t\tBelirtilen noktalı virgülle (;) ayrılmış dosya listeleri listesini indekse ekle veya ayarla.\r\n\r\n\t-add-folders <klasör-yolu-listesi>\r\n\t-folders <klasör-listesi>\r\n\t\tBelirtilen noktalı virgülle (;) ayrılmış klasör listesini indekse ekle veya ayarla.\r\n\r\n\t-add-network-indexes <host-list>\r\n\t-network-indexes <host-list>\r\n\t\tBelirtilen noktalı virgülle (;) ayrılmış ağ indeskleri listesini indekse ekle veya ayarla.\r\n\r\n\t-add-properties <list>\r\n\t-properties <list>\r\n\t\tBelirtilen noktalı virgülle (;) ayrılmış özellik listesini indekse ekle veya ayarla.\r\n\r\n\t-add-volumes <volume-list>\r\n\t-volumes <volume-list>\r\n\t\tBelirtilen noktalı virgülle (;) ayrılmış birim listesini indekse ekle veya ayarla.\r\n\r\n\t-db <dosyaadı>\r\n\t\tVeritabanının dosya adı.\r\n\r\n\t-load-delay <milisaniye>\r\n\t\tVeritabanı yüklenmeden önce milisaniye olarak gecikme.\r\n\r\n\t-monitor-pause\r\n\t-monitor-resume\r\n\t\tDeğişiklikler için indeskleri izle, ancak sonuçları güncelleme.\r\n\t\tDuraklatıldığında, Everything birimlerde yapılan değişiklikleri izlemeye devam edecek.\r\n\r\n\t-monitor-start\r\n\t-monitor-stop\r\n\t\tİndekslerdeki değişiklikleri izlemeyi başlat veya durdur.\r\n\t\tDurdurulduğunda bazı indekslerdeki değişiklikler kaçırılacaktır.\r\n\r\n\t-no-auto-include\r\n\t\tBirimleri otomatik olarak dahil etme.\r\n\r\n\t-no-db\r\n\t\t"Everything" veritabanı dosyasına kaydetme veya buradan yükleme.\r\n\r\n\t-read-only\r\n\t\tVeritabanını salt okunur kipte yükler.\r\n\r\n\t-reindex\r\n\t\tVeritabanını yeniden oluşturmaya zorla.\r\n\r\n\t-rescan <yol>\r\n\t\tBelirtilen yoldan FAT, ağ sürücüsü veya klasör indeksini yeniden tara.\r\n\r\n\t-rescan-all\r\n\t\tTüm FAT, ağ sürücüsü veya klasör indekslerini yeniden tara.\r\n\r\n\t-save-db\r\n\t-save-db-now\r\n\t\tVeritabanını diske kaydet.\r\n\t\tVeritabanı diske kaydedilene kadar engellemek için -save-db-now kullanın.\r\n\r\n\r\n\r\nDosya Listesi:\r\n\r\n\t-create-file-list <dosyaadı> <yol-listesi>\r\n\t\tDiskteki belirtilen noktalı virgülle ayrılmış (;) yollar listesinden bir dosya listesi oluştur.\r\n\r\n\t-create-file-list-exclude-files <liste>\r\n\t\tNoktalı virgülle (;) ayrılmış joker karakter süzgeçlerinden herhangi biriyle eşleşen dosyaları hariç tut.\r\n\r\n\t-create-file-list-exclude-folders <liste>\r\n\t\tNoktalı virgülle (;) ayrılmış joker karakter süzgeçlerinden herhangi biriyle eşleşen klasörleri hariç tut.\r\n\r\n\t-create-file-list-include-only-files <liste>\r\n\t\tSadece noktalı virgülle (;) ayrılmış joker karakter süzgeçlerinden herhangi biriyle eşleşen dosyaları dahil et.\r\n\r\n\t-create-file-list-include-only-folders <liste>\r\n\t\tSadece noktalı virgülle (;) ayrılmış joker karakter süzgeçlerinden herhangi biriyle eşleşen klasörleri dahil et.\r\n\r\n\t-create-file-list-no-files\r\n\t\tDosyaları dahil etme.\r\n\r\n\t-create-file-list-no-folders\r\n\t\tKlasörleri dahil etme.\r\n\r\n\t-create-file-list-no-subfolders\r\n\t\tAlt klasörleri geçme.\r\n\r\n\t-edit <dosyaadı>\r\n\t\tDosya listesi düzenleyicisi ile bir dosya listesi aç.\r\n\r\n\t-filelist <dosyaadı>\r\n\t\tBir dosya listesi aç.\r\n\r\n\t-filelist-editor\r\n\t\tDosya listesi düzenleyicisini göster.\r\n\r\n\r\n\r\nETP:\r\n\r\n\t-admin-server-share-links\r\n\t\tETP bağlantıları için \\\\Sunucu\\C$ bağlantılarını kullan.\r\n\r\n\t-connect <kullanıcı:parola@anamakine:b-noktası>\r\n\t\tBir ETP sunucusuna bağlan.\r\n\r\n\t-drive-links\r\n\t\tETP bağlantıları için C: bağlantılarını kullan.\r\n\r\n\t-ftp-links\r\n\t\tETP bağlantıları için ftp://anamakine/C: bağlantılarını kullan.\r\n\r\n\t-server-share-links\r\n\t\tETP bağlantıları için \\\\Sunucu\\C: bağlantılarını kullan.\r\n\r\n\r\n\r\nKurulum:\r\n\r\n\t-app-data\r\n\t-no-app-data\r\n\t\tVerileri %APPDATA%\\Everything klasöründe veya Everything.exe dosyanızla aynı konumda depola.\r\n\r\n\t-create-usn-journal <birim> <en-fazla-boyut-baytı> <ayrılacak-delta-baytı>\r\n\t\tBelirtilen birimde USN günlüğünü oluştur.\r\n\t\tBayt olarak en fazla boyutu ve delta boyutunu belirtin.\r\n\r\n\t-delete-usn-journal <birim>\r\n\t\tUSN Günlüğünü sil.\r\n\r\n\t-enable-run-as-admin\r\n\t-disable-run-as-admin\r\n\t\tYönetici olarak çalıştırmayı etkinleştir veya etkisizleştir.\r\n\r\n\t-enable-index-as-admin\r\n\t-disable-index-as-admin\r\n\t\tYönetici olarak indekslemeyi etkinleştir veya etkisizleştir.\r\n\r\n\t-enable-update-notification\r\n\t-disable-update-notification\r\n\t\tBaşlangıçta güncelleme bildirimini etkinleştir veya etkisizleştir.\r\n\r\n\t-install-client-service\r\n\t-uninstall-client-service\r\n\t\tHizmet olarak "Everything" istemcisini yükle veya kaldır.\r\n\r\n\t-install-config <dosyaadı>\r\n\t\tBelirtilen ini dosyasını yükle.\r\n\r\n\t-install-desktop-shortcut\r\n\t-uninstall-desktop-shortcut\r\n\t\tMasaüstü kısayolunu yükle veya kaldır.\r\n\r\n\t-install-efu-association\r\n\t-uninstall-efu-association\r\n\t\tEFU dosya ilişkilendirmesini yükle veya kaldır.\r\n\r\n\t-install-folder-context-menu\r\n\t-uninstall-folder-context-menu\r\n\t\tKlasör bağlam menülerini yükle veya kaldır.\r\n\r\n\t-install-language <dil-kimliği>\r\n\t\tBelirtilen dili seç.\r\n\r\n\t-install-quick-launch-shortcut\r\n\t-uninstall-quick-launch-shortcut\r\n\t\tHızlı Başlat kısayolunu yükle veya kaldır.\r\n\r\n\t-install-run-on-system-startup\r\n\t-uninstall-run-on-system-startup\r\n\t\tSistem başlangıcında "Everything"i başlat.\r\n\r\n\t-install-service\r\n\t-uninstall-service\r\n\t\t"Everything" hizmetini yükle veya kaldır.\r\n\r\n\t-install-service-pipe-name <ad>\r\n\t\t"Everything" hizmet hattı adı için belirtilen adı kullan.\r\n\r\n\t-install-service-security-descriptor\r\n\t\tHat güvenliği tanımlayıcısını belirt.\r\n\r\n\t-install-start-menu-shortcuts\r\n\t-uninstall-start-menu-shortcuts\r\n\t\tBaşlat menüsünden "Everything" kısayollarını yükle veya kaldır.\r\n\r\n\t-install-url-protocol\r\n\t-uninstall-url-protocol\r\n\t\tURL Protokolünü yükle veya kaldır.\r\n\r\n\t-setup\r\n\t\tEverything yükleyicisini çalıştır.\r\n\r\n\t-start-client-service\r\n\t-stop-client-service\r\n\t\t"Everything" istemcisi hizmetini başlat veya durdur.\r\n\r\n\t-start-service\r\n\t-stop-service\r\n\t\t"Everything" hizmetini başlat veya durdur.\r\n\r\n\t-unsetup\r\n\t\tEverything kaldırıcıyı çalıştır.\r\n\r\n\tKurulum komutları hemen geri döner.\r\n\r\n\r\n\r\nGenel:\r\n\r\n\t-?\r\n\t-help\r\n\t-h\r\n\t\tBu yardımı göster.\r\n\r\n\t-add-config\r\n\t\tBir yapılandırma dosyası yükle.\r\n\t\tBazı ayarların uygulanması için "Everything"in yeniden başlatılması gerekebilir.\r\n\r\n\t-admin\r\n\t\t"Everything"i yönetici olarak çalıştır.\r\n\r\n\t-config <dosyaadı>\r\n\t\tini dosyasının dosya adı.\r\n\r\n\t-debug\r\n\t\tHata ayıklama konsolunu göster.\r\n\r\n\t-debug-log\r\n\t\tGünlük hata ayıklama bilgilerini diske kaydet.\r\n\r\n\t-exit\r\n\t\t"Everything"den çık.\r\n\r\n\t-index-as-admin\r\n\t\tYönetici olarak ek bir indeksleme işlemi çalıştır.\r\n\r\n\t-instance <ad>\r\n\t\t"Everything" örneğinin adı.\r\n\r\n\t-language <dil-kimliği>\r\n\t\tBelirtilen dili seç.\r\n\r\n\t-rename <dosyaadı1> <...>\r\n\t-copy-to <dosyaadı1> <...>\r\n\t-move-to <dosyaadı1> <...>\r\n\t\tÇoklu dosya yeniden adlandırıcısını belirtilen dosya adlarıyla göster.\r\n\r\n\t-rename-list <dosya-listesi.txt>\r\n\t-copy-to-list <dosya-listesi.txt>\r\n\t-move-to-list <dosya-listesi.txt>\r\n\t\tÇoklu dosya yeniden adlandırıcısını, belirtilen metin/düz dosya listesindeki dosya adlarının listesiyle birlikte göster.\r\n\r\n\t-restart\r\n\t\tEverything'i yeniden başlat.\r\n\r\n\t-restore-previous-session\r\n\t\tÖnceki oturumu geri yükle.\r\n\r\n\t-restore-session <session.json>\r\n\t\tBelirtilen JSON oturum dosyasından bir oturumu geri yükle.\r\n\r\n\t-safemode\r\n\t\t"Everything"i eklentiler etkisizleştirilmiş başlat.\r\n\r\n\t-startup\r\n\t\t"Everything"i arka planda çalıştır.\r\n\r\n\t-svc\r\n\t\t"Everything" Hizmet girişi.\r\n\r\n\t-verbose\r\n\t-no-verbose\r\n\t\tSadece tüm hata ayıklama iletilerini veya temel hata ayıklama iletilerini görüntüle.\r\n\r\n\t-wait\r\n\t\tGeri dönmeden önce varolan Everything işleminden çıkmasını bekle.\r\n\t\t-exit ile birleşir\r\n\r\nKomut satırı seçeneklerinde ortadaki tireler (-) çıkarılabilir.\r\n
+Süzgeç etkin olduğunda bu metni arar.\nMakroya iletilen parametreye başvuruda bulunmak için $param: öğesini kullanın.
+"Everything" hizmetini yükler veya kaldırır.\nNTFS birimlerini standart bir kullanıcı hesabıyla indekslemek için Everything hizmeti veya yönetici indeksleme işlemi gerekir.\nEverything Hizmetini yüklerken yönetici indeksleme işlemini çalıştırmak gerekmez.\nEverything Hizmetini yüklerken yönetici olarak çalıştırmak gerekmez.\nHizmetin etkinleştirilmesi, TÜM yerel kullanıcı hesaplarının NTFS birimlerindeki tüm dosya adlarını indekslemesini sağlar.\nİşaretlenmemiş = yüklü değil.\nOnay kutusu işaretlenmiş = yüklü ve çalışıyor.\nBelirsiz = yüklü ve çalışmıyor.
+Bu bağlam menüsü öğesi için komut.\n<pathpart:filename> yol kısmını döndürür.\n<basename:filename> uzantı ile ad kısmını döndürür.\n%1 = seçilen dosya adı.
+Eski dosya adlarıyla eşleştirmek için biçimlendirir.\nBir değişken kullanıldığında dosya adının tamamı eşleştirilir.
+Otomatik algılama, ilişkilendirilmiş IFilter ile dosya içeriklerini okumaya çalışacak.\nİlişkilendirilmiş bir IFilter yoksa dosyalar metin/düz olarak değerlendirilecektir.
+iFilter İçerik
+En Fazla Alt Derinlik
+Bul Çubuğu
+&Sorun Giderme Bilgileri
+Bir sorunu çözmek için yararlı olabilecek teknik bilgileri gösterir.
+Ye&ni klasör
+Bir Dizin Yukarı
+Toplam Alt Boyut
+Satır
+Alt Oluşum Sayısı
+Yeniden İndeksleme Özellikleri
+{{NAME}} kopyala
+Birim Adı
+Sütun A
+Sütun B
+Sütun C
+Sütun D
+Sütun E
+Sütun F
+Bul ve &Seç...
+Önceki seçilene odaklan
+Sonraki seçilene odaklan
+$s?{$s - }$t$i?{ ($i)}
+Kopyaları Bul'u Temizle
+Gelişmiş
+Yeni &Sekme
+Yeni bir sekme oluşturur.
+Sekmeyi &Kapat
+Bu sekmeyi kapatır.
+Sekmeler
+Kullanıcıların bir web tarayıcısından dosyalarınızı aramasına ve erişmesine izin verin
+Kullanıcıların bir ETP/FTP istemcisi ile dosyalarınızı aramasına ve erişmesine izin verin
+Everything Sunucusu
+Uzak kullanıcıların "Everything" ile indeksinize erişmesine izin verin
+https://www.voidtools.com/everything/plugins/
+En Alt Oluşum Sayısı
+Yer İş&aretleri
+Yer işareti kenar çubuğunu gösterir veya gizler.
+Artanı Değiştir
+Seçenekler
+Nesne Kimliği
+Köken Birim Kimliği
+Köken Nesne Kimliği
+Etki Alanı Kimliği
+Klasör bağlam menülerine "Her Şeyi Ara..." seçeneğini ekler.\nİşaretlenmemiş = yüklü değil.\nOnay kutusu işaretlenmiş = yüklü.\nBelirsiz = kısmen yüklü.
+Bir süzgeç bulur ve etkinleştirir.
+Yer işaretini bulur ve açar.
+Son Sütunlar
+En Son Kaldırılan Sütunu Geri Yükle
+Özel Açık 1
+Özel Açık 2
+Özel Açık 3
+Özel Açık 4
+Özel Açık 5
+Özel Açık 6
+Özel Açık 7
+Özel Açık 8
+Özel Açık 9
+Özel Açık 10
+Özel Açık 11
+Özel Açık 12
+uygulama/vnd.rar
+uygulama/x-7z-compressed
+Sütun Değerini Kopyala
+Klasörleri Göster
+Yer İşaretlerini Göster
+Süzgeçleri Göster
+Önizlemeyi Göster
+Uzantıyı geçici olarak çıkar: {{EXTENSION}}
+Seçimi Temizle
+Geçici Sonuç Çıkarmaları &Temizle
+Süzgeç Çubuğunu Göster
+Klasör Verileri CRC-32
+Klasör Verileri CRC-64
+Klasör Verileri MD5
+Klasör Verileri SHA-1
+Klasör Verileri SHA-256
+Klasör Verileri SHA-512
+Klasör Verileri ve Adları CRC-32
+Klasör Verileri ve Adları CRC-64
+Klasör Verileri ve Adları MD5
+Klasör Verileri ve Adları SHA-1
+Klasör Verileri ve Adları SHA-256
+Klasör Verileri ve Adları SHA-512
+Klasör Adları CRC-32
+Klasör Adları CRC-64
+Klasör Adları MD5
+Klasör Adları SHA-1
+Klasör Adları SHA-256
+Klasör Adları SHA-512
+Diskten Klasör Verileri CRC-32
+Diskten Klasör Verileri CRC-64
+Diskten Klasör Verileri MD5
+Diskten Klasör Verileri SHA-1
+Diskten Klasör Verileri SHA-256
+Diskten Klasör Verileri SHA-512
+Diskten Klasör Verileri ve Adları CRC-32
+Diskten Klasör Verileri ve Adları CRC-64
+Diskten Klasör Verileri ve Adları MD5
+Diskten Klasör Verileri ve Adları SHA-1
+Diskten Klasör Verileri ve Adları SHA-256
+Diskten Klasör Verileri ve Adları SHA-512
+Diskten Klasör Adları CRC-32
+Diskten Klasör Adları CRC-64
+Diskten Klasör Adları MD5
+Diskten Klasör Adları SHA-1
+Diskten Klasör Adları SHA-256
+Diskten Klasör Adları SHA-512
+Uzun Ad
+Uzun Tam Yol
+Dijital İmza Adı
+Dijital İmza Zaman Damgası
+Alt Klasörleri Değiştir
+Ses İzi Sayısı
+Görüntü İzi Sayısı
+Altyazı İzi Sayısı
+Ağ İndeks Anamakinesi
+&Hata Raporu...
+Voidtools'a web tarayıcınızdan isimsiz bir hata raporu gönderir.
+Özelliği Kopyala
+Belirtilen özellik değerlerini şu anki seçimden panoya kopyalar.
+Orijinal Konum
+Silindiği Tarih
+Sonraki Sekme
+Önceki Sekme
+DB Everything Veritabanı
+Tüm özellikleri Sekmeyle Ayrılmış Değerler olarak kopyala
+Düzenle...
+{{COUNT}} klasöre yapıştırmak istediğinize emin misiniz?
+Durum
+Seçilen konumda dosya ve klasörleri arar.
+<TEXTJOIN:" - ",TRUE,$s,$a,$d,$f>
+&Aramaları sekmelerde aç
+Everything.exe'yi bir arama, URL veya dosya listesiyle başlatırken yeni bir sekme oluşturur.\nAramalar yeni pencereler yerine yeni bir sekmede açılır.
+M3U Winamp Çalma Listesi
+M3U8 Winamp Çalma Listesi (UTF-8)
+ileti/rfc822
+&Geçici Sonuç Çıkarmaları Etkinleştir
+Arama penceresi kapatılıncaya kadar geçici olarak çıkarılan dosya ve klasörleri arama sonuçlarından gizler.
+Vorbis Açıklaması
+QuickTime Üstverisi
+QuickTime Üstverisi
+Sütunları Sıfırla
+Önceki Oturumu Geri Yükle
+Son oturumdan aynı pencereleri ve sekmeleri yeniden açar.
+En Son Kapatılan Sekmeler
+En son kapatılan sekmeleri geri yüklemek için komutlar içerir.
+En Son Kapatılan Pencereler
+En son kapatılan pencereleri geri yüklemek için komutlar içerir.
+En Son Kapatılan Sekmeyi Geri Yükle
+En Son Kapatılan Pencereyi Geri Yükle
+Son Dosya Listelerini Temizle
+Son dosya listeleri geçmişinden tüm dosya adlarını kaldırır.
+Geçici sonuç çıkarma listesinden tüm dosya ve klasörleri kaldırır.
+&Ayrıntılı
+Tüm hata ayıklama çıktısını veya sadece temel hata ayıklama çıktısını gösterir.
+Hata Ayıklama Günlük&lemeyi Başlat
+Hata ayıklama çıktısını %TEMP%\\Everything Debug Log.txt dosyasına yazar
+Hata Ayıklama Günlüklemeyi D&urdur
+%TEMP%\\Everything Debug Log.txt dosyasına hata ayıklama çıktısı yazmayı durdurur ve bu dosyayı metin düzenleyicinizde açar.
+Ya&pılandır
+Everything ayarları dosyanızı metin düzenleyicinizde açar.
+Tüm Seçimi Kaldır
+Yeni, boş bir klasör oluşturur.
+Tüm Sekmeleri Yeniden Aç
+En son kapatılan tüm sekmeleri yeniden açar.
+Tüm Pencereleri Yeniden Aç
+En son kapatılan tüm pencereleri yeniden açar.
+Sekme 1'i Seç
+Sekme 2'yi Seç
+Sekme 3'ü Seç
+Sekme 4'ü Seç
+Sekme 5'i Seç
+Sekme 6'yı Seç
+Sekme 7'yi Seç
+Sekme 8'i Seç
+Sekme 9'u Seç
+Sekme 10'u Seç
+Resim
+Kapatılan Sekmeyi Yeniden &Aç
+Everything İçinde Ara (Yeni Pencere)
+Everything İçinde Ara (Yeni Sekme)
+Yolu Everything İçinde Ara (Yeni Pencere)
+Yolu Everything İçinde Ara (Yeni Sekme)
+Everything İçinde Keşfet (Yeni Pencere)
+Everything İçinde Keşfet (Yeni Sekme)
+Yolu Everything İçinde Keşfet (Yeni Pencere)
+Yolu Everything İçinde Keşfet (Yeni Sekme)
+Ana Klasör Boyutu
+Kök Boyutu
+JSON JavaScript Nesne Gösterimi
+HTML Web Sayfası
+Sabitleme Kaldırılmış
+Sabitlenmiş
+Veri Erişiminde Geri Çağır
+Odak Genişletmeyi Seç
+Odak Seçimini Genişletmeyi Değiştir
+{{PROPERTY}} için ara
+Kelimeyi Tamamla
+Sekmeyi Ç&oğalt
+(Boş)
+Rastgele Sonuç Seç
+İnde&ksleme işlemini yönetici olarak çalıştır
+NTFS birimlerini indekslemek ve izlemek için yönetici olarak ek bir Everything indeksleme işlemi çalıştırır.\nİndeksleme işlemini yönetici olarak çalıştırırken Everything Hizmeti gerekmez.\nİndeksleme işlemini yönetici olarak çalıştırırken yönetici olarak çalıştırmak gerekmez.
+Hiçbiri
+En fazla boyut:
+Günlüğü KB olarak bu boyuttan daha küçük tutar.\nYeni öğelere yer açmak için eski öğeler silinir.\n1 KB = 1024 bayt.
+Günlüğü etkinleştir
+Everything veritabanına değişikliklerin günlüklenmesini etkinleştirir.
+&Tema:
+Koyu ve standart bir tema arasında seçer.
+Öğ&e:
+Ayarlarını görüntülemek için bir öğe seçer.\nTüm öğeler (Varsayılan) ayarları devralır.
+Boyut &standardı:
+Boyutları ikili veya ondalık öneklerle gösterir.\nBu ayar aynı zamanda boyut aramalarını da etkileyecektir.\nJEDEC: 1 KB = 1024 bayt.\nIEC: 1 KiB = 1024 bayt.\nÖlçü: 1 kB = 1000 bayt.
+JEDEC
+IEC
+Ölçü
+MB
+ 
+Arama &gecikmesi:
+Aramanıza başlamadan önce beklenecek milisaniyeyi belirler.\n0 = Gecikme yok.
+milisaniye
+Öneki &eşleştir:
+Yeni bir arama penceresi açarken öneki eşleştirir.
+So&neki eşleştir:
+Yeni bir arama penceresi açarken soneki eşleştirir.
+Noktalama işaretini &yoksay:
+Yeni bir arama penceresi açarken dosya adlarındaki noktalama işaretini yoksayar.
+B&oşluğu yoksay:
+Yeni bir arama penceresi açarken dosya adlarındaki boşluğu yoksayar.
+Süt&unlar:
+Hangi sütunların görünür olacağını ve bunların hangi sırayla gösterileceğini seçer.
+Sütunları seç...
+Seç...
+Gelişmiş Sıralama
+Sıralama şekli
+Sonrasında
+(hiçbiri)
+Diğer...
+Artan
+Azalan
+Birincil sıralama türünü ayarlar.
+İkincil sıralama türünü ayarlar.
+Üçüncül sıralama türünü ayarlar.
+Artan veya azalan düzende sıralar.
+Geri Alma Geçmişi
+&Geri Al
+Seçilen öğeleri geri alır.
+&Ara:
+&Eylem:
+Tüm eylemler
+Sil
+Yeniden adlandır
+Taşı
+Kopyala
+Tarih
+Eylem
+Ad
+Yol
+Yeni Ad
+Yeni Yol
+Yeni Yolu &Aç
+&Yolu Aç
+Yeni Tam Yolu &Kopyala
+Tam Yolu Kop&yala
+&Sil
+Yeniden A&dlandır
+İndeks Günlüğü
+Yolu &Aç
+Şu anda seçilen öğenin konumunu açar.\nTaşınan dosyalar/klasörler için yeni yol açılır.
+&Geri Al
+Bu eylemi geri alır.\nSilinen dosyalar/klasörler geri alınamaz.
+&Sil
+Seçilen öğeleri siler.\nKalıcı olarak silmek için üst karakter tuşuna basılı tutun.
+Dışa Ak&tar...
+Değişiklikleri Virgülle Ayrılmış Değerler (CSV) dosyasına aktarır.
+&Ara:
+&Eylem:
+Tüm eylemler
+Klasör Oluşturma
+Klasör Silme
+Klasörü Yeniden Adlandırma
+Klasör Taşıma
+Klasör Değiştirme
+Dosya Oluşturma
+Dosya Silme
+Dosyayı Yeniden Adlandırma
+Dosya Taşıma
+Dosya Değiştirme
+İndeks Geçmişini Dışa Aktarın
+Yeni Yolu &Aç
+&Yolu Aç
+Yeni Tam Y&olu Kopyala
+Tam Yolu Ko&pyala
+&Tam Yolu Kopyala
+Yeniden &Adlandır
+İndeks Günlüğü
+Hakkında
+"Everything" &hizmetini başlat
+{{NAME}} (önerilir)
+İnde&ksleme işlemini yönetici olarak çalıştır
+Yönetici olarak ek bir Everything indeksleme işlemi çalıştırır.\nAna Everything KA işlemi standart kullanıcı olarak çalışmaya devam edecektir.
+Everything Hizmetini yükler ve başlatır.
+Everything'i yönetici olarak çalıştırır.
+NTFS birimlerinin otomatik indekslenmesini etkisizleştirir.\nEverything seçeneklerinden NTFS birimlerini el ile indeksler.
+Yolu eşleştir
+Tam yolu veya sadece adı eşleştirir.
+Sistem indeksindeki bu gelişmiş &sorguyu eşleştirir:
+Belirtilen gelişmiş sorgu sözdizimi ile sistem indeksini arar.
+Belirtilen özelliğe sahip kopya dosya ve klasörleri bulur.
+En iyi performans için diğer süzgeçlerle birleştirir.
+Seç...
+Yeni bir simge seçmek için tıklayın.
+Seç...
+Sütunları seçmek için tıklayın.
+Büyük/küçük harf &eşleştir:
+&Aksanları eşleştir:
+&Bütün kelimeyi eşleştir:
+Yol&u eşleştir:
+Öne&ki eşleştir:
+Sadece kelimelerin başlangıcını eşleştirir.
+So&neki eşleştir:
+Sadece kelimelerin sonunu eşleştirir.
+Noktalama işaretlerini &yoksay:
+Noktalama işaretlerini yoksayar veya eşleştirir.
+&Boşlukları yoksay:
+Boşlukları yoksayar veya eşleştirir.
+Düzenli i&fadeler:
+Simge:
+&Ara:
+&Süz:
+Süt&unlar:
+Yer işareti açıldığında sadece bu sütunları gösterir.
+Sı&rala:
+Artan veya azalan düzende sıralar.
+&Görüntüle:
+İ&ndeks:
+Bu yer işareti seçildiğinde bu indeksi açar.
+Dosya &listesi:
+&ETP sunucusu:
+(Değişiklik yok)
+Etkinleştirildi
+Etkisizleştirildi
+Özel
+Yerel veritabanı
+Dosya listesi
+ETP sunucusu
+Sütunları seçin...
+Yeni Yer İşareti
+Şu anda klavye kısayolu kullanan:\n{{NAME}}
+Şu anda makro kullanan:\n{{NAME}}
+Ar&a:
+Ad
+Arama
+Makro
+Anahtar
+(Ayırıcı)
+Yer İşaretleri
+Yeni Klasör
+Yer İşaretleri
+&Aç
+Tüm Yer İşaret&lerini Aç
+Tüm Yer İşaretlerini &Aç
+Yeni S&ekmede Aç
+Yeni &Pencerede Aç
+&Aramaya Ekle
+&Kes
+K&opyala
+&Yapıştır
+Yen&iden Adlandır
+Ye&ni Yer İşareti...
+Yeni Kla&sör...
+Yeni Ayırı&cı
+&Daralt
+&Genişlet
+Yer işareti klasörü yeniden adlandırılamıyor.\n\nBelirtilen yer işareti klasörü adı zaten mevcut.
+&Ada Göre Sırala
+Yer İşaretini Seçin
+A&ra:
+&Aç
+Tüm Yer İşaret&lerini Aç
+Yeni S&ekmede Aç
+Yeni &Pencerede Aç
+&Aramaya Ekle
+Aramayı &Kopyala
+&Daralt
+&Genişlet
+Yer İşareti | {{NAME}}
+Yer İşaretini Silin
+Bu yer işaretini silmek istediğinize emin misiniz?\n\n{{NAME}}
+{{NAME}} ({{NUMBER}})
+Yer İşaretleri
+Yer işaretlerini ara
+&Genişlet
+&Daralt
+Tümünü Genişlet
+Tümünü Daralt
+&Aç
+Yeni S&ekmede Aç
+Yeni &Pencerede Aç
+&Aramaya Ekle
+&Düzenle...
+&Kopyala
+&Sil
+Temizle
+Ara
+Sütun
+&Düzenle...
+Seçilen sütunu değiştirir.
+&Sıfırla
+Varsayılan sütunları geri yükler.
+Sütunları Seçin
+&Kes
+K&opyala
+&Yapıştır
+Dosya Listesini Açın
+Dosya Listesini İçe Aktarın
+Hata Ayıklama Konsolu
+{{NAME}} Öğesini Ara
+{{NAME}} Öğesini Kopyala
+Yeni Sekme
+Bu Sekmede Aramayı Ayarla
+Yeni Bir &Sekmede Keşfet
+&Eklemeyi Keşfet
+&Keşfet
+Dosya &Listesini Aç
+Dosy&a Adı Ekle
+&Bütün Dosya Adını Ara
+Yeni Bir &Sekmede Dosya Adını Ara
+Yeni Bir Pencerede Dosya Adını Ara
+&Dosya Adını Ara
+İptal
+&Adı Ara
+Bü&tün Adı Ara
+&Metin Ara
+Yeni Bir &Sekmede Metin Ara
+&Noktalama İşaretleri Olmadan Metin Ara
+&Metin Ekle
+Dosya Listesini Düzenle {{NUMBER}}
+&Klasör Ekle...
+Dosya listesine eklenecek bir klasöre göz atar.
+Dosya(ları) &Ekle...
+Dosya listesine eklenecek dosyalara göz atar.
+&Yeni...
+Dosya listesinde yeni bir dosya adı girişi oluşturur.
+&Düzenle...
+Seçilen dosya adını düzenler.
+&Kaldır
+Seçilen dosya adlarını dosya listesinden kaldırır.
+İçe &Aktar...
+Dosya adlarını Virgülle Ayrılmış Değerler (CSV) dosyasından aktarır.
+&Dışa Aktar...
+Tüm dosya adlarını Virgülle Ayrılmış Değerler (CSV) dosyasına aktarır.
+&Tümünü Kaldır
+Dosya listesinden tüm dosya adlarını kaldırır.
+Dosya Adı
+Yeni Dosya Adı
+Dosya Listesini İçe Aktarın
+Dosya Listesini Dışa Aktarın
+K&es
+&Kopyala
+&Yapıştır
+Klasör Ekleyin
+Dosyaları Ekleyin
+Dosya Adı:
+Tam yol ve dosya adı veya temel ad.\nJoker karakterler desteklenir.
+Süzgeç | {{NAME}}
+{{NAME}} ({{NUMBER}})
+Seç...
+Süt&unlar:
+Bu süzgeç etkinken bu sütunları geçici olarak ekler.
+Sı&rala:
+Bu süzgeç etkinken sıralama düzenini geçici olarak ayarlar.
+&Görüntüle:
+Bu süzgeç etkinken görünümü geçici olarak ayarlar.
+Öne&ki eşleştir
+Sadece dosya adlarının başlangıcını eşleştirir.
+So&neki eşleştir
+Sadece dosya adlarının sonunu eşleştirir.
+Noktalama işaretlerini &yoksay
+Dosya adlarındaki noktalama işaretlerini yoksayar.
+&Boşlukları yoksay
+Dosya adlarındaki boşlukları yoksayar.
+(Değişiklik yok)
+Sütunları ekle...
+Ad
+Arama
+Makro
+Anahtar
+Süzgeçler
+K&es
+&Kopyala
+&Yapıştır
+Yeniden &Adlandır
+Süzgeç Seçin
+&Ara:
+&Etkinleştir
+Aramayı &Kopyala
+Süzgeci Silin
+Bu süzgeci silmek istediğinize emin misiniz?\n\n{{NAME}}
+Süzgeçler
+&Etkinleştir
+Değiş&tir
+&Düzenle...
+&Kopyala
+&Sil
+Bulma çubuğunu kapat
+Önceki
+Önceki oluşumu bul
+Sonraki
+Sonraki oluşumu bul
+&Tümünü Vurgula
+Büyük/Küçük Harf &Eşleştir
+&Aksanları Eşleştir
+&Bütün Kelimeleri Eşleştir
+Sonuçların en üstüne ulaşıldı, en alttan devam edildi.
+Sonuçların sonuna ulaşıldı, en üstten devam edildi.
+Şu belirtilen metin bulunamadı: {{TEXT}}
+Hızlı bul
+Sonuçlarda bul
+Klasörler
+Alt Klasörler
+Her Şey
+Tümünü Daralt
+Tümünü Genişlet
+Hızlı Başlat kısayolunu gösterir.\nİşaretlenmemiş = yüklü değil.\nOnay kutusu işaretlenmiş = yüklü.\nBelirsiz = kısmen yüklü.
+Yeni klasör ({{NUMBER}})
+Yeni klasör
+Alt Klasörler
+Klasörü Panodan Keşfet
+{{LABEL}} ({{PATH}})
+Sonuca Gidin
+Gidilecek &olan:
+Dosya veya klasör
+Klasör
+Dosya
+Yeni sonuç indeksini ayarlar.\nBir ifade olabilir, örn.: 1 + 2\nBir karşılık belirtmek için +/- kullanın, örn.: +5
+Sonuç numarası
+Klasör sonuç numarası
+Dosya sonuç numarası
+{{WHAT}} (1 - {{END}}):
+{{WHAT}} (0):
+{{NAME}} &için Ara
+&Kopyaları Bul (İlki Dahil)
+&Kopyaları Bul (İlki &Hariç)
+Benzersizi Bul (İlk Kopya Dah&il)
+&Benzersizi Bul (Kopya Olmayan)
+Düz-eşleşme0
+Düz-eşleşme1
+Düz-eşleşme2
+Düz-eşleşme3
+Düz-eşleşme4
+Düz-eşleşme5
+Düz-eşleşme6
+Düz-eşleşme7
+Düz-eşleşme8
+Düz-eşleşme9
+BPM
+BPP
+&Kopyala
+&Bul...
+&Sonrakini Bul
+&Tümünü Seç
+Sorun Giderme Bilgileri
+https://www.voidtools.com/bugreport/
+Listeyi Düzenleyin
+&Klasör Ekle...
+Listeye eklenecek bir klasöre göz atar.
+&Dosyaları Ekle...
+Listeye eklenecek dosyalara göz atar.
+Süzgeç Ek&le...
+Yeni bir süzgeç oluşturur.
+Düz&enle...
+Seçilen öğeyi düzenler.
+K&aldır
+Seçilen öğeleri listeden kaldırır.
+İçe &Aktar...
+Öğeleri bir metin dosyasından aktarır.
+&Dışa Aktar...
+Öğeleri bir metin dosyasına aktarır.
+&Tümünü Kaldır
+Listedeki tüm öğeleri kaldırır.
+Öğe
+Yeni Süzgeç
+Dosya Seçin
+Klasör Seçin
+Klasör Ekleyin
+Dosyaları Ekleyin
+Süzgeci Düzenleyin
+Listeyi İçe Aktarın
+Listeyi Dışa Aktarın
+K&es
+&Kopyala
+&Yapıştır
+Süzgeç:
+Bir joker karakter süzegeci yazın.\n** = herhangi bir karakteri istediğiniz sayıda eşleştirir.\n* = \\ dışında herhangi bir karakterle istediğiniz sayıda eşleştirir.\nBütün dosya adı eşleştirilir.\nTam yollar ve dosya adları ile eşleştirmek için bir yol ayırıcı (\\) ekleyin.\nregex: = düzenli bir ifadeyle eşleştirir.
+Lisans
+Y&eni Klasör
+{{NAME}} Ara
+Geçersiz Karakter
+Bir makro adı iki nokta üst üste (:) içeremez
+ - 
+(Boş)
+Sonuç Çıkarmaları Düzenleyin
+Dosya Adı
+Tür
+Eklenme Tarihi
+&Klasör Ekle...
+Çıkarılan sonuç listesine eklenecek klasörlere göz atar.\nAlt klasörler ve dosyalar da çıkarılır.
+&Dosya(ları) Ekle...
+Çıkarılan sonuç listesine eklenecek dosyalara göz atar.
+Süz&geç Ekle...
+Çıkarılan sonuç listesine özel bir süzgeç ekler.
+Düz&enle...
+Seçilen sonuç çıkarmayı düzenler.
+&Kaldır
+Seçilen öğeleri çıkarılan sonuç listesinden kaldırır.
+İçe A&ktar...
+Dosya adlarını bir CSV dosyasından aktarır.
+Dışa &Aktar...
+Sonuç çıkarmaları Virgülle Ayrılmış Değerler (CSV) dosyasına aktarır.
+&Tümünü Kaldır
+Çıkarılan sonuç listesinden tüm dosyaları, klasörleri ve süzgeçleri kaldırır.
+&Ara:
+Etki&nleştir
+Etk&isizleştir
+Yolu aç
+K&es
+&Kopyala
+&Yapıştır
+Çıkarılan Sonuçları Dışa Aktarın
+Çıkarılan Sonuçları İçe Aktarın
+Çıkarma Sonuçlar
+Çıkarma Sonuç Süzgecini Düzenleyin
+Çıkarma Sonuç Süzgeci Ekleyin
+&Süzgeç:
+Bir joker karakter süzegeci yazın.\n** = herhangi bir karakteri istediğiniz sayıda eşleştirir.\n* = (\\ dışında) herhangi bir karakterle istediğiniz sayıda eşleştirir.\n? = tek bir karakterle eşleştirir.\nBütün dosya adı eşleştirilir.\nTam yollarla eşleştirmek için bir yol ayırıcı ekleyin.\nregex: = Düzenli ifadeleri etkinleştirir.
+Dosyaları &ve klasörleri çıkar
+Dosyaları ve klasörleri bu süzgeçle eşleştirir.
+&Klasörleri çıkar
+Klasörleri sadece bu süzgeçle eşleştirir.
+D&osyaları çıkar
+Dosyaları sadece bu süzgeçle eşleştirir.
+Klasör Dosya Adı
+Klasör Süzgeci
+Dosyanın Dosya Adı
+Dosya Süzgeci
+Dosya ve Klasör Süzgeci
+Tüm sonuç çıkarmaları temizlemek istediğinize emin misiniz?
+Sonuç çıkarma listesinden tüm dosyalar, klasörler ve süzgeçler kaldırılacaktır.\n\nBu eylem geri alınamaz.
+&Düzenle...
+&Yeniden İndeksle
+Şimdi Ye&niden Tara
+Geliş&miş
+İş &Parçacıkları
+(&Varsayılanı kullan)
+Ç&oklu iş parçacığı
+&Cihaz iş parçacığını ayır
+&Tek iş parçacığı
+&Kaldır
+&Ekle...
+Kl&asör Ekle...
+Süz&geç Ekle...
+Ö&zel Ekle...
+{{NAME}} ({{FILENAME}})
+{{LABEL}} ({{PATH}})
+{{NAME}} (Özel)
+{{NAME}} (Çevrimdışı)
+{{NAME}} ({{DEFAULT}})
+...
+Liste Düzenleyiciyi açar.
+Elle Yeniden Başlatma
+Everything'ten çıkılsın mı?
+Everything'ten çıkmak için Evet'e tıklayın.\nStandart kullanıcı olarak çalıştırmak için lütfen Everything'i yeniden başlatın.
+{{NAME}} (Kullanıcı Varsayılanı)
+{{CATEGORY}} | {{COMMAND}}
+{{PARENT}} | {{CATEGORY}} | {{COMMAND}}
+Veritabanı konumuna yazılamıyor:\n\n{{PATH}}\n\nLütfen başka bir veritabanı konumu seçin.
+Seçilen komut için kısayollar
+{{COMMAND}} ({{USE_IN}})
+Yeni &sabit birimleri otomatik olarak dahil et
+Everything veritabanını yeni bir sabit birim içerecek şekilde yeniden oluşturacaktır.
+Yeni çıkarılabilir birimleri oto&matik olarak dahil et
+Everything veritabanını yeni bir çıkarılabilir birim içerecek şekilde yeniden oluşturacaktır.
+Çevrimdışı birimleri o&tomatik olarak kaldır
+Dahil edilen birimleri çevrimdışı olduklarında indeksten otomatik olarak kaldırır.
+&Yerel FAT/FAT32/exFAT birimler:
+&Kaldır
+Seçilen çevrimdışı FAT birimini listeden kaldırır.
+Şimdi Yeniden T&ara
+Seçilen FAT birimini şimdi yeniden tarar.
+Tümünü Şimdi &Yeniden Tara
+Tüm FAT birimlerini şimdi yeniden tarar.
+Veritabanına &dahil et
+Bu birimi Everything veritabanına dahil eder.\nEğer işaretlenmediyse, Everything otomatik olarak bu birimi dahil etmeyecektir.
+Sadece şunları &dahil et:
+Bu birimde dahil edilecek klasörlerin noktalı virgülle (;) ayrılmış listesi.\nBoş = Tüm klasörleri dahil et.\nÖrnek: C:\\Windows;C:\\Program Files
+&Değişiklikleri izlemeyi dene
+Bu FAT biriminde yapılan değişiklikleri izlemeye çalışır.\nKısa bir zaman dilimi içinde meydana gelen birden çok değişiklik gözden kaçırılabilir.
+Arabellek &boyutu:
+Bu FAT biriminde yapılan değişiklikleri depolamak için arabelleğin boyutu.\nEverything bu arabelleği yeterince hızlı işleyemezse değişiklikler kaçırılacaktır.\n1 KB = 1024 bayt.
+Tam &arabellekte yeniden tara
+Değiştirme arabelleği doluysa tüm FAT birimini yeniden tarar.
+Yeniden &tara
+Bu FAT birimini belirli bir günün belirli bir saatinde yeniden tarar.
+Yeniden taranacak günü belirler.
+&saat
+Yeniden taramanın yapılacağı günün saatini belirler.
+Yeniden tara; &her
+Bu FAT birimini belirli bir zaman aralığında düzenli olarak yeniden tarar.
+Yeniden tarama aralığı zaman değerinin anlamını dakika veya saat olarak belirler.
+Yeniden tarama aralığı zaman değerini belirler.
+Asla yeniden &tarama
+Bu FAT birimini asla yeniden taramaz, el ile yeniden taramak için Şimdi Yeniden Tara'ya tıklayın.
+{{NAME}} için ayarlar
+Seçilen yerel FAT birimi için ayarlar
+&Yeni eşlenen ağ sürücülerini otomatik olarak dahil et
+Everything, veritabanını yeni bir ağ sürücüsü içerecek şekilde yeniden oluşturacak.
+Çevrimdışı eşlenen ağ sürücülerini otomatik olarak &kaldır
+Ağ sürücüleri çevrimdışı olduklarında indeksten otomatik olarak kaldırır.
+Eşlenen ağ sü&rücüleri:
+&Kaldır
+Seçilen çevrimdışı ağ sürücüsünü listeden kaldırır.
+Şimdi Y&eniden Tara
+Seçilen ağ sürücüsünü şimdi yeniden tarar.
+Tümünü Şi&mdi Yeniden Tara
+Tüm ağ sürücülerini şimdi yeniden tarar.
+Veritabanına da&hil et
+Bu ağ sürücüsünü Everything veritabanına dahil eder.
+Sa&dece şunları dahil et:
+Bu ağ sürücüsündeki dahil edilecek klasörlerin noktalı virgülle ayrılmış listesi.\nBoş = Tüm klasörleri dahil et.\nÖrnek: C:\\Windows;C:\\Program Files
+&Değişiklikleri izlemeyi dene
+Bu ağ sürücüsünde yapılan değişiklikleri izlemeye çalışır.\nKısa bir zaman dilimi içinde meydana gelen birden çok değişiklik gözden kaçırılabilir.
+Arabellek &boyutu:
+Bu ağ sürücüsünde yapılan değişiklikleri depolamak için kullanılan arabellek boyutu.\nEverything bu arabelleği yeterince hızlı işleyemezse değişiklikler kaçırılacaktır.\n1 KB = 1024 bayt.
+Tam &arabellekte yeniden tara
+Değişiklik arabelleği doluysa tüm ağ sürücüsünü yeniden tarar.
+&Hızlı yeniden tara
+Sadece son yeniden taramadan bu yana değiştirilen klasörleri yeniden tarar.\nHedef sunucu paylaşımı bir NTFS biriminde veya uyumlu bir birimde olmak ZORUNDADIR.\nDeğiştirilme Tarihinin indekslenmesini gerekir.
+Yeniden &tara
+Bu ağ sürücüsünü belirli bir günün belirli bir saatinde yeniden tarar.
+Yeniden taranacak günü belirler.
+saa&t
+Yeniden taranacak günün saatini belirler.
+Yeniden tara; &her
+Bu ağ sürücüsünü belirli bir zaman aralığında düzenli olarak yeniden tarar.
+Yeniden tarama aralığı zaman değerinin anlamını dakika veya saat olarak belirler.
+Yeniden tarama aralığı zaman değerini belirler.
+Asla yeniden &tarama
+Bu ağ sürücüsünü asla yeniden taramaz, el ile yeniden taramak için Şimdi Yeniden Tara'ya tıklayın.
+{{NAME}} için ayarlar
+Seçilen ağ sürücüsü için ayarlar
+Ö&zel Ekle...
+Ortam değişkenine sahip bir sanal klasör veya yol ekler.
+Alt klasörleri &indeksle
+Alt klasörleri tekrarlar.
+Hızlı yeniden &tara
+Sadece son yeniden taramadan bu yana değiştirilen klasörleri yeniden tarar.\nFAT birimleri desteklenmez.\nDeğiştirilme Tarihinin indekslenmesini gerektirir.
+Klasör ekle
+NTFS klasörü eklensin mi?
+Bu klasör zaten NTFS sekmesi altında indekslenmiş.
+Taranan: {{PATH}}
+Özel Yol Ekle
+Özel Yolu Düzenle
+&Yol:
+Tam yol, örneğin:\nD:\\\n\\\\Sunucu\nDenetim Masası\nftp://sunucu/paylasim\n%TEMP%
+&Gözat...
+Bir klasöre göz atar.
+Uzak Everything i&ndeksleri:
+&Ekle...
+Uzak bir Everything indeksi ekler.
+&Kaldır
+Seçilen uzak Everything indeksini kaldırır.
+&Parola:
+Oturum açma parolasını ayarlar.\nParolalar büyük/küçük harfe duyarlıdır.
+Sadece şunları &dahil et:
+Dahil edilecek klasörlerin listesi.\nDahil edilen klasörler başka bir yolla eşlenebilir.\nÖrneğin, D:\\ortam ile \\\\sunucu\\ortam'ı eşler\nTüm dosya ve klasörleri indekslemek için boş bırakın.
+&Klasör Ekle...
+Dahil edilecek bir klasör ekler.\nİsteğe bağlı olarak klasörü yeni bir yolla yeniden eşler.
+&Düzenle...
+Seçilen dahil edilmiş klasörü düzenler.
+Ka&ldır
+Seçilen klasörü dahil edildiği listeden kaldırır.
+Değişiklikleri &izle
+Uzak Everything indeksindeki değişiklikleri izler.
+{{NAME}} için ayarlar
+Seçilen uzak Everything indeksi için ayarlar
+{{NAME}} (Oturum Açma Başarısız Oldu)
+{{PATH}} ({{MOUNT}})
+Uzak Everything indeksi ekleyin
+Uzak Everything indeksini düzenleyin
+&Anamakine:
+Everything sunucusunun anamakine ve bağlantı noktası.\nSözdizimi: anamakine:bağlantı-noktası\nanamakine: Bir anamakine adı veya IP adresi.\nbağlantı-noktası: Sunucu bağlantı noktası (isteğe bağlı).\nVarsayılan bağlantı noktası 14630'dur.
+&Kullanıcı adı:
+Oturum açma kullanıcı adı.
+&Parola:
+Oturum açma parolası.\nParolalar büyük/küçük harfe duyarlıdır.
+Ağ indeksi {{ACTION}}
+düzenlenemiyor
+eklenemiyor
+Sadece dahil etme ekleyin
+Sadece dahil etmeyi düzenleyin
+&Yol:
+Sunucudaki dahil edilecek klasör yolu.\nÖrneğin: D:\\Ortam
+Farklı &bağla:
+Bu yol için Everything bağlama konumunu ayarlayın.\nYolla aynı konuma bağlamak için boş bırakın.\nÖrneğin: \\\\Sunucu\\Ortam
+Ö&zellikler
+&Ekle...
+İndekse bir özellik ekler.
+&Kaldır
+Seçilen özelliği indeksten kaldırır.
+Klasörleri &dahil et
+Klasörler için seçilen özelliği indeksler.
+Dosya&ları dahil et
+Dosyalar için seçilen özelliği indeksler.
+Sadece şu &klasörleri dahil et:
+Hangi klasörlerin dahil edileceğine ilişkin noktalı virgülle ayrılmış joker karakter süzgeç listesi.\n** = herhangi bir karakteri istediğiniz sayıda eşleştirir.\n* = \\ dışında herhangi bir karakterle istediğiniz sayıda eşleştirir.\nAlt klasörler dahildir.\nTam yolları ve dosya adlarını eşleştirmek için ters eğik çizgi (\\) ekleyin. Aksi takdirde sadece adla eşleşir.\nBoş = Tüm klasörleri dahil et.\nregex: = Düzenli ifadeler.\nÖrnek: C:\\Belgeler;D:\\Belgelerim;E:\\
+Şu klasö&rleri hariç tut:
+Hangi klasörlerin hariç tutulacağına ilişkin noktalı virgülle ayrılmış joker karakter süzgeç listesi.\n** = herhangi bir karakteri istediğiniz sayıda eşleştirir.\n* = \\ dışında herhangi bir karakterle istediğiniz sayıda eşleştirir.\nTam yolları ve dosya adlarını eşleştirmek için ters eğik çizgi (\\) ekleyin. Aksi takdirde sadece adla eşleşir.\nBoş = Hiçbir klasör hariç tutulmaz.\nregex: = Düzenli ifadeler.\nÖrnek: C:\\Windows;D:\\Temp;E:\\
+Sadece şu d&osyaları dahil et:
+Hangi dosyaların dahil edileceğine ilişkin noktalı virgülle ayrılmış joker karakter süzgeç listesi.\n** = herhangi bir karakteri istediğiniz sayıda eşleştirir.\n* = \\ dışında herhangi bir karakterle istediğiniz sayıda eşleştirir.\nTam yolları ve dosya adlarını eşleştirmek için ters eğik çizgi (\\) ekleyin. Aksi takdirde sadece adla eşleşir.\nBoş = Tüm dosyaları dahil et.\nregex: = Düzenli ifadeler.\nÖrnek: *.jpg;*.png;D:\\**.gif
+Şu dos&yaları hariç tut:
+Hangi dosyaların hariç tutulacağına ilişkin noktalı virgülle ayrılmış joker karakter süzgeç listesi.\n** = herhangi bir karakteri istediğiniz sayıda eşleştirir.\n* = \\ dışında herhangi bir karakterle istediğiniz sayıda eşleştirir.\nTam yolları ve dosya adlarını eşleştirmek için ters eğik çizgi (\\) ekleyin. Aksi takdirde sadece adla eşleşir.\nBoş = Hiçbir dosya hariç tutulmaz.\nregex: = Düzenli ifadeler.\nÖrnek: *.tmp;*.db;D:\\Resimler\\**(KÖTÜ)*.gif
+İndekslenmemiş &içeriği hariç tut
+İçeriği indekslenmemiş özniteliğe sahip dosya ve klasörleri hariç tutar.
+Veri erişiminde &geri çağırmayı hariç tut
+Veri erişiminde geri çağırma özniteliğiyle dosya ve klasörleri hariç tutar.\nBuluttan içerik indirilmesini önlemek için etkinleştirin.
+En fa&zla boyut:
+Belirtilenden daha büyük boyuta sahip dosyalar için özellikler yoksayılacaktır.\n0 = Tümünü dahil et.\n1 KB = 1024 bayt.\n1 MB = 1024 KB.\n1 GB = 1024 MB.
+Hızlı &sırala
+Bu özellik türü için hızlı sıralamayı açar/kapatır.\nEtkinleştirildiğinde, bu özelliğe göre sıralama anında ve kalıcı olacaktır.
+{{NAME}} için ayarlar
+Seçilen özellik için ayarlar
+İndekslenen: {{FILENAME}}
+Özellik eklenemiyor
+Ad ve yol özellikleri her zaman indesklenir.
+Boyut, oluşturulma tarihi, değiştirilme tarihi, erişim tarihi ve öznitelikler İndeks sekmesi altında indekslenebilir.
+&Dosya içeriğini indeksle
+Belirtilen dosyalar için dosya içeriğini indeksler.\nEverything içeriği bellekte depolayacaktır.\nEn iyi performansı elde etmek için lütfen içerik indeksi ile ilgili dosya sayısını sınırlamak amacıyla içerik hariç tutma süzgeçlerini kullanın.
+Sadece şu klasörleri &dahil et:
+Hangi klasörlerin dahil edileceğine ilişkin noktalı virgülle ayrılmış joker karakter süzgeç listesi.\n** = herhangi bir karakteri istediğiniz sayıda eşleştirir.\n* = \\ dışında herhangi bir karakterle istediğiniz sayıda eşleştirir.\nAlt klasörler dahildir.\nTam yolları ve dosya adlarını eşleştirmek için ters eğik çizgi (\\) ekleyin. Aksi takdirde sadece adla eşleşir.\nBoş = Tüm klasörleri dahil et.\nregex: = Düzenli ifadeler.\nÖrnek: C:\\Belgeler;D:\\Belgelerim;E:\\
+Şu klasörleri &hariç tut:
+Hangi klasörlerin hariç tutulacağına ilişkin noktalı virgülle ayrılmış joker karakter süzgeç listesi.\n** = herhangi bir karakteri istediğiniz sayıda eşleştirir.\n* = \\ dışında herhangi bir karakterle istediğiniz sayıda eşleştirir.\nTam yolları ve dosya adlarını eşleştirmek için ters eğik çizgi (\\) ekleyin. Aksi takdirde sadece adla eşleşir.\nBoş = Hiçbir klasör hariç tutulmaz.\nregex: = Düzenli ifadeler.\nÖrnek: C:\\Windows;D:\\Temp;E:\\
+Sadece şu d&osyaları dahil et:
+Hangi dosyaların dahil edileceğine ilişkin noktalı virgülle ayrılmış joker karakter süzgeç listesi.\n** = herhangi bir karakteri istediğiniz sayıda eşleştirir.\n* = \\ dışında herhangi bir karakterle istediğiniz sayıda eşleştirir.\nTam yolları ve dosya adlarını eşleştirmek için ters eğik çizgi (\\) ekleyin. Aksi takdirde sadece adla eşleşir.\nBoş = Tüm dosyaları dahil et.\nregex: = Düzenli ifadeler.\nÖrnek: *.docx;*.pdf;D:\\**.txt
+Şu dos&yaları hariç tut:
+Hangi dosyaların hariç tutulacağına ilişkin noktalı virgülle ayrılmış joker karakter süzgeç listesi.\n** = herhangi bir karakteri istediğiniz sayıda eşleştirir.\n* = \\ dışında herhangi bir karakterle istediğiniz sayıda eşleştirir.\nTam yolları ve dosya adlarını eşleştirmek için ters eğik çizgi (\\) ekleyin. Aksi takdirde sadece adla eşleşir.\nBoş = Hiçbir dosya hariç tutulmaz.\nregex: = Düzenli ifadeler.\nÖrnek: *.tmp;*.db;D:\\Belgeler\\**(KÖTÜ)*.txt
+İndekslenmemiş &içeriği hariç tut
+İçeriği indekslenmemiş özniteliğe sahip dosya ve klasörleri hariç tutar.
+Veri erişiminde &geri çağırmayı hariç tut
+Veri erişiminde geri çağırma özniteliğiyle dosya ve klasörleri hariç tutar.\nBuluttan içerik indirilmesini önlemek için etkinleştirin.
+En fa&zla boyut:
+Belirtilenden daha büyük boyuta sahip dosyalar için içerik yoksayılacaktır.\n0 = Tümünü dahil et.\n1 KB = 1024 bayt.\n1 MB = 1024 KB.\n1 GB = 1024 MB.
+Metin içeriği bellekte depolanır.
+En iyi performans için içerik hariç tutma süzgeçlerini ayarlayın.
+&Eklentileri etkinleştir
+Eklentilerin yüklenmesini etkinleştirir veya etkisizleştirir.\nYeniden başlatma gerekir.
+&Eklentiler:
+{{NAME}} ({{FILENAME}})
+&Kaldır
+Seçilen eklentiyi kaldırır.\nYeniden başlatma gerekir.
+&Açıklama:
+&Hazırlayan:
+&Sürüm:
+&Bağlantı:
+Ekle&ntiyi etkinleştir
+Seçilen eklentiyi etkinleştirir veya etkisizleştirir.\nYeniden başlatma gerekir.
+&Daha fazla eklenti bul...
+Web tarayıcınızda voidtools eklentisi web sayfasını açar.
+{{NAME}} için ayarlar
+Seçilen eklenti için ayarlar
+(göstermek için etkinleştir)
+Eklentiyi Kaldırın
+Aşağıdaki eklentiyi kaldırmak istediğinize emin misiniz?\n\n{{NAME}}\n\nEklenti kalıcı olarak silinecektir.\nEklentiyi kaldırmak için Everything yeniden başlatılacak.
+Sadece &değiştirilmiş ayarları göster
+Tüm ayarları veya sadece değiştirilen ayarları gösterir.
+&Şunları içeren ayarları göster:
+Bu metni içeren ayarları arar.
+&true
+&false
+&Düzenle...
+&Sıfırla
+Seçilen ayarı varsayılan değere sıfırlar.
+Ad
+Değer
+&Varsayılanları Geri Yükle
+Bu sayfadaki tüm ayarları varsayılan durumlarına geri yükler.
+Bir renk seçin.
+D&eğiştir
+&Kopyala
+{{NAME}} için değer
+Seçilen ayar için değer
+https://www.voidtools.com/everything/options/advanced/
+NTFS Birimi Ekleyin
+NTFS Birimini Düzenleyin
+ReFS Birimi Ekleyin
+ReFS Birimini Düzenleyin
+FAT Birimi Ekleyin
+FAT Birimini Düzenleyin
+Ağ Sürücüsü Ekleyin
+Ağ Sürücüsünü Düzenleyin
+&UNC yolu:
+Ağ paylaşım yolu.\nÖrneğin: \\\\sunucu\\paylasim
+&Birim adı:
+Birim adı veya kalıp dosya adı.\nÖrneğin: \\\\?\\Birim{GUID}\nVarolan bir birim adını sürücü harfine göre seçmek için Seç... öğesine tıklayın.
+B&ağlama yolu:
+Everything indeksindeki bağlama yolu.\nÖrneğin: C:
+&Kök klasör:
+Birim köküne göre bu birimde indekslenecek kök klasör.\nTüm dosya ve klasörleri indekslemek için boş bırakın.\nÖrneğin: Program Files\\Everything
+&Seç...
+&Gözat...
+NTFS birimi zaten mevcut.
+ReFS birimi zaten mevcut.
+FAT birimi zaten mevcut.
+Ağ Sürücüsü zaten mevcut.
+Birim Seçin
+&Birimler:
+{{NAME}} ({{PATH}})
+&Gelişmiş özellikleri göster
+{{VALUE}} kbps
+{{VALUE}} kHz
+{{VALUE}} fps
+{{VALUE}} dpi
+{{VALUE}} m
+{{VALUE}} bcps
+{{VALUE}} adım
+f/{{VALUE}}
+1/{{VALUE}} san
+{{VALUE}} san
+{{VALUE}} mm
+dd:ss
+ss:dd:ss
+g:ss:dd:ss
+{{WIDTH}} x {{HEIGHT}}
+Evet
+Hayır
+Yeniden Adlandırın
+&Konum:
+&Yeni ad:
+Yeni dosya adını yazın.
+Ön A&yarlar
+Önceden tanımlanmış bir işlemi yükler veya kayder.
+&Aksanları eşleştir
+Eski biçimdeki aksanları eşleştirir veya yoksayar.
+&Uzantıyı yoksay
+Dosyaların uzantısını yoksayar.\nGeçiş yapıldığında eski biçim yeniden oluşturulacaktır.
+Eski biçimde bir ifade ekler. (Ctrl+Space)
+Yeni biçimde bir ifade ekler. (Ctrl+Space)
+Aşağıdaki dosya adı geçersiz veya çok uzun:\n\n{{FILENAME}}\n\nLütfen farklı bir dosya adı seçin.
+{{NAME}}   Dosya adının sıra numarası
+{{NAME}}   Toplam dosya adı sayısı
+{{NAME}}   Yol kısmını al
+{{NAME}}   Temel adı al
+{{NAME}}   Kökten itibaren göreceli yolu al
+{{NAME}}   Büyük harf düzenine dönüştür
+{{NAME}}   Küçük harf düzenine dönüştür
+{{NAME}}   Başlık harfi düzenine dönüştür
+Özellik Ekle...
+Ön Ayarlara Ekle...
+Ön Ayarları Düzenle...
+Dosya adı geçersiz veya çok uzun.
+Bir dosya adı 255'ten fazla karakter içeremez.
+Bir dosya adı aşağıdaki karakterlerden herhangi birini içeremez:\n\t \\ / : * ? " < > |
+Ön Ayarları Düzenleyin
+Ad
+Eski Biçim
+Yeni Biçim
+&Yeni
+Yeni bir ön ayar oluşturur.
+&Düzenle...
+Seçilen ön ayarı düzenler.
+Yu&karı Taşı
+Seçilen ön ayarı bir konum yukarı taşır.\n(Alt + Yukarı Ok)
+&Aşağı Taşı
+Seçilen ön ayarı bir konum aşağı taşır.\n(Alt + Aşağı Ok)
+&Sil
+Seçilen ön ayarı siler.
+İç&e Aktar
+Ön ayarları Virgülle Ayrılmış Değerler (CSV) dosyasından aktarır.
+&Dışa Aktar
+Ön ayarları Virgülle Ayrılmış Değerler (CSV) dosyasına aktarır.
+Ke&s
+&Kopyala
+&Yapıştır
+Yeniden Ad&landır
+Ön Ayarları İçe Aktarın
+Ön Ayarları Dışa Aktarın
+Ön Ayarları Yeniden Adlandır
+Ön Ayarları Düzenleyin
+Yeni Ön Ayar
+&Ad:
+Bu ön ayarın açıklayıcı adı.
+&Eski Biçim:
+&Yeni Biçim:
+Büyük/küçük &harf eşleştir
+Aksa&nları eşleştir
+&Düzenli ifadeler
+&Uzantıyı yoksay
+Çalıştırma Geçmişi
+A&ra:
+&Aç
+Seçilen öğeleri açar
+&Yolu Aç
+Seçilen öğenin konumunu açar.
+&Kaldır
+Seçilen çalıştırma geçmişi öğelerini kaldırır
+İç&e Aktar...
+Çalıştırma geçmişini bir CSV dosyasından aktarır.
+&Dış Aktar...
+Çalıştırma geçmişini bir CSV dosyasına aktarır.
+&Tümünü Kaldır
+Tüm çalıştırma geçmişi öğesi sonuçlarını kaldırır
+Çalıştırma Geçmişini İçe Aktarın
+Çalıştırma Geçmişini Dışa Aktarın
+Çalıştırma Geçmişi
+Ad
+Yol
+Çalıştırma Sayısı
+Çalıştırma Tarihi
+K&opyala
+Arama
+Dosya Listesi Yuvasını Düzenle...
+Dosya Listesini Düzenle...
+Dahil Dosyayı Seç...
+Dahil Dosya Listesini Seç...
+Yol Listesini Seç...
+&Geri Al
+K&es
+&Kopyala
+&Yapıştır
+Yapıştır ve Git
+&Sil
+&Tümünü Seç
+&Sağdan sola okuma sırası
+Arama İşletici
+VE\tboşluk
+VEYA\t|
+DEĞİL\t!
+Grup\t< >
+Alıntı\t" "
+Arama Değiştirici
+Büyük/Küçük Harf Eşleştir\tcase:
+Aksanları Eşleştir\tdiacritics:
+Bütün Kelimeleri Eşleştir\tww:
+Yolu Eşleştir\tpath:
+Öneki Eşleştir\tprefix:
+Soneki Eşleştir\tsuffix:
+Noktalama İşaretini Yoksay\tnopunc:
+Boşluğu Yoksay\tnows:
+Düzenli İfadeler\tregex:
+Arama İşlevi
+İçerik Arama\tcontent:
+Bulunduğu yer...
+Değiştirilme Tarihinden Öncesi\tdm:<
+Değiştirilme Tarihinden Sonrası\tdm:>
+Şundan Küçük Boyut\tsize:<
+Şundan Büyük Boyut\tsize:>
+Özellik Arama...
+Arama Geçmişi
+Yeni &Sekmede Aç
+Yeni &Pencerede Aç
+&Kopyala
+Arama Geçmişini Seçin
+A&ra:
+Arama
+Arama Sayısı
+Son Arama Tarihi
+&Aç
+Yeni &Sekmede Aç
+Yeni &Pencerede Aç
+&Kopyala
+Dosya Zamanını Ayarlayın
+Oluşturulma tarihini ayarla
+Ö&zel:
+Değişiklik &yok
+&Değiştirilme tarihi
+E&rişim tarihi
+Ş&imdi
+Değiştirilme tarihini ayarla
+Öze&l:
+Değişiklik y&ok
+Oluşturulma tari&hi
+Erişim &tarihi
+Şi&mdi
+Erişim tarihini ayarla
+Öz&el:
+Değişiklik yo&k
+Ol&uşturulma tarihi
+Değiştirilme t&arihi
+Şimd&i
+ISO 8601 olarak tarihi yazar:\nYYYY-AA-GGTss:dd:ss\nÇıkarılan bilgiler için en erken zaman kullanılır.\nÖrneğin: {{NOW}}\n$property-name kullanın: Geçerli dosyadaki özellik değerlerine erişmek için.\nÖrneğin: $date-taken:
+Dosya zamanı şunun için ayarlanamıyor:\n\n{{FILENAME}}\n\nHata {{ERROR}}
+Dosya başka bir programda açık ve dosya adı geçersiz veya çok uzun.
+Dosya adı geçersiz veya çok uzun.
+Dosya bulunamadı.
+Yol bulunamadı.
+Dosya zaten mevcut.
+Erişim reddedildi.
+"{{FILENAME}}" dosyasının üzerine yazmak istiyor musunuz?
+"{{OLD_FILENAME}}" dosyasını "{{NEW_FILENAME}}" olarak yeniden adlandırmak istiyor musunuz?
+Bu konumda aynı adda bir dosya zaten var.
+Varolan dosyanın üzerine yazma başarısız.
+Dosya bulunamadı veya dosya adı geçersiz ya da çok uzun.
+Sil
+Dosya adı çok uzun.\n\nBu dosyayı veya klasörü kalıcı olarak silmek için silerken Üst Karakter tuşuna basılı tutun.
+Dosya adının sonunda bir nokta (.) var\n\nBu dosyayı veya klasörü kalıcı olarak silmek için silerken Üst Karakter tuşuna basılı tutun.
+Bu {{COUNT}} öğeyi kalıcı olarak silmek istediğinize emin misiniz?
+Kopyala
+Taşı
+Varolan dosyanın üzerine yazılsın mı?
+Aşağıdaki dosya zaten mevcut:\n\n{{NEW_FILENAME}}\n\nBunu şununla değiştirmek istiyor musunuz:\n\n{{OLD_FILENAME}}
+{{ACTION}}:\n\n{{OLD_FILENAME}}\n\nşuna:\n\n{{NEW_FILENAME}}\n\nHata {{ERROR}}
+{{ACTION}}:\n\n{{OLD_FILENAME}}\n\nşuna:\n\n{{NEW_FILENAME}}\n\nHata {{ERROR}}: {{MESSAGE}}
+{{ACTION}}:\n\n{{FILENAME}}\n\nHata {{ERROR}}: {{MESSAGE}}
+{{ACTION}}:\n\n{{FILENAME}}\n\nHata {{ERROR}}
+{{ACTION}}\n\nHata {{ERROR}}: {{MESSAGE}}
+Kopyalanamıyor
+Taşınamıyor
+Yeniden adlandırılamıyor
+Silinemiyor
+Kalıcı olarak silinemiyor
+Dosya İşlem Hatası: {{ERROR}}
+{{STEM}} ({{NUMBER}}){{EXTENSION}}
+OMIT
+Sonuçlar çıkarılabilir.\nSonuç çıkarmaları etksizileştirmek için çift tıklayın.\nÇıkarılanları düzenlemek için Alt tuşuna basıp çift tıklayın.
+TEMP OMIT
+Sonuçlar geçici olarak çıkarılabilir.\nGeçici olarak çıkarılan sonuçları temizlemek için çift tıklayın.
+DUPE
+UNIQUE
+DISTINCT
+!DISTINCT
+PAUSED
+STOPPED
+{{ACTION}}:
+Özellikler indeksleniyor
+Özellikler indeksleniyor (DURAKLATILDI)
+İndeksleniyor
+İçerik aranıyor
+Özellikler aranıyor
+Özellikler aranıyor
+Sıralanıyor
+Genişletilmiş dosya bilgileri okunuyor
+Everything Hizmeti için bekleniyor...
+Yakınlaştır: %{{PERCENT}}
+Öğe listesi oluşturuluyor...
+İndeksleme iptal edildi.
+İndekslemeyi İptal Et
+Özellik İndekslemeyi Duraklat
+Özellik İndekslemeyi Devam Ettir
+İçerik Aramayı İptal Et
+Özellik Aramayı İptal Et
+Özellik Aramayı İptal Et
+Sıralamayı İptal Et
+Genişletilmiş Dosya Bilgilerini Okumayı İptal Et
+Yeniden Taramayı İptal Et
+{{ACTION}}: %{{PERCENT}}
+{{ACTION}}: %{{PERCENT}}\n{{DETAIL}}
+ROOT
+   |   
+{{KEY}}: {{VALUE}}
+{{STATUS}} ({{JUMP_TO_LABEL}}: {{JUMP_TO_TEXT}})
+{{DB_STATUS}} {{STATUS}}
+Tüm sekmeleri listeler
+Yeni bir sekme açar
+Sekmeyi kapatır
+Çoklu Sek&meleri Kapat
+&Sola Doğru Sekmeleri Kapat
+S&ağa Doğru Sekmeleri  Kapat
+&Diğer Sekmeleri Kapat
+Yeni Sekme
+{{COMMAND}} ({{KEY}})
+Tabloyu Düzenleyin
+Öğe Ek&le...
+Yeni bir öğe oluşturur.
+&Düzenle...
+Seçilen öğeyi düzenler.
+&Kaldır
+Seçilen öğeleri kaldırır.
+İçe &Aktar...
+Öğeleri bir metin dosyasından aktarır.
+Dışa Ak&tar...
+Öğeleri bir metin dosyasına aktarır.
+Tü&münü Kaldır
+Tüm öğeleri kaldırır.
+Tabloyu İçe Aktarın
+Tabloyu Dışa Aktarın
+K&es
+&Kopyala
+&Yapıştır
+Yeni Öğe
+Öğeyi Düzenleyin
+&Yeniden Dene
+&Atla
+&Tümünü Atla
+&Evet
+&Hayır
+&Bekle
+&Sonlandır
+Bir arama geri git
+Bir arama ileri git
+İ&leri
+&Geri
+Dil Seçin
+Lisans Sözleşmesi
+&Kabul Ediyorum
+Yükleme Konumu
+Yükleme Seçenekleri
+Yükleme Seçenekleri
+&Yükle
+&Bitir
+Yükleniyor
+Kurulum Tamamlandı
+&Kaldır
+Kaldır
+Kaldırılıyor
+Kaldırma İşlemi Tamamlandı
+Ayarlar Eylemini Seçin
+Ayarları Dışa Aktarın
+Dışa A&ktar
+Dışa Aktarma Tamamlandı
+Ayarları İçe Aktarın
+İç&e Aktar
+İçe Aktarma Tamamlandı
+Ayarları Sıfırlayın
+&Sıfırla
+Sıfırlama Tamamlandı
+Emin misiniz?\n\nŞu anki ayarlar kaybolacaktır.
+&Ekle
+Eklenti Ekle
+Everything {{VERSION}} Kur
+Everything {{VERSION}} Ayarları
+Eklenti eklenemiyor\n\nHata {{ERROR}}
+Eklenti ekleme komutu çalıştırılamıyor:\n\n{{COMMAND}}\n\nHata {{ERROR}}
+Dil:
+Lisans sözleşmesi:
+Kurulum &klasörü:
+&Gözat...
+Kurulumun en az {{SIZE_IN_MB}} MB boş disk alanına ihtiyacı olacak.
+Ayarlar ve veri konumu
+%&APPDATA%\\Everything
+&Kurulum klasörü
+Lütfen etkinleştirmeden önce Everything'in kurulum klasörüne yazma iznine sahip olduğundan emin olun.
+{{NAME}} (önerilir)
+NTFS indeksleme
+Everything &Hizmetini yükle
+Ana program standart bir kullanıcı olarak çalışırken bir hizmetten NTFS birimlerini indeksler ve izler.
+İnde&ksleme işlemini yönetici olarak çalıştır
+NTFS birimlerini indekslemek ve izlemek için ayrı bir işlem çalıştırır.
+&Yönetici olarak çalıştır
+&Elle yapılandırma
+NTFS indekslemeyi daha sonra Araçlar -> Seçenekler -> NTFS altında ayarlayın.
+&NTFS birimlerini otomatik olarak indeksle
+FAT &birimlerini otomatik olarak indeksle
+Şu anki kullanıcı için sistem başlangıcında "Everything"i çalıştırır.
+Şu anki kullanıcının klasör bağlam menülerine "Her Şeyi Ara..." seçeneğini ekler.
+Tüm kullanıcılar için bir Başlat menüsü kısayolu oluşturur.
+Şu anki kullanıcı için bir Masaüstü kısayolu oluşturur.
+Şu anki kullanıcı için görev çubuğunda bir Hızlı Başlat kısayolu oluşturur.
+Şu anki kullanıcı için es: URL'lerinden "Everything"i açar.
+Şu anki kullanıcı için EFU dosyalarını (Everything Dosya Listeleri) "Everything" ile ilişkilendirir.
+Yükleme &komut kodu çalıştırılıyor:
+Everything yüklendi.
+&Everything'i Çalıştır
+Everything'i ş&uradan kaldır:
+Kaldırma &komut kodu çalıştırılıyor:
+Everything kaldırıldı.
+Ayarları dışa a&ktar
+Ayarları iç&e aktar
+Ayarları &sıfırla
+Arama geçmişi, çalıştırma geçmişi, süzgeçler ve yer işaretleri ayarlara dahil değildir.
+&Gözat...
+Dışa aktarma &dosyası:
+Everything ayarlarınızı başarılı olarak dışa aktardı.
+&Gözat...
+İçe aktarma &dosyası:
+Everything ayarlarınızı başarılı olarak içe aktardı.
+Everything'i &Yeniden Başlat
+Everything ayarlarınızı varsayılan değerlerine sıfırlayacak
+Everything ayarlarınızı sıfırladı
+Ad:
+Açıklama:
+Hazırlayan:
+Sürüm:
+Bağlantı:
+Everything'i &Yeniden Başlat
+{{NAME}} ({{FILENAME}})
+Kur
+Kur
+Yönetici komutu çalıştırılamıyor.\n\nHata {{ERROR}}
+Kullanıcı komutu çalıştırılamıyor.\n\nHata {{ERROR}}
+Everything Kurulum Klasörünü Seçin
+Ayarları İçe ve Dışa Aktarın
+Eklenti Ayarlayın
+Şuradan okunamıyor:\n\n{{FILENAME}}\n\nHata {{ERROR}}
+KiB
+MiB
+GiB
+TiB
+PiB
+kB
+MB
+GB
+TB
+PB
+Ağ indeksine bağlanılamıyor. Hata {{ERROR}}
+Ağ indeksi anamakinesi çözümlenemiyor. Hata {{ERROR}}
+Geçersiz kullanıcı adı veya parola.
+Sonuçların en üstüne ulaşıldı, en alttan devam edildi.
+Sonuçların sonuna ulaşıldı, üstten devam edildi.
+Bulunan seçilmiş öğe yok.
+Dosya Listesini Seçin
+Metin Dosyasını Seçin
+Yapılandırma dosyası yeniden yüklensin mi?
+{{FILENAME}}\n\nEverything yapılandırma dosyası Everything'in dışında değiştirildi.\nDeğiştirilen yapılandırma dosyasını yeniden yüklemek istiyor musunuz?\n\nDeğiştirilen yapılandırma dosyasını yeniden yüklemek için Everything yeniden başlatılacak.
+Tüm en son dosya listesi geçmişini silmek istediğinize emin misiniz?\n\nBu eylem geri alınamaz.
+{{TITLE}} (ve 1 diğer sekme)
+{{TITLE}} (ve {{NUMBER}} diğer sekme)
+{{NAME}} ({{CANONICAL_NAME}})
+Geçiriliyor...
+.metadata.efu yükleniyor...
+Sonuç çıkarmalar yükleniyor...
+Everything veritabanı bozulmuş. Çıkmak için Tamam'a tıklayın. Veritabanını yeniden oluşturmak için Everything'i yeniden başlatın. Hata {{MESSAGE}}
+{{HOST}} sunucusuna bağlanılıyor...
+İndeks listesi oluşturuluyor...
+Klasör hiyerarşisi oluşturuluyor...
+Varolan Everything örneği sonlandırılsın mı?
+Everything hala kapatılıyor.\nTamamlanması birkaç saniye sürebilir.
+Everything.exe'yi kapatmak için beklerken zaman aşımına uğradı.
+{{SIZE}} bayt ayrılamıyor
+Alt klasörler ve dosyalar
+Sadece seçimi dışa aktar
+{{LABEL}} ({{PATH}})
+{{NAME}} ({{PATH}})
+Everything arama istemcisine NTFS indeksleme ve USN Günlük hizmetleri sağlar.
+{{FILE}}({{LINE}}): {{FUNCTION}}(): Önemli hata: {{MESSAGE}}
+{{KEY}} ({{USE_IN}})
+...
+INI Dosyaları
+https://www.voidtools.com/everything/beta-update.ini
+{{TITLE}} [Yönetici]
+{{TITLE}} [Salt okunur]
+{{TITLE}} [Güvenli kip]
+$s?{$s - }$a?{$a - }$d?{$d - }$f?{$f - }$t$i?{ ($i)}
+Everything Sunucusunu etkinleştir
+Everything Sunucusunu etkinleştirir veya etkisizleştirir
+Arayüzlere &bağla:
+Belirtilen noktalı virgülle ayrılmış arayüzlerin listesindeki yeni bağlantıları dinler.\nBoş = Tüm arayüzleri dinler.
+Bağlantı nok&tası:
+Everything sunucusu bağlantı noktası numarası
+K&ullanıcı Hesapları:
+Kullanıcı hesaplarının listesi.\nİstemcilerin bu kullanıcı hesabı kimlik bilgilerinden biriyle oturum açması gerekir.
+&Ekle...
+Belirli dosya erişimine sahip yeni bir kullanıcı hesabı oluşturur.
+&Kaldır
+Seçilen kullanıcı hesabını kaldırır.
+Seçilen kullanıcı hesabı için ayarlar
+&Parola:
+Seçilen kullanıcı hesabı için parolayı ayarlar.
+&Sadece şunları dahil et:
+Dahil edilecek yolların listesi (ve isteğe bağlı olarak yeniden eşlenir)\nBoş = tümünü dahil eder.
+&Klasör Ekle...
+Sadece yeni bir dahil etme ve isteğe bağlı yeniden eşleşme oluşturur.
+&Düzenle...
+Sadece seçilen dahil etmeyi düzenler.
+Kal&dır
+Sacede seçilen dahil etmeyi kaldırır.
+İndeks Günlüğü etkinleştirilsin mi?
+İndeks Günlüğü, istemci indekslerini güncel tutmak için gerekir.
+İndeks Günlüğü boyutu {{SIZE_IN_MB}} MB'a artırılsın mı?
+En az {{SIZE_IN_MB}} MB bir İndeks Günlüğü önerilir.
+Yeni birimleri Otomatik olarak dahil etme etkisizleştirilsin mi?
+İstemcilerin yeni birimlere istenmeyen erişime sahip olmasını önlemek için etkisizleştirir.
+Everything Sunucusu başlatılamıyor
+(boş)
+{{PATH}} ({{MOUNT}})
+Lisanssız
+Lisans sahibi:{{NAME}}
+Şu tarihe kadar geçerli: {{DATE}}
+Lisans süresi doldu: {{DATE}}
+Kaydol...
+Lisans bilgilerini girin.
+Değiştir...
+Yenile...
+Kullanıcı Ekleyin
+Kullanıcıyı Düzenleyin
+Ad:
+Erişim verilecek kullanıcı adı.\nBoş olabilir.
+Sadece Dahil Etme Ekleyin
+Sadece Dahil Etmeyi Düzenleyin
+&Yol:
+Dahil edilecek indekslenmiş klasörün yerel yolu.\nÖrneğin: D:\\Ortam
+Şuna yeniden &eşle:
+Yerel yolu bu yeni uzak konuma yeniden eşler.\nÖrneğin: \\\\Sunucu\\Ortam\nYeniden eşleşme yapılmaması için boş bırakın.
+Everything Sunucu Lisansı Kaydı
+&Kuruluş:
+Şirket, kurumsal veya kar amacı gütmeyen kuruluşun adını girin.
+&Anahtar:
+Lisans anahtarını girin.
+Site Lisansı Satın Alın
+Everything Sunucusu Site Lisansı satın almak için voidtools sitesini açar.
+Başlat menüsü kısayolunu gösterir.\nİşaretlenmemiş = yüklü değil.\nOnay kutusu işaretlenmiş = yüklü.\nBelirsiz = kısmen yüklü.
+Masaüstü kısayolunu gösterir.\nİşaretlenmemiş = yüklü değil.\nOnay kutusu işaretlenmiş = yüklü.\nBelirsiz = kısmen yüklü.
+{{NAME}} (Lisanssız)
+Sabit NTFS birimlerini otomatik olarak indeksinize dahil eder.
+Sabit FAT birimlerini otomatik olarak indeksinize dahil eder.
+Everything 1.5a ayarlarını ve verilerini kopyala
+Everything 1.5a'dan ilk kez yükseltme yapıyorsanız bu kutuyu işaretleyin.

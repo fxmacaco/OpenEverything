@@ -1,0 +1,3777 @@
+1091	Oʻzbekcha	0	1639
+Everything tezkor izlash ilovasi
+Versiyasi: %s
+© 2018 Devid Karpenter, barcha huquqlar himoyalangan
+Devid Karpenter
+OK
+%s haqida maʼlumot
+%d ta elementni saralamoqchimisiz?\nMaʼlumotlarni yigʻish va saralash bir necha daqiqa olishi mumkin.
+Saralamoq
+\\\\.\\%c: boʻlimida USN jurnalini tuzib boʻlmadi
+USN jurnali tuzmoq
+\\\\.\\%c: boʻlimidan USN jurnalini oʻchirib boʻlmadi
+USN jurnalini oʻchirmoq
+Diskni ochib boʻlmadi \\\\.\\%c:
+USN jurnalni ochmoq
+ETP/FTP serveri oʻzgarishlar bajarildi\nServerni qayta ishga tushirishni xohlaysizmi?
+ETP/FTP serveri qayta ishga tushirilsinmi?
+Maʼlumotlar bazasi yuklanmoqda...
+Maʼlumotlar bazasi yangilanmoqda...
+Soʻrov yuborilmoqda...
+%s maʼlumot bazasini yuklab boʻlmadi
+Maʼlumotlar bazasi yoʻli mavjud emas
+Maʼlumotlar bazasi fayli mavjud emas
+Oʻqish uchun bazani ochib boʻlmadi
+Baza oqimini siqib boʻlmadi
+Maʼlumot bazasi Everything bazasi bilan mos emas
+Maʼlumot bazasining %08x versiyasi qoʻllanilmaydi
+Maʼlumot bazasini oʻqib boʻlmadi
+Maʼlumot bazasi yaroqsiz
+Maʼlumot bazasi shikastlangan
+USN jurnali oʻchirilmoqda...
+Maʼlumot bazasi tuzilmoqda...
+USN jurnaliga %sʼda soʻrov yuborilmoqda (%c:)
+USN jurnali %sʼda tuzilmoqda (%c:)
+%s tekshirilmoqda (%c:)
+Papka indekslari ajratilmoqda...
+FRN indekslari saralanmoqda...
+Papkaning asosiy FRNʼlari papka koʻrsatgichlariga aylantirilmoqda...
+Keraksiz papkalar oʻchirilmoqda...
+Istisno qilinmagan papkalar izlanmoqda...
+Papka indekslari qayta tuzilmoqda...
+Papka nomlari saralanmoqda...
+Papka nomini almashtirish tanlovlari...
+Fayl indekslari ajratilmoqda...
+FRN fayllari papka koʻrsatgichlariga aylantirilmoqda...
+Keraksiz fayllar oʻchirilmoqda...
+Fayl nomlari saralanmoqda...
+Hajm hisoblanmoqda...
+Diskka yozilmoqda...
+Fayl roʻyxati topilmadi
+Fayl roʻyxatini ochib boʻlmadi
+Siqilgan fayl roʻyxatini ajratib boʻlmadi
+\\\\.\\%c: diskini oʻqish uchun ochib boʻlmadi
+Oʻqish uchun %c:\\ diskini ochib boʻlmadi
+Soʻrov yoki USN jurnalini tuzib boʻlmadi \\\\.\\%c
+%c:\\ haqida maʼlumot olib boʻlmadi
+%s maʼlumot bazasi topilmadi
+Yozish uchun %sʼda Everything.db.tmp tuzib boʻlmadi
+Everything.db.tmp faylini %sʼga yozib boʻlmadi
+Maʼlumot bazasini siqib boʻlmadi
+%sʼda Everything.db faylini Everything.db.tmp fayliga almashtirib boʻlmadi
+Diskka saqlanmoqda...
+Saralanmoqda...
+ETP serveriga bogʻlanmoqda...
+Winsock ishga tushirilmoqda...
+ETP serveriga bogʻlanmoq
+%s bilan bogʻlanib boʻlmadi.\n%s
+Winsock xizmatini ishga tushirib boʻlmadi.
+Host nomi olinmoqda...
+Mahalliy host nomini olishda xatolik yuz berdi.
+Soket tuzilmoqda...
+Soket tuzib boʻlmadi.
+%s izlanmoqda...
+Hostni topib boʻlmadi.
+Host topilmadi.
+Bogʻlanishda uzilish yuz berdi.
+%s bilan bogʻlanilmoqda...
+Bogʻlanib boʻlmadi.
+%s bilan bogʻlanish javobi kutilmoqda...
+Bogʻlanish server tomonidan uzildi.
+Kompyuter nomi aniqlanmoqda...
+Javob kelishi kutilmoqda...
+Kompyuter nomini aniqlab boʻlmadi.
+Foydalanuvchi nomi aniqlanmoqda...
+Foydalanuvchi nomi yaroqsiz.
+Parol joʻnatilmoqda...
+Parol yaroqsiz.
+Soʻrov yuborilmoqda...
+ETP server soʻrovi
+%s bilan ETP serveri soʻrovida xatolik yuz berdi.\n%s
+Oqim tuzilmoqda...
+Yangilanishni tekshirish
+Yangilanishni tekshirib boʻlmadi: %s
+Oqim tuzib boʻlmadi.
+Versiya aniqlanmoqda...
+Versiyani aniqlab boʻlmadi.
+Versiyani maʼlumotini olib boʻlmadi.
+Soʻnggi versiya maʼlumotini olib boʻlmadi.
+Everything orqali izlang
+Izlash
+Jami hajmi
+Boʻsh joy
+Nomi
+Joylashuvi
+Hajmi
+Yangilangan sanasi
+Avtorizatsiyalanmagan
+Xatolik
+Topilmadi
+HTTP serverida oʻzgarish amalga oshirildi\nServerni qayta ishga tushirishni xohlaysizmi?
+HTTP serveri qayta ishga tushirilsinmi?
+Lokal disk
+Tashuvchi disk
+Matnli fayl
+Boshqa formatda
+KB
+&Yangi izlash darchasi
+&HTTP serveriga kirish
+&ETP/FTP serveriga kirish
+&ETP serverini yoqish...
+&Tanlovlar...
+&Chiqish
+&Fayl
+&Tahrirlash
+&Izlash
+&Qoʻshimcha
+&Yordam
+&Bu yerga nusxalamoq
+&Bu yerga koʻchirmoq
+Bu yerga &yorliq tuzmoq
+Bekor qilmoq
+1 ta obyekt tanlandi
+%s ta obyekt tanlandi
+1 ta obyekt
+roʻyxatda jami %s ta obyekt bor
+Oʻtish
+&Yangi izlash darchasi
+&Yopmoq
+&Qirqib olmoq
+&Nusxa olmoq
+&Joylashtirmoq
+Barini &tanlamoq
+&Teskari tartibda tanlamoq
+&Matn oʻlchami
+Kattalashtirmoq
+Kichraytirmoq
+&Asl holiga
+&Harflar katta-kichiligini hisobga olmoq
+Butun &soʻzlarni izlamoq
+&Joylashuvni hisobga olmoq
+Doimiy ifodalarga ruxsat bermoq
+&HTTP serverini yoqmoq
+&ETP/FTP serverini yoqmoq
+&ETP serverini ochmoq...
+&ETP serveridan chiqmoq
+&Tanlovlar...
+&Yordam
+Everything &sayti
+Yangilanishni &tekshirmoq...
+&Everything haqida...
+Yangilangan sanasi
+Tuzilgan sanasi
+Foydalanilgan sanasi
+Atributlar
+&Almashinuv buferiga nusxalamoq
+Fayl nomidan toʻliq &nusxa olmoq
+Joylashgan joyiga oʻtmoq
+Oʻtmoq
+Joylashgan joyini ochmoq
+&Ochmoq
+%d ta faylni ochishni xohlaysizmi?
+Ochmoq
+Everything tanlovlari
+Bekor qilmoq
+Qoʻllamoq
+Asosiy
+Koʻrinish
+NTFS
+ETP/FTP Server
+HTTP Server
+Yoʻq
+%s\n(standart holati %s)
+Faol
+Faol emas
+Boʻsh
+&Til:
+Ilova tilini oʻzgartirish uchun.\nqayta kirish zarur.
+Standart
+Ilovaga kirganda yangilashni tekshirmoq
+%s saytida yangilanish toʻgʻrisida xabar beriladi.
+Fonda &ishga tushirmoq
+Har doim ishlayotganingizda, uni oʻchirib qoʻysangiz, darcha ochilmaganda hammasi chiqadi.
+Ilovani tizim bilan birga ishga tushirmoq
+«Everything» ilovasi Windows ishga tushirilganda avtomatik ishga tushiriladi.\nAgar ilova avtomatik ishga tushmasa, tizim admini tomonidan oʻchirib qoʻyilgan boʻladi.
+Kontekst menyuga ilovani qoʻshmoq
+Kontekst menyusiga «Everything orqali izlash...» bandini qoʻshadi.
+Bosh menyuda yorliq tuzmoq
+«Pusk» menyusida ilova yorligʻi tuziladi.
+&Ishchi stolida yorliq tuzmoq
+Ishchi stolida (Рабочий стол - Desktop) ilova yorligʻi tuziladi.
+&Tezkor kirish panelida yorliq tuzmoq
+Tezkor kirish panelida ilova yorligʻi tuziladi.
+Joylashuvni izlashni boshlamoq
+Joylashuvlarni yotiq chiziq (\\) boʻlganda, boshlaydi.
+Ilova faolligida yangi darcha tuzmoq
+«Everything» ilovasiga kirish vaqti yangi darchani koʻrsatadi yoki mavjud boʻlsa, oʻshani ochadi.
+Bir nechta darchalarga ruxsat bermoq
+«Everything» ilovasiga har kirganda, yangi darcha ochiladi.
+&Baza faol boʻlmaganda yuklamaslik
+Maʼlumotlar bazasi faqat «Everything» darchalari ochiq boʻlganda yuklanadi. Tekshirib borish baza yuklansagina amalga oshiriladi. Maʼlumotlar bazasini yangilash bir necha vaqt oladi.
+&Yirik saralashni bajarmoq
+Yirik saralashni bajarishdan oldin tasdiqlash darchasini koʻrsatadi.
+Yangi tezkor tugma:
+Tezkor tugmalar kombinatsiyasini belgilaydi. Ularni quyidagi tugmalar bilan kombinatsiyalang.\nWindows tugmasi\nCtrl\nAlt\nShift
+Yangi darcha tezkor &tugmasi:
+Tezkor tugmaning virtual kodi.
+Idle
+Lowest
+Below normal
+Normal
+Above normal
+High
+Time Critical
+&Displeyni harakatlantirgandan soʻng darhol yangilamoq
+Oʻtkazgandan soʻng displeyni yangilaydi. Bunga imkon berish aylantirish koʻrsatkichini pasaytirishi mumkin.
+Avtomatik koʻrishni harakatlantirmoq
+Sichqoncha koʻrinadigan maydon tashqarisiga tortilganda, darchani vaqti-vaqti bilan harakatlantiradi.
+Yordamchi &matnlarni koʻrsatmoq
+Sichqoncha kursori tagida batafsil maʼlumot beruvchi matn darchasi paydo boʻladi.
+Kursor osti elementini rang bilan ajratmoq
+Sichqoncha kursori ostida turgan element kul rang bilan boshqalardan ajatib koʻrsatiladi.
+Izlanayotgan soʻzlarni &qoraytirmoq
+Izlanayotgan soʻzlar topilsa, qoraytirib koʻrsatiladi.
+Belgilangan elementni holat satrida koʻrsatmoq
+Belgilangan element maʼlumoti holat satrida koʻrsatiladi.
+Ikonka &ustunligini yuklamoq:
+Ikonkalarni yuklashda ustunlikni belgilaydi.
+Ikonka &keshi hajmi:
+Kilobaytda ikonkalar uchun kesh hajmini maksimum ajratish koʻrsatiladi. 0 = cheksiz degani.
+Tashqi &manbani yuklash ustunligi:
+Tashqi manbalarni yuklash uchun ustunlikni belgilaydi.
+Maʼlumot fayli keshi hajmi:
+Kilobaytda maʼlumotlar uchun kesh hajmini maksimum ajratish koʻrsatiladi. 0 = cheksiz degani.
+Maʼlumot &bazasi joylashuvi:
+Maʼlumot bazasi uchun papkani koʻrsating.\nBoʻsh qoldirilsa, avtomatik tarzda ilova tanlovlari joylashgan papkaga joylashadi.\n
+Maʼlumot bazasi uchun papka tanlang.
+&Lokal NTFS disk:
+Qiymatini oʻzgartirish uchun NTFS diskni tanlang.
+&USN jurnalini yoqmoq
+Ushbu jildda tartib raqamini yangilash (USN) jurnalini yoqadi yoki oʻchiradi.
+Maksimal &hajm:
+Oʻzgarishlar jurnalining maqsadli maksimal hajmi kilobaytlarda koʻrsatiladi.
+&Delta ajratish:
+Oxiriga qoʻshiladigan va oʻzgarish jurnalining boshidan kilobaytda olib tashlanadigan xotira ajratish hajmi.
+&Maʼlumotlar bazasi tarkibi
+Ushbu jild Everything bazasiga qoʻshib olinadi.
+&Oʻzgarishlar nazorati
+Bu diskdagi fayl nomlari oʻzgarishini kuzatib turadi.
+Tanlangan lokal NTFS uchun tanlovlar
+%s uchun tanlovlar
+Maʼlumot bazasini saqlash uchun papkani tanlang:
+Portni &kuzatmoq:
+Belgilangan portda yangi ulanishlarni kuzatib boradi.
+&Parol:
+ETP/FTP serveri paroli.\nBoʻsh boʻlsa, parolsiz boʻladi.
+&ETP/FTP Server Firewall Host:
+ETP/FTP server firewall host.\nAgar bu oʻrnatilgan boʻlsa va ETP/FTP server passiv rejimga kirsa, maʼlumotlar ulanishlarini kutish uchun host portdan foydalanadi.\n(boʻsh qoldirilsa = faol boʻladi)
+&ETP/FTP Server Firewall Port:
+ETP/FTP server firewall port.\nETP/FTP server maʼlumotlari hosti oʻrnatilmagan boʻlsa, eʼtiborga olinmaydi.\n
+Qayd &etib bormoq
+Barcha ETP/FTP serveri haqida maʼlumotlar qayd etib boriladi.
+Qayd etish uchun &fayl:
+Qayd etib borish uchun fayl tayinlang.\nAgar boʻsh boʻlsa, avtomatik ilova oldida hosil boʻladi.
+ETP/FTP serverini ishga tushirishda yoqmoq
+ETP/FTP serverini hamma narsa ishga tushirilganda boshlaydi.\n
+ETP/FTP server jurnal jurnalini tanlang.
+ETP server jurnalining maksimal hajmi, kilobaytlarda. (0 = cheksiz degani)
+ETP/FTP server jurnalining boshidan olib tashlangan xotira ajratish hajmi, kilobaytlarda.\n
+ETP/FTP server hisobotini saqlamoq:
+&Portni kuzatmoq:
+Belgilangan portda yangi ulanishlarni kuzatadi.
+&Yuzerneym:
+Asosiy kirish autentifikatsiyasining foydalanuvchi nomi.\nBoʻsh boʻlsa, foydalanuvchi nomi eʼtiborga olinmaydi.
+Parol:
+Kirish autentifikatsiyasining asosiy paroli.\nBoʻsh boʻlsa, parol eʼtiborga olinmaydi.
+&Hisobotni yoqmoq
+Barcha HTTP server soʻrovlari va javoblarini jurnalga yozadi.
+Qayd etish fayli:
+HTTP server jurnal jurnalining fayl nomini oʻrnatadi.\nBoʻsh = Ilova maʼlumotlari uchun standart manzilda Logs\\HTTP_Server_Log.txt fayliga kiradi.
+HTTP serverini ishga tushirishda yoqmoq
+Everything ilovasiga kirganda, HTTP serveri ishga tushiriladi.
+HTTP server jurnal jurnalini tanlang.
+HTTP server jurnalining maksimal hajmi, kilobaytlarda. (0 = cheksiz degani)
+HTTP server jurnalining boshidan olib tashlangan xotira ajratish hajmi, kilobaytlarda.
+HTTP server hisobotini tanlamoq
+Til oʻzgarishi
+Ilovada oʻzgartirilgan tilni faollashtirish keyingi kirishda amalga oshadi.
+Everything %d.%d.%d.%d versiyasi mavjud.\n\n%s\n\nYuklab olishni xohlaysizmi?
+%d.%d.%d.%d versiyasi mavjud.\n\nYuklab olishni xohlaysizmi?
+Everything eng soʻnggi versiyada!
+Bu yerda ilova bilan ishlash boʻyicha buyruqlar mavjud.
+Bu yerda izlash natijalarini tahrirlash buyurlari mavjud.
+Qidiruv tugmachalarini oʻz ichiga oladi.
+Asboblar buyruqlarini oʻz ichiga oladi.
+Yordam buyruqlarini oʻz ichiga oladi.
+Maʼlumotnoma bilan tanishing.
+Barcha matnlarni tanlaydi.
+Barcha obyektlarni tanlaydi.
+Belgilangan yoxud belgilanmagan elementlarni teskari tartibda belgilaydi.
+Tanlangan matnni olib tashlaydi va buferga koʻchiradi.
+Tanlangan matndan nusxa oladi. Joylashtirish bandi orqali nusxalangan matn joylashtiriladi.
+Yangi izlash darchasini ochadi.
+Bu darchani yopadi.
+Harflar katta kichikligini inobatga olishni yoqadi/oʻchiradi.
+Faqat butun soʻzlarga mos keladigan qidiruvni oʻzgartiradi yoki soʻzlar ichida mosliklarni topishga imkon beradi.
+Joylashuv hamda fayl nomini yoki shunchaki fayl nomini kiritish uchun qidiruvni oʻzgartiradi.
+Ilova haqida maʼlumotlarni koʻrsatadi.
+Tanlangan obyektlarni olib tashlaydi va ulardan nusxa oladi.
+Belgilangan matndan nusxa oladi. Joylashtirish bandi orqali nusxalangan matn joylashtiriladi.
+Belgilangan joyga nusxa olingan yoki qirqib olingan matnni joylashtiradi.
+Siz koʻchirgan yoki tanlangan joyga yorliq tuzadi.
+Bogʻlangan ETP serverini uzadi.
+Nusxalangan yoki kesilgan matnni tanlangan joyga joylashtiradi.
+Tanlovlar darchasini ochadi.
+ETP/FTP serverini ishga tushiradi, masofaviy foydalanuvchilarga sizning papkalarni va fayllarni ETP/FTP mijozi bilan qidirish va ularga kirish huquqini beradi.
+Host papkalari va fayllarini qidirish va ularga kirishga imkon beruvchi ETP serverga ulanadi.
+Masofaviy foydalanuvchilarga veb brauzer yordamida papkalarni va fayllarni qidirish va ularga kirishga imkon beradigan HTTP serverni ishga tushiradi.
+Ilova sayti bilan bogʻlanadi va yangilanishni tekshirib koʻradi.
+Brauzer orqali ilovaning rasmiy saytini ochadi.
+Doimiy ifodalarni qoʻllaydi.
+Shrift va ikonka oʻlchamini kattalashtiradi.
+Shrift va ikonka oʻlchamini kichraytiradi.
+Shrift va ikonka oʻlchamini asl holatiga qaytaradi.
+Til paketlarini yuklab olmoq
+&Host:
+&Port:
+&Ism:
+Parol:
+FTP havolasi
+Istisnolar
+Roʻyxat joylashuvi
+Roʻyxat joylashgan joy
+&Mediani tekshirmoq
+Ushbu jilddagi media fayllarga kiradi.
+Istisno qilish uchun papklarni tanlang
+Oʻchirmoq
+Istisno roʻyxatidan papkani oʻchirib tashlaydi.
+Qoʻshmoq
+Istisno roʻyxatiga papkalarni qoʻshadi.
+Kengaytma
+Turi
+&Faylni yuklab olishga ruxsat bermoq
+HTTP mijozlariga fayllarni yuklab olishga ruxsat beradi.
+&Faylni yuklab olishga ruxsat bermoq
+Masofadagi ETP/FTP mijozlariga fayllarni yuklab olishga ruxsat beradi.
+Chetlatilgan fayllar topilmoqda ...
+Fayl indekslari tiklanmoqda...
+&Roʻyxatni saqlamoq...
+Tayyor
+& Foydalanuvchi nomi:
+ETP/FTP server foydalanuvchi nomi. \nBoʻsh boʻlsa, foydalanuvchi nomi eʼtiborsiz qoldiriladi.
+!Ilova muallifi:\nDavid Carpenter\n\n!Ilovani oʻz tillariga tarjima qilganlar:\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nSacher Collado Benitez (ScB)\nMateus Scherer Cardoso\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nde4dcod3\ndis1\nalyzeedus dwadeh\nÅke Engelbrektson\nshai horn\nReza Jelodar\njeiea\nJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nOdyssey\nozzii\nStefano Piccardi\nrexx\nSam\nJulian Seward\nDenis Sjostrom\nHenry Spencer\nStamimail\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\nUniversity of Cambridge\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nDmitry Yerokhin\nCarl Yuan\nZafar Shamsiddinov\n\n\n\n\n\nEverything ilovasidan foydalanayotganingiz uchun tashakkur!
+&Tur
+&Qiymat
+&Joriy etmoq
+Tarkibga qoʻshmoq
+Ushbu elementni maʼlumotlar bazasiga kiritadi.\nQaysi papkalar va fayllar kiritilganligini tanlang.
+&Tarkibga qoʻshmoq
+Ushbu elementni maʼlumotlar bazasiga kiritadi.
+Istisno qilmoq
+Ushbu elementni maʼlumotlar bazasidan chiqarib tashlaydi.\nSiz chiqarib tashlagan fayl va papkalardan tashqari barcha fayl va papkalarni qoʻshadi.
+&Istisno qilmoq
+Bu elementni maʼlumotlar bazasidan chiqarib tashlaydi.
+&Ushbu fayl
+Fayllar va papkalarga
+Fayllar va papkalarga joriy etadi.
+Faqat fayllarga
+Faqat fayllarga joriy etadi. (Standart)
+Faqat papkalarga
+Faqat papkalarga joriy etadi.
+Ushbu &papka, papka ichi va fayllar
+Joriy papka, papka ichi hamda fayllarga qoʻllaniladi. (Standart)
+Faqat bu &papkani
+Faqat ushbu papka uchun qoʻllaniladi.
+Ushbu papka va faqat shu papkadagi fayllar
+Ushbu papkaga va faqat ushbu papkadagi fayllarga qoʻllaniladi.
+&Berkitilgan fayllar va papklarni qoʻshmoq
+Maʼlumotlar bazasiga berkitilgan fayllar hamda papkalar ham qoʻshiladi.
+&Tizim fayllar va papklarini qoʻshmoq
+Maʼlumotlar bazasiga tizimga oid fayllar hamda papkalar ham qoʻshiladi.
+&Istisno roʻyxatini yoqmoq
+Istisno roʻyxati joriy etiladi.
+Maʼlumotlar bazasiga qaysi fayllar yoki papkalar kiritilganligini yoki chiqarilishini belgilaydigan qoidalar roʻyxati. \nSiz faqat maʼlumotlar bazasida paydo boʻladigan fayl yoki papkalarni kiritishingiz yoki chiqarib qoʻyishingiz mumkin. \nQoidalar yuqoridan pastgacha tartibda qoʻllaniladi. \n\nFaqat men tanlagan fayl va papkalarni kiriting, birinchi qoidani qoʻshish turiga oʻrnating. \n nMen tanlagan fayl va papkalardan tashqari barcha fayl va papkalarni kiritish uchun birinchi qoidani istisno turiga oʻrnating. \n\n (Boʻsh = Hech qanday fayl yoki papka chiqarib tashlanmagan)
+Pap&ka qoʻshmoq
+Jildni kiriting yoki chiqarib tashlang
+Fa&yl qoʻshmoq
+Faylni kiriting yoki chiqarib tashlang
+Filtr qoʻshmoq
+Filtrni kiriting yoki chiqarib tashlang
+Tepaga
+Pastga
+Oʻchirmoq
+Jildni qoʻshish yoki chiqarib tashlash
+Faylni qoʻshish yoki chiqarib tashlash
+Filtrni qoʻshish yoki chiqarib tashlash
+&Papka:
+&Fayl:
+Filtr:
+&Mualliflar
+soniya
+<i>Everything</i>
+<b>%s</b> natijasi <b>
+<b>%s</b> natijalari <b>
+<b>%s</b> natijalari - <b>%s</b> / <b>%s</b> uchun <b>
+Faylni koʻrmoq
+Papkani koʻrmoq
+Papkani tayinlang.\nSoʻzlardagi belgilardan foydalansa boʻladi.
+Faylni belgilang.\nSoʻzlardagi belgilardan belgilardan foydalansa boʻladi.
+Filtrni tayinlang.\n* nol va undan ortiq belgilarga mos keladi. \n? bitta belgiga mos keladi. \nJoylashuvga mos keladigan yoʻl ajratgichini kiriting
+&Izlash bajarilmasa berkitmoq
+Faqat izlashni amalga oshirganingizdagina qidiruv natijalari koʻrsatiladi.
+&Berkitilgan fayllar va papkalarni istisno qilmoq
+Bazaga berkitilgan fayllar va papkalarni kiritmaydi.\nAgar qaysidir papka berkitilsa, bazani qayta tuzishga toʻgʻri keladi.
+Tizim xossasiga ega fayllar va papkalarni istisno qilmoq
+Bazaga tizimga oid fayllar va papkalarni kiritmaydi.\nAgar qaysidir papkani tizimga oid xossasi olib tashlansa, bazani qayta tuzib chiqishga toʻgʻri keladi.
+Roʻyxatni saqlamoq
+Joriy roʻyxatni faylga saqlab beradi.
+Everything yordami
+Ilovani olib tashlamoq
+Baza nomini almashtirib boʻlmadi
+Nomlamoq
+Ochmoq
+Papkani ochadi.
+Standart brauzerda ochadi.
+Standart fayl brauzerida oʻz ichiga olgan papkani ochadi.
+Joylashuvni va fayl nomidan nusxa oladi.
+Joylashuvni toʻliq buferga nusxalaydi.
+Bu yerda shrift va ikonka hajmini moslash buyruqlari jamlangan.
+MB
+GB
+Fayl roʻyxatlari
+REGISTR
+BUTUN SOʻZ
+JOYLASHUV
+DOIMQIYM
+%s / %s obyekt tanlangan
+1 / 1 obyekt tanlangan
+Klaviatura
+&Buyruqlar:
+Buyruqlar roʻyxati
+«%s» uchun tezkor tugma
+Belgilangan buyruqning tezkor tugmalari roʻyxati.
+&Qoʻshmoq...
+Belgilangan buyruqqa tezkor tugma qoʻshadi.
+&Tahrirlamoq...
+Tanlangan klaviatura tezkor tugmasini tahrirlaydi.
+&Oʻchirmoq
+Belgilangan tezkor tugmani olib tashlaydi
+&Asliga qaytarmoq
+Barcha oʻzgartirishlarni asl holatiga qaytaradi.
+Klaviatura yorligʻini qoʻshmoq
+Klaviatura yorligʻini oʻzgartirmoq
+&Bu yerdagi yorliqdan foydalanmoq:
+Kerakli fokusni koʻrsating.\nGlobal = Everything darchasidagi istalgan fokusdir.
+Global
+Natijalar roʻyxati
+Qidiruvni tahrirlamoq
+Muharrir
+Yorliq va kalit:
+Yangi klaviatura yorligʻini bosing.
+&Koʻrinish
+Ilova koʻrinishi moslash boʻyicha bandlar mavjud.
+&Izlash sintatsisi
+Izlash sintaksisi boʻyicha yordam.
+Treyda bir marta bosib ochmoq
+Trey menyusidagi Everything ilovasini bir marta bosib ochadi.
+Trey menyusida ikonkani koʻrsatmoq
+Ilova ikonkasi trey menyusida koʻrsatiladi.
+Ikki marta bosib joylashuvni nusxalamoq
+Joylashuvni nusxalashda boshlangʻich juft taklifni va treiling taklifni qoʻshadi.
+Tezkor &ASCII izlash rejimi
+ASCII matnini qidirishda bitta baytli taqqoslashlardan foydalanadi.\nASCIIʼdan ASCIIʼga qadar ishlarning xaritalari eʼtiborga olinmaydi.\nAgar nuqta bilan i va I harflariga sezgir boʻlmagan mos kelishini tuzatish uchun buni oʻchirib qoʻyadi.\nQidiruv samaradorligini oshirish uchun tezkor ASCII qidiruvini yoqadi.
+&Ochiq boʻlgan darchani yopmoq
+Natija ochilgach, darchani avtomatik yopadi.
+Hajm &formati:
+Hajmlarni avtomatik tarzda hamda faqat baytda yoki kilobaytda koʻrsatadi.
+Avtomatik
+baytga
+kilobaytda
+Joylashuvni ikki marta bosib ochmoq
+Bosh menyudagi joylashuv ustunidagi maʼlumotni ikki marta bosib element joylashgan joyni ocha olasiz.
+Alohida ishga tushirmoq
+Izlash mosliklari tarixini avtomatik koʻrsatmoq
+Eng yangisidan eng eskisiga qarab saralamoq
+Eng kattasidan eng kichigiga qarab saralamoq
+Soʻnggi izlashni &saqlab qolmoq
+Everything sessiyalari orasida soʻnggi izlash natijalarini saqlab qoladi.
+Avtomatik &USB qurilmani ham inobatga olmoq
+Everything axborot tashuvchi (USB) qurilmalari bor boʻlsa, ular uchun ham baza tuzadi.
+Yangi &oʻrnatilgan qurilmani ham inobatga olmoq
+Everything yangi oʻrnatilgan qurilmalar uchun ham baza tuzadi.
+Tanlash soni bilan jami natija sonini &koʻrsatmoq
+Tanlangan elementlar koʻrsatilganda, jami topilgan elementlar sonini ham koʻrsatadi.
+Sichqonchani bosib &tanlamoq
+Sichqoncha bir marta bosish yordamida tanlangan element matnini butunlay tanlab oladi.
+Faol boʻlganda &izlashni fokuslamoq
+Izlash darchasi faol boʻlganda, izlash maydoni faollashtiriladi.
+&Tanlash doirasi:
+Alfa aralashtirilgan tanlov maskasini yoki XOR tanlov maskasini namoyish etadi.
+Tizim standartidan foydalanmoq
+Shaffof niqob
+XOR maskasi
+&Asliga qaytarmoq
+Barcha oʻzgartirilgan qiymatlar asl holatiga qaytariladi.
+USN oʻzgarishlar jurnali soʻrovi boʻyicha %s (%s)
+%s (%s) tekshirilmoqda
+%s papkasida USN hisobotini tuzib boʻlmadi
+%s papkasidagi USN hisobotini oʻchirib boʻlmadi
+Yangi darcha tuzmoq
+Trey menyusidan har safar Everything ilovasini ochganda yangi darcha tuzadi.
+&Yangi darcha tezkor tugmasi:
+Yangi izlash darchasini ochish uchun tezkor tugmani kiriting.\n ← (Backspace) tugmasini tezkor tugmani tozalaydi.
+&Darchani ochish tezkor tugmasi:
+Izlash darchasini koʻrsatish uchun tezkor tugmani kiriting.\nAgar izlash darchasi mavjud boʻlmasa, avtomatik yangi izlash darchasini tuzadi.\nBekor qilish uchun ← (Backspace) tugmasini bosing.
+&Fayl roʻyxati:
+Ilova indeksidagi fayl roʻyxati.
+&Qoʻshmoq...
+Roʻyxatga fayl qoʻshadi.
+&Oʻchirmoq
+Roʻyxatdan faylni oʻchirib tashlaydi.
+Fayl roʻyxati muharriri
+Ilovaning fayl roʻyxati muharriri darchasini ochadi.
+Fayl roʻyxatini tanlang
+CSV fayli
+EFU Everything fayl roʻyxati
+URL &protokol
+«Everything» ilovasini ES: URLs orqali ochadi.
+&Global oʻzgaruvchilarni yoymoq
+Global oʻzgaruvchilar % orasiga yoyiladi.
+&Darcha oʻlchami
+Ilova darchasini oʻlchamini moslash boʻyicha buyruqlar jamlanmasi.
+&Avtomatik moslamoq
+Ustunlar eni va darcha oʻlchami avtomatik moslanadi.
+&Kichik
+Darcha kichik oʻlchamga moslanadi.
+&Oʻrtacha
+Darcha oʻrtacha oʻlchamga moslanadi.
+&Yirik
+Darcha yirik oʻlchamga moslanadi.
+&Diakritik belgilarni hisobga olmoq
+Izlash vaqti soʻzlardagi diakritik (ost-ust belgilar) ishoralarni inobatga oladi.
+DIAKRITIK BELGILAR
+Shriftlar va Ranglar
+Indekslar
+Ilovani «.efu» fayli bilan biriktirmoq
+«Everything» fayl roʻyxatlari formati (.efu) bilan ilova biriktiriladi.
+Bu orqali ochmoq
+Papkalar
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+Juda koʻp baza tuzish xatoligi
+«%s»ni tuzib boʻlmadi
+«%s»ga yozib boʻlmadi
+&Buyruqlar satri tanlovlari
+Buyruqlar satri tanlovlari darchasini ochadi.
+Fayl roʻyxati ochilmoqda...
+%s nomli fayl roʻyxatini ochib boʻlmadi
+Normal
+Rang bilan ajratilgan
+Joriy saralash
+Joriy saralash (ajratilgan)
+Maqsadni tashlamoq
+Maqsadni tashlamoq (ajratilgan)
+Tanlangan
+Tanlangan (ajratilgan)
+Faol emas tanlangan
+Faol emas tanlangan (ajratilgan)
+Sichqoncha harakati
+Sichqoncha harakati (ajratilgan)
+Joriy saralash sichqonchasi
+Joriy saralash sichqonchasi (ajratilgan)
+Muqobil satr
+Muqobil satr (ajratilgan)
+Joriy saralash muqobil satri
+Joriy saralash muqobil satri (ajratilgan)
+&Shrift:
+Roʻyxatda foydalanadigan shriftni belgilaydi.
+&Oʻlchami:
+Shrift oʻlchamini belgilaydi.
+(Standart)
+&Element holati:
+Element holatlari roʻyxati
+%s elementi holatini moslash
+Old &rangi:
+&Fon rangi:
+Shrift uslubi:
+Namuna:
+Standart
+Tanlovli
+Qalin
+AaBbCcXxYyZz
+&Asliga qaytarmoq
+Barcha oʻzgartirilgan qiymatlar asliga qaytariladi.
+Ushbu element holati uchun standart oldingi rangdan foydalaning.
+Ushbu element holati uchun standart fon rangidan foydalaning.
+Ushbu element holati uchun standart shrift uslubidan foydalaning.
+Ushbu element holati uchun belgilangan old rangdan foydalaning.
+Ushbu element holati uchun belgilangan fon rangidan foydalaning.
+Ushbu element holati uchun belgilangan shrift uslubidan foydalaning.
+Ushbu element holati uchun oldingi rangni belgilang.
+Ushbu element holati uchun fon rangini koʻrsating.
+Ushbu element holati uchun shrift uslubini belgilang.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+david@voidtools.com
+www.voidtools.com
+http://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+http://support.voidtools.com/everything/Search_syntax
+http://support.voidtools.com/everything/Command_line_options
+http://support.voidtools.com/everything/Search_commands
+Batafsil &maʼlumotni koʻrmoq
+Belgilangan fayl toʻgʻrisida batafsil maʼlumotni koʻrsatadi.
+Batafsil maʼlumot olinmoqda...
+&Oʻchirmoq
+Tanlangan elementni oʻchirib tashlaydi.
+&Nomlamoq
+Tanlangan elementni qayta nomlaydi.
+&Xossalari
+Tanlangan elementning xossalarini koʻrsatadi.
+&Yangilamoq
+Barcha maʼlumotlarni yangilab chiqadi.
+%s diskini oʻqish uchun ochib boʻlmadi...
+Istisno &papkalar:
+&Faqat fayllarni olmoq:
+Istisno &fayllar:
+Papka &qoʻshmoq...
+Istisno roʻyxati uchun papka qoʻshing.
+&Filtr qoʻshmoq...
+Roʻyxatga kiritish uchun papkalarga filtr tanlang.
+&Oʻchirmoq
+Istisno roʻyxatidan tanlangan elementni olib tashlash.
+Papka tanlamoq
+Istisno papkalar uchun roʻyxat.\nBoʻsh boʻlsa, istisno papkalar yoʻq degani boʻladi.
+fayllarni qoʻshish uchun vergul bilan ajratilgan guruhli belgi filtrlari.\nBoʻsh boʻlsa, barcha fayllarni qoʻshadi.
+fayllarni olib tashlash uchun nuqta-vergul bilan ajratilgan guruhli belgi filtrlari.\nBoʻsh boʻlsa, Hech qanday fayl istisno qilinmaydi.
+Filtr qoʻshmoq
+Filtrni tahrirlamoq
+&Filtr:
+Filtrni kiriting\n* = nol yoki undan ortiq belgilarga mos keladi\n? = bitta belgiga mos keladi\nFiltrga teskari qoʻsh chiziq (\\) toʻliq yoʻllarga mos keladi.
+ushbu jilddagi vergul bilan ajratilgan papkalar roʻyxati.\nBoʻsh boʻlsa, barcha papkalarni qoʻshadi.
+&Xatchoʻplar
+Xatchoʻplar bilan ishlash boʻyicha buyruqlar mavjud.
+&Xatchoʻpga qoʻshmoq...
+Joriy izlashni xatchoʻpga qoʻshib qoʻyadi.
+&Xatchoʻplar boshqaruvi...
+Xatchoʻplar boshqaruvi darchasini ochadi.
+Yangi
+Tahrirlamoq
+&Name:
+Harflar mosligini inobatga olmoq:
+Harflar &mosligi
+Moslikni va butun soʻzni inobatga olmoq:
+Toʻliq soʻzni moslamoq
+Moslik va joylashuvni inobatga olmoq:
+Mos keladigan yoʻl
+Moslik va diakritikalarni inobatga olmoq:
+Diakritiklarni moslashtirish
+Doimiy ifodalarni inobatga olmoq:
+Doimiy ifodalar
+Saralashni inobatga olmoq:
+%s (oʻsish)
+%s (kamayish)
+&Izlash:
+&Yangi...
+&Tahrirlash...
+&Oʻchirish
+Koʻchirish va yuqoriga koʻtarish
+&Pastga siljitish
+Xatchoʻplarni tartibga solish
+&Import...
+E&ksport...
+Xatchoʻplar faylini import qilish
+Xatchoʻplar faylini eksport qilish
+&Makros:
+&Klaviatura yorligʻi:
+Ushbu xatchoʻp nomi
+Ushbu xatchoʻpning mos kelish holati sozlamalarini eslab qoladi. Ushbu xatchoʻp uchun moslik holatini belgilashni yoqing. Standart holat sozlamalarini ishlatishni oʻchirib qoʻying.
+Ushbu xatchoʻp ochilganda, ishni moslashtiring yoki eʼtiborsiz qoldiring.
+Ushbu xatchoʻp uchun mos keladigan soʻz sozlamalarini toʻliq eslab qoladi. Ushbu xatchoʻp uchun toʻliq soʻz sozlamalarini belgilashni yoqing. Soʻzning standart sozlamalarini ishlatishni oʻchirib qoʻying.
+Ushbu xatchoʻp ochilganda toʻliq soʻzga mos keling yoki eʼtiborsiz qoldiring.
+Ushbu xatchoʻp uchun mos keladigan yoʻl sozlamalarini eslab qoladi. Ushbu xatchoʻp uchun mos keladigan yoʻl sozlamalarini belgilashni yoqing. Odatiy mos keladigan yoʻl sozlamalarini ishlatishni oʻchirib qoʻying.
+Ushbu xatchoʻp ochilganda yoʻlni moslang yoki eʼtiborsiz qoldiring.
+Ushbu xatchoʻp uchun mos keladigan diakritikalar sozlamasini eslang. Ushbu xatchoʻp uchun moslik diakritikalari parametrlarini belgilashni yoqing. Standart diacritics parametrlaridan foydalanishni oʻchirib qoʻying.
+Ushbu xatchoʻp ochilganda diakritiklarni moslashtiring yoki eʼtiborsiz qoldiring.
+Ushbu xatchoʻpning regex sozlamalarini eslab qoling. Ushbu xatchoʻp uchun regex sozlamalarini belgilashni yoqing. Standart regex sozlamalarini ishlatishni oʻchirib qoʻying.
+Ushbu xatchoʻp ochilganda regexʼni yoqish yoki oʻchirish.
+Ushbu xatchoʻp uchun saralashni eslang. Xatchoʻp ochilgandan soʻng natijalarni saralash uchun buni yoqing. Odatiy tartibdan foydalanishni oʻchirib qoʻying.
+Ushbu xatchoʻp ochilganda natijalarni ushbu ustun boʻyicha saralash.
+Ushbu xatchoʻp ochilganda qidiruvni ushbu qiymatga qoʻying.
+Ushbu iborani qidiruv tahririga kiritishda, soʻngra ikki nuqta (:) soʻz birikmasi ushbu xatchoʻpning qidiruvi bilan almashtiriladi.\nEmpty = makros emas.
+Ushbu xatchoʻp uchun yangi klaviatura yorligʻini bosing.\nTozalash uchun Backspace tugmasini bosing.
+Xatchoʻplar roʻyxati.\nMavjud xatchoʻpni tahrirlash uchun F2 tugmachasini bosing yoki ikki marta bosing.\nMavjud xatchoʻpni oʻchirish uchun Oʻchirish tugmasini bosing.
+Yangi xatchoʻp yarating.
+Tanlangan xatchoʻpni tahrirlash.
+Tanlangan xatchoʻpni oʻchirish.
+Tanlangan xatchoʻpni bitta pozitsiyaga koʻtaring.
+Tanlangan xatchoʻpni bitta pozitsiyaga pastga siljiting.
+Xatchoʻplarni vergul bilan ajratilgan qiymatlar (CSV) faylidan import qilish.
+Xatchoʻplarni vergul bilan ajratilgan qiymatlar (CSV) fayliga eksport qiling.
+&Chiqish
+Ilovadan chiqadi.
+Oʻchirmoq (vaqtinchalik)
+Tahrirlamoq
+Tanlanganni ochib Everything ilovasini yopmoq
+Yangi ochmoq
+Quyidagida ochmoq
+Joriy buyruq bilan ochmoq
+Ijro etmoq
+Oldindan koʻrish
+Chop etmoq
+Bunga chop etmoq
+Quyidagidek kirmoq
+Toʻliq ekranda
+Konsol
+Fayl roʻyxati &muharriri...
+Fayl roʻyxatlarini tuzish va yangilash muharriri darchasini ochadi.
+Element yuqoriga
+Element pastga
+Sahifani yuqoriga koʻtarish
+Sahifani pastga tushirish
+Roʻyxat boshi
+Roʻyxat oxiri
+Obyektni kengaytirish
+Elementni pastga kengaytirish
+Sahifani kengaytirish
+Sahifani pastga kengaytirish
+Roʻyxat kengayishining boshlanishi
+Roʻyxat kengaytirilganining oxiri
+Fokuslash
+Pastga fokuslash
+Sahifani yuqorisini fokuslash
+Sahifa pastini fokuslash
+Roʻyxatning markazini fokuslash
+Roʻyxatning oxirini fokuslash
+Fokuslashni kengaytirish
+Fokuslashni pastga kengaytirish
+Sahifani kengaytirishni fokuslash
+Sahifani pastga kengaytirishni fokuslash
+Roʻyxat kengayishini fokuslash
+Roʻyxat oxiriga fokuslash
+Izlash maydonini fokuslamoq
+Roʻyxatni fokuslamoq
+Barcha ustunlar &enini moslamoq
+Kontekst menyu
+Chapga yoki chapdagi miniaturaga oʻtish
+Oʻngga yoki oʻngdagi miniaturaga oʻtish
+Sahifani yoki eskizni chap tomonga oʻtkazish
+Sahifani oʻngga yoki eskizni oʻng tomoniga oʻtkazish
+Fokusli tanlash
+Fokusli tanlashni yoqmoq
+Oldingi soʻzni oʻchirmoq
+Keyingi ilova darchasi
+Oldingi ilova darchasi
+Nom boʻyicha saralamoq
+Joylashuv boʻyicha saralamoq
+Hajm boʻyicha saralamoq
+Kengaytma boʻyicha saralamoq
+Tur boʻyicha saralamoq
+Yangilanganlik sanasi boʻyicha saralamoq
+Tuzilgan sanasi boʻyicha saralamoq
+Xossalari boʻyicha saralamoq
+Joylashuv ustunini oʻchirib yoqmoq
+Ustun oʻlchamini oʻchirib yoqmoq
+Kengaytma ustunini oʻchirib yoqmoq
+Tur ustunini oʻchirib yoqmoq
+Yangilangan sana ustunini oʻchirib yoqmoq
+Tuzilgan sana oʻchirib yoqmoq
+Xossalar ustunini oʻchirib yoqmoq
+Faqat bularni olmoq:
+&Tanlash...
+&Majburiy tuzmoq
+Maʼlumot bazasi majburiy tarzda tuziladi
+&Asliga qaytarmoq
+Barcha oʻzgartirilgan qiymatlar asl holatiga qaytariladi.
+&Olish...
+Interfeys
+8
+400
+0
+0
+MS Shell Dlg
+Everything fayl roʻyxati muharriri
+&Fayl
+Fayl roʻyxati bilan ishlaydigan buyruqlar jamlangan.
+&Tahrirlash
+Fayl roʻyxatini tahrirlash buyruqlari joylashgan.
+&Yordam
+Yordam olish.
+&Yangi\tCtrl+N
+Yangi fayl roʻyxatini tuzadi.
+&Ochmoq...\tCtrl+O
+Mavjud roʻyxatni ochadi.
+&Saqlamoq\tCtrl+S
+Fayl roʻyxatini saqlaydi.
+Quyidagidek saqlamoq...
+Koʻrsatilgan nomda joriy roʻyxatni saqlaydi.
+&Yopmoq\tCtrl+W
+Fayllar roʻyxati muharririni yopadi.
+&Oʻchirmoq\tDelete
+Belgilangan joyni oʻchirib tashlaydi.
+&Papka qoʻshmoq...
+Fayllar roʻyxatiga pastki papkalar va fayllarni oʻz ichiga olgan papkani qoʻshadi.
+&Fayl(lar) qoʻshmoq...
+Fayllar roʻyxatiga bir nechta fayllarni qoʻshadi.
+Kengaytirilgan maʼ&lumotlarni oʻqimoq\tCtrl+E
+Fayl hajmi, yangilangan sana, tuzilgan sana va joriy tanlov uchun xossalarni oʻqiydi.
+Barini &tanlash\tCtrl+A
+Barcha fayllar va papkalarni tanlaydi.
+&Yordam\tF1
+Maʼlumotnomani koʻrsatadi.
+&Ilova toʻgʻrisida\tCtrl+F1
+Everything fayl roʻyxati muharriri haqida maʼlumot.
+Saqlanmoqda...
+Fayl roʻyxatini saqlashda xatolik yuz berdi.
+Nomsiz
+%s faylidagi roʻyxatda oʻzgarish mavjud.\n\nOʻzgarishlar saqlansinmi?
+Ochilmoqda...
+Fayl roʻyxatini ochishda xatolik yuz berdi.
+Tekshirilmoqda...
+Fayllar roʻyxatiga qoʻshish uchun papkani tanlang.
+Fayllar roʻyxatiga qoʻshish uchun faylni tanlang.
+Saralanmoqda...
+Kengaytirilgan maʼlumot oʻqilmoqda...
+Fayl nomi
+Hajmi
+Kengaytmasi
+Turi
+Yangilangan sanasi
+Tuzilgan sanasi
+Xossalari
+&Fayl roʻyxatini ochmoq...
+Mavjud fayl roʻyxatini ochadi.
+Fayl roʻyxatini yopmoq
+Ochilgan fayl roʻyxatini yopadi.
+&Ilova darchasini koʻrsatmoq
+&Asliga qaytarmoq
+Barcha oʻzgartirilgan qiymatlar asl holatiga qaytariladi.
+&Asliga qaytarmoq
+Barcha oʻzgartirilgan qiymatlar asl holatiga qaytariladi.
+Qayta nomlashda kengaytmasi belgilanmasin
+Qayta nomlash vaqtida faylning kengaytmasi belgilanmaydi.
+Sana boʻyicha saralamoq
+Avval yangi va eng oxirida eng eski sanalarni saralaydi.
+Fayl hajmi kamayishi boʻyicha saralamoq
+Avvaliga eng katta fayllardan eng kichik fayllargacha saralaydi.
+Monitor atrofini tut&moq
+Har bir narsa darchasi chegaralari belgilangan diapazonga koʻchirilganda yoki kattalashtirilganda ish stoli chetlariga oʻtadi.\nIzlash darjasini siljitish yoki oʻlchamini oʻzgartirish paytida ushbu parametrni vaqtincha almashtirish uchun Shift tugmasidan foydalaning.
+piksel
+Izlash darchasi ish stoli chetiga tushguncha piksellar soni.
+Natija va roʻyxat fokusi:
+Tutib qolish: Fokusni birinchi elementdan yuqoriga yoki oxirgi elementdan pastroq joyga koʻchirishi taqiqlaydi.\nTakrorlash: Fokusni birinchi element yuqoriga siljitish pastki qismga oʻgirilib, fokusni oxirgi element ostidan siljitish yuqori elementga oʻgiradi.\nIzlash bilan takrorlang: Fokusni birinchi element ustida yoki oxirgi element ostida harakatlantirish tahrirga qaratadi.
+Tutib qolish
+Takrorlash
+Izlash bilan takrorlash
+Operatorlarga &ruxsat bermoq
+AND, OR va NOT kabi operatorlardan foydalaniladi.
+&Asliga qaytarmoq
+Barcha oʻzgartirilgan qiymatlar asl holatiga qaytariladi.
+&Qoʻsh bufer
+Miltillamaslik uchun natija roʻyxatini koʻrsatayotganda ekrandagi buferdan foydalanish.
+&Muqobil satr rangi
+Har bir oʻzgaruvchan qator uchun turli xil fon ranglarini koʻrsatish.
+&Qoʻshmoq...
+Roʻyxatga papka qoʻshadi.
+&Oʻchirmoq
+Roʻyxatdan tanlangan papkani olib tashlaydi.
+Qayta &tekshirmoq
+Tanlangan papkani qayta tekshirib chiqadi.
+&Barini qayta tekshirmoq
+Barcha papkalarni qayta tekshirib chiqadi.
+&Papkalar:
+Everything indeksiga kiritilgan papkalar roʻyxati.
+Oʻzgarishlarni kuzatib &bormoq
+Ushbu papkada boʻlayotgan oʻzgarishlar kuzatib boriladi.
+Har &safar qayta tekshirmoq
+Belgilangan vaqtda ushbu papkani muntazam tekshirib turadi.
+Qayta tekshir&moq
+Aniq belgilangan kunda ushbu papka tekshirib turiladi.
+bu&nda
+Qayta tekshirish uchun sana.
+Har kuni
+Har yakshanba
+Har dushanba
+Har seshanba
+Har chorshanba
+Har payshanba
+Har juma
+Har shanba
+Qayta tekshirish uchun aniq bir kun.
+Qayta tekshirib turish uchun vaqt oraligʻi.
+daqiqa
+soat
+Qayta tekshirish uchun daqiqa yoki soatda vaqt oraligʻi koʻrsatiladi.
+Qayta tekshirilmasin
+Ushbu papka boshqa qayta tekshirilmaydi, \nQayta tekshirmoq tugmasi orqali oʻzingiz tekshirishingiz mumkin.
+%s uchun tanlovlar
+Tanlangan papka uchun tanlovlar
+Papka tanlamoq
+Everything Fayl Roʻyxati
+Saqlanmoqda...
+%s yuklanmoqda...
+%s tekshirilmoqda...
+&Qavslarni guruhlashga ruxsat bermoq
+Chap '(' qavs hamda oʻng ')' qavslarni guruhlashga ruxsat beriladi.
+Maxsus buyruq 1
+Maxsus buyruq 2
+Maxsus buyruq 3
+Maxsus buyruq 4
+Maxsus buyruq 5
+Maxsus buyruq 6
+Maxsus buyruq 7
+Maxsus buyruq 8
+Maxsus buyruq 9
+Maxsus buyruq 10
+Maxsus buyruq 11
+Maxsus buyruq 12
+&Yorliq tuzmoq
+Belgilangan elementning yorligʻini tuzadi.
+&Doimiy ifodalar sintaksisi
+Doimiy ifodalar sintaksisi boʻyicha yordam.
+Doimiy ifodalar sintaksisi - Everything
+\r\nDoimiy ifodalar sintatsisi:\r\n\r\na|b\tMatches a or b\r\ngr(a|e)y\tMatches gray or grey\r\n.\tMatches any single character\r\n[abc]\tMatches a single character a, b or c\r\n[^abc]\tMatches any single character except a, b or c\r\n[a-z]\tMatches a single charactor in the range a to z\r\n[a-zA-Z]\tMatches a single charactor in the range a to z or A to Z\r\n^\tMatches the start of the filename\r\n$\tMatches the end of the filename\r\n( )\tDefines a marked subexpression\r\n\\n\tMatches what the nth marked subexpression matched, where n is a digit from 1 to 9\r\n\\b\tMatch word boundaries\r\n*\tMatches the preceding element zero or more times\r\n?\tMatches the preceding element zero or one times\r\n+\tMatches the preceding element one or more times\r\n*?\tLazily matches the preceding element zero or more times\r\n+?\tLazily matches the preceding element one or more times\r\n{x}\tMatches the preceding element x times\r\n{x,}\tMatches the preceding element x or more times\r\n{x,y}\tMatches the preceding element between x and y times\r\n\\\tEscape special character\r\n
+Izlash sintaksisi - Everything
+\r\nOperatorlar:\r\n\tspace\tAND\r\n\t|\tOR\r\n\t!\tNOT\r\n\t< >\tGrouping\r\n\t" "\tSearch for an exact phrase.\r\n\r\nSoʻzlardagi belgilar:\r\n\t*\tMatches zero or more characters.\r\n\t?\tMatches one character.\r\n\r\nMakroslar:\r\n\tquot:\tLiteral double quote (")\r\n\tapos:\tLiteral apostrophe (')\r\n\tamp:\tLiteral ampersand (&)\r\n\tlt:\tLiteral less than (<)\r\n\tgt:\tLiteral greater than (>)\r\n\t#<n>:\tLiteral unicode character <n> in decimal.\r\n\t#x<n>:\tLiteral unicode character <n> in hexadecimal.\r\n\taudio:\tSearch for audio files.\r\n\tzip:\tSearch for compressed files.\r\n\tdoc:\tSearch for document files.\r\n\texe:\tSearch for executable files.\r\n\tpic:\tSearch for picture files.\r\n\tvideo:\tSearch for video files.\r\n\r\nModifikatorlar:\r\n\tascii:\tEnable fast ASCII case comparisons.\r\n\tcase:\tMatch case.\r\n\tdiacritics:\tMatch diacritical marks.\r\n\tfile:\tMatch files only.\r\n\tfolder:\tMatch folders only.\r\n\tnoascii:\tDisable fast ASCII case comparisons.\r\n\tnocase:\tDo not match case.\r\n\tnodiacritics:\tDo not match diacritical marks.\r\n\tnofileonly:\tDo not allow files only.\r\n\tnofolderonly:\tDo not allow folders only.\r\n\tnopath:\tDo not match path.\r\n\tnoregex:\tDisable regex.\r\n\tnowfn:\tDo not match the whole filename.\r\n\tnowholefilename:\tDo not match the whole filename.\r\n\tnowholeword:\tDo not match whole words only.\r\n\tnowildcards:\tDisable wildcards.\r\n\tnoww:\tDo not match whole words only.\r\n\tpath:\tMatch path and file name.\r\n\tregex:\tEnable regex.\r\n\tutf8:\tDisable fast ASCII case comparisons.\r\n\twfn:\tMatch the whole filename.\r\n\twholefilename:\tMatch the whole filename.\r\n\twholeword:\tMatch whole words only.\r\n\twildcards:\tEnable wildcards.\r\n\tww:\tMatch whole words only.\r\n\r\nFunksiyalar:\r\n\talbum:<text>\tSearch media for album meta data.\r\n\tansicontent:<text>\tSearch ANSI file content for text.\r\n\tartist:<text>\tSearch media for artist meta data.\r\n\tattrib:<attributes>\tSearch for files and folders with the specified file attributes.\r\n\tattribdupe:\tFind files and folders with the same attributes.\r\n\tattributes:<attributes>\tSearch for files and folders with the specified file attributes.\r\n\tbitdepth:<bitdepth>\tFind images with the specified bits per pixel.\r\n\tchild:<filename>\tSearch for folders that contain a child with a matching filename.\r\n\tchildcount:<count>\tSearch for folders that contain the specified number of subfolders and files.\r\n\tchildfilecount:<count>\tSearch for folders that contain the specified number of files.\r\n\tchildfoldercount:<n>\tSearch for folders that contain the specified number of subfolders.\r\n\tcomment:<text>\tSearch media for comment meta data.\r\n\tcontent:<text>\tSearch file content for text.\r\n\tcount:<max>\tLimit the number of results to max.\r\n\tdateaccessed:<date>\tSearch for files and folders with the specified date accessed.\r\n\tdatecreated:<date>\tSearch for files and folders with the specified date created.\r\n\tdatemodified:<date>\tSearch for files and folders with the specified date modified.\r\n\tdaterun:<date>\tSearch for files and folders with the specified date run.\r\n\tda:<date>\tSearch for files and folders with the specified date accessed.\r\n\tdadupe:\tFind files and folders with the same date accessed.\r\n\tdc:<date>\tSearch for files and folders with the specified date created.\r\n\tdcdupe:\tFind files and folders with the same date created.\r\n\tdimensions:<w>X<h>\tFind images with the specified width and height.\r\n\tdm:<date>\tSearch for files and folders with the specified date modified.\r\n\tdmdupe:\tFind files and folders with the same date modified.\r\n\tdr:<date>\tSearch for files and folders with the specified date run.\r\n\tdupe:\tSearch for duplicated filenames.\r\n\tempty:\tSearch for empty folders.\r\n\tendwith:<text>\tFilenames (including extension) ending with text.\r\n\text:<ext1;ext2;...>\tSearch for files with a matching extension in the specified semicolon delimited extension list.\r\n\tfilelist:<fn1|fn2|...>\tSearch for a list of file names in the specified pipe (|) delimited file list.\r\n\tfilelistfilename:<name>\tSearch for files and folders belonging to the file list filename.\r\n\tfrn:<frn>\tSearch for files and folders with the specified File Reference Number.\r\n\tfsi:<index>\tSearch for files and folders in the specified zero based internal file system index.\r\n\tgenre:<text>\tSearch media for genre meta data.\r\n\theight:<height>\tFind images with the specified height in pixels.\r\n\tinfolder:<path>\tSearch for files and folders in the specified path, excluding subfolders.\r\n\tlen:<length>\tSearch for files and folders that match the specified filename length.\r\n\tnamepartdupe:\tSearch for files and folders with the same name part.\r\n\torientation:<type>\tSearch for images with the specified orientation (landscape or portrait).\r\n\tparent:<path>\tSearch for files and folders in the specified path, excluding subfolders.\r\n\tparents:<count>\tSearch for files and folders with the specified number of parent folders.\r\n\trc:<date>\tSearch for files and folders with the specified recently changed date.\r\n\trecentchange:<date>\tSearch for files and folders with the specified recently changed date.\r\n\troot:\tSearch for files and folders with no parent folders.\r\n\truncount:<count>\tSearch for files and folders with the specified run count.\r\n\tshell:<name>\tSearch for a known shell folder name, including subfolders and files.\r\n\tsize:<size>\tSearch for files with the specified size in bytes.\r\n\tsizedupe:\tSearch for duplicated sizes.\r\n\tstartwith:<text>\tSearch for filenames starting with text.\r\n\ttitle:<text>\tSearch media for title meta data.\r\n\ttrack:<number>\tFind media files with the specified track number.\r\n\ttype:<type>\tSearch for files and folders with the specified type.\r\n\tutf16content:<text>\tSearch UTF-16 file content for text.\r\n\tutf16becontent:<text>\tSearch UTF-16 Big Endian file content for text.\r\n\tutf8content:<text>\tSearch UTF-8 file content for text.\r\n\twidth:<width>\tFind images with the specified width in pixels.\r\n\r\nFunksiya sintaksisi:\r\n\tfunction:value\tEqual to value.\r\n\tfunction:<=value\tLess than or equal to value.\r\n\tfunction:<value\tLess than value.\r\n\tfunction:=value\tEqual to value.\r\n\tfunction:>value\tGreater than value.\r\n\tfunction:>=value\tGreater than or equal to value.\r\n\tfunction:start..end\tIs in the range of values from start to end.\r\n\tfunction:start-end\tIs in the range of values from start to end.\r\n\r\nHajm sintaksisi:\r\n\tsize[kb|mb|gb]\r\n\r\nHajm tarkibi:\r\n\tempty\r\n\ttiny\t0 KB <= 10 KB\r\n\tsmall\t10 KB <= 100 KB\r\n\tmedium\t100 KB <= 1 MB\r\n\tlarge\t1 MB <= 16 MB\r\n\thuge\t16 MB <= 128 MB\r\n\tgigantic\t=> 128 MB\r\n\tunknown\r\n\r\nSanalar sintaksisi:\r\n\tyear\r\n\tmonth/year or year/month depending on locale settings\r\n\tday/month/year, month/day/year or year/month/day depending on locale settings\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMM[DD[Thh[mm[ss[.sss]]]]]\r\n\r\nSanalar konstantalari:\r\n\ttoday\r\n\tyesterday\r\n\ttomorrow\r\n\t<last|past|prev|current|this|coming|next><year|month|week>\r\n\t<last|past|prev|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tunknown\r\n\r\nXossalar konstantalari:\r\n\tA\tArxiv\r\n\tC\tSiqilgan fayllar\r\n\tD\tPapka\r\n\tE\tShifrlangan\r\n\tH\tBerkitilgan\r\n\tI\tIndekssiz fayl\r\n\tL\tQayta analizlash nuqtasi\r\n\tN\tNormal\r\n\tO\tOflayn\r\n\tP\tToʻliqsiz fayl\r\n\tR\tFaqat oʻqish uchun\r\n\tS\tTizimga oid\r\n\tT\tVaqtinchalik\r\n\tV\tQurilma
+Command Line Options - Everything
+\r\nEverything.exe [filename] [-options]\r\n\r\nfilename\tOpen the specified file list.\r\n\r\n-?\tShow this help.\r\n-admin\tRun "Everything" as Administrator.\r\n-admin-server-share-links\tUse \\\\Server\\C$ links for ETP connections.\r\n-app-data\tStore data in application data.\r\n-bookmark <name>\tOpen a bookmark.\r\n-case\tEnable case matching.\r\n-choose-language\tShow the language selection page.\r\n-choose-volumes\tDo not automatically index volumes.\r\n-close\tClose the current search window.\r\n-config <filename>\tThe filename of the ini file.\r\n-connect <user:pass@host:port>\tConnect to an ETP server.\r\n-console\tShow the debugging console.\r\n-copyto <filename1> <...>\tShow the multi-file renamer with the specified filenames.\r\n-create-file-list <filename> <path>\tCreate a file list of a path.\r\n-create-file-list-exclude-files <list>\texclude the semicolon delimited wildcard filter for files.\r\n-create-file-list-exclude-folders <list>\texclude the semicolon delimited wildcard filter for folders.\r\n-create-file-list-include-only-files <list>\tinclude only the semicolon delimited wildcard filter for files.\r\n-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\r\n-db <filename>\tThe filename of the database.\r\n-debug\tShow the debugging console.\r\n-debug-log\tLog debugging information to disk\r\n-delete-usn-journal <volume>\tDelete a USN Journal.\r\n-details\tShow results in detail view.\r\n-diacritics\tEnable diacritics matching.\r\n-disable-run-as-admin\tDisable run as administrator.\r\n-disable-update-notification\tDisable update notification on startup.\r\n-drive-links\tUse C: links for ETP connections.\r\n-edit <filename>\tOpen a file list with the file list editor.\r\n-enable-run-as-admin\tEnable run as administrator.\r\n-enable-update-notification\tEnable update notification on startup.\r\n-exit\tExit "Everything".\r\n-first-instance\tOnly run if this is the first instance of "Everything".\r\n-filelist <filename>\tOpen a file list.\r\n-filename <filename>\tSearch for a file or folder by filename.\r\n-filter <name>\tSelect a search filter.\r\n-focus-bottom-result\tFocus the bottom result.\r\n-focus-last-run-result\tFocus the last run result.\r\n-focus-most-run-result\tFocus the most run result.\r\n-focus-results\tFocus the result list.\r\n-focus-top-result\tFocus the top result.\r\n-ftp-links\tUse ftp://host/C: links for ETP connections.\r\n-fullscreen\tShow the search window fullscreen.\r\n-h\tShow this help.\r\n-help\tShow this help.\r\n-home\tOpen the home search.\r\n-install <location>\tInstall "Everything" to a new location.\r\n-install-client-service\tInstall the "Everything" client as a service.\r\n-install-config <filename>\tInstall the specified ini file.\r\n-install-desktop-shortcut\tInstall desktop shortcut.\r\n-install-efu-association\tInstall EFU file association.\r\n-install-folder-context-menu\tInstall folder context menus.\r\n-install-quick-launch-shortcut\tInstall Quick Launch shortcut.\r\n-install-run-on-system-startup\tInstall "Everything" from the system startup.\r\n-install-service\tInstall and start the "Everything" service.\r\n-install-service-pipe-name <name>\tUse the specified name for the "Everything" service pipe name.\r\n-install-service-security-descriptor\tSpecify the pipe security descriptor.\r\n-install-start-menu-shortcuts\tInstall "Everything" shortcuts from the Start menu.\r\n-install-url-protocol\tInstall URL Protocol.\r\n-instance <name>\tThe name of the "Everything" instance.\r\n-l\tLoad the local database.\r\n-language <langID>\tSet the language to the specified language ID.\r\n-load-delay <milliseconds>\tThe delay in milliseconds before loading the database.\r\n-local\tLoad the local database.\r\n-matchpath\tEnable full path matching.\r\n-maximized\tMaximize the search window.\r\n-minimized\tMinimize the search window.\r\n-moveto <filename1> <...>\tShow the multi-file renamer with the specified filenames.\r\n-name-part <filename>\tSearch for the name part of a filename.\r\n-newwindow\tCreate a new search window.\r\n-noapp-data\tStore data in executable location.\r\n-nocase\tDisable case matching.\r\n-nodb\tDo not save to or load from the "Everything" database file.\r\n-nodiacritics\tDisable diacritics matching.\r\n-nofullscreen\tShow the search window in a window.\r\n-nomatchpath\tDisable full path matching.\r\n-nomaximized\tUnmaximize the search window.\r\n-nominimized\tUnminimize the search window.\r\n-nonewwindow\tShow an existing search window.\r\n-noontop\tDisable always ontop.\r\n-noregex\tDisable Regex.\r\n-noverbose\tDisplay only basic debug messages.\r\n-nowholeword\tDisable match whole word.\r\n-noww\tDisable match whole word.\r\n-ontop\tEnable always ontop.\r\n-p <path>\tSearch for a path.\r\n-parent <path>\tSearch for files and folders in the specified folder.\r\n-parentpath <path>\tSearch for the parent of a path.\r\n-path <path>\tSearch for a path.\r\n-quit\tExit "Everything".\r\n-read-only\tLoads the database in read-only mode.\r\n-regex\tEnable Regex.\r\n-reindex\tForce database rebuild.\r\n-rename <filename1> <...>\tShow the multi-file renamer with the specified filenames.\r\n-s <text>\tSet the search.\r\n-search <text>\tSet the search.\r\n-search-file-list <filename>\tSearch the specified text file for a list of file names.\r\n-select <filename>\tFocus and select the specified result.\r\n-server-share-links\tUse \\\\Server\\C: links for ETP connections.\r\n-service-pipe-name <name>\tconnect to the service pipe with the specified name.\r\n-sort <name>\tSet the sort to the specified name.\r\n-sort-ascending\tSort ascending.\r\n-sort-descending\tSort descending.\r\n-start-client-service\tStart the "Everything" client service.\r\n-start-service\tStart the "Everything" service.\r\n-startup\tRun "Everything" in the background.\r\n-stop-client-service\tStop the "Everything" client service.\r\n-stop-service\tStop the "Everything" service.\r\n-svc\tRun "Everything" as a service.\r\n-svc-pipe-name <name>\tHost the pipe server with the specified name.\r\n-svc-security-descriptor <sd>\tHost the pipe server with the security descriptor.\r\n-thumbnail-size <size>\tSpecify the size of thumbnails in pixels.\r\n-thumbnails\tShow results in thumbnail view.\r\n-toggle-window\tHides the current foreground search window or shows the search window.\r\n-uninstall [path]\tUninstall "Everything" from the specified path.\r\n-uninstall-client-service\tUninstall the "Everything" client service.\r\n-uninstall-desktop-shortcut\tUninstall desktop shortcut.\r\n-uninstall-efu-association\tUninstall EFU file association.\r\n-uninstall-folder-context-menu\tUninstall folder context menus.\r\n-uninstall-quick-launch-shortcut\tUninstall Quick Launch shortcut.\r\n-uninstall-run-on-system-startup\tRemove "Everything" from the system startup.\r\n-uninstall-service\tUninstall the "Everything" service.\r\n-uninstall-start-menu-shortcuts\tUninstall "Everything" shortcuts from the Start menu.\r\n-uninstall-url-protocol\tUninstall URL Protocol.\r\n-uninstall-user\tUninstall user files.\r\n-update\tSave the database to disk.\r\n-url <[es:]search>\tSet the search from an ES: URL.\r\n-verbose\tDisplay all debug messages.\r\n-wholeword\tEnable match whole word.\r\n-ww\tEnable match whole word.
+&Darcha tezkor tugmasini yoqmoq:
+Izlash darchasi uchun yangi tezkor tugmani faollashtiradi.\nAgar izlash darchasi ochiq boʻlmasa, yangisini avtomatik tuzadi.\nTozalash uchun Backspace tugmasini bosing.
+&Filtrlar
+Filtr panelini koʻrsatadi va berkitadi.
+Quyidagidek &saralamoq
+Bu yerda roʻyxatni saralash buyruqlari mavjud.
+&Oʻsish boʻyicha
+&Kamayish boʻyicha
+Tarkib &buyruqlarini koʻrsatmoq:
+Ushbu matndan faqat buyruqlarni izlaydi.
+&Filtrlar
+Filtrlar bilan ishlash buyruqlari.
+&Filtrga qoʻshmoq...
+Joriy izlashni filtrga qoʻshadi.
+&Filtrlar boshqaruvi...
+Filtrlar boshqaruvi darchasini ochadi.
+Yangi filtr
+Filtrni tahrirlamoq
+&Nomi:
+Registrni hisobga olmoq
+Butun soʻzlarni hisobga olmoq
+Joylashuv papkasini hisobga olmoq
+&Diakritik belgilarni hisobga olmoq
+&Doimiy qiymatlarni hisobga olmoq
+&Izlash:
+&Yangi...
+&Tahrirlash...
+&Oʻchirmoq
+&Tepaga
+&Pastga
+Filtrlarni tuzmoq
+&Import...
+E&ksport...
+Filtr fayllarni olmoq
+Filtr faylini saqlamoq
+&Makros:
+&Tezkor tugma:
+Ushbu filtr nomi
+Harflar katta-kichilgini hisobga oladi/olmaydi.
+Butun soʻzlarni hisobga oladi/olmaydi.
+Joylashuvni hisobga oladi/olmaydi.
+Diakritik belgilarni hisobga oladi/olmaydi.
+Doimiy qiymatlarni hisobga oladi/olmaydi.
+Filtr faol boʻlganda ushbu matnni izlaydi.
+Izlash maydonida jumlani kiritayotganingizda ikki nuqta (:) bilan yozsangiz, ushbu filtr izlashi bilan almashtiriladi.\nAppend the macro with <name> to replace all occurrences of name: in the search with the parameters passed to the macro call.\nBoʻsh qoldirilsa, makros boʻlmaydi.
+Ushbu filtr uchun yangi tezkor tugmani bosing.\nTozalash uchun Backspace tugmasini bosing.
+Filtrlar roʻyxati.\nMavjud filtrni tahrirlash uchun F2 yoki ustiga ikki marta bosing.\nMavjud filtrni oʻchirish uchun Delete tugmasini bosing.
+Yangi filtr tuzadi.
+Tanlangan filtrni oʻzgartiradi.
+Tanlangan filtrni oʻchirib tashlaydi.
+Tanlangan filtrni bir pogʻona yuqoriga koʻtaradi.
+Tanlangan filtrni bir pogʻona pastga tushiradi.
+Filtrlarni Comma Separated Values (CSV) faylidan oladi.
+Filtrni Comma Separated Values (CSV) fayliga saqlaydi.
+&Asliga
+Standart filtrlarga qaytaradi.
+Barcha narsalarni izlamoq
+Faqat ovozli fayllarni izlamoq
+Faqat arxiv fayllarni izlamoq
+Faqat hujjatlarni izlamoq
+Faqat bajaruvchi (exe) fayllarni izlamoq
+Faqat papkalarni izlamoq
+Faqat rasmlarni izlamoq
+Faqat video fayllarni izlamoq
+&Filtrni saqlab qoʻymoq:
+Ushbu xatchoʻp uchun filtrni saqlab qoʻyadi.
+Ushbu xatchoʻpni ochish uchun maxsus filtr.
+Holat &satri
+Quyida holat satrini koʻrsatadi yoki berkitadi.
+Izlashni avtomatik yakunlamoq
+Tarix
+&Yozganingizdan izlay boshlamoq
+Bu orqali izlash uchun matnni kiritganingizda izlashni avtomatik boshlab yuboradi.
+&Koʻp foydalanuvchilar bazasi fayl nomi
+Baza uchun ushbu fayl nomini qoʻyllaydi: "Everything.Computer.User.db".
+Izlash tarixini ochmoq
+Barcha izlanganlar tarixini ochmoq
+&Oʻtish
+Izlash tarixini koʻrish boʻyicha buyruqlar jamlanmasi.
+&Ortga
+Oldingi izlanganga oʻtadi.
+&Keyingi
+Keyingi izlanganga oʻtadi.
+Roʻyxat enini moslamoq
+&Ustun oʻlchamini moslamoq
+Izlash tarixi
+&Izlash tarixini yoqmoq
+Izlash tarixini yoqadi yoki oʻchiradi.
+&Izlash tarixini saqlash muddati
+kun
+Izlash tarixini belgilangan vaqtgacha saqlab turiladi.
+&Tozalamoq
+Barcha izlash tarixini xotiradan tozalab tashlaydi.
+Barcha izlash tarixini oʻchirib tashlamoqchimisiz?\n\nUshbu buyruqni keyin qaytarib boʻlmaydi.
+&Asliga qaytarmoq
+Barcha oʻzgartirilgan qiymatlar asl holatiga qaytariladi.
+&Doimo izlash takliflarini koʻrsatmoq
+Izlash vaqti taklif soʻzlari koʻrsatiladi.\nIzlash taklifi terganda izlashni boshlash oʻchiq boʻlsa ham koʻrsatiladi.\nShuningdek avtomatik izlashni bajarishda ham qoʻllaniladi (Ctrl+Space).
+&Bazani siqmoq
+Diskka saqlashda maʼlumotlar bazasi siqiladi.\nSiqish yuklashni osonlashtirish hamda sekin ishlovchi qattiq disklar uchun foydali hisoblanadi.
+Joriy soʻrov bekor qilinsinmi?
+Kontekst menyu
+Everything xizmatini ochib boʻlmadi: %d
+Everything xizmatini tuzib boʻlmadi: %d
+Xizmatlar boshqaruvini ochib boʻlmadi: %d
+Everything xizmatiga kirib boʻlmadi: %d
+Everything xizmatini toʻxtatib boʻlmadi: %d
+Everything xizmatini oʻchirib boʻlmadi: %d
+Oʻng yotiq chizini chap yotiq chiziqqa almashtirmoq
+Oʻng yotiq (/) chiziqlar chap yotiq (\\) chizlarga almashtiriladi.
+Everything &xizmati
+"Everything" xizmatini oʻrnatish va oʻchirish.\nUshbu xizmat NTFS indeksini tuzishda kerak boʻladi.
+Tarmoq &porti xizmati:
+Lokalhostlarni bogʻlash uchun tarmoq porti xizmati.
+«%s» uchun kontekst menyu tanlovi
+Ochmoq (Jildlar)
+Ochmoq (Fayllar)
+Kontekst menyu &elementlari:
+&Asliga qaytarmoq
+Ushbu boʻlimdagi barcha oʻzgartirishlar asl holiga qaytariladi.
+&Bu elementni koʻrsatmoq
+Ushbu elementni kontekst menyuda koʻrsatadi.
+Shift tugmasi bosilganda ushbu elementni koʻrsatadi
+Shift tugmasi bosib turilganda kontekst menyuda ushbu elementni koʻrsatadi.
+Bu element koʻrsatilmasin
+Ushbu element kontekst menyuda koʻrsatilmaydi.
+&Buyruq:
+Ushbu kontekst menyu uchun buyruq.\n$exec(application parameters) parametrlar bilan ilovani ishga tushiriadi.\n$openpath(filename) fayl nomi koʻrsatilgan papkani ochadi.\n$parent(filename) maxsus fayl yoki papkaning boshlangʻich papkasiga qaytadi.\n$pathpart(filename) maxsus fayl yoki papkaning boshlangʻich papkasiga qaytadi.\n$namepart(filename) maxsus fayl yoki papkaning ijrochi nomiga qaytadi.\n%1 = tanlangan fayl nomi.\n$$ = $\n$( = (\n$) = )
+Natijalar
+&Asliga qaytarmoq
+Ushbu boʻlimdagi barcha oʻzgartirishlar asl holiga qaytariladi.
+Tanlovlarni %APPDATA%\\Everything papkasiga saqlamoq
+Tanlovlar va maʼlumotlarni %APPDATA%\\Everything papkasiga saqlaydi.\nOʻchirib qoʻyilsa, Everything.exe joylashgan joyga saqlay boshlaydi.
+Buning indeksi 
+Bitta papka yuqoriga...
+%s ta natija
+%s ta natija
+%s, %s / %s natija
+< Oldingi
+Keyingi >
+Intefeysga bogʻlamoq:
+Listen for new connections on the specified semicolon delimited list of interfaces.\nEmpty = Listen on all interfaces.
+$s?{$s - }$t
+&Tanlash...
+&Bundagi xizmat sahifalar:
+Bundagi http sahifalarni yuklash uchun papkani belgilaydi.\nUshbu fayllar maʼlumot bazasi uchun talab etilmaydi.\nBoʻsh qoldirilsa, Ilova joylashgan papkada serverning HTTP sahifalari uchun maxsus papka tuziladi.
+&Tanlash...
+HTTP serveri uchun asosiy joylashuv papkasini tanlaydi.
+&Standart sahifa:
+Standart sahifani oʻrnatadi.\nBoʻsh qoldirilsa, disk roʻyxatini koʻrsatadi.
+Tan&lash...
+Standart sahifani tanlaydi.
+&Maksimum hajmi:
+&Asliga qaytarmoq
+Barcha oʻzgartirilgan qiymatlar asl holatiga qaytariladi.
+HTTP server uchun asosiy papkani tanlamoq
+Standart sahifani tanlamoq
+&Interfeyslar bilan bogʻlanmoq:
+Yangi bogʻlanishni kutish uchun interfeys roʻyxati nuqta-vergul orqali amalga oshiriladi.\nBoʻsh boʻlsa, barcha interfeyslar kutiladi.
+Maksimal &hajmi:
+Tanla&moq...
+&Asliga qaytarmoq
+Barcha oʻzgartirilgan qiymatlar asl holatiga qaytariladi.
+Ushbu ETP serveriga kirib boʻlmadi: %s
+Ushbu HTTP serveriga kirib boʻlmadi: %s
+Ushbu ETP serveriga bogʻlanib boʻlmadi: %s
+Ushbu ETP serveridan uzildi: %s
+IP yoki ETP serverning host nomi
+ETP serveri port raqami
+ETP yuzerneymi.\nBoʻsh boʻlsa, anonim boʻladi
+ETP paroli.
+&Havola turi:
+Joylashuvni formatlashni tanlang.
+C:
+\\\\Server\\C
+\\\\Server\\C$
+ftp://host/C:
+kuzatuvni amalga oshirib boʻlmadi %d
+bind failed %d
+bogʻlanib boʻlmadi %d
+getaddrinfo failed %d
+Bogʻlanish server tomonidan yopildi
+socket failed %d
+WSAStartup failed %d
+Nomaʼlum WSADATA %d %d
+%d tani olib boʻlmadi
+%d tani joʻnatib boʻlmadi
+Bogʻlanishni amalga oshirib boʻlmadi.
+Foydalanuvchi nomi va paroli yaroqsiz.
+Fayl nomi roʻyxati
+Fayl nomi ustuniga fayl roʻyxatini yoqmoq
+&CSV kabu nusxalamoq
+Joriy saralash bekor qilinsinmi?
+Joriy oʻqilgan kengaytirilgan maʼlumot bekor qilinsinmi?
+&Barcha darchadan yuqorida
+Ushbu buyruq boshqa darchalardan bu ilova darchasini ustun qoʻyilishini taʼminlaydi.
+&Hech qachon
+Boshqa darchalarni buni ustiga ochishga ruxsat beradi.
+&Har doim
+Boshqa darchalar buning ustidan ochila olmasligini taʼminlaydi.
+&Izlash vaqtida
+Elementlarni izlash vaqti darcha yuqorida boʻlib turadi.
+Fayl roʻyxatini ochib boʻlmadi: %s
+%s topilmadi.
+%s fayl roʻyxati hisoblanmaydi.
+Ideksni saqlab qoʻy&moq:
+Ushbu xatchoʻp uchun indeksni saqlab qoʻyadi. Xatchoʻp uchun maxsus indeksni yoqadi. Indeksni oʻzgarishsiz qoldirishni oʻchirib qoʻyadi.
+&Lokal baza
+Ushbu xatchoʻp ochilganda lokal bazani koʻrsatadi.
+Fayl &roʻyxati:
+Xatchoʻp ochilganda maxsus fayl roʻyxatini ochadi.
+Tanlash...
+Roʻyxatni tanlaydi.
+ETP ser&veri:
+Ushbu xatchoʻpni ochish uchun ETP serverini koʻrsatadi.\nusername:password@host:port
+Havola turi:
+Joylashuv formatini tanlaydi.
+&Izlashda belgilashni tozalamoq
+Belgilangan natijani bekor qiladi.
+&ETP/FTP serverini yoqmoq
+Boshqa kompyuterdan turib ham ushbu kompyuterdagi fayllar va papkalarni izlash ETP/FTP orqali amalga oshiriladi.
+&HTTP serverni yoqmoq
+Veb brauzerdan turib ham bu kompyuterdagi fayllar hamda papkalarni izlash va ularga kirishga ruxsat beradi.
+Shortcut key &currently used by:
+A list of commands already assigned to the shortcut key.\nAdding a new shortcut key will remove any existing shortcut keys with the same scope and key.
+Maʼmur kabi kirib boʻlmadi
+Everything xizmatini yangilab boʻlmadi: %d
+Kirilganlik soni
+Soʻnggi yangilangan sana
+Kirilganlik soni ustunini koʻrsatmoq
+Soʻnggi yangilanganlik soni ustini koʻrsatmoq
+Soʻrov yuborilmoqda...
+USN jurnalidan soʻnggi oʻzgarishlarni yuklamoq
+USN jurnaliga maʼlumotlar bazasiga kiritilgan barcha fayllar va papkalarni yuklaydi.\nBu funksiyani yoqish ilovaning kirishini sekinlashtirish mumkin.\nSoʻnggi oʻzgarishlar indeksi yoqilishi lozim.
+bayt
+Kirish tarixi
+Kirish tarixini yoqmoq
+Kirish tarixini yoqadi/oʻchiradi.\nKirish tarixi faylga necha marotaba kirilganligini saqlaydi.\nIlova orqali qancha koʻp ochilgan fayllar boʻlsa, oʻshalar birinchi qatorda koʻrsatiladi.
+Tarixni saqlash muddati
+kun
+Oʻchirib tashlanguncha ochilganlik tarixi saqlanib turadi.
+&Tozalamoq
+Kirish tarixining barchasini xotiradan tozalab tashlaydi.
+Kirish tarixini butunlay oʻchirib tashlamoqchimisiz?\n\nOʻchirilgan, tarixni boshqa qaytarib boʻlmaydi.
+Kirish hisobini oʻrnatmoq
+Kirilganlik hisobi:
+Faylga necha marta kirilganligi soni.\n0 ga qoʻysangiz barcha kirlganlik soni oʻchirib tashlanadi.
+Oʻrnatmoq...
+Belgilangan elementga necha marta kirilganligi oʻrnatiladi.
+Kirilgan sanasi ustunini koʻrsatmoq
+Bosh darcha
+Oxirgi qiymatni qoʻllamoq
+Faol
+Faol emas
+&Registr hisobi:
+Yangi izlash darchasi ochilganda harflar katta-kichikligi hisobi inobatga olinadi.
+&Butun soʻzlar:
+Yangi izlash darchasi ochilganda faqat butun soʻzlarni izlash amalga oshiriladi.
+Joylashuv hisobi:
+Yangi izlash darchasi ochilganda ushbu joylashuvni qoʻllaydi.
+Diakritiklar hisobi:
+Yangi izlash darchasi ochilganda ushbu diakritiklar qiymatini qoʻllaydi.
+Qiymatlar hisobi:
+Yangi izlash darchasi ochilganda ushbu doimiy qiymatlarni qoʻllaydi.
+&Izlash:
+Izlash tanlovini oʻrnating.
+Yangi izlash darchasi ochilganda ushbu izlashni qoʻllaydi.
+&Filtr:
+Yangi izlash darchasi ochilganda ushbu filtrni qoʻllaydi.
+&Saralash:
+Yangi izlash darchasi ochilganda ushbu saralashni qoʻllaydi.\nSoʻnggi qiymatlar uchun faqat tezkor izlash amalga oshirilmoqda.
+&Indeks:
+Yangi izlash darchasi ochilganda ushbu indeksni qoʻllaydi.
+Fayl &roʻyxati:
+Specify the file list to use when opening a new search window.
+&Tanlash...
+Fayl roʻyxatini tanlaydi.
+&ETP serveri:
+Yangi qidiruv oynasini ochishda ETP serveriga ulaning. Masalan:\nusername:password@host:port
+&Havola turi:
+Havola turini tanlang.
+Tanlovli
+Lokal baza
+Fayl roʻyxati
+ETP serveri
+&Asliga qaytarmoq
+Barcha oʻzgartirilgan qiymatlar asl holatiga qaytariladi.
+&Bosh menyuga
+Bosh menyuga oʻtadi.
+Guruhli belgilardan foydalanishda butun fayl nomini inobatga olmoq
+Agar oʻchirib qoʻyilsa, fayl nomining istalgan joyidan guruhli belgilarni hisobga oladi. Bekor qilish uchun wholefilename: yoki nowholefilename: buyruqlaridan foydalaning.
+Kirish sanasi
+Kirish sanasi ustunini moslamoq
+Maʼmur kabi &kirmoq
+Ilova avtomatik tarzda maʼmur huquqi bilan kiradi.\nBu esa ayrim fayllarni ochishga yordam beradi.\nDiqqat: Agar buni yoqsangiz, faollashtirish uchun ilovaga qayta kirish lozim.
+Yozuv tomonini moslamoq
+Ilovada alifbo yozuvlari tomonini (chapdan oʻngga/oʻngdan chapga kabi) moslaydi.
+Kirish taqiqlandi: ushbu hajmni indekslash uchun Everything xizmatini oʻrnating yoki administrator sifatida ishlang.
+"Everything" NTFS hajmini indekslash uchun maʼmuriy imtiyozlarni talab qiladi. Administrator sifatida ishga tushiring yoki NTFS hajmini indekslash uchun Everything xizmatini oʻrnating.
+Tanlovni belgilang:
+Maʼmur kabi &kirmoq
+«Everything» &xizmatini oʻrnatmoq
+&NTFS disklarini indekslamaslik
+&Tafsilotlarni koʻrsatmoq
+Har bir element haqida maʼlumot koʻrsatiladi.
+&Oʻrtacha ikonkada koʻrsatmoq
+Elementlar oʻrtacha oʻlchamda koʻrsatiladi.
+&Yirik ikonkada koʻrsatmoq
+Elementlar yirik oʻlchamda koʻrsatiladi.
+Oʻta yirik ikonkada koʻrsatmoq
+Elementlar oʻta yirik oʻlchamda koʻrsatiladi.
+&Miniatura ustunligini yuklamoq:
+Miniaturalarni yuklashda ustunlikni belgilaydi.
+Chapga kengayish
+Oʻngga kengayish
+Chapga kengayishni fokuslash
+Oʻngga kengayishni fokuslash
+Yorqin rang
+Yorqin rang (ajratilgan)
+Yorqin rangda belgilangan
+Yorqin rangda belgilangan (ajratilgan)
+&Oʻchirmoq
+Roʻyxatdan NTFS diski olib tashlanadi.
+TB
+PB
+&Ustunlik operatori:
+OR operatori ustunligi: A B | C D = A (B | C) D\nAND operatori ustunligi: A B | C D = (A B) | (C D)
+OR > AND
+AND > OR
+Sichqoncha ustida miniatura
+Sichqoncha kursori ustida miniatura (kichik rasm)
+Bir bosishda ochish:
+Elementni sichqoncha chap tugmasini bir yoki ikki marta bosganda ochadi.
+Tizim tanlovi kabi
+Bir bosishda ochmoq
+Ikki bosishda ochmoq
+&Ikonka nomi ostchizigʻi:
+Ikonka nomi ostiga chiziqcha paydo qiladi. Bir bosishda ochmoq funksiyasi faol boʻlishi kerak.
+Tizim tanlovi kabi
+Har doim
+Hech qachon
+Har-har zamonda
+&Satrni toʻliq belgilamoq
+Satrni butunligicha belgilab oladi.
+%s indekslanmoqda...
+Ushbu faylni vaqtinchalik oʻchirishni xohlaysizmi?\n\n%s
+%d xatoligi: vaqtinchalik oʻchirib boʻlmadi:\n%s\n\nQayta urinib koʻrilsinmi?
+ReFS
+& Oʻchirish
+Tanlangan oflayn ReFS hajmini roʻyxatdan oʻchirish.
+& ReFS ning mahalliy jildlari:
+Uning qiymatlarini oʻzgartirish uchun ovoz balandligini tanlang.
+Faqat & shu jumladan:
+ushbu jilddagi vergul bilan ajratilgan papkalar roʻyxati. \nEmpty = Barcha papkalarni qoʻshing.
+Tanlangan mahalliy ReFS ovoz balandligi sozlamalari
+% s uchun sozlamalar
+Yangi va olinadigan jildlarni avtomatik qoʻshish
+Hammasi maʼlumotlar bazasini yangi olinadigan jildni qoʻshish uchun qayta tiklaydi.
+Yangi va doimiy jildlarni avtomatik qoʻshish
+Hammasi maʼlumotlar bazasini yangi doimiy hajmni qoʻshish uchun qayta tiklaydi.
+& USN jurnalini yoqish
+Ushbu jildda ketma-ketlik raqami (USN) jurnalini yoqish yoki oʻchirish.
+Maksimal va oʻlcham:
+Oʻzgarishlar jurnalining kilobaytdagi maksimal maksimal hajmi.
+Ajratish va delta:
+Oxiriga qoʻshiladigan va oʻzgarish jurnalining boshidan kilobaytda olib tashlanadigan xotira ajratish hajmi.
+& Maʼlumotlar bazasiga qoʻshish
+Ushbu jildni Everything maʼlumotlar bazasiga kiriting.
+& Oʻzgarishlarni kuzatish
+Ushbu jilddagi fayl nomining oʻzgarishini kuzatib boring.
+Kirish taqiqlandi: bu hajmni indeksatsiya qilish uchun Everything xizmatini oʻrnating yoki administrator sifatida ishlang.
+USN jurnalini soʻnggi va oʻzgarishlarga qoʻshish
+Soʻnggi oʻzgarishlarga ushbu jilddagi USN jurnaldagi barcha fayl va papkalarni qoʻshing. \nKompyuter yoqish " Everything  
+&Oldindan koʻrish
+Oldindan koʻrish panelini koʻrsatadi yoki berkitadi.
+Oldindan koʻrish
+Holat satrida hajmni koʻrsatmoq
+Holat satrida barcha belgilangan fayllar hajmini koʻrsatadi. Hajmni indekslash yoqilgan boʻlishi lozim.
+Eng koʻp kirilganlarni hisoblash natijasini fokuslash
+Soʻnggi bor kirilganlarni fokuslash
+Nomi boʻyicha saralaydi.
+Joylashuvi boʻyicha saralaydi.
+Hajmi boʻyicha saralaydi.
+Kengaytmasi boʻyicha saralaydi.
+Turi boʻyicha saralaydi.
+Yangilangan sanasi boʻyicha saralaydi.
+Tuzilgan sanasi boʻyicha saralaydi.
+Xossalari boʻyicha saralaydi.
+Fayl roʻyxatidagi nomi boʻyicha saralaydi.
+Ochilgan miqdori boʻyicha saralaydi.
+Yaqinda oʻzgarganligi boʻyicha saralaydi.
+Ochilgan sanasi boʻyicha saralaydi.
+Kirilgan sanasi boʻyicha saralaydi.
+Oʻsish tartibi boʻyicha saralaydi.
+Kamayish tartibi boʻyicha saralaydi.
+&Katalog xabarnomalarini yangilash
+Yangilangan katalog xabarnomasini olganidan soʻng papkani, ichki papkalarni va fayllarni qayta tekshiradi\nYangilanish katalogi toʻgʻrisida bildirishnoma juda koʻp oʻzgarishlar kiritilganidan keyin paydo boʻladi.\nYoqish papkani indekslash ishini kamaytirishi mumkin.
+&Oʻzgarishlar nazorati
+Agar fayl roʻyxatida oʻzgarish boʻlsa, qayta yuklanadi.
+%s uchun tanlovlar
+Tanlangan fayl roʻyxati uchun tanlovlar
+Qidiruv tarixini tartibga solish
+Qidiruv:
+Roʻyxatni qidirish boʻyicha filtrlang.
+Avvalgi qidiruvlar roʻyxati.
+& Ochish
+Joriy tanlovni oching.
+& Oʻchirish
+Joriy tanlovni oʻchirish.
+Hammasini oʻchirish
+Barcha qidiruvlarni oʻchirish.
+& Import ...
+Qidiruvlarni CSV faylidan import qilish. Mavjud qidiruvlar yangilanadi.
+& Eksport ...
+Barcha qidiruvlarni CSV fayliga eksport qilish.
+Qidirish
+Qidiruv soni
+Soʻnggi qidiruv sanasi
+Qidiruv tarixini import qilish
+Qidiruv tarixini eksport qilish
+Barcha tarixni &koʻrsatmoq
+Qidiruv tarixi menejerini ochadi.
+Fayllar &hajmini indekslamoq
+Indeksda har bir faylning hajmi haqida maʼlumotlar kiritib chiqiladi. Har bir fayl uchun qoʻshimcha %d bayt talab etiladi.
+Papkalar &hajmini indekslamoq
+Indeksda har bir papkaning hajmi haqida maʼlumotlar kiritib chiqiladi. Buni amalga oshirish Everything samaradorligini oshiradi. Har bir papka uchun qoʻshimcha %d bayt talab etiladi.
+Tuzilgan &sanalarni indekslamoq
+Indeksda har bir fayl va papkaning tuzilgans sanalari kiritib chiqiladi. Har bir fayl va papka uchun qoʻshimcha %d bayt talab etiladi.
+Yangilangan sanalarni indekslamoq
+Indeksda har bir fayl va papkaning yangilangan sanalari kiritib chiqiladi. Har bir fayl va papka uchun qoʻshimcha %d bayt talab etiladi.
+Kirilgan sanasini indekslamoq
+Indeksda har bir fayl va papkaga oxirgi marta qachon kirilgan sanasi kiritib chiqiladi. Har bir fayl va papka uchun qoʻshimcha %d bayt talab etiladi.
+Xossalarni indekslamoq
+Indeksda har bir fayl va papkaning xossalari maʼlumoti kiritib chiqiladi. Har bir fayl va papka uchun qoʻshimcha %d bayt talab etiladi.
+Hajm boʻyicha tezkor saralash
+Oʻlchamlari boʻyicha tezkor saralashni amalga oshiradi. Har bir fayl va papka uchun qoʻshimcha %d baytlik xotira talab etiladi.\nHajmi boʻyicha saralashda «Everything»ning izlash samaradorligi pasayadi.
+Tuzilgan sana boʻyicha tezkor saralash
+Tuzilgan sanasi boʻyicha tezkor saralashni amalga oshiradi. Har bir fayl va jild uchun qoʻshimcha %d baytlik xotirani talab qiladi.\nTuzilgan sana boʻyicha saralash paytida izlash samaradorligi pasayadi.
+Yangilangan sana boʻyicha saralash
+Yangilangan sanalar boʻyicha tezkor saralashni amalga oshiradi. Har bir fayl va jild uchun qoʻshimcha %d bayt xotira talab qilinadi.\nYangilangan sana boʻyicha saralash paytida «Everything»ning izlash samaradorligi pasayadi.
+Kirilgan sana boʻyicha saralash
+Kirilgan sanasi boʻyicha tezkor saralashni amalga oshiradi. Har bir fayl va papka uchun qoʻshimcha %d baytli xotira kerak.\nKirilgan sanasi boʻyicha saralash paytida «Everything»ning izlash samaradorligi pasayadi.
+Xossalar boʻyicha tezkor saralash
+Xossalar boʻyicha tezkor saralashni amalga oshiradi. Har bir fayl va papka uchun qoʻshimcha %d baytli xotira talab etiladi.\nXossalar boʻyicha saralash paytida «Everything»ning izlash samaradorligi pasayadi.
+Joylashuv boʻyicha tezkor saralash
+Joylashuv boʻyicha tezkor saralashni amalga oshiradi. Har bir fayl va papka uchun qoʻshimcha %d baytli xotira talab etiladi.\nJoylashuv boʻyicha saralash paytida «Everything»ning izlash samaradorligi pasayadi.
+Kengaytma boʻyicha tezkor saralash
+Kengaytma boʻyicha tezkor saralashni amalga oshiradi. Har bir fayl va papka uchun qoʻshimcha %d baytli xotira talab etiladi.\nKengaytma boʻyicha saralash paytida «Everything»ning izlash samaradorligi pasayadi.
+Qayta nomlash
+Eski &formati:
+Eski fayl nomini moslaydi.\nToʻliq fayl nomi mos
+Yangi &format:
+Yangi fayl nomi uchun format.\nYangi format fayl nomi eskisi bilan mos kelishi mumkin emas.\nYangi formatni oʻzgaritirish yangi fayl nomini tuzadi.
+&Eski fayl nomlari:
+Asl fayl nomlari roʻyxati.
+&Yangi fayl nomlari:
+Yangi format tomonidan tuzilgan fayl nomlari roʻyxati.
+%d xatolik: Qayta nomlab boʻlmadi:\n%s\nto:\n%s\n\nQayta bajarilsinmi?
+<Eski fayl nomi eski format bilan mos emas>
+<Fayl nomi dublikatdir>
+&Batafsil izlash...
+Koʻp imkoniyatli izlash darchasini ochadi.
+Batafsil izlash
+registr
+Harflar katta-kichiligini inobatga oladi yoki olmaydi.
+butun soʻzlardan
+Hamma joyda faqat butun soʻzlarni izlaydi.
+diakritik belgilar
+Har qanday diakritik ishoralarni inobatga oladi yoki olmaydi.
+-
+Fayl nomlari tarkibida...
+&barcha ushbu soʻzlardan:
+Soʻzlarni ajratish uchun probeldan foydalaning.\nNolta hamda bir nechta harflarni topishi uchun * belgisidan foydalaning, mas., *abc\nFaqat bitta belgini topish uchun esa, ? belgisidan foydalaning, mas., ?a
+butun &jumlalardan:
+Bunday izlashda probellar ham inobatga olinadi.
+bu soʻzlarning &hammasi:
+Soʻzlarni ajratish uchun probeldan foydalaning.
+bu &soʻzlardan tashqari:
+Bu yerga kiritgan soʻzlaringiz qidirilmaydi. Soʻzlarni ajratish uchun probeldan foydalaning.
+Fayldagi soʻz yoki jumla:
+Fayl tarkibidagi soʻzlar va jumlalarni izlaydi.
+Fayl tarkibi indekslanmagan. Yuqori samaraga erishish uchun boshqa filtrlarni birlashtiring.
+Tarkib turi:
+Avtomatik aniqlash
+ANSI
+UTF-8
+UTF-16
+UTF-16 big endian
+Avtomatik aniqlash fayl tarkibini IFilter orqali amalga oshiradi.\nAgar IFilter bilan amalga oshirilmasa, UTF-8 kodlanishini avtomatik belgilaydi.
+&Joylashgan joyi:
+Maxsus joylashuvlar uchun cheklangan natijalar.
+&Tanlash...
+Joylashuvlarni koʻrsating...
+Joylashgan joyi
+Papka ichidagi papkalarni ham inobatga olmoq
+Izlash joyidagi papkalar ichidagi papkalarni ham izlaydi.
+&Yangilangan sanasi oraligʻi:
+Oʻzgartirilgan sana uchun boshlanish va tugash sanasi.\nBarcha fayllarni qidirish uchun ikkalasini ham belgisiz qoldiring.\nMuayyan sanada yoki undan keyin oʻzgartirilgan fayllarni qidirish uchun faqat boshlanish sanasini belgilang.\nOʻzgartirilgan fayllarni qidirish uchun faqat tugash sanasini belgilang. yoki maʼlum bir sanadan oldin.\nHar ikkala sana qidirish uchun boshlanish va tugash sanalarini belgilang.
+Oʻzgartirilgan sana indeksatsiya qilinmagan. Eng yaxshi ishlashi uchun boshqa filtrlar bilan birlashtiring yoki sana oʻzgartirilgan indekslashni yoqing.
+Tuzilgan sana:
+Tuzilgan sana uchun boshlanish va tugash sanasi.\nBarcha fayllarni qidirish uchun ikkalasini ham belgisiz qoldiring.\nSayt yoki undan keyin tuzilgan fayllarni qidirish uchun faqat boshlanish sanasini belgilang.\nQidirish uchun faqat tugash sanasini belgilang. maʼlum bir sanada yoki undan oldin tuzilgan fayllar.\nSoʻzlar qatorini qidirish uchun boshlanish va tugash sanasini belgilang. 
+Tuzilgan sana indekslanmagan. Yaxshi ishlashi uchun boshqa filtrlar bilan birlashtiring yoki tuzilgan sana indeksini yoqing.
+Oxirgi kirish sanasi:
+Kiritilgan sana uchun boshlanish va tugash sanasi.\nBarcha fayllarni qidirish uchun ikkalasini ham belgisiz qoldiring.\nBiron maʼlum bir sanada yoki undan keyin kirilgan fayllarni qidirish uchun faqat boshlanish sanasini belgilang.\nQidirish uchun faqat tugash sanasini belgilang. maʼlum bir sanada yoki undan oldin kirish huquqiga ega boʻlgan fayllar.\nSuralar qatorini qidirish uchun boshlanish va tugash sanasini belgilang. 
+Kiritilgan sana indekslangan emas. Eng yaxshi ishlashi uchun boshqa filtrlar bilan birlashtiring yoki sana kirish huquqini taqdim eting.
+Yaqinda oʻzgartirilgan sana:
+Yaqinda oʻzgargan sana uchun boshlanish va tugash sanasi.\nBarcha fayllarni qidirish uchun ikkalasini ham belgisiz qoldiring. \nYaqinda maʼlum bir sanada yoki undan keyin oʻzgartirilgan fayllarni qidirish uchun faqat boshlanish sanasini oʻrnating.\nFaqat tugash kunini belgilang yaqinda maʼlum bir sanada yoki undan oldin oʻzgartirilgan fayllarni qidirish.\nSuralar qatorini qidirish uchun boshlanish va tugash sanasini belgilang. 
+&Filtr:
+Oldindan belgilangan filtr yordamida izlash.
+&Turi:
+Fayl turini qidiring yoki faqat papkalarda qidirishni cheklang.
+(Barcha fayllar va papkalar)
+Barcha fayl turlari
+Kengaytmasiz fayllar
+Papkalar
+Boʻsh papkalar
+Asosiy kataloglar
+Kengaytma:
+Ilova faqat kengaytmalarni izlaydi.\nHar bir kengaytmalarni (nuqtasi bilan) ; bilan ajratib chiqing, mas., .exe;.dll va sh.k.
+&Hajmi:
+Ilovaga qaysi hajmlar orasidan izlashini koʻrsating.\nBarcha fayllarni izlashi uchun har ikkala tomonni ham boʻshi qoldiring.\nFaqat katta hajmli fayllarni izlashi uchun kichik hajmlilarni koʻrsating.\nFaqat katta hajmlilarni kiritish, ham katta, ham kichik hajmli fayllarni izlashini bildiradi.\nHar ikkalasini kiritish esa, oʻsha ikkala hajm oraligʻidagi fayllarni izlashini bildiradi.
+Hajm indexslanmagan. Hajmni indexslash uchun filtrlarni qoʻllang.
+bayt
+KB
+MB
+GB
+Hajm formatini tanlang.\nKB = 1024 bayt.\nMB = 1024 KB.\nGB = 1024 MB.\n
+Xossa&lari:
+Arxiv
+Siqilgan
+Papka
+Shifrlangan
+Berkitilgan
+Kontent indekslangan emas
+Qayta tiklash punkti
+Normal
+Oflayn
+Siyrak fayl
+Faqat oʻqish
+Tizimga oid
+Vaqtinchalik
+Qurilma
+Kerakli xususiyatlarni belgilang.\nBarcha fayllarni qidirish uchun barcha xususiyatlarni belgisiz qoldiring.\n
+Ushbu maʼlumot indekslanmagan va uni yigʻish, eng yaxshi ishlashi uchun boshqa filtrlar bilan birlashtirish yoki ushbu maʼlumotni indekslashni taʼminlash uchun biroz vaqt talab etiladi.
+Ushbu doimiy &ifodalarni inobatga olmoq:
+Asosiy doimiy ifodalar boʻyicha izlaydi.\n
+Fayl nomi &uzunligi:
+Fayl nomidagi belgilar soni.
+Joylashuvni qoʻshmoq
+Joylashuv va fayl nomining uzunligini qoʻllash.
+Papka teranligi:
+Asosiy papka ichidagi papkalar soni.
+Ochilganlik &soni:
+Fayl yoki jildning «Everything»da necha marta ochilganligi soni.
+Ochilgan sanasi:
+Sana ishlash oraligʻi uchun boshlanish va tugash sanasi.\nBarcha fayllarni qidirish uchun ikkalasini ham belgisiz qoldiring.\nSaytda yoki undan keyin ishlaydigan fayllarni qidirish uchun faqat boshlanish sanasini belgilang. yoki maʼlum bir sanadan oldin.\nHar ikkala sana qidirish uchun boshlanish va tugash sanasini belgilang.
+Ostpapkali va &koʻrsatilgan nomdagi papkalar:
+Faqatgina ichida fayllar va papkalar bor hamda maxsus koʻrsatilgan nomli papkalarni izlaydi.
+Koʻplab papkalar va fayllarga ega papkalar:
+Ichida bir qancha papkalar hamda fayllari bor boʻlgan papkalarni izlaydi.
+Ushbu koʻp faylli papkalar:
+Ichida koʻp fayli bor papkalarni izlaydi.
+Koʻplab ichki papkaga ega papkalar:
+Ichida bir nechta papka bor boʻlgan papkalarni izlaydi.
+Dublikat fayllarni izlash:
+Nomi
+Yangilangan vaqti
+Tuzilgan vaqti
+Soʻnggi ochilgan vaqti
+Hajm
+Xossalari
+Dublikat fayl va papkalarni topadi.\nBu dublikat (takrorlangan) fayl va papkalarni butun indeksda topadi (joriy natijalarni emas).
+Dublikatlar faqat indekslangan va tez saralash imkoniyati berilgan maʼlumot uchun ishlaydi.
+Oʻz ichiga olgan fayllar roʻy&xati:
+Fayllar roʻyxati fayl nomi ushbu qidiruvga mos keladigan indekslangan fayllar roʻyxatidagi fayllar va papkalarni aniqlaydi.
+Fayl nomlari &roʻyxatini izlash:
+Fayl nomlari roʻyxatini qidiring.\nFayl nomlarini vertikal chiziq bilan ajratib oling (|).\nToʻliq yoʻl va fayl nomiga mos kelish uchun teskari chiziqni (\\) qoʻshing.
+Tanlash...
+Fayl nomlari roʻyxatini toʻldirish uchun faylni tanlang.\ntxt faylidagi har bir satr fayl nomini tavsiflaydi.\nEFU yoki CSV faylidagi Fayl nomi ustunidagi har bir satr fayl nomini tavsiflaydi.
+Fayl roʻyxatini tanlamoq
+Miniatura oʻlchamini oshirmoq
+Miniatura oʻlchamini kamaytirmoq
+&Xayriya qilmoq
+«Everything» ilovasini rivojlantirish uchun xayriya qiling.
+https://www.voidtools.com/donate/
+Everything orqali izlash...
+Nomidan nusxa olmoq
+Fayl nomidan nusxa oladi.
+Tanlanganni ochmoq va ilovani yopmaslik
+Oflayn qurilmalarni &avtomatik oʻchirmoq
+Kiritilgan qurilmalar oflayn rejimda boʻlganda avtomatik ravishda oʻchiriladi.
+Oflayn qurilmalarni &avtomatik oʻchirmoq
+Kiritilgan qurilmalar oflayn rejimda boʻlganda avtomatik ravishda oʻchiriladi.
+Soʻnggi faol boʻlmagan tanlash
+Soʻnggi faol boʻlmagan tanlash (ajratilgan)
+Koʻrishni saqlab &qoʻymoq:
+Ushbu xatchoʻpning koʻrinishini saqlab qoʻyadi. Xatchoʻpni ochishda joriy koʻrinishni yuklash uchun uni yoqadi. Standart koʻrinishni ishlatishni oʻchirib qoʻyadi.
+Ushbu xatchoʻp ochilganda koʻrinishni oʻrnating.
+Tafsilot
+Miniaturalar (%d x %d)
+Miniaturalar (%d x %d) (oʻrtacha)
+Miniaturalar (%d x %d) (katta)
+Miniaturalar (%d x %d) (juda katta)
+Izlashni &saqlab qoʻymoq:
+Ushbu xatchoʻpni qidirishni saqlab qoʻyadi. Ushbu xatchoʻpni qidirishni belgilashni yoqadi. Ushbu xatchoʻpni ochishda qidiruvni oʻzgarishsiz qoldirishni oʻchirib qoʻyadi.
+Tahrir&lamoq...
+Tanlangan chiqarib tashlangan papkani yoki filtrni oʻzgartiring.
+Koʻp kirilganlarni ochmoq
+Tanlovlarni saqlab boʻlmadi.\n\nTanlovlar hamda maʼlumotlar %APPDATA%\\Everything papkasiga saqlansinmi?
+Belgilangan kunlar davomida qidiruv tarixini saqlashni yoqing.\nQidiruv tarixini abadiy saqlashni oʻchirib qoʻying.
+Belgilangan kunlar davomida ishlash tarixini saqlashni yoqing.\nIshlash tarixini abadiy saqlashni oʻchirib qoʻying.
+Soʻnggi oʻzgarishlar &indeksi
+Everything maʼlumotlar bazasidagi oʻzgarishlar roʻyxatini saqlang.\nYaqinda oʻzgartirilgan sana boʻyicha qidirish va saralashga ruxsat beradi.\nQoʻshish hamma narsaning ish faoliyatini pasaytirishi mumkin.\nYaqinda oʻzgartirilgan indeksatsiya indeksatsiyaga oʻxshaydi, faqat yaqinda oʻzgartirilgan fayllar bundan mustasno.\n
+Qoʻshimcha izlash tanlovlari:
+Kengaytirilgan qidiruv oxirida qoʻshimcha qidiruv parametrlarini qoʻshing.
+&Barcha qidiruv tarixi natijalarini saralash:
+Qidiruvni tahrirlashda ochiladigan tugmani bosganingizda, ushbu turdagi turlari boʻyicha barcha qidiruv natijalarini koʻrsating.
+Izlangan sanasi
+Izlash soni
+Izlash
+Almashtirish
+Fayl nomlari roʻyxati.\nHar bir satr bitta faylni aks ettiradi.\nQatorlar soni fayllarning boshlangʻich soniga toʻgʻri kelishi kerak.
+&Almashtirmoq...
+Matnni izlaydi va uni almashtiradi.
+Papkaga &nusxalamoq...
+Tanlangan fayllarni boshqa papkaga nusxalaydi.
+Papkaga &koʻchirmoq...
+Tanlangan fayllarni boshqa papkaga koʻchiradi.
+Nusxani qoʻyish uchun papkani koʻrsating
+Koʻchirish uchun papkani koʻrsating
+Oldindan koʻrish
+Oldindan koʻrish fokusi
+&Litsenziya
+Everything litsenziyasi
+\r\nEverything\r\n\r\n\tMualliflik huquqi © 2005-2018 yillar Devid Karpenter\r\n\t\r\n\tUshbu litsenziya bu dasturiy taʼminot va tegishli hujjatlarning nusxasini (bundan buyon matnda «Dasturiy taʼminot» deb nomlangan)\r\n\tolgan shaxslarga cheklovlarsiz, shu jumladan cheklanmagan tarzda foydalanish, nusxalash, oʻzgartirish,\r\n\tbirlashtirish, tarqatish, tarqatish, sub-litsenziya va/yoki cheklanmagan huquqdan foydalangan holda\r\n\tdasturiy taʼminotdan bepul foydalanishga ruxsat beradi.\r\n\tDastur nusxalarini, shuningdek ushbu dastur taʼminlangan shaxslarga\r\n\tquyidagi shartlarni hisobga olgan holda sotishi mumkin:\r\n\t\r\n\tYuqoridagi mualliflik huquqi toʻgʻrisidagi bildirishnoma va ushbu shartlar ushbu\r\n\tDasturning barcha nusxalarida yoki muhim qismlarida boʻlishi kerak.\r\n\t\r\n\tUSHBU DASTUR SOTUVGA QOʻYILADIGAN KAFOLATLAR, MAʼLUM MAQSADGA MUVOFIQLIGI VA BUZILISHLARDAN OZODLIGI, SHU JUMLADAN,\r\n\tLEKIN ULAR BILAN CHEKLANMAGAN HOLDA, HAR QANDAY IFODA ETILGAN YOKI NAZARDA TUTILGAN HAR QANDAY KAFOLATSIZ «OʻZ BORICHA» TAQDIM ETILADI.\r\n\tHECH QANDAY HOLATDA MUALLIFLAR YOKI MUALLIFLIK HUQUQI EGALARI HAR QANDAY DAʼVOLAR UCHUN, ETKAZILGAN ZARAR YOKI BOSHQA DAʼVOLAR UCHUN,\r\n\tSHU JUMLADAN DASTURIY TAʼMINOTDAN FOYDALANISH YOKI DASTURIY TAʼMINOT BILAN BOSHQA HARAKATLAR NATIJASIDA YUZAGA KELGAN SHARTNOMA,\r\n\tHUQUQBUZARLIK YOKI BOSHQA HOLATLAR UCHUN JAVOBGAR BOʻLMAYDI.\r\n\r\nPerl bilan mos keladigan doimiy iboralar\r\n\r\n\tMualliflik huquqi © 1997-2012 Kembrij universiteti\r\n\t\r\n\tQuyidagi shartlar bajarilgan taqdirda, modifikatsiyalangan yoki oʻzgartirilmagan holda\r\n\tqayta taqsimlash va yagona hamda ikkilik shakllarda foydalanishga ruxsat beriladi:\r\n\t\r\n\t* Manba kodini qayta taqsimlashda yuqoridagi mualliflik huquqi toʻgʻrisidagi bildirishnoma,\r\n\t  ushbu shartlar roʻyxati va quyidagi ogohlantirish saqlanishi kerak.\r\n\t\r\n\t* Ikkilik shaklda qayta tarqatishda yuqoridagi mualliflik huquqi toʻgʻrisidagi bildirishnoma,\r\n\t  ushbu shartlar roʻyxati va tarqatish bilan taʼminlangan hujjatlarda va/yoki\r\n\t  boshqa materiallarda quyidagi ogohlantirish boʻlishi kerak.\r\n\t\r\n\t* Ushbu dasturiy taʼminotdan olingan mahsulotlarni oldindan yozma ruxsatisiz tasdiqlash\r\n\t  yoki targʻib qilish uchun na Kembrij universiteti nomidan, na uning\r\n\t  ishtirokchilarining ismlaridan foydalanilishi mumkin emas.\r\n\t\r\n\tUSHBU DASTUR SOTUVGA QOʻYILADIGAN KAFOLATLAR, MAʼLUM MAQSADGA MUVOFIQLIGI VA BUZILISHLARDAN OZODLIGI, SHU JUMLADAN,\r\n\tLEKIN ULAR BILAN CHEKLANMAGAN HOLDA, HAR QANDAY IFODA ETILGAN YOKI NAZARDA TUTILGAN HAR QANDAY KAFOLATSIZ «OʻZ BORICHA» TAQDIM ETILADI.\r\n\tHECH QANDAY HOLATDA MUALLIFLAR YOKI MUALLIFLIK HUQUQI EGALARI HAR QANDAY DAʼVOLAR UCHUN, ETKAZILGAN ZARAR YOKI BOSHQA DAʼVOLAR UCHUN,\r\n\tSHU JUMLADAN DASTURIY TAʼMINOTDAN FOYDALANISH YOKI DASTURIY TAʼMINOT BILAN BOSHQA HARAKATLAR NATIJASIDA YUZAGA KELGAN SHARTNOMA,\r\n\tHUQUQBUZARLIK YOKI BOSHQA HOLATLAR UCHUN JAVOBGAR BOʻLMAYDI.\r\n
+&Registrni moslamoq
+Harflar katta-kichikligini moslashni yoqadi/oʻchiradi.\nTuzilgan eski format har doim katta-kichik harflarni hisobga oladi.
+&Doimiy ifoda
+Doimiy ifodalarni yoqadi.\nOʻzgarganda eski format qayta tiklanadi.
+Doimiy ifodalarni eski fayl nomiga moslaydi.\nFayl nomidagi barcha mosliklar almashtiriladi.\n
+Eski formatda ifodaga mos keladigan fayl nomlari ushbu ibora bilan almashtiriladi.\nYangi formatni oʻzgartirish yangi fayl nomlarini yaratadi.\n
+%s [Qayta tekshirish]
+&Koʻrinish:
+Bu koʻrinishni yangi izlash darchasi ochilganda qoʻllamoq.
+&Batafsil
+Kengaytirilgan buyruqlar bandi.
+Kengaytirilgan tarzda &papkaga nusxalamoq...
+Tanlangan fayl(lar)ni boshqa papkaga nusxalab beradi.
+Kengaytirilgan tarzda &papkaga koʻchirmoq...
+Tanlangan fayl(lar)ni boshqa papkaga koʻchirib beradi.
+Bufer &hajmi:
+Ushbu jildga, ichki papkaga va fayllarga kiritilgan oʻzgarishlarni saqlash uchun bufer hajmi.\nHamma narsa bu buferni tezda qayta ishlay olmasa, oʻzgarishlar oʻtkazib yuboriladi.\nTarmoq drayverlari 64 KB bilan cheklangan.
+&Buferni qayta tekshirmoq
+Oʻzgarish buferi toʻliq boʻlsa, juda koʻp oʻzgarishlar juda tez sodir boʻlgan boʻlsa, butun papkani, pastki papkalarni va fayllarni qayta tekshirib koʻring.
+Papka tanlamoq
+Papka tanlamoq...
+(.*?) Istalgan sonli belgilarni moslashtiradi va saqlaydi (sekin)
+(.*)  Istalgan sonli belgilarni moslashtiradi va saqlaydi (tezkor)
+.    Har qanday bitta belgi
+*    Nolinchi yoki undan koʻp marta
++    Bir yoki bir necha marta
+^    Fayl nomining boshlanishi
+$    Fayl nomining oxiri
+\\b   Soʻz chegarasi
+[ ] Toʻplamdagi har qanday bitta belgi
+[^ ] Toʻplamdagi har qanday yoʻq belgi
+|    yoki
+\\    Maxsus belgini inobatga olmaslik
+( )  Ostqiymat mosligini saqlash
+Yordam...\tF1
+\\0   Matnning eski formatga mosligi
+\\%d   %d ta saqlangan moslik
+Yordam...\tF1
+%%%d   Har qanday sonli belgini moslash va moslikni %d oʻzgaruvchiga saqlash
+%%   Bitta tom maʼnoda % ga mos kelishi
+%%%d   %d oʻzgaruvchisidagi saqlangan moslik bilan almashtirish
+$pathpart(x)   x qiymatning joylashuv qismi
+$strippath(x)   x qiymatning yoʻl qismini olib tashlash
+$striproot(x)   Asosiy x qiymatni olib tashlash
+$uppercase(x)   x harfni katta harflarga oʻtkazish
+$lowercase(x)   x harfni kichik harflarga oʻtkazish
+$titlecase(x)   x harfni gap tarziga oʻtkazish
+%%   Bitta tom maʼnodagi %
+$$   Bitta tom maʼnodagi $
+$(   Bitta tom maʼnodagi (
+$)   Bitta tom maʼnodagi )
+\0
+\0
+\0
+\0
+Soʻnggi kirilganni ochmoq
+Oflayn disk
+%S %S
+Eski &format:
+Eski joylashuv va fayl nomlarini mos kelilishi formatlaydi.\nJoylashuv hamda fayl nomi mos keladi
+Yangi for&mat:
+Yangi joylashuv va fayl nomlarini mos kelilishi formatlaydi.\nEski formatga toʻgʻri kelmaydigan joylashuv hamda fayl nomlariga yangi format taʼsir qilmaydi.\nYangi formatni oʻzgartirish yangi joylashuv va fayl nomlarini yaratadi.
+&Eski joylashuv va fayl nomi:
+Eski joylashuvlar va fayl nomlari roʻyxati.
+&Yangi joylashuv va fayl nomi:
+Yangi joylashuvlar va fayl nomlari roʻyxati.
+%S %S
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0

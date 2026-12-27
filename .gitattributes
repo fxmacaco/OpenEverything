@@ -4,4 +4,11 @@
 *.webp binary
 *.ico binary
 *.lng binary
-installer/Changes.txt -text
+*.chm binary
+*.png binary
+*.jpg binary
+*.gif binary
+**/installer/Changes.txt -text
+extras/*/source/** -text
+extras/offline-help/chm/** -text
+extras/offline-help/html/** -text

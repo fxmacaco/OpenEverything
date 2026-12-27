@@ -1,0 +1,3777 @@
+2074	Srpski	0	3776
+Everything
+Verzija %s
+Copyright © 2026 voidtools
+Ozzii (ozzii.translate@gmail.com)
+U redu
+O %s
+Sigurno sortirati %d elementa?\nSreživanje podataka i sortiranje može da potraje nekoliko minuta.
+Potvrdi sortiranje
+Ne može da se kreira USN žurnal na  \\\\.\\%c:
+Kreiraj USN žurnal
+Ne može da se izbriše USN žurnal sa particije \\\\.\\%c:
+Izbriši USN žurnal
+Ne može da se otvori \\\\.\\%c:
+Otvori USN žurnal
+Imalo je promena u ETP/FTP serveru\nPonovo pokrenuti ETP/FTP server?
+Ponovo pokreni ETP/FTP server?
+Učitavanje baze...
+Ažuriranje baze...
+Traženje baze...
+Pogrešno učitavanje kreirane baze: %s
+Putanja baze ne postoji
+Datoteka baze ne postoji
+Ne može da se otvori datoteka baze za čitanje
+Ne može da se kompresuje niz baze
+Baza nije „Everything“ baza
+Nepodržana verzija baze %08x
+Ne može da se čita datoteka baze
+Baza je prestara
+Baza je pokvarena
+Brisanje USN žurnala...
+Kreacija baze...
+Pitanje promene USN žurnala na %s (%c:)
+Kreacija promene USN žurnala na %s (%c:)
+Skeniranje %s (%c:)
+Alokacija indekse fascikle...
+Sortiranje indekse fascikle...
+Kreiranje FRN fascikle na pokazivač fascikle...
+Uklonjenje prazne fascikle...
+Nalaženje odbačenih fascikla...
+Sagrađivanje indeksa fascikle...
+Sortiranje imena fascikle...
+Podešavanje ofseta ime fascikle...
+Postavljenje indeksa datoteke...
+Kreiranje FRN datoteke na pokazivač fascikle...
+Uklonjenje prazne datoteke...
+Sortiranje imena datoteke...
+Zbir veličine dekodiranja...
+Sačuvavanje na disku...
+Lista datoteka nije nađena
+Neuspešno otvaranje liste datoteke
+Pogrešno dekompresovanje liste datoteka
+Pogrešno otvaranje volumena \\\\.\\%c: za čitanje
+Pogrešno otvaranje %c:\\ za čitanje
+Pogrešno pitanje ili kreiranje USN žurnala na \\\\.\\%c
+Pogrešno uzimanje informacije volumena na %c:\\
+Smeštaj baze %s ne postoji
+Pogrešno kreiranje „Everything.db.tmp“ u %s
+Pogrešno pisanje u „Everything.db.tmp“ u %s
+Pogrešno kompresovanje baze
+Pogrešno premeštanje „Everything.db“ u „Everything.db.tmp“ u %s
+Sačuvavanje na disk...
+Sortiranje...
+Privezivanje na ETP server...
+Pokretanje „Winsock“...
+Priveži na ETP server
+Pogrešno privezivanje na %s.\n%s
+Pogrešno pokretanje „Winsock“.
+Nalaženje imena hosta...
+Pogrešno nalaženje imena hosta.
+Kreacija soketa...
+Pogrešna kreacija soketa.
+Traženje %s...
+Ne može da se traži host.
+Host nije nađen.
+Privezivanje odbijeno.
+Privezivanje na %s...
+Pogrešno privezivanje.
+Privežen na %s čekanje na odgovor...
+Privezivanje risetovan sa strane servera.
+Traženje imena računara...
+Čekanje odgovora...
+Pogrešno traženje imena računara.
+Slanje korisnika...
+Pogrešno korisničko ime.
+Slanje lozinke...
+Pogrešna lozinka.
+Slanje pitanja...
+Pitanje ETP servera
+Pogrešno pitanje ETP servera %s.\n%s
+Kreacija toka...
+Provera ažuriranja
+Neuspešna provera ažuriranja: %s
+Pogrešna kreacija toka.
+Slanje verzije...
+Pogrešno slanje verzije.
+Pogrešno primanje verzije.
+Informacija zadnje verzije nije nađena.
+Traži „Everything“
+Traži
+Zbirna veličina
+Slobodno
+Ime
+Putanja
+Veličina
+Promenjeno
+Nedozvoljeno
+greška
+Nije nađeno
+Imalo je promene na HTTP serveru\nPonovo pokrenuti HTTP server?
+Ponovo pokrenuti HTTP server?
+Lokalnog diska
+Prenosnog diska
+Tekstualne datoteke
+Svih datoteka
+KB
+Nov prozor pretrage
+Pokreni HTTP server
+Pokreni ETP/FTP server
+Privezivanje na ETP server...
+Opcije...
+Izlaz
+Datoteka
+Uredi
+Traži
+Alatke
+Pomoć
+Kopiraj ovde
+Premesti ovde
+Kreiraj prečicu ovde
+Otkaži
+1 objekat odabran
+%s odabrana objekta
+1 objekat
+%s objekta
+Skoči na
+Nov prozor pretrage
+Zatvori
+Iseci
+Kopiraj
+Prilepi
+Odabrati sve
+Obrnuti odabiranje
+Veličina teksta
+Povećaj
+Smanji
+Riset
+Pazi na slova\tCtrl+Q
+Nađi celu reč\tCtrl+W
+Nađi putanju\tCtrl+E
+Upali „Regex“\tCtrl+R
+Pokreni HTTP server
+Pokreni ETP/FTP server
+Privezivanje na ETP server...
+Prekini ETP server
+Opcije...
+Pomoć
+Sajt „Everything“-a
+Provera ažuriranja...
+O „Everything“-u
+Promenjeno
+Kreirano
+Zadnji pristup
+Atributi
+Kopiraj putanju u klipbord
+Kopiraj puno ime u klipbord
+Pretraži putanju
+Pretraži
+Otvori putanju
+Otvori
+Sigurno otvoriti %d datoteke?
+Potvrda otvaranja
+Opcije „Everything“-a
+Otkaži
+Primeni
+Opšte
+Izgled
+NTFS Volumeni
+ETP/FTP server
+HTTP server
+Bez
+%s\n(Standardno %s)
+upaljeno
+ugašeno
+Prazno
+Language/Jezik:
+Postaviti jezik interfejsa.\nPotrebno ponovno pokretanje.
+Sistemsko
+Proveri ažuriranja na pokretanje
+Notifikacija kada su ažuriranja dostupna za %s.
+Pokreni u pozadini
+Uvek radi, gašenjem ovim će zatvoriti „Everything“ kada ni jedan prozor nije otvoren.
+Pokreni „Everything“ sa sistemom
+Pokreni „Everything“ sa sistemom.\nProverite da je pokretanje kao administrator ugašeno ako se ne pokreče na pokretanje.
+Pokaži kontekstuelni meni u fascikle
+Dodaj "Traži „Everything“..." u kontekstualnim meniju fascikle.
+Prečice „Start“ menija
+Pokaži prečice „Start“ menija.
+Prečica radne površine
+Pokaži prečicu radne površine.
+Prečica brzog pokretanja
+Pokaži prečicu brzog pokretanja.
+Nađi putanju kada pretraga sadržava odvajač putanje
+Ubaci pune putanje fascikle kada pretraga sadržava odvajač putanje(\\).
+Kreiraj novi prozor kada se pokrene „Everything“
+kreiraj novi prozor ili pokaži postojeći kada se pokrene „Everything“.
+Dozvoli više instance
+Dozvoli kreaciju više instance na novu pretragu.
+Ukloni bazu na neaktivno
+Baza je učitana samo kada je prozor „Everything“-a otvoren. Nadgledanje je urađeno samo kada je baza učitana. Baza je ažurirana na učitavanje i može da potraje nekoliko sekunda.
+Potvrdi velika sortiranja
+Pokaži potvrdu pre pokretanje velikog sortiranja.
+Prozor promene Prečica:
+Kombinacija prečice, može biti kombinacija ovih vrednosti.\nWindows Key\nControl\nAlt\nShift
+Prečica novog prozora:
+Kod ključa prečica.
+Čeka
+Najniže
+Ispod normale
+Normalno
+Iznad normale
+Najviše
+Kritično
+Ažuriraj displej odmah posle listanja
+Odmah ažuriraj displej posle listanja prozora. Kada je ugašeno to omogučava brže i bolje listovanje. Upaliti za lagano listanje prozora.
+Automatski listaj izgled
+Povremeno listanje prozora kada je miš povučen van izgleda.
+Pokaži balončiće
+NE/postavi pokazivanje balončića.
+Istakni liniju
+Istakni liniju kada je miš prelazi.
+Istakni termine pretrage
+Istakni termine pretrage (podebljaj u rezultatu).
+Pokaži odabranu stavku u status
+Pokaži detalje odabrane fascikle/datoteke u statusnu traku.
+Prioritet učitavanja ikona:
+Prioritet učitavanja ikona.
+Veličina keš ikona:
+Maksimalna veličina keša ikona, u kilobajtima. 0 = neograničeno.
+Prioritet informacije datoteke:
+Prioritet čitanja informacije datoteke.
+Veličina keša informacije:
+Maksimalna veličina keša za informacije datoteke, u kilobajtima. 0 = neograničeno.
+Smeštaj baze:
+Postavlja lokaciju baze.\nPrazno za sačuvavanje u standardnom smeštaju.\n
+Pretraži za smeštaj baze.
+Lokalni NTFS volumeni:
+Odabrati volumen za promenu vrednosti.
+Upali USN žurnal
+Upali/ugasi Sekvencijalni broj ažuriranja (USN) na ovom volumenu.
+Maks veličina:
+Maksimalna veličina NTFS žurnala, u kilobajtima.
+Delta alokacija:
+Veličina alokacije memorije koja je dodata na kraj i skinuta sa početka žurnala, u kilobajtima.
+Ubaci u bazu
+Ubaci ovaj volumen u „Everything“ bazu.
+Nadgledaj promene
+Nadgledaj promene datoteke na ovom volumenu.
+Parametri za odabran NTFS volumen
+Parametri za „%s“
+Odabrati fasciklu gde da se sačuva baza:
+Port:
+Nadgledanje nove veze na ovom portu.
+Lozinka:
+Lozinka ETP/FTP servera.\nPrazno = lozinka ignorisana
+Štitni zid sa host ETP/FTP server:
+Štitni zid sa host ETP/FTP server.\nAko je postavljeno i ETP/FTP server uđe u pasivnom modu, koristiće host:port za saslušavanje podataka.\n(prazno = aktivno)
+Port štitnog zida ETP/FTP servera:
+Port štitnog zida ETP/FTP servera.\nIgnorisano ako ETP/FTP server host nije postavljen.\n
+Upali izveštavanje
+Izveštaj sve ETP/FTP veze.\n
+ETP/FTP izveštaj:
+Postavi ime izveštaja ETP/FTP servera.\nPrazno = izveštaj u \\Logs\\ETP_Server_Log.txt gde su podatci programa.
+Pokreni ETP/FTP server na pokretanje
+Pokreni ETP/FTP server na pokretanje „Everything“-a.\n
+Odabrati datoteku za ETP/FTP izveštaj.
+Maksimalna veličina izveštaja ETP servera, u kilobajtima. (0 = neograničeno)
+Veličina memorije koja je sklonjena sa početka izveštaja ETP/FTP servera, u kilobajtima.\n
+Sačuvaj izveštaj ETP/FTP servera:
+Port servera:
+Nadgledaj ovaj port za veze.
+Korisnik:
+Korisnik servera.\n(Prazno = bez imena)\n
+Lozinka servera:
+Lozinka HTTP servera.\n(Prazno = bez lozinke)\n
+Upali izveštaj
+Izvesti sve HTTP server veze i odgovori.
+Izveštaj:
+Postavi ime izveštaja HTTP servera.\nPrazno = izveštaj u LogsHTTP_Server_Log.txt u smeštaj aplikacije
+Pokreni HTTP server na pokretanje
+Pokreni HTTP server na pokretanje „Everything“-a.
+odabrati izveštajnu datoteku.
+Maksimalna veličina izveštaja u kilobajtama. (0 = neograničeno)
+Veličina memorije koja je skinuta sa početka izveštaja HTTP servera, u kilobajtima.
+Sačuvaj izveštaj HTTP servera:
+Promene jezika
+Promene jezika če biti urađena na sledeće pokretanje „Everything“-a.
+Verzija %d.%d.%d.%d je dostupna.\n\n%s\n\nDa li sada da se preuzme?
+verzija %d.%d.%d.%d je dostupna.\n\nDa li sada da se preuzme?
+Imate zadnju verziju „Everything“-a!
+Sadržava komande za rad sa „everything“.
+Sadržava komande za uređivanje rezultate pretrage.
+Sadržava prebacivanje pretrage.
+Sadržava alatne komande.
+Sadržava pomoćne komande.
+Vidi pomoć.
+Odabrati sav tekst.
+Odabrati sve stavke.
+Obrni koje su stavke odabrane a koje nisu.
+Ukloni odabran tekst i kopiraj ga u klipbord.
+Kopiraj odabran tekst u klipbord. Za postavljanje u novoj lokaciji, upotrebiti Prilepi.
+Otvara nov prozor pretrage.
+Zatvori ovaj prozor.
+Prebacuje pažnju na slova. (Standardno ugašeno)
+Prebacuje pretragu cele reči ili dozvoljava nalaženje unutar reči. (Standardno ugašeno)
+Prebacuje ubacivanje cele putanje i ime datoteke pri pretrage ili samo datoteke. (Standardno ugašeno)
+Pokazuje informacije programa, verzija i kopirajt.
+Ukloni odabrane stavke i kopira ih u klipbordu.
+Kopira odabrane stavke u klipbordu. Za postavljanje u novoj lokaciji, upotrebiti Prilepi.
+Ubaci kopirane ili isečene stavke u odabranoj lokaciji.
+Kreiraj prečice odabiranja u odabranoj lokaciji.
+Prekini vezu sa ETP servera.
+Ubaci kopiran ili isečen tekst u odabranoj lokaciji.
+Uredi opcije.
+Pokreni ETP/FTP server, što dozvoljava da korisnici traže i dostupe vašim fasciklama/datotekama preko ETP/FTP klijenta.
+Prijava na ETP server, što dozvoljava da pretražite/pristupite host fasciklama/datotekama.
+Pokreni HTTP server, što dozvoljava da korisnici traže i dostupe vašim fasciklama/datotekama preko Veb pretraživača.
+Privezivanje na „Everything“ sajtu u provera ažuriranja
+Otvara „Everything“ sajt na inicijalnom pretraživaču.
+Upali „regex“ pretragu.
+Povećaj font i ikone.
+Umanji font i ikone.
+Vrati font i ikone na inicijalno.
+Otvori list za preuzimanja jezika
+Host:
+Port:
+Korisnik:
+Lozinka:
+Upotrebi FTP veze
+Odbaci
+Lista putanja
+Lista putanja
+Nadgledaj medij
+Pristup ovom mediju
+Odabrati fasciklu za odbacivanje
+Ukloni fasciklu
+Ukloni odabranu putanju sa liste odbacivanja.
+Odbaci
+Pretraži za fasciklu za odbacivanje.
+Ekstenzija
+Tip
+Dozvoli preuzimanje datoteka
+Dozvoljava klijente da preuzmu datoteke preko.\nAko je ugašeno, dozvoljena je samo pretraga.
+Dozvoli preuzimanje datoteka
+Dozvoljava klijente da preuzmu datoteke.\nAko je ugašeno, dozvoljena je samo pretraga.
+Nalaženje odbačene datoteke...
+Ponovna kreacija indeksa datoteka...
+Izvoz...
+Uneti pretragu
+Korisnik ETP/FTP servera:
+Korisnik ETP/FTP servera.\n(Prazno = bilo koje)
+!Created by\nvoidtools\n\n!Programming\nDavid Carpenter\n\n!Localization and Testing\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nKarl Beneder\nSacher Collado Benitez (ScB)\nEric Binet\nPoul Bundgaard\nMateus Scherer Cardoso\nQasim Chireh\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nSonam Dawa\nde4dcod3\nDinoTechno\ndis1\nDownzen\nalyzeedus dwadeh\nImre Kristoffer Eilertsen\nÅke Engelbrektson\nAbdulhamid Fadavi\nEgyed Ferenc\nChristian Arellano García\ngeogeo.gr\nIrshat Ghalip\nshai horn\nhorst.epp\njeiea\njekovcar\nReza Jelodar\nJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nTakuma Koga (koga2020)\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nNotNull\nOdyssey\nozzii\nStefano Piccardi\nMarko Puskaric\nrexx\nRicardo A. Rivas\nIgor Rückert\nJadran Rudec\nSam\nJulian Seward\nZafar Shamsiddinov\nDenis Sjostrom\nHenry Spencer\nStamimail\nsuperjohn\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\nUniversity of Cambridge\nVeikkoM\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nXisterion\nBurak Yavuz (BouRock)\nDmitry Yerokhin\nCarl Yuan\nZubair Ibn Zamir\nZbigniew Zienko\nஅனிஷ் பிரபு தி.(Anish Prabu T.), Ashwin and Aarthi\nนิติกร คำภักดี\n\n\n\n\n\nThanks for using Everything!
+Tip
+Vrednost
+Postavi na
+Ubaci
+Ubaci ovu stavku u bazu.\nOstavi da odaberem koje fascikle i datoteke su ubačene.
+Ubaci
+Ubaci ovu stavku u bazu
+Odbaci
+odbaci ovu stavku u bazu.\nUbaci sve datoteke i fascikle osim one koje ja odbacim.
+Odbaci
+Odbaci ovu stavku iz bazu
+Ovu datoteku
+Datoteke i fascikle
+Postavi za datoteke i fascikle.
+Samo datoteke
+Postavi samo za datoteke. (Standardno)
+Samo fascikle
+Postavi samo za fascikle.
+Ova fascikla, podfascikle i datoteke
+Ova fascikla, podfascikle i datoteke. (Standardno)
+Samo ova fascikla
+Samo ova fascikla.
+Ova fascikla i datoteke unutar
+Ova fascikla i datoteke unutar.
+Ubaci sakrivene fascikle/datoteke
+Ubaci u bazu sakrivene fascikle/datoteke.
+Ubaci sistemske fascikle/datoteke
+Ubaci u bazu sistemske fascikle/datoteke.
+Upali listu odbacivanja:
+Upali listu odbacivanja.
+Lista pravila koja definišu koje datoteke/fascikle su ubačene ili odbačene iz baze.\nMožete da ubacite/odbacite datoteke/fascikle koje bi normalno bile u bazu.\nPravile se primenjuju od vrha do dna.\n\nDa bi ubacili samo datoteke/fascikle koje izaberem, postavite prvo pravilo kao ubacivanje.\n\nDa bi ubacili sve datoteke/fascikle osim one koje izaberem, postavite prvo pravilo kao odbacivanje.\n\n(Prazno = ništa nije odbačeno)
+Fascikla
+Ubaci/odbaci fasciklu
+Datoteka
+Ubaci/odbaci datoteku
+Filter
+Filter za ubacivanje/odbacivanje datoteke ili fascikle
+Na gore
+Na dole
+Ukloni
+Ubaci ili Odbaci fasciklu
+Ubaci ili Odbaci Datoteku
+Ubaci ili Odbaci Filter
+Fascikla:
+Datoteka:
+Filter:
+Zahvalnost
+Sekunda
+<i>Everything</i>
+<b>%s</b> rezultat za <b>
+<b>%s</b> rezultata za <b>
+rezultata <b>%s</b> - <b>%s</b> od <b>%s</b> za <b>
+Pretraži datoteku
+Pretraži fasciklu
+Uneti fasciklu.\nDžoker znak može da se koristi.
+Uneti datoteku.\nDžoker znak može da se koristi.
+Uneti filter.\n* za nula ili više karaktera.\n? za jedan karakter.\nUneti odvajač putanje za nalaženje pune putanje
+Sakri rezultate kada nema pretrage
+Pokaži rezultate samo kada se traži nešto.
+Odbaci sakrivene datoteke i fascikle
+Odbaci sakrivene datoteke i fascikle iz baze.\nPonovna kreacija baze može biti potrebna na odakrivanje fascikle.
+Odbaci sistemske datoteke i fascikle
+Odbaci sistemske datoteke i fascikle iz baze.\nPonovna kreacija baze može biti potrebna na sklanjenje sistemskog atributa fascikle.
+Izvoz liste rezultata:
+Izvezi rezultatnu listu u tekst datoteci.
+„Everything“ pomoć
+Ukloni „Everything“
+Pogrešno preimenovanje baze
+Preimenuj bazu
+Otvori
+Otvori sadržajnu fasciklu.
+Otvori u inicijalni pretraživač datoteka.
+Otvori sadržajnu fasciklu u inicijalni pretraživač datoteka.
+Kopiraj punu putanju i ime datoteke u klipbord.
+Kopiraj punu putanju u klipbord.
+Sadržava komande za podešavanje veličine fontova/ikona.
+MB
+GB
+Liste datoteke
+SLOVA
+CELA REČ
+PUTANjA
+REGEX
+Odabrano %s od %s
+Odabran 1 od 1
+Tasteri
+Komande:
+Lista komande
+Prečice za komandu %s
+Lista prečica za odabranu komandu.
+Dodaj...
+Dodaj prečicu za odabranu komandu.
+Uredi...
+Uredi odabranu prečicu.
+Ukloni
+Ukloni odabranu komandu
+Vrati podrazumevano
+Vrati podešavanja sa ove stranice na podrazumevano stanje.
+Dodaj prečicu
+Uredi prečicu
+Upotrebi prečicu u:
+Određuje gde je prečica dozvoljena.\nOpšte: bilo gde u prozorz programa.
+Opšte
+Lista rezultata
+Uredi pretrage
+Uređivač
+Prečica:
+Stisnuti novu prečicu.
+Izgled
+Sadržava komande za manipulisanje izgleda.
+Sintaksa pretrage
+Pokaži pomoć sintakse traženja.
+Jedan klik
+Otvori „Everything“ iz sistema sa jednim klikom.
+Prikaži ikonu
+Prikaži/sakrij ikonu iz sistema.
+Dvostruki citat za kopiju kao put
+Uključi početni dvostruki citat i prateći dvostruki citat prilikom kopiranja puta.
+Brza ASCII pretraga
+Upotrebi jednostruke poređenja bajta kada se traži ASCII tekst.\nMapiranje od ne-ASCII u ASCII će biti ignorisan.\nOnemogući to za popravljanje usklađivanje i i I sa tačkom.\nOnemogućavanje može smanjiti performanse prilikom pretrage.
+Zatvori prozor na pokretanje
+Zatvori prozor posle pokretanja rezultata.
+Format veličine:
+Prikači veličine u Bajtove, KB ili MB u zavisnosti od veličine ili uvek prikaži u Bajte ili KB.
+Auto
+Bajtovi
+KB
+Otvori putanju sa dvoklik u koloni putanja
+Otvori putanju kada se dvoklikne u koloni putanje.
+Izvršava u posebnom nitu
+Automatski pokazuju upareno iz istorije pretrage
+Sortiraj po najnovije do naj starijeg
+Sortiraj od najveće do najmanje
+Zapamti poslednju pretragu
+Zapamti pretragu između sesije „Everything“-a.
+Auto uključi nove prenosivne volumene
+„Everything“ će obnoviti bazu da bi ubacio prenosivne volumene.
+Auto uključi nove fiksne volumene
+„Everything“ će obnoviti bazu da bi ubacio fiksne volumene.
+Pokaži prebrojavanje rezultata sa prebrojavanje odabranih
+Ubacuje broj rezultata kada se pokazuje broj odabranih stavka.
+Odaberi pretragu na klik sa mišom
+Odabrati ceo tekst iz pretrage kada dobije fokus posle klika sa mišom.
+Fokusiraj pretragu na aktivaciju
+Fokusiraj pretragu kada je prozor pretrage aktivan.
+Odabiranje kao pravougaonik:
+Display an alpha blended selection mask or a XOR selection mask.
+Koristi sistemsko
+Providna maska
+XOR maska
+Vrati podrazumevano
+Vrati podešavanja sa ove stranice na podrazumevano.
+Traženje da USN promeni dnevnik na %s (%s)
+Skeniranje %s (%s)
+Nemoguće kreirati USN dnevnik na %s
+nemoguće brisati USN dnevnik na %s
+Kreiraj nov prozor sa treja
+Kreiraj nov prozor ili prikaži postojeći kada se otvori Everything iz treja.
+Prečica za novi prozor:
+Stisni prečicu da bi se kreirao nov prozor pretrage.\nStisni „Povratnik“ za brisanje.
+Prikaži prečicu prozora:
+Stisni prečicu da bi se prikazao prozor pretrage.\nAko prozor pretrage ne postoji, novi će biti kreiran.\nStisni „Povratnik“ za brisanje.
+Lista datoteke:
+Lista datoteke da se ubace u indeksu Everything-a.
+Dodaj...
+Dodaj listu datoteke listi.
+Ukloni
+Ukloni odabranu listu iz liste.
+Editor liste datoteke
+Otvori editor liste da bi kreirali novu listu ili da bi promenili postojeću.
+Odabrati Everything spisak datoteke
+CSV datoteke
+EFU Everything liste
+Protokol URL-a
+Otvori Everything od ES: URL-e.
+Proširi promenljive okruženja
+Proširi promenljive okruženja unutra % navodnika.
+Veličina prozora
+Sadržava komande za podešavanje veličine prozora.
+Auto popuni
+Auto podesi širine prozora i veličinu prozora.
+Malo
+Postavi veličinu prozora na malo.
+Srednje
+Postavi veličinu prozora na srednje.
+Široko
+Postavi veličinu prozora na široko.
+Upari dijakritičkim znacima
+NE/postavi pretragu da upari ili ne dijakritičkim znacima.
+DIJAKRITIČNE ZNAKOVE
+Fontovi i boje
+Indekse
+EFU asocijacija
+Asociraj EFU datoteke sa "Everything"
+Otvori sa
+Fascikle
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+Mnogo baze kreira greške
+Nije uspelo da se kreira %s
+Nije uspelo da se piše u %s
+Opcije komandne linije
+Prikaži pomoć na opcije komandne linije.
+Otvaranje liste datoteke...
+Nije uspelo da se otvori lista %s
+Normalno
+Naglašeno
+Trenutno sortiranje
+Trenutno sortiranje (Naglašeno)
+Spušten cilj
+Spušten cilj (Naglašeno)
+Odabrano
+Odabrano (Naglašeno)
+Inaktivno odabiranje
+Inaktivno odabiranje (Naglašeno)
+Miš preko
+Miš preko(Naglašeno)
+Trenutno sortiranje miša
+Trenutno sortiranje miša (Naglašeno)
+Naizmeničan red
+Naizmeničan red (Naglašeno)
+Trenutno sortiranje naizmeničnog reda
+Trenutno sortiranje naizmeničnog reda (Naglašeno)
+Font:
+Uneti font za upotrebu u listi rezultata.
+Veličina:
+Veličina fonta u listi rezultata.
+(Podrazumevano)
+Statusu stavke:
+Lista statusa stavke
+Podešavanja ta status %s stavke
+Prednja boja:
+Pozadinska boja:
+Stil fonta:
+Primer:
+Podrazumevano
+Prilagodi
+Podebljano
+AaBbCcXxYyZz
+Vrati podrazumevano
+Vrati podešavanja ove stranice na podrazumevan status.
+Upotrebi podrazumevanu prednju boju za ovaj status.
+Upotrebi podrazumevanu pozadinsku boju za ovaj status.
+Upotrebi podrazumevan stil fonta za ovaj status.
+Koristi određenu prednju boju za ovaj status.
+Koristi određenu pozadinsku boju za ovaj status.
+Upotrebi određen stil za ovaj status.
+Uneti prednju boju za ovaj status.
+Uneti pozadinsku boju za ovaj status.
+Uneti dtil fonta za ovaj status.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+david@voidtools.com
+www.voidtools.com
+http://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+http://support.voidtools.com/everything/Search_syntax
+http://support.voidtools.com/everything/Command_line_options
+http://support.voidtools.com/everything/Search_commands
+Čitaj produžene informacije
+Čitaj veličinu, datum promene, datum kreacije itd od odabiranja.
+Čitanje produženih informacija...
+Obriši
+Obriši odabiranje.
+Preimenuj
+Preimenuj odabiranje.
+Postavke
+Pokaži postavke odabiranja.
+Osveži
+Osveži sve produžene informacije, ikone i sličice i kešu.
+Ne može da se otvori volumen %s za čitanje...
+Odbaci fascikle:
+Ubaci samo datoteke:
+Odbaci datoteke:
+Dodaj fasciklu...
+Pretraži fasciklu za dodavanje u listu odbačena.
+Dodaj filter...
+Unos filtera fascikla za dodavanje u listu odbačena.
+Ukloni
+Ukloni stavke sa liste odbačena.
+Pretraži fasciklu
+Lista odbačene fascikle.\nPrazno = ništa za odbacivanje
+Odvojiti filtere, za uključene datoteke, sa tačkom-zapetom.\nPrazno = ubaci sve
+Odvojiti filtere, za odbacivanje datoteke, sa tačkom-zapetom.\nPrazno = ubaci sve
+Dodaj filter
+Uredi filter
+Filter:
+Uneti filter\n* = nula ili više znakova\n? = jedan znak\nUbaciti (\\) u filteru za nalaženje pune putanje.
+Odvojiti filtere, za uključene fascikle iz volumena, sa tačkom-zapetom.\nPrazno = ubaci sve.
+Markeri
+Sadržava komande za rad sa obelezivačima.
+Dodaj u marker...
+Dodaj trenutnu pretragu u markere.
+Uredi markere...
+Otvori menadžer markera.
+Nov marker
+Uredi marker
+Ime:
+Zapamti velika i mala slova:
+Velika i mala slova
+Zapamti nalaženje cele reči:
+Nađi celu reč
+Zapamti putanju nalaženja:
+Nađi putanju
+Zapamti dijakritički:
+Nađi dijakritički
+Zapamti regex:
+Regex
+Zapamti sortiranje:
+%s (Rastući)
+%s (Padajući)
+Traži:
+Novo...
+Uredi...
+Obriši
+Na gore
+Na dole
+Sredi markere
+Uvoz...
+Izvoz...
+Uvoz markera
+Izvoz markera
+Makro:
+Prečica:
+Ime markera
+Zapamti nalaženje velika i mala slova za ovaj marker. Upali za podešavanja ovog markera. Ugasi za podrazumevano podešavanje.
+Pazi ili ne na velika i mala slova kada se otvori ovaj marker.
+Zapamti nalaženje cele reči za ovaj marker. Upali za podešavanja ovog markera. Ugasi za podrazumevano podešavanje.
+Pazi ili ne na celu reč kada se otvori ovaj marker.
+Zapamti nalaženje putanje za ovaj marker. Upali za podešavanja ovog markera. Ugasi za podrazumevano podešavanje.
+Pazi ili ne na putanju kada se otvori ovaj marker.
+Zapamti nalaženje dijakritika za ovaj marker. Upali za podešavanja ovog markera. Ugasi za podrazumevano podešavanje.
+Pazi ili ne na dijakritike kada se otvori ovaj marker.
+Zapamti nalaženje regex-a za ovaj marker. Upali za podešavanja ovog markera. Ugasi za podrazumevano podešavanje.
+Upali ili ugasi regex kada se otvori ovaj marker.
+Zapamti sortiranje za ovaj marker. Upali za podešavanja ovog markera. Ugasi za podrazumevano podešavanje.
+Sortiraj rezultat po ovaj koloni kada se otvori ovaj marker.
+Traži ovu vrednost kada se otvori ovaj marker.
+Na unos ove fraze u pretragu praćeno sa (:), fraza je prepisana sa ovom pretragom markera.\nPrazno = bez makroa.
+Stisnuti prečicu za ovaj marker.\nPovratnik da bi se ispraznilo.
+Lista markera.\nF2 ili dvoklik za ured markera.\n„Delete“ za brisanje markera.
+Kreiraj nov marker.
+Uredi odabran marker.
+Obriši odabran marker.
+Premesti odabran marker na gore.
+Premesti odabran marker na dole.
+Uvoz markera iz datoteke sa vrednostima odvojena sa zapetom(CSV).
+Izvoz markera u datoteku sa vrednostima odvojena sa zapetom(CSV).
+Izlaz
+Zatvori „Everything“.
+Obriši (trajno)
+Uredi
+Otvori odabiranje i zatvori „Everything“
+Otvori novo
+Otvori sa
+Otvori sa podrazumevano
+Pusti
+Pregled
+Štampaj
+Štampaj na
+Pokreni kao
+Pun ekran
+Konzola
+Editor liste datoteke...
+Otvori editor liste datoteke da bi kreirali/promenili liste datoteke.
+Na gore
+Na dole
+List gore
+List dole
+Početak liste
+Kraj liste
+Produžena stavka gore
+Produžena stavka dole
+Produženo na gore
+Produženo na dole
+Produženo na početak liste
+Produženo na kraj liste
+Fokus gore
+Fokus dole
+Fokus list gore
+Fokus list dole
+Fokus početak liste
+Fokus kraj liste
+Produžen fokus gore
+Produžen fokus dole
+Produžen fokus list gore
+Produžen fokus list dole
+Produžen fokus početak liste
+Produžen fokus kraj liste
+Uredi fokus pretrage
+Fokus liste rezultata
+Veličina svih kolona da se uklopi
+Kontektualni meni
+Uvij na levo ili sličice
+Uvij na desno ili sličice
+Uvij list levo ili fokus sličice
+Uvij list desno ili fokus sličice
+Odabrati fokus
+NE/postavi odabiranje fokusa
+Obriši prethodnu reč
+Sledeći prozor „Everything“-a
+Prethodni prozor „Everything“-a
+Sredi po ime
+Sredi po putanji
+Sredi po veličini
+Sredi po ektenziji
+Sredi po tipu
+Sredi po datumu promene
+Sredi po datumu kreacije
+Sredi po atributima
+NE/postavi kolonu putanje
+NE/postavi kolonu veličine
+NE/postavi kolonu ekstenzije
+NE/postavi kolonu tipa
+NE/postavi kolonu datuma promene
+NE/postavi kolonu datuma kreiranja
+NE/postavi kolonu atributa
+Ubaci samo:
+Pretraži...
+Prinudi ponovnu kreaciju
+Ponovo kreiraj bazu
+Vrati podrazumevano
+Vrati podešavanja sa lista na podrazumevane vrednost.
+Preuzmi...
+Interfejs
+8
+400
+0
+0
+MS Shell Dlg
+Editor liste datoteke
+Datoteka
+Sadržava komande za rad sa listom datoteke.
+Uredi
+Sadržava komande za manipuliranje liste datoteke.
+Pomoć
+Sadržava komande za pomoć.
+Novo\tCtrl+N
+Kreira nov prazan spisak datoteka.
+Otvori...\tCtrl+O
+Otvori postojeći spisak datoteka.
+Sačuvaj\tCtrl+S
+Sačuvaj trenutnu listu datoteke.
+Sačuvaj kao...
+Sačuvaj trenutnu listu ispod posebnog imena.
+Zatvori\tCtrl+W
+Zatvori editor liste.
+Ukloni\tDelete
+Ukloni trenutno odabiranje.
+Dodaj fasciklu...
+Dodaj fasciklu sa podfasciklama i datotekama u listi datoteke.
+Dodaj datoteke...
+Dodaj datoteke u listi.
+Čitaj produžene info\tCtrl+E
+Čita veličinu, datum promene, datum kreacije i atribute trenutnog odabiranja.
+Odaberi sve\tCtrl+A
+Odabere sve datoteke i fascikle.
+Pomoć\tF1
+Pokaži pomoć.
+O editoru liste datoteke\tCtrl+F1
+O editoru liste datoteke.
+Sačuvavanje...
+Greška pri sačuvavanje.
+Bez imena
+Lista iz datoteke %s se promenila.\n\nDa li sa se sačuvaju promene?
+Otvaranje...
+Greška otvaranja liste.
+Skeniranje...
+Odabrati fasciklu za dodavanje u listi.
+Odabrati datoteke za dodavanje u listi.
+Sortiranje...
+Čitanje produženih info...
+Datoteka
+Veličina
+Ekstenzija
+Tip
+Promenjeno
+Kreirano
+Atributi
+Otvori listu...
+Otvori postojeću listu.
+Zatvori listu
+Zatvori otvorenu listu.
+Prikaži prozor pretraživanje
+Vrati podrazumevano
+Vrati podešavanja sa lista na podrazumevano.
+Vrati podrazumevano
+Vrati podešavanja sa lista na podrazumevano.
+Ne odabrati ekstenziju na preimenovanje
+Ne odabrati ekstenziju na preimenovanje datoteke, inaće celo ime je odabrano.
+Sortiraj od najnovije
+Sortiraj od najnovije na najstarije.
+Sortiraj od najveće
+Sortiraj od najveće na najmanje.
+Prilepi na ivive povrine na
+Prozor „Everything“-a će se prilepiti na ivice površine kada se premesti/promeni veličina do ovog opsega.\nUpotrebiti „shift“ tipka da bi se privremeno ugasila ova opcija.
+piksela
+Broj piksela pre nego što se prozor prilepi na ivice.
+Fokus liste rezultata:
+Spona: fokus ne može da se premesti pre prve stavke, ili posle poslednje.\nPonovi: premeštanje fokusa pre prve stavke će proći na donju stavku, i obrnuto sa poslednjom stavkom.\nPonovi sa pretragom: Premeštanje fokusa pre prve stavke ili posle poslednje će fokusirati na editor pretrage.
+Spona
+Ponovi
+Ponovi sa pretragom
+Dozvoli doslovne operatore
+Dozvoli da se koristi AND, OR ili NOT kao operatore.
+Vrati podrazmevano
+Vrati podešavanja sa lista na podrazmevano.
+Dupli bafer
+Koristi drugi bafer na renderovanje liste rezultata da bi se izbeglo treperenje.
+Naizmeni boju reda
+Pokaži drugu boju za svaki drugi red.
+Dodaj...
+Dodaj fasciklu spisku.
+Ukloni
+Ukloni odabranu fasciklu iz spiska.
+Ponovo skeniraj
+Ponovo skeniraj odabranu fasciklu.
+Ponovo skeniraj sve
+Ponovo skeniraj sve fascikle.
+Fascikle:
+Lista fascikle da se dodaju u indeksu „Everything“.a.
+Proba da se nadgleda promene
+Proba da se nadgledaju promene iz ove fascikle.\nViše promene koje se dese u kratkom vremenu mogu da budu promašene.
+Ponovo skeniraj svaki...
+Ponovo skeniraj ovu fasciklu na određenom intervalu.
+Ponovo skeniraj
+Ponovo skeniraj fasciklu na određenom intervalu na odrđenom danu.
+na
+Odredi vreme dana za ponovno skeniranje.
+Svaki dan
+Svake nedelje
+Svakog ponedeljka
+Svakog utorka
+Svake srede
+Svakog četvrtka
+Svakog petka
+Svake subote
+Odredi dan ponovnog skeniranja.
+Odredi vrednost ponovnog skeniranja.
+Minuta
+Sata
+Odredite značenje vrednosti ponovnog skeniranja vremenskog intervala u minutima ili satima.
+Nikada ne skeniraj
+Nikada ne skeniraj ovu fasciklu, kliknuti „Ažuriraj sada“ za ručno ažuriranje.
+Podešavanja za %s
+Podešavanja za odabranu fasciklu
+Odabrati fasciklu
+Lista datoteke
+Izvoz...
+Utovaranje %s...
+Skeniranje %s...
+Dozvoli zagrade
+Dozvoli levu '(' i desnu ')' tagradu za grupisanje.
+Custom Verb 1
+Custom Verb 2
+Custom Verb 3
+Custom Verb 4
+Custom Verb 5
+Custom Verb 6
+Custom Verb 7
+Custom Verb 8
+Custom Verb 9
+Custom Verb 10
+Custom Verb 11
+Custom Verb 12
+Kreiraj prečicu
+Kreira prečicu za odabrane stavke.
+Sintaksa Regex-a
+Pokaži pomoć o sintakse regex-a.
+Regex sintaksa
+Regex sintaksa:\r\n\r\na|b\tNailazi a ili b\r\ngr(a|e)y\tNailazi gray ili grey\r\n.\tNailazi bilo koji karakter\r\n[abc]\tNailazi jedan karakter a, b ili c\r\n[^abc]\tNailazi jedan karakter osim a, b ili c\r\n[a-z]\tNailazi jedan karakter u opsegu od a do z\r\n[a-zA-Z]\tNailazi jedan karakter u opsegu od a do z ili od A do Z\r\n^\tNailazi početak imena\r\n$\tNailazi kraj imena\r\n( )\tPodesi pod-ekspresiju\r\n\\n\tNailizi broj pod-ekspresije, gde je n cifra od 1 do 9\r\n\\b\tNailazi ograničenje reči\r\n*\tMailazi prethodni elemenat ni jednom ili više puta\r\n?\tMailazi prethodni elemenat ni jednom ili jednom\r\n+\tMailazi prethodni elemenat ni jednom ili više puta\r\n*?\tNailazi prethodni elečenat 0 ili više puta\r\n+?\tNailazi sledeći elemenat 0 ili više puta\r\n{x}\tNailazi prethodni elemenat x puta\r\n{x,}\tNailazi prethodni elemenat x ili više puta\r\n{x,y}\tNailazi prethodni elemenat između x i y puta\r\n\\\tOdbaci specijalni karakter\r\n
+Sintaksa pretrage
+\r\nOperatori:\r\n\trazmak\tI\r\n\t|\tILI\r\n\t!\tNE\r\n\t< >\tGrupisanje\r\n\t" "\tTraži za tačnu frazu.\r\n\r\nDžokeri:\r\n\t*\tNailazi jedan ili više karaktera.\r\n\t?\tNailazi jedan karakter.\r\n\r\nMakroi:\r\n\tquot:\tKnjiževno dvostruki citat (")\r\n\tapos:\tKnjiževno Apostrofa (')\r\n\tamp:\tKnjiževno (&)\r\n\tlt:\tKnjiževno manje od (<)\r\n\tgt:\tKnjiževno veće od (>)\r\n\t#<n>:\tKljiževni unikod karakter <n> u decinal.\r\n\t#x<n>:\tLnjiževni unikod karakter <n> u eksadecinal.\r\n\taudio:\tTraži audio datoteke.\r\n\tzip:\tTraži kompresovane datoteke.\r\n\tdoc:\tTraži dokumentne datoteke.\r\n\texe:\tTraži pokretljive datoteke.\r\n\tpic:\tTraži slikovne datoteke.\r\n\tvideo:\tTraži video datoteke.\r\n\r\nModifikatori:\r\n\tascii:\tUpali brzo ASCII upoređivanje slova.\r\n\tcase:\tIsta čala/velika slova.\r\n\tdiacritics:\tNađi dijakritičke markere.\r\n\tfile:\tNađi samo datoteke.\r\n\tfolder:\tNađi samo fascikle.\r\n\tnoascii:\tUgasi brzo ASCII upoređivanje slova.\r\n\tnocase:\tNe pazi na čala/velika slova.\r\n\tnodiacritics:\tNe nađi dijakritičke markere.\r\n\tnofileonly:\tNe dozvoli samo datoteke.\r\n\tnofolderonly:\tNe dozvoli samo fascikle.\r\n\tnopath:\tNe nađi putanju.\r\n\tnoregex:\tUgasi regex.\r\n\tnowfn:\tNe nađi celo ime.\r\n\tnowholefilename:\tNe nađi celo ime.\r\n\tnowholeword:\tNe nađi samo cele reči.\r\n\tnowildcards:\tUgasi džokere.\r\n\tnoww:\tNe nađi samo cele reči.\r\n\tpath:\tNađi putanju i ime datoteke.\r\n\tregex:\tUpali regex.\r\n\tutf8:\tUgasi brzo ASCII upoređivanje slova.\r\n\twfn:\tNađi celo ime datoteke.\r\n\twholefilename:\tNađi celo ime datoteke.\r\n\twholeword:\tNađi samo cele reči.\r\n\twildcards:\tUpali džokere.\r\n\tww:\tNađi samo cele reči.\r\n\r\nFunkcije:\r\n\talbum:<tekst>\tTraži medije za album.\r\n\tansicontent:<tekst>\tTraži ANSI datoteke za tekst.\r\n\tartist:<tekst>\tTraži medij za umetnik.\r\n\tattrib:<atributi>\tTraži datoteke/fascikle sa ovim atributima.\r\n\tattribdupe:\tNađi datoteke/fascikle sa istim atributima.\r\n\tattributes:<atributi>\tTraži datoteke/fascikle sa ovim atributima.\r\n\tbitdepth:<bitdepth>\tNađi slike sa obim bitom po pikselu.\r\n\tchild:<datoteka>\tTraži fascikle koje sadrže dete sa ovim imenom.\r\n\tchildcount:<broj>\tTraži fasickle sa ovim brojom podfascikla i datoteka.\r\n\tchildfilecount:<broj>\tTraži fasickle sa ovim brojom datoteka.\r\n\tchildfoldercount:<broj>\tTraži fasickle sa ovim brojom podfascikla.\r\n\tcomment:<tekst>\tTraži medij za komentar.\r\n\tcontent:<tekst>\tTraži datoteku za tekst.\r\n\tcount:<max>\tOgraniči rezultate.\r\n\tdateaccessed:<datum>\tTraži datoteke/fascikle sa ovim datumom pristupa.\r\n\tdatecreated:<datum>\tTraži datoteke/fascikle sa ovim datumom kreacije.\r\n\tdatemodified:<datum>\tTraži datoteke/fascikle sa ovim datumom promene.\r\n\tdaterun:<datum>\tTraži datoteke/fascikle sa ovim datumom pokretanja.\r\n\tda:<datum>\tTraži datoteke/fascikle sa ovim datumom pristupa.\r\n\tdadupe:\tNađi datoteke/fascikle sa istim datumom pristupa.\r\n\tdc:<datum>\tTraži datoteke/fascikle sa ovim datumom kreacije.\r\n\tdcdupe:\tTraži datoteke/fascikle sa istim datumom kreacije.\r\n\tdimensions:<w>X<h>\tTraži slike sa ovom širinom/visinom.\r\n\tdm:<datum>\tTraži datoteke/fascikle sa ovim datumom promene.\r\n\tdmdupe:\tTraži datoteke/fascikle sa istim datumom promene.\r\n\tdr:<datum>\tTraži datoteke/fascikle sa ovim datumom pokretanja.\r\n\tdupe:\tNađi dupla imena.\r\n\tempty:\tNađi prazne fascikle.\r\n\tendwith:<tekst>\tDatoteke (sa ekstenzijom) koje se završavaju sa tekstom.\r\n\text:<lista>\tTraži datoteke sa ove liste ekstenzije odvojene sa tačkom-zapetom.\r\n\tfilelist:<fn1|fn2|...>\tTraži za listu imena datoteke.\r\n\tfilelistfilename:<ime>\tTraži datoteke/fascikle koje su u listi imena.\r\n\tfrn:<frn>\tTraži datoteke/fascikle sa ovom indeksom datoteke.\r\n\tfsi:<indeks>\tTraži datoteke/fascikle u ovom indeksu.\r\n\tgenre:<tekst>\tTraži medij za ovaj žanr.\r\n\theight:<visina>\tTraži slike sa ovom visinom i pikselama.\r\n\tinfolder:<putanja>\tTraži datoteke/fascikle u ovu putanju, bez podfascikle.\r\n\tlen:<dužina>\tTraži datoteke/fascikle koji odgovara ovom dužinom imena datoteke.\r\n\tnamepartdupe:\tTraži datoteke/fascikle sa istim delom imena.\r\n\torientation:<tip>\tTraži slike sa ovom orijentacijom (paizaž ili portret).\r\n\tparent:<putanja>\tTraži datoteke/fascikle u ovu putanju, bez podfascikle.\r\n\tparents:<broj>\tTraži datoteke/fascikle sa ovim brojom roditeljksih fascikla.\r\n\trc:<datum>\tTraži datoteke/fascikle sa ovim datumom promene.\r\n\trecentchange:<datum>\tTraži datoteke/fascikle sa ovim datumom promene.\r\n\troot:\tTraži datoteke/fascikle bez roditeljske fascikle.\r\n\truncount:<broj>\tTraži fascikle/datoteke sa ovim brojom pokretanja.\r\n\tshell:<ime>\tTraži ime šel fascikle, sa podfasciklama i datoteke.\r\n\tsize:<veličina>\tTraži datoteke sa ovom veličinom u bajtovima.\r\n\tsizedupe:\tTraži duplikatne veličine.\r\n\tstartwith:<tekst>\tDatoteke koje počinju sa tekstom.\r\n\ttitle:<tekst>\tTraži medij za ovaj naslov.\r\n\ttrack:<broj>\tTraži medij sa ocim brojom staze.\r\n\ttype:<tip>\tTraži datoteke/fascikle sa ovim tipom.\r\n\tutf16content:<tekst>\tTraži UTF-16 datoteku za sadržaj.\r\n\tutf16becontent:<tekst>\tTraži UTF-16 Big Endian datoteku za sadržaj.\r\n\tutf8content:<tekst>\tTraži UTF-8 datoteku za sadržaj.\r\n\twidth:<širina>\tTraži slike sa ovom širinom i pikselama.\r\n\r\nSintaksa funkcije:\r\n\tfunction:vrednost\tJednako vrednost.\r\n\tfunction:<=vrednost\tManje ili isto kao vrednost.\r\n\tfunction:<vrednost\tManje od vrednosti.\r\n\tfunction:=vrednost\tJednako vrednost.\r\n\tfunction:>vrednost\tVeće od vrednosti.\r\n\tfunction:>=vrednost\tVeće ili isto od vrednosti.\r\n\tfunction:početak..kraj\tJe u opsegu vrednosti.\r\n\tfunction:početak-kraj\tJe u opsegu vrednosti.\r\n\r\nSintaksa veličine:\r\n\tveličina[kb|mb|gb]\r\n\r\nKonstantne veličine:\r\n\tprazno\r\n\ttiny\t0 KB < veličina <= 10 KB\r\n\tsmall\t10 KB < veličina <= 100 KB\r\n\tmedium\t100 KB < veličina <= 1 MB\r\n\tlarge\t1 MB < veličina <= 16 MB\r\n\thuge\t16 MB < veličina <= 128 MB\r\n\tgigantic\tveličina > 128 MB\r\n\tnepoznato\r\n\r\nSintaksa datuma:\r\n\tgodina\r\n\tmesec/godina ili godina/mesec u zavisnosti od sistema\r\n\tdan/mesec/godina, mesec/dan/godina ili godina/mesec/dan u zavisnosti od sistema\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMM[DD[Thh[mm[ss[.sss]]]]]\r\n\r\nKonstantne datuma:\r\n\tdanas\r\n\tjuče\r\n\tsutra\r\n\t<poslednje|prošlo|prethodno|trenutno|ovaj|dolazeći|sledeći><godina|mesec|sedmica>\r\n\t<poslednje|prošlo|dolazeći|sledeći><x><godine|meseci|sedmice|sati|minute|min|ssekunde|sek>\r\n\tjanuar|februar|mart|april|maj|jun|juli|avgust|septembar|oktobar|novembar|decembar\r\n\tjan|feb|mar|apr|maj|jun|jul|avg|sep|okt|nov|dec\r\n\tnedelja|ponedeljak|utorak|sreda|četvrtak|petak|subota\r\n\tned|pon|uto|sre|čet|pet|sub\r\n\tnepoznato\r\n\r\nKonstante atributa:\r\n\tA\tArhiva\r\n\tC\tKompresovano\r\n\tD\tFascikla\r\n\tEŠifrovano\tH\tSakriveno\r\n\tI\tSadržaj nije indeksiran\r\n\tL\tPreprodajna tačka\r\n\tN\tNormalno\r\n\tO\tVan mreže\r\n\tP\tRastavljena datoteka\r\n\tR\tSamo čitljivo\r\n\tS\tSistem\r\n\tT\tPrivremeno\r\n\tV\tUređaj\r\n
+Opcije komandne linije - Everything
+\r\nEverything.exe [datoteka] [-opcije]\r\n\r\ndatoteka\tOtvori specifiranu listu datoteke.\r\n\r\n-?\tPokaži ovu pomoć.\r\n-admin\tPokreni Everything kao Administrator.\r\n-admin-server-share-links\tUpotrebi \\\\Server\\C$ veze za ETP veze.\r\n-app-data\tSačuvaj podatke u aplikaciji.\r\n-bookmark <ime>\tOtvori marker.\r\n-case\tPazi na mala/velika slova.\r\n-choose-language\tPrikaži stranicu odabranje jezika.\r\n-choose-volumes\tNe indeksiraj volumene.\r\n-close\tZatvori aktuelni prozor pretrage.\r\n-config <datoteka>\tSpecifiraj ime ini datoteke.\r\n-connect <korisnik:lozinka@host:port>\tPriveži se na ETP server.\r\n-console\tPrikaži konzolu otklanjanje grešaka.\r\n-copyto <ime1> <...>\tPokaži multi-preimenovanje.\r\n-create-file-list <datoteka> <putanja>\tKreiraj listu datoteka od putanje.\r\n-create-file-list-exclude-files <lista>\todbaci đoker odvajać ; za dotatoke.\r\n-create-file-list-exclude-folders <lista>\todbaci đoker odvajač ; za fascikle.\r\n-create-file-list-include-only-files <lista>\tubaci samo đoker ; za dodateke.\r\n-create-usn-journal <volumen> <maks veličina> <delta alokacije>\r\n-db <ime>\tSpecifiraj ime baze.\r\n-debug\tPrikaži konzolu otklanjanje grešaka.\r\n-debug-log\tIzveštaj greške na disku\r\n-delete-usn-journal <volumen>\tIzbriši USN žurnal.\r\n-details\tPrikaži detalje rezultata.\r\n-diacritics\tUpali dijakritično upoređivanje.\r\n-disable-run-as-admin\tUgasi pokretanje kao administrator.\r\n-disable-update-notification\tUgasi notifikaciju ažuriranja na pokretanje.\r\n-drive-links\tUpotrebi C: linkove za ETP veze.\r\n-edit <datoteka>\tOtvori listu datoteka sa editorom liste.\r\n-enable-run-as-admin\tUpali pokretanje kao administrator.\r\n-enable-update-notification\tUpali notifikaciju ažiriranja na pokretanje.\r\n-exit\tZatvori "Everything".\r\n-first-instance\tPokreni samo ako je prva instanca programa.\r\n-filelist <datoteka>\tOtvori listu datoteke.\r\n-filename <datoteka>\tPretraži datoteku/fasciklu po imenu.\r\n-filter <ime>\tOdabrati filter pretraživanja.\r\n-focus-bottom-result\tFokus na zadnji rezultat.\r\n-focus-last-run-result\tFokus na poslednje pokretano.\r\n-focus-most-run-result\tFokus na najpokretano.\r\n-focus-results\tFokus na listu rezultata.\r\n-focus-top-result\tFokus na prvi rezultat.\r\n-ftp-links\tUpotrebi ftp://host/C: linkove za ETP veze.\r\n-fullscreen\tPokaži prozor pretrage u punom ekranu.\r\n-h\tPokaži ovu pomoć.\r\n-help\tPokaži ovu pomoć.\r\n-home\tOtvori Početnu pretragu.\r\n-install <lokacija>\tInstaliraj Everything u novu lokaciju.\r\n-install-client-service\tInstalira "Everything" clijent kao servis.\r\n-install-config <datoteka>\tInstaliraj ovu ini datoteku.\r\n-install-desktop-shortcut\tInstaliraj prečicu na desktopu.\r\n-install-efu-association\tInstaliraj EFU asocijaciju.\r\n-install-folder-context-menu\tInstaliraj meni u kontektualnom meniju.\r\n-install-quick-launch-shortcut\tInstaliraj prečicu u Brzo pokretanje.\r\n-install-run-on-system-startup\tInstaliraj "Everything" na pokertanje sistema.\r\n-install-service\tInstaliraj i pokreni servis "Everything".\r\n-install-service-pipe-name <ime>\tUpotrebi ovo ime za servis programa.\r\n-install-service-security-descriptor\tOpiši opis servisa.\r\n-install-start-menu-shortcuts\tInstaliraj prečice u start meniju za program.\r\n-install-url-protocol\tInstaliraj URL protokol.\r\n-instance <ime>\tIme instance Everything-a.\r\n-l\tUtovari lokalnu bazu.\r\n-language <langID>\tPostavi jezik na ovaj ID.\r\n-load-delay <milisekunda>\tČekanje u milisekundama pre nego što se utovari baza.\r\n-local\tUtovari lokalnu bazu.\r\n-matchpath\tUpali nalaženje putanje.\r\n-maximized\tMaksimiziraj prozor pretrage.\r\n-minimized\tMinimiziraj prozor pretrage.\r\n-moveto <datoteka1> <...>\tPokaži multi-preimenovanje.\r\n-name-part <datototeka>\tTraži deo imena datoteke.\r\n-newwindow\tKreiraj nov prozor pretrage.\r\n-noapp-data\tSačuvaj podatke u izvršnoj lokaciji.\r\n-nocase\tUgasi nalaženje mala/velika slova.\r\n-nodb\tNe sačuvaj ili utovari iz "Everything" baze.\r\n-nodiacritics\tUgasi dijakritično nalaženje.\r\n-nofullscreen\tPrikaži prozor pretrage u prozor.\r\n-nomatchpath\tUgasi nalaženje pune putanje.\r\n-nomaximized\tDemaksimiziraj prozor pretrage.\r\n-nominimized\tDeminimiziraj prozor pretrage.\r\n-nonewwindow\tPrikaži postojeći prozor.\r\n-noontop\tUgasi uvek ispred.\r\n-noregex\tUgasi Regex.\r\n-noverbose\tPrikaži samo osnovne poruke debaga.\r\n-nowholeword\tUgasi nalaženje celih reči.\r\n-noww\tUgasi nalaženje celih reči.\r\n-ontop\tUpali uvek ispred.\r\n-p <putanja>\tTraži putanju.\r\n-parent <putanja>\tTraži datoteke/fascikle u ovu fasciklu.\r\n-parentpath <putanja>\tTraži roditelj fascikle.\r\n-path <putanja>\tTraži putanju.\r\n-quit\tZatvori "Everything".\r\n-read-only\tUtovari bazu kao ne promenljivo.\r\n-regex\tUpali Regex.\r\n-reindex\tNateraj ponovnu kreaciju baze.\r\n-rename <datoteka1> <...>\tPokaži multi-preimenovanje.\r\n-s <tekst>\tPostavi pretragu.\r\n-search <tekst>\tPostavi pretragu.\r\n-searchfilelist <datoteka>\tTraži ovu tekst datoteku za listu datoteka.\r\n-select <datoteka>\tFokus i odaberi rezultat.\r\n-server-share-links\tUpotrebi \\\\Server\\C: linkove za ETP veze.\r\n-service-port <port>\tSpoji se na servisu na određenom portu.\r\n-sort <ime>\tPostavi sortiranje na specifirano ime.\r\n-sort-ascending\tSortiraj ratući.\r\n-sort-descending\tSortiraj padajući.\r\n-start-client-service\tPokreni servis Everything-a.\r\n-start-service\tPokreni servis Everything-a.\r\n-startup\tPokrenu Everything u pozadini.\r\n-stop-client-service\tZaustavi servis Everything-a.\r\n-stop-service\tZaustavi servis Everything-a.\r\n-svc\tPokreni Everything kao servis.\r\n-svc-pipe-name <ime>\tHost server sa ovim imenom.\r\n-svc-security-descriptor <sd>\tHost server sa ovim opisom.\r\n-thumbnail-size <veličina>\tVeličina sličice u pikselama.\r\n-thumbnails\tPrikaži rezultat kao sličice.\r\n-toggle-window\tSakrij/prikaži prozor pretrage.-uninstall [putanja]\tUkloni Everything sa ove putanje.\r\n-uninstall-client-service\tUkloni "Everything" servis.\r\n-uninstall-desktop-shortcut\tUkloni prečicu sa radne površine.\r\n-uninstall-efu-association\tUkloni EFU asocijaciju.\r\n-uninstall-folder-context-menu\tUkloni kontekstuelni meni fascikla.\r\n-uninstall-quick-launch-shortcut\tUkloni prečicu brzog pokretanja.\r\n-uninstall-run-on-system-startup\tUkloni "Everything" sa pokretanja sa sistemom.\r\n-uninstall-service\tUkloni "Everything" servis.\r\n-uninstall-start-menu-shortcuts\tUkloni "Everything" prečice sa Start menija.\r\n-uninstall-url-protocol\tUkloni URL protokol.\r\n-uninstall-user\tUkloni datoteke korisnika.\r\n-update\tSačuvaj bazu na disku.\r\n-url <[es:]traži>\tPostavi pretragu za ES: URL.\r\n-verbose\tPrikaži sve poruke debaga.\r\n-wholeword\tUpali nalaženje cele reči.\r\n-ww\tUpali nalaženje cele reči.
+&NE/postavi prečicu:
+Stisnuti novu prečicu da bi se prebacio prozor pretrage.\nAko pretraga ne postoji, novi prozor će biti kreiran.\nStisnuti Povratnik na bi ispraznili.
+Filteri
+Prikaži/sakrij traku filtere.
+Sortiraj po
+Sadržava komande za sortiranje liste rezultata.
+Rastući
+Padajući
+Prikaži komande koje sadrže:
+Tražiti komande koje sadrže ovaj tekst.
+Filteri
+Sadržava komande za rad sa filterima.
+Dodaj u filtere...
+Doda trenutnu pretragu u Filtere.
+Organizacija Filtera...
+Otvara menadžer filtera.
+Nov filter
+Uredi filter
+Ime:
+Pazi na slova
+Nađi celu reč
+Nađi putanju
+Nađi dijakritične
+Regex
+Traži:
+Novo
+Uredi
+Izbriši
+Na gore
+Na dole
+Organizuj filtere
+Uvoz...
+Izvoz...
+Uvoz filtera
+Izvoz filtera
+Makro:
+Prečica:
+Ime filtera
+Pazi ili ne na slova.
+Pazi ili ne na cele reči.
+Pazi ili ne na putanju.
+Pazi ili ne na dijakritične.
+Upali ili ugasi regex.
+Traži ovu vrednost kada je filter aktivan.
+Kada se unese ova fraza u pretragu i kada se prati sa (:), fraza je prepisana sa ovim filterom.\ndodaj makro sa <ime> da se prepišu sve pojave imena.\nPrazno = bez makroa.
+Stisnuti novu prečicu za ovaj filter.\nStisnuti Povratnik za brisanje.
+Lista filtera.\nStisnuti F2 ili dvo-klik za uređivanje filtera.\nStisnuti Delete za brisanje filtera.
+Kreira novi filter.
+Uredi odabran filter.
+Obriši odabran filter.
+Premesti odabran filter jedno mesto na gore.
+Premesti odabran filter jedno mesto na dole.
+Uvoz filtera iz (CSV) datoteke.
+Izvoz filtera u (CSV) datoteku.
+Riset
+Vrati podrazumevane filtere.
+Sve
+Audio
+Kompresovano
+Dokumenti
+Izvršne
+Fascikle
+Slike
+Video
+Zapamti filter
+Zapamti filter za ovog markera. Ugasiti da bi se koristilo podrazumevana podešavanja filtera.
+Filter za upotrebu kada se otvori ovaj marker.
+Statusna traka
+Prikaži/sakrij statusnu traku.
+Auto-popuni pretragu
+Istorijat
+Traži kako kucaš
+Ažuriraj rezultat istovremeno kako se kuca, inaće čekati stiskanje tipka Enter.
+Baza za više-korisnika
+Upotrebi ime baze: "Everything.Računar.Korisnik.db".
+Prikaži istorijat pretrage
+Prikači sve rezultate istorijata
+Idi na
+Sadržava komande za pretraživanje istorijata pretrage.
+Nazad
+Idi na prethodnu pretragu.
+Napred
+Idi na sledeću pretragu.
+Veličina liste rezultata da bi se uklopilo
+Veličina kolone da bi se uklopilo
+Istorijat pretrage
+Upali istorijat pretrage
+Upali ili ugasi istorijat pretrage.
+Zadrži istorijat za
+dana
+Zadrži istorijat za ovoliko dana pre nego što je izbrisan.
+Isprazni sada
+Isprazni sav istorijat pretrage sa diska i memorije.
+Sigurno želite da obrišete istorijat pretrage?\n\nOva akcija se ne može opozvati.
+Vrati podrazumevano
+Vrati podešavanja ove stranice na podrazumevano.
+Uvek pokaži predlozi pretrage
+Prikaži listu predloženi pretraga kada se unesu pretraga.\nPredlozi pretrage su uvek pokazani ako je pretraga kok se kuca ugašena.\nMožete isto pokazati predloge sa Auto punjenje (Ctrl+Space).
+Kompresuj bazu
+Kompresuj bazu na sačuvanje na disku.\nUpaliti za poboljšanje performanse učitavanja/sačuvavanja na spore drajvove.
+Otkaži trenutno pitanje?
+Kontekstuelni meni
+Nije moguće otvoriti servis Everything-a: %d
+Nije moguće kreirati servis Everything-a: %d
+Nije moguće otvoriti menadžer servisa: %d
+Nije moguće pokrenuti servis Everything-a: %d
+Nije moguće zaustaviti servis Everything-a: %d
+Nije moguće izbrisati servis Everything-a: %d
+Prepiši crte sa crtu sa leđa
+Priuštite kose crte (/) kao crte sa leđa(\\).
+Servis Everything-a
+Instalirati/deinstalirati servis Everything-a.\nServis je potreban za indeksiranje sa standardnim nalogom.\nTo omogućava da svi lokalni nalozi indeksiraju sve datoteke iz NTFS volumena.
+Port servisa:
+Specifikovati port servisa za lokalne veze.
+Podešavanja kontekstualnog menija za stavku %s
+Otvori (fascikle)
+Otvori (datoteke)
+Stavke kontekstuelnog menija:
+Vrati podrazumevano
+Vrati podešavanje sa ovog lista na podrazumevano.
+Prikaži ovu stavku
+Prikaži ovu stavku u kontekstualnom meniju.
+Prikači ovu stavku kada je tipka Shift upotrebljen
+Prikači ovu stavku kada je tipka Shift stisnut.
+Ne prikaži ovu stavku
+Ne prikaži ovu stavku u kontektualnom meniju.
+Komanda:
+Komanda za ovu stavku.\n$exec(parametre aplikacije) pokreće aplikaciju sa parametrima.\n$parent(datoteka) vraća roditeljsku fasciklu unete datoteke/fascikle.\n$pathpart(datoteka) vraća roditeljsku fasciklu unete datoteke/fascikle.\n$namepart(datoteka) vraća ime unete datoteke/fascikle.\n%1 = odabrana datoteka.\n$$ = $\n$( = (\n$) = )
+Rezultati
+Vrati podrazumevano
+Vrati podešavanje sa ovog lista na podrazumevano.
+Sačuvaj podešavanja i podatke u %APPDATA%\\Everything
+Sačuvaj podešavanja i podatke u %APPDATA%\\Everything.\nUgasiti da bi se sačuvalo u istoj lokaciji gde i Everything.exe
+Indeks od 
+Gore jedna fascikla...
+%s rezultat
+%s rezultata
+%s do %s od %s rezultata
+< Nazad
+Dalje >
+Veži za interfejs:
+Slušaj nove veze (odvojeno sa ; ) na interfejs.\nPrazno = Slušaj sve.
+$s?{$s - }$t
+Odaberi...
+Serviraj listove od:
+Podesi fasciklu za učitavanje http datoteke.\nNije potrebno da datoteke budu u bazi.\nPrazno = iz pod-fascikle HTTP Server u podrazumevanog smeštaja iz podatke aplikacije.
+Traži...
+Traži za koren fasciklu od HTTP servera.
+Podrazumevana stranica:
+Postavi podrazumevanu stranicu.\nPrazno = pokaži listu volumena
+Odaberi...
+Odabrati podrazumevanu stranicu.
+Maks veličina:
+Vrati podrazumevano
+Vrati podešavanja sa ove stranice na podrazumevano.
+Odabrati koren fasciklu HTTP servera
+Odabrati podrazumevanu stranicu
+Veži za interfejs:
+Slušaj nove veze (odvojeno sa ; ) na interfejs.\nPrazno = Slušaj sve.
+Maks veličina:
+Odaberi...
+Vrati podrazumevano
+Vrati podešavanja sa ove stranice na podrazumevano.
+Pogrešno pokretanje ETP servera: %s
+Pogrešno pokretanje HTTP servera: %s
+Pogrešna veza ETP servera: %s
+Isključeno od ETP servera: %s
+IP ili host ETP servera
+Broj porta ETP servera
+Korisnik.\nPrazno = anonimno
+Lozinka.
+Vrsta linka:
+Odabrati formatiranje putanje.
+C:
+\\\\Server\\C
+\\\\Server\\C$
+ftp://host/C:
+pogrešno slušanje %d
+pogrešno vezanje %d
+pogrešna veza %d
+pogrešno getaddrinfo %d
+Server zatvorio vezu
+pogrešan soket %d
+pogrešan WSAStartup %d
+Nepodržan WSADATA %d %d
+pogrešno primanje %d
+pogrešno slanje %d
+Ne može da se uspostavi veza.
+Pogrešan korisnik/lozinka.
+Ime datoteke
+Prebaci kolonu imena datoteke
+Kopiraj kao CSV
+Poništiti trenutno sortiranje?
+Poništiti čitanje produženih informacija?
+Na vrh
+Sadržava komande da ovaj prozor ostane ispred ostalih.
+Nikada
+Dozvoli da drugi prozori budu ispred.
+Uvek
+Uvek zadrži ovaj prozor ispred.
+Dok se traži
+Zadrži ovaj prozor ispred dok se traži.
+Pogrešno otvaranje liste: %s
+%s nije nađeno.
+%s nije dobra lista.
+Upamti indeks
+Upamti indeks za marker. Upali za specifiranje indeksa za ovog markera. Ukloni za ostavljanje indeksa kako jeste.
+Lokalna baza
+Učitaj lokalnu bazu na otvaranje ovog markera.
+Lista datoteke:
+Otvori ovu listu na otvaranje ovog markera.
+Pretraži...
+Odabrati listu.
+ETP server:
+Priveži se na ETP server na otvaranje ovog markera.\nkorisnik:louinka@host:port
+Vrsta linka:
+Odabrati formatiranje putanje.
+Isprazni odabiranje na pretragu
+Isprazni odabiranje rezultata/fokus kada se promeni parametar pretrage.
+Upali ETP/FTP server
+Dozvoli udaljene korisnike da traže/pristupe vašim fasciklama/datotekama sa ETP/FTP klijentom.
+Upali HTTP server
+Dozvoli udaljene korisnike da traže/pristupe vašim fasciklama/datotekama sa pregledačem.
+Prečica je upotrebljena sa:
+Lista komande koje imaju prečicu.\nDodavanje nove prečice će ukloniti postojeću sa istim radom i tipkom.
+Pogrešno pokretanje kao Administrator
+Ne može da se ažurira Everything servis: %d
+Broj pokretanja
+Datum nedavne promene
+Prebaci kolone broja pokretanja
+Prebaci kolone datuma nedavnih promena
+Pitanje...
+Ubaci nedavne promene iz USN izveštaja
+Ubaci sve datoteke/fascikle u USN izveštaju sa ovog drajva.\nPaljenje može da uspori performanse.\nIndeks nedavnih promena mora biti upaljeno.
+B
+Pokreni istorijat
+Upali pokretanje istorijata
+Upali/ugasi pokretanje istorijata.\nPamti koliko puta je rezultat pokrenut.\nEnter sa pretrage će se fokusirati na rezultat sa najvišem pokretanjem.
+Zadrži pokretanje istorijata za
+dana
+Zadrži istorijat za unet broj dana pre brisanja.
+Isprazni sada
+Isprazni istorijat pokretanja sa diska i memorije.
+Sigurno izbrisati istorijat pokretanja?\n\nOva akcija ne može da se opozove.
+Postavi brojač pokretanja
+Brojač pokretanja:
+Postavi koliko puta je stavka pokrenuta.\nPostaviti 0 za uklon brojača.
+Postavljanje brojača...
+Postavi koliko puta je stavka pokrenuta.
+Prebaci kolonu datuča pristupa
+Početak
+Upotrebi poslednju vrednost
+Upali
+Ugasi
+Paži slova:
+Pazi slova kada se otvori nova pretraga.
+Nađi celu reč:
+Nađi celu reč kada se otvori nov prozor pretrage.
+Nađi putanju:
+Nađi putanju kada se otvori nov prozor pretrage.
+Nađi dijakritički:
+Nađi dijakritički kada se otvori nov prozor pretrage.
+Nađi regex:
+Nađi regex kada se otvori nov prozor pretrage.
+Traži:
+Postavi prilagođenu pretragu.
+Upotrebi ovu pretragu kada se otvori nov prozor pretrage.
+Filter:
+Upotrebi ovaj filter kada se otvori nov prozor pretrage.
+Sredi:
+Upotrebi ovo sortiranje kada se otvori nov prozor pretrage.\nSamo će brzo sortiranje da se upotrebi za poslednju vrednost.
+Indeks:
+Specifiraj indeks kada se otvori nov prozor pretrage.
+Lista datoteke:
+Specifirati listu datoteke za upotrebu kada se otvori nov prozor pretrage.
+Traži...
+Traži listu datoteke.
+ETP server:
+Priveži se na ETP server kada se otvori nov prozor pretrage.\nkorisnik:lozinka@host:port
+Tip veze:
+Specifirati tip veze.
+Prilagodi
+Lokalna baza
+Lista datoteke
+ETP server
+Vratui podrrazumevano
+Vrati sve postavke ovog lista na podrazumevano.
+Početak
+Otvori glavni list.
+Naći ceo naziv kada se koristi džokere
+Ako ugašeno, nalaženje može da se uradi bilo gde u umenu. Upotrebiti wholefilename: ili nowholefilename: za prekoračenje.
+datum pokretanja
+Prebaci kolonu datuma pokretanja
+Pokreni kao administrator
+Obezbedi da Everything se pokreće kao Administrator.\n"Everything" servis nije potreban kada se pokrene kao administrator.\nPažnja: Kada je upaljeno, aplikacije pokrenute iz "Everything" će isti biti kao administrator.\nPotrebno ponovno pokretanje.
+Prebaci levo/desno čitanje
+Prebaci smer teksta između programa.
+Pristup odbijen: Instalirati servis "Everything" ili pokrenuti kao administrator da bi se volumen indeksirao.
+Potrebna su administratorka prava za indeksiranje NTFS volumena. Pokrenuti kao administrator ili instalirajte Everything servis.
+Odabrati akciju:
+Pokreni kao administrator
+Instaliraj "Everything" servis
+Ne indeksiraj NTFS volumeni
+Detalji
+Prikaži info o svakoj stavki u prozoru.
+Srednje sličice
+Prikaži stavke kao male sličice.
+Velike sličice
+Prikaži stavke kao velike sličice.
+Vrlo velike sličice
+Prikaži stvake kao vrlo velike sličice.
+Prioritet unosa sličica:
+Prioritet za unos sličica.
+Levo prošireno
+Desno prošireno
+Fokus ne levo prošireno
+Fokus na desno prošireno
+Vruće
+Vruće (istaknuto)
+Vruće odabrano
+Vruće odabrano (istaknuto)
+Ukloni
+Ukloni odabran NTFS volumen sa liste (van mreže).
+TB
+PB
+Prednost operatora:
+Veće ILI prednost: A B | C D = A (B | C) D\nVeće I prednost: A B | C D = (A B) | (C D)
+ILI > I
+I > ILI
+Prelazak sličice
+Prelazak sličice (istaknuto)
+Jedan klik otvara:
+Otvori stavku sa jednim ili dvoklikom.
+Sistemsko podešavanje
+Jedan klik
+Dvoklik
+Podvuci naslov ikone:
+Podesi kada da se podvuće naslov ikone. Jedan klik treba da bude upaljen.
+Sistemsko podešavanje
+Uvek
+Nikada
+Lebdeći
+Odaberi celu liniju
+Odabiranje odabere celu liniju.
+Indeksiranje %s...
+Sigurno da se krajno izbriše datoteka?\n\n%s
+Greško %d: neuspešno krajno brisanje datoteke:\n%s\n\nPonoviti?
+ReFS
+Ukloni
+Ukloni odabran ReFS volumen van mreže.
+Lokalni ReFS volumeni:
+Odabrati volumen za menjanje vrednosti.
+Ubaci samo:
+Lista fascikla za ubacivanje. Odvojeno sa ",".\nPrazno = Ubaci sve fascikle.
+Podešavanja za lokalni odabran ReFS volumen
+Podešavanja za %s
+Automatsko ubaci prenosne volumene
+Everything će obnoviti bazu da bi uneo novi prenosni volumen.
+Automatsko ubaci fiksne volumene
+Everything će obnoviti bazu da bi uneo novi fiksni volumen.
+Upali USN izveštaj
+Upali/ugasi USN izveštaj na ovom volumenu.
+Maks. velič.:
+Maksimalna veličina izveštaja u kilobajtama.
+Delta alokacije:
+Memorija koja se dodaje na lkraj i uklanja sa početka izveštaja u kilobajtama.
+Ubaci u bazu
+Ubaci ovaj volumen u Everything bazu.
+Nadgledaj promene
+Nadgledaj promene imena doteteke.
+Pristup odbijen: Instalirati Everything servis ili pokrenuti kao Administrator.
+Ubaci USN izveštaj u nedavne promene
+Ubaci sve datoteke/fascikle u USN izveštaju sa ovog drajva.\nPaljenje može da uspori performanse.
+Pregled
+Prikaži/sakrij okno pregleda.
+Pregled
+Prikaži veličinu u statusu
+Prikaži veličinu odabranih datoteka u statusu. Indeksiranje veličine treba da bude upaljeno. Paljenje će usporiti performanse programa.
+Focus Highest Run Count Result
+Focus Last Run Result
+Sredi po imenu.
+Sredi po putanji.
+Sredi po veličini.
+Sredi po ekstenziji.
+Sredi po tipu.
+Sredi po datumu promene.
+Sredi po datumu kreacije.
+Sredi po atributima.
+Sredi po imena is liste datoteke.
+Sredi po broju pokretanja.
+Sredi po datumu nedavnih promena.
+Sredi po datumu pristupa.
+Sredi po datumu pokretanja.
+Sredi po rastućem.
+Sredi po opadajućeg.
+Notifikacije ažuriranje fascikle
+Skeniraj fasciklu, podfascikle i datoteke posle preimljenja notifikacije ažuriranja fascikle.\nNotifikacija se dešava posle mnogo promena.\nPaljenje može da uspori performanse indeksiranja fascikle.
+Nadgledaj promene
+Pretovari listu ako je promenjena.
+Podešavanje za %s
+Podešavanje za odabrane liste datoteke
+Organizuj historijat pretrage
+Traži:
+Filtriraj listu po pretrazi.
+Lista svih prethodnih pretraga.
+Otvori
+Otvori trenutno odabrano.
+Ukloni
+Ukloni odabrano.
+Ukloni Sve
+Ukloni sve pretrage.
+Uvoz...
+Uvoz pretrage iz csv datoteke. Postojeće pretrage će biti ažurirane.
+Izvoz...
+Izvoz pretraga u csv datoteci.
+Traži
+Broj pretrage
+Datum poslednje pretrage
+Uvoz historijata pretrage
+Izvoz historijata pretrage
+Prikaži ceo historijat
+Otvori menadžer historijata.
+Indeks veličine datoteke
+Zadrži veličinu datoteke u indeksu. Potrebno je dodatnih %d bajta memorija za svaku datoteku.
+Indeks veličine fascikle
+Zadrži veličinu fascikle u indeksu. To usporava rad programa. Potrebno je dodatnih %d bajta memorija za svaku fasciklu.
+Indeks datum kreiranja
+Zadrži datum kreacije datoteke/fascikle u indeksu. Potrebno je dodatnih %d bajta memorija za svaku datoteku i fasciklu.
+Indeks datum promene
+Zadrži datum promene datoteke/fascikle u indeksu. Potrebno je dodatnih %d bajta memorija za svaku datoteku i fasciklu.
+Indeks datum pristupa
+Zadrži datum pristupa datoteke/fascikle u indeksu. Potrebno je dodatnih %d bajta memorija za svaku datoteku i fasciklu.
+Indeks atributa
+Zadrži atribute datoteke/fascikle u indeksu. Potrebno je dodatnih %d bajta memorija za svaku datoteku i fasciklu.
+Brzo sortiranje veličine
+Dopušta instantno sortiranje po veličini. Potrebno je dodatnih %d bajta memorija za svaku datoteku i fasciklu.
+Brzo sortiranje datuma kreacije
+Dopušta instantno sortiranje po datumu kreacije. Potrebno je dodatnih %d bajta memorija za svaku datoteku i fasciklu.
+Brzo sortiranje po datumu promene
+Dopušta instantno sortiranje po datumu promene. Potrebno je dodatnih %d bajta memorija za svaku datoteku i fasciklu.
+Brzo sortiranje po datumu pristupa
+Dopušta instantno sortiranje po datumu pristupa. Potrebno je dodatnih %d bajta memorija za svaku datoteku i fasciklu.
+Brzo sortiranje po atributima
+Dopušta instantno sortiranje po atributima. Potrebno je dodatnih %d bajta memorija za svaku datoteku i fasciklu.
+Brzo sortiranje po putanji
+Dopušta instantno sortiranje po putanji. Potrebno je dodatnih %d bajta memorija za svaku datoteku i fasciklu.
+Brzo sortiranje po ekstenziji
+Dopušta instantno sortiranje po ekstenziji. Potrebno je dodatnih %d bajta memorija za svaku datoteku i fasciklu.
+Preimenuj
+Staro:
+Format starih imena.\n%0-%9 = Za jedno ili više karaktera i stavlja niz u varijabli 0-9\n%% = Literalno %
+Nov format:
+Format novog imena.\nImena koja ne odgovaraju starom formatu nisu promenjena.\nPromena novog formata će kreirati novih imena.
+Stara imena:
+Lista starih imena.
+Nova imena:
+Lista novih imena.
+Greška %d: neuspešno preimenovanje :\n%s\nu:\n%s\n\nPonoviti?
+<Staro ime ne odgovara starom formatu>
+<Duplikati>
+Napredna pretraga...
+Uradi kompleksne pretrage, kao pretraga unutar datoteke, veličine, datumi i tip.
+Napredna pretraga
+Pazi na slova
+Pazi ili ne na slova.
+Nađi celu reč
+Naći reči bilo gde ili celu reč.
+Nađi dijakritično
+Naći ili ne akcente.
+na
+Imena sa...
+sve ove reči:
+Koristi razmak za deljenje reči.\n* za jedno ili više slova\n? za jedno slovo.
+Tačna rečenica:
+Razmaci su isto traženi.
+bilo koju reč:
+Koristi razmak za deljenje reči.
+ni jedno od ovih reči:
+Koristi razmak za deljenje reči.
+Reč ili frazu u datoteci:
+Traži unutar datoteke za reč ili frazu.
+Sadržaj nije indeksiran. Kombiinacija sa drugim filterima za bolje performanse.
+Tip sadržaja:
+Auto nalazi
+ANSI
+UTF-8
+UTF-16
+UTF-16 big endian
+Auto nalaženje će probati da čita datoteku sa IFilter.\nUTF-8 će biti upotrebljen ako nije ništa nađeno.
+Ovde:
+Ograniči rezultate na ovoj putanji.
+Traži...
+Traži putanju...
+U
+Ubaci podfascikle
+Ubaci u podfascikle putanje.
+Promenjeno:
+Početni/krajni datum za promenu.\nOstaviti prazno da bi se sve pretražilo.\nPostavi samo početni datum za pretragu datoteke promenjene na taj datum ili kasnije.\nPostavi samo krajni datum za pretragu datoteke promenjene na taj datum ili ranije.\nPostavi oba datuma za pretragu za toh opcega.
+Datum promene nije indeksiran. Kombiinacija sa drugim filterima za bolje performanse ili upaliti indeksiranje datuma promene.
+Kreiano:
+Početni/krajni datum za kreaciju.\nOstaviti prazno da bi se sve pretražilo.\nPostavi samo početni datum za pretragu datoteke kreirane na taj datum ili kasnije.\nPostavi samo krajni datum za pretragu datoteke kreirane na taj datum ili ranije.\nPostavi oba datuma za pretragu za toh opcega.
+Datum kreacije nije indeksiran. Kombiinacija sa drugim filterima za bolje performanse ili upaliti indeksiranje datuma kreacije.
+Poslednji pristup:
+Početni/krajni datum pristupa.\nOstaviti prazno da bi se sve pretražilo.\nPostavi samo početni datum za pretragu datoteke pristupljene na taj datum ili ranije.\nPostavi samo krajni datum za pretragu datoteke pristupljene na taj datum ili ranije.\nPostavi oba datuma za pretragu za toh opcega.
+Datum pristupa nije indeksiran. Kombiinacija sa drugim filterima za bolje performanse ili upaliti indeksiranje datuma posledljeg pristupa.
+Nedavno promenjeno:
+Početni/krajni datum pristupa nedavne promene.\nOstaviti prazno da bi se sve pretražilo.\nPostavi samo početni datum za pretragu datoteke nedavno promenjene na taj datum ili ranije.\nPostavi samo krajni datum za pretragu datoteke nedavno pristupljene na taj datum ili ranije.\nPostavi oba datuma za pretragu za toh opcega.
+Filter:
+Traži sa ovim filterom.
+Tip:
+Traži ovaj tip ili ograniči na ovu fascikli.
+(Sve datoteke/fascikle)
+Sve datoteke
+Datoteke bez ekstenzije
+Fascikle
+Prazne fascikle
+Korenje
+Ekstenzija:
+Traži datoteke sa ovom ekstenzijom.\nOdvoji ekstenzije sa (;).
+Veličina:
+Početna i krajna veličina.\nOstaviti prazno da bi se sve pretražilo.\nPostavi samo početnu veličinu za pretragu datoteke sa tačnom veličinom ili veće.\nPostavi samo krajnu veličinu za pretragu datoteke sa tačnom veličinom ili manje.\nPostavi obe veličine za pretragu za toh opcega.
+Veličina nije indeksirana. Kombiinacija sa drugim filterima za bolje performanse ili upaliti indeksiranje veličine.
+Bajta
+KB
+MB
+GB
+Odabriti format veličine.\nKB = 1024 bajta.\nMB = 1024 KB.\nGB = 1024 MB.\n
+Atributi:
+Arhiva
+Kompresovano
+Fascikla
+Šifrovano
+Sakriveno
+Sadržaj nije indeksiran
+Tačka analize
+Normalno
+Oflajn
+Sparse File
+Samo čitnjivo
+Sistemsko
+Privremeno
+Uređaj
+Odaberi željene atribute.\nNišta ne odabrati da bi se sve pretražilo.\n
+Ova informacija nije indeksirana i treba joj vremena da se preuzme, Kombiinacija sa drugim filterima za bolje performanse ili upalite indeksiranje ove informacije.
+Regularni izraz:
+Traži regularni izraz.\nVideti pomoć -> Sintaksa Regex.\n
+Dužina imena:
+Ovoliku slova u imenu.
+Ubaci putanju
+Upotrebi dužinu cele putanje/datoteke.
+Dubina fascikle:
+Dubina fascikle od korenske fascikle.
+Broj pokretanja:
+Koliko puta je datoteke/fascikleotvorena sa "Everything".
+Pokretanje:
+Početni/krajni datum za opseg datuma.\nOstaviti prazno da bi se sve pretražilo.\nPostavi samo početni datum za pretragu datoteke pokrenute na ili posle ovog datuma.\nPostavi samo krajni datum za traženje datoteke koje su pokrenutina ili pre ovog datuma.\nPostavi oba datuma za pretragu za toh opcega.
+Fascikle sa podfasciklama ili datoteke koje zadrže:
+Nađi fascikle koji samo zadrže datoteku ili fascikla sa tim imenom.
+Fascikle sa ovoliko podfascikle ili datoteke:
+Naći fascikle sa ovoliko podfascikla i datoteka.
+Fascikle sa ovoliko datoteke:
+Nađi fascikle sa ovim brojom datoteka.
+Fascikle sa ovoliko podfascikla:
+Nađi fascikle koje imaju ovaj broj podfascikla.
+Duplikat:
+Ime
+Promenjeno
+Kreirano
+Poslednji pristup
+Veličina
+Atributi
+Nađi duplikatne datoteke/fascikle.\nOvo nalazi duplikatne datoteke/fascikle u celom indeksu (ne u trenutnom rezultatu).\nZa bolji rezultat upotrebite duplikate sa ekstenzijom ili tipa.
+Duplikati će raditi samo sa informacijama koje su indeksirane i imaju brzu pretragu omogućenu.
+Lista datoteke sa imenom:
+Nađi datoteke/fascikle koje su u indeksiranoj datoteci imena koje ime ima ovu pretragu.
+Traži listu datoteka:
+Traži listu imena iz tekst datoteke ili "Everything" liste datoteke.\nSvaka datoteka/fascikla treba da ima puno ime na svaku liniju.\nImena mogu da imaju (\\) da bi se ubacila puna putanja i imena.
+Traži...
+Traži za listu datoteke...
+Traži za listu datoteke
+Povećaj sličice
+Umanji sličice
+Doniraj
+Podrži napredak "Everything"-a.
+https://www.voidtools.com/donate/
+Traži sa Everything...
+Kopiraj ime u Klipbordu
+Kopiraj samo ime u Klipbordu.
+Otvori odabiranje i ne zatvori "Everything"
+Auto ukloni volumeni van mreže
+Automatsko ukloni iz indeksa volumeni koji su van mreže.
+Auto ukloni volumeni van mreže
+Automatsko ukloni iz indeksa volumeni koji su van mreže.
+Hot Inactive Selected
+Hot Inactive Selected (Highlighted)
+Upamti izgled:
+Upamti izgled ovog markera. Upaliti ovo da bi se ušitao ovaj izgled kada se otvori marker. Ugasiti da se koristi podrazumevan izgled.
+Postavi izgled kada se otvori ovaj marker.
+Detalji
+Sličice (%d x %d)
+Sličice (%d x %d) (Srednje)
+Sličice (%d x %d) (Široke)
+Sličice (%d x %d) (Vrlo široke)
+Upamti pretragu:
+Upamti pretragu za ovog markera. Ostaviti onemogućeno da se ne dira pretraga kada se otvori ovaj marker.
+Uredi...
+Promeni odabranu fascilu/filter odbacivanja.
+Otvori naj pokrenuto
+Neuspešno sačuvavanje podataka.\n\nSačuvaj podatke u %APPDATA%\\Everything?
+Upali zadržavanje historijata pretrage za ovoliko dana.\nUgasi za krajno sačuvavanje.
+Upali zadržavanje historijat pokretanja za ovoliko dana.\nUgasi za krajno sačuvavanje.
+Indeksuj nedavne promene
+Zadži spisak promene u bazi Everything-a.\nDopušta traženje/raspored po datumu nedavnih promena.\nPaljenje može da uspori Everything.\nTO je slično kao indeksiranje datuma promene ali samo za nedavnih promenjene datoteke.\n
+Dodatne opcije pretrage:
+Ubaci dodatne opcije na kraju napredne pretrage.
+Sredi historijat pretrage po:
+Na klik na strelicu na uredi pretrage, sredi rezultate po ovom tipu.
+Datum pretrage
+Broj pretrage
+Traži
+Prepiši
+Lista imena datoteke.\nJedna datoteke po liniji.\nBroj linije treba biti isti kao inicijalni broj datoteka.
+Prepiši...
+Nađi/prepiši tekst.
+Kopiraj u fasciklu...
+Kopiraj odabrane datoteke u drugi smeštaj.
+Premesti u fasciklu...
+Premesti odabrane datoteke u drugi smeštaj.
+Kopiraj U
+Premesti U
+Pregled
+Fokus pregleda
+Licenca
+Licenca- Everything
+\r\nEverything\r\n\r\n\tCopyright (c) 2005-2017 David Carpenter\r\n\t\r\n\tPermission is hereby granted, free of charge, to any person obtaining a copy of\r\n\tthis software and associated documentation files (the "Software"), to deal in \r\n\tthe Software without restriction, including without limitation the rights to \r\n\tuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\r\n\tof the Software, and to permit persons to whom the Software is furnished to do\r\n\tso, subject to the following conditions:\r\n\t\r\n\tThe above copyright notice and this permission notice shall be included in all\r\n\tcopies or substantial portions of the Software.\r\n\t\r\n\tTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR \r\n\tIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, \r\n\tFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE \r\n\tAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER \r\n\tLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, \r\n\tOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE \r\n\tSOFTWARE.\r\n\r\nPerl-Compatible Regular Expressions\r\n\r\n\tCopyright (c) 1997-2012 University of Cambridge\r\n\t\r\n\tRedistribution and use in source and binary forms, with or without\r\n\tmodification, are permitted provided that the following conditions are met:\r\n\t\r\n\t* Redistributions of source code must retain the above copyright notice,\r\n\t  this list of conditions and the following disclaimer.\r\n\t\r\n\t* Redistributions in binary form must reproduce the above copyright\r\n\t  notice, this list of conditions and the following disclaimer in the\r\n\t  documentation and/or other materials provided with the distribution.\r\n\t\r\n\t* Neither the name of the University of Cambridge nor the names of its\r\n\t  contributors may be used to endorse or promote products derived from\r\n\t  this software without specific prior written permission.\r\n\t\r\n\tTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"\r\n\tAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\r\n\tIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\r\n\tARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\r\n\tLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\r\n\tCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\r\n\tSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\r\n\tINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\r\n\tCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\r\n\tARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\r\n\tPOSSIBILITY OF SUCH DAMAGE.\r\n
+Pazi na slova
+Pazi/ignoriši slova.\nStari generisan format uvek pazi na slova.
+Regex
+Upali regularni izrazi.\nStari format je generisan na prebacivanje.
+Izraz ta nalaženje stara imena.\nSva nalaženja u imenu će biti prepisana.\n
+Imena koja odgovaraju starog formatu su promenjena sa ovom ekspresijom.\nPromena formata će kreirati nove datoteke.\n
+%s [Ažuriranje]
+Izgled:
+Upotrebi ovaj izgled kada se otvori nova pretraga.
+Napredno
+Zadržava napredne komande.
+Napredna kopija u fascikli...
+Kopiraj odabrane datoteke u drugoj fascikli.
+Napredno premeštanje u fascikli...
+Premesti odabrane datoteke u drugoj fascikli.
+Veličina bafera:
+Veličina bafera za sačuvavanje promena ove fascikle, podfascikle i datoteke.\nPromene su ignorisane ako Everything ne može dovoljno brzo da procesuje bafer.\nMrežni drajvovi su ograničeni na 64 KB.
+Ponovo skeniraj na puni bafer
+Ponovo skeniraj celu fasciklu ako je imalo mnogo promenam prebrzi za fasciklu.
+Traži fasciklu
+Traži fasciklu...
+(.*?) Nađe i sačuva bilo koliko slova (spor)
+(.*)  Nađe i sačuva bilo koliko slova (pohlepan)
+.    Bilo koji karkter
+*    Nula ili više puta
++    Jednom ili više puta
+^    Početak datoteke
+$    Kraj datoteke
+\\b   Granica reči
+[ ]  Bilo koji karakter u setu
+[^ ] Bilo koji karakter ne u setu
+|    Ili
+\\    Ispuštanje specijalnog karaljktera
+( )  Sačuvaj nalaženu pod-ekspresiju
+Pomoć...\tF1
+\\0   Nađen tekst u starom formatu
+\\%d   Sačuvano nalaženje %d
+Pomoć...\tF1
+%%%d   Naši karaktere i sačuvaj u varijablu %d
+%%   Naši jedno literalno %
+%%%d   Prepiši sa sačuvano nalaženje u varijablu %d
+$pathpart(x)   Putanja deo od x
+$strippath(x)   Ukloni deo putanje od x
+$striproot(x)   Ukloni koren od x
+$uppercase(x)   Prepiši x u velikim slovima
+$lowercase(x)   Prepiši x u malim slovima
+$titlecase(x)   Prepiši x u titlecase
+%%   Jedan literalni %
+$$   Jedan literalni $
+$(   Jedan literalni (
+$)   Jedan literalni )
+\0
+\0
+\0
+\0
+Otvori poslednje pokrenuto
+Disk oflajn
+%S %S
+Stari format:
+Format za nalaženje stare pune putanje/datoteke.\nPuna putanja/datoteka je nalažena
+Nov format:
+Format za nove pune putanje/datoteke.\nPune putanje/datoteke koje ne odgovaraju starom formatu nisu stupane na snagu od novog formata.\nPromena novog formata će generisati nove putanje/datoteke.
+Stara putanja/datoteke:
+Lista originalnih putanja/datoteka.
+Nova putanja/datoteke:
+Lista novih putanja/datoteka.
+%S %S
+Organizuj kolone...
+Organizuj kolone
+&Dodaj...
+Izaberite novi tip kolone za dodavanje na listu.
+Ukloni
+Ukloni izabrani tip kolone sa liste.
+Pomeri &gore
+Pomeri izabrani tip kolone za jedno mesto nagore.
+&Pomeri dole
+Pomeri izabrani tip kolone za jedno mesto nadole.
+Dodaj &kolone...
+&Pretraga:
+Unesite delimičan naziv svojstva da biste filtrirali rezultate.
+Ime
+Tip
+Kanonsko ime
+Izaberi svojstvo
+Sortiraj po {{NAME}}.
+Integritet toka podataka
+Bez čišćenja podataka
+&Poklapaj prefiks
+Poklapaj samo početak reči.
+PREFIKS
+Poklapaj sufi&ks
+Poklapaj samo kraj reči.
+SUFIKS
+Z&anemari interpunkciju
+Uključuje/isključuje pretragu tako da poklapa ili zanemaruje znakove interpunkcije i simbole u imenima datoteka.
+!INTERP
+Zanemari &razmake
+Uključuje/isključuje pretragu tako da poklapa ili zanemaruje znakove razmaka u imenima datoteka.
+!RAZMAK
+Čuvanje Everything baze podataka na disk.
+Ponovno skeniranje: {{PATH}}
+Učitavanje nedavnih promena...
+Učitavanje istorije pokretanja...
+Nalepi &bez interpunkcije
+Isto&rija
+Sadrži komande za pregledanje istorije pretrage.
+&Nasumično
+Nasumično poređaj listu rezultata.
+Opens With
+Širina
+Visina
+Dimenzije
+Odnos širine i visine
+Dubina boje
+Trajanje
+Audio frekvencija uzorkovanja
+Audio kanali
+Audio bitova po uzorku
+Audio bitrejt
+Audio format
+Potpis datoteke
+Naslov
+Izvođač
+Album
+Godina
+Komentar
+Numera
+Žanr
+Brzina kadrova
+Video format
+Video bitrejt
+Ocena
+Oznake
+MD5
+SHA-1
+SHA-256
+CRC-32
+Veličina na disku
+Opis
+Verzija
+Naziv proizvoda
+Verzija proizvoda
+Preduzeće
+Vrsta
+Dužina imena
+Dužina pune putanje
+Tema
+Autori
+Datum snimanja
+Softver
+Datum nabavke
+Autorsko pravo
+Image ID
+Horizontalna rezolucija
+Vertikalna rezolucija
+Compression
+Resolution Unit
+Color Representation
+Compressed Bits Per Pixel
+Proizvođač kamere
+Model kamere
+F-broj
+Vreme ekspozicije
+ISO osetljivost
+Kompenzacija ekspozicije
+Žižna daljina
+Maksimalni otvor blende
+Aperture
+Režim merenja
+Udaljenost objekta
+Režim blica
+Flash Energy
+Ekvivalentna žižna daljina (35mm)
+Proizvođač sočiva
+Model sočiva
+Flash Maker
+Flash Model
+Camera Serial Number
+Contrast
+Brightness
+Izvor svetlosti
+Program ekspozicije
+Zasićenost
+Sharpness
+Bela ravnoteža
+Photometric Interpretation
+Digital Zoom
+Exif verzija
+Geografska širina
+Geografska dužina
+Nadmorska visina
+Podnaslov
+Ukupan bitrejt
+Režija
+Produkcija
+Scenario
+Izdavač
+Content Provider
+Datum kodiranja
+Kodirao
+Author URL
+Promotion URL
+Dostupnost van mreže
+Status van mreže
+Deljeno sa
+Vlasnik
+Računar
+Izvođač albuma
+Razlog uzrasne oznake
+Kompozitor
+Dirigent
+Group Description
+Raspoloženje
+Deo skupa
+Početni tonalitet
+Broj otkucaja u minuti
+Zaštićeno
+Deo kompilacije
+Uzrasna oznaka
+Period
+Ljudi
+Kategorija
+Status sadržaja
+Tip sadržaja dokumenta
+Broj stranica
+Broj reči
+Character Count
+Broj redova
+Plain Text Line Count
+Paragraph Count
+Template
+Scale
+Links Dirty
+Jezik
+Last Author
+Revision Number
+Version Number
+Manager
+Datum kreiranja sadržaja
+Datum čuvanja
+Datum štampanja
+Ukupno vreme uređivanja
+Original Filename
+Datum objavljivanja
+Broj slajdova
+Note Count
+Hidden Slide Count
+Presentation Format
+Zaštitni znaci
+Display Name
+Name Length in UTF-8 Bytes
+Full Path Length in UTF-8 Bytes
+Broj dece
+Broj fascikli dece
+Broj datoteka dece
+Child Count From Disk
+Child Folder Count From Disk
+Child File Count From Disk
+Folder Depth
+Total Size
+Total Size On Disk
+Datum promene
+Broj čvrstih veza
+Delete Pending
+Is Directory
+Broj alternativnih tokova podataka
+Imena alternativnih tokova podataka
+Total Alternate Data Stream Size
+Total Alternate Data Stream Size On Disk
+Compressed Size
+Compression Format
+Compression Unit Shift
+Compression Chunk Shift
+Compression Cluster Shift
+Compression Ratio
+Reparse Tag
+Remote Protocol
+Remote Protocol Version
+Remote Protocol Flags
+Logical Bytes Per Sector
+Physical Bytes Per Sector For Atomicity
+Physical Bytes Per Sector For Performance
+Effective Physical Bytes Per Sector For Atomicity
+File Storage Info Flags
+Byte Offset For Sector Alignment
+Byte Offset For Partition Alignment
+Alignment Requirement
+Volume Serial Number
+ID datoteke
+Broj kadrova
+Cluster Size
+Sector Size
+Available Free Disk Size
+Free Disk Size
+Total Disk Size
+\0
+Maximum Component Length
+File System Flags
+File System
+Orijentacija
+End Of File
+Short Name
+Short Full Path
+Encryption Status
+Imena datoteka čvrstih veza
+Index Type
+Drive Type
+Binary Type
+Poklapanje regularnog izraza 0
+Poklapanje regularnog izraza 1
+Poklapanje regularnog izraza 2
+Poklapanje regularnog izraza 3
+Poklapanje regularnog izraza 4
+Poklapanje regularnog izraza 5
+Poklapanje regularnog izraza 6
+Poklapanje regularnog izraza 7
+Poklapanje regularnog izraza 8
+Poklapanje regularnog izraza 9
+Sibling Count
+Sibling Folder Count
+Sibling File Count
+Index Number
+Cilj prečice
+Out of Date
+Incur Seek Penalty
+Maker Note
+Related Sound File
+Shutter Speed
+Transcoded For Sync
+Case Sensitive Dir
+Date Indexed
+Name Frequency
+Size Frequency
+Extension Frequency
+Regular Expression Matches 1-9
+URL
+Puna putanja
+ID roditeljske datoteke
+SHA-512
+SHA-384
+CRC-64
+First Byte
+First 2 Bytes
+First 4 Bytes
+First 8 Bytes
+First 16 Bytes
+First 32 Bytes
+First 64 Bytes
+First 128 Bytes
+Last Byte
+Last 2 Bytes
+Last 4 Bytes
+Last 8 Bytes
+Last 16 Bytes
+Last 32 Bytes
+Last 64 Bytes
+Last 128 Bytes
+Byte Order Mark
+Oznaka volumena indeksa
+File List Full Path
+Display Full Path
+Parse Name
+Parse Full Path
+Osnova
+Shell Attributes
+Is Folder
+Valid UTF-8
+Stem Length
+Extension Length
+Path Length
+Date Modified Time
+Date Created Time
+Date Accessed Time
+Date Modified Date
+Date Created Date
+Date Accessed Date
+Parent Name
+Reparse Target
+Descendant Count
+Descendant Folder Count
+Descendant File Count
+Icon
+Thumbnail
+Sadržaj
+-
+&Statistika
+Prikaži statistiku indeksa.
+Statistika
+Nalepi sa ILI novim redovima
+&Ukloni kolonu
+&Pronađi...
+Pronađi tekst u imenima datoteka.
+Pronađi prethodno
+&Primeni
+Pronađi &sledeće
+Pronađi sledeću datoteku ili fasciklu koja odgovara trenutnim kriterijumima pretrage.
+Pretraži vrednost kolone
+Koristi podrazumevano podešavanje prikazivanja.
+&Idi na...
+Idi na određeni broj datoteke ili fascikle.
+Napredno &sortiranje...
+Prikaži dijalog za napredno sortiranje gde možete izabrati primarni, sekundarni i tercijarni redosled sortiranja.
+Svojstva
+Otvori "Everything" iz es: URL adresa.\nNeodređeno = delimično instalirano.
+Traka menija
+Prikazuje ili sakriva glavnu traku menija. Ako je sakriveno, može se ponovo prikazati desnim klikom na traku alata ili traku nasova.
+Kopiraj kao &TSV
+TXT vrednosti razdvojene tabulatorom
+Te&ma
+Sadrži komande za promenu teme ovog prozora.
+&Podrazumevano za korisnika
+Koristi podrazumevanu temu sistema.
+&Standardna
+Koristi standardnu temu.
+&Tamna
+Koristi tamnu temu.
+&Indeks
+Sadrži komande za rad sa indeksima.
+Pronađi filter...
+Sledeći filter
+Prethodni filter
+FAT
+Mrežni diskovi
+Da li ste sigurni da želite trajno da obrišete ovu fasciklu?\n\n{{FILENAME}}
+Everything svojstva
+Audio
+Sadržaj
+Dokument
+Exif
+Datoteka
+ID3
+Indeks
+IPTC
+Slika
+Program
+Pretraga
+Prečica
+Video
+Volumen
+Vorbis komentar
+XMP
+Windows sistem svojstava
+Postavi vreme datote&ke...
+Postavi informacije o datumu izmene, datumu kreiranja i/ili datumu pristupa za izabranu datoteku(e).
+Nalepi bukvalni razmak
+Mrežni indeksi
+&Poništi
+&Poništi premeštanje
+&Poništi kopiranje
+&Poništi brisanje
+&Poništi preimenovanje
+Poništi prethodnu radnju sa datotekom.
+Poništi premeštanje {{OLD_FILENAME}} u {{NEW_PATH}}
+Poništi kopiranje {{OLD_FILENAME}} u {{NEW_PATH}}
+Poništi brisanje {{FILENAME}}
+Poništi preimenovanje {{OLD_FILENAME}} u {{NEW_FILENAME}}
+&Ponovi
+&Ponovi premeštanje
+&Ponovi kopiranje
+&Ponovi brisanje
+&Ponovi preimenovanje
+Ponovi prethodnu radnju sa datotekom.
+Ponovi premeštanje {{NEW_FILENAME}} u {{OLD_PATH}}
+Ponovi kopiranje {{NEW_FILENAME}} u {{OLD_PATH}}
+Ponovi brisanje {{FILENAME}}
+Ponovi preimenovanje {{NEW_FILENAME}} u {{OLD_FILENAME}}
+Istorija &poništavanja...
+Prikaži svu istoriju poništavanja i opciono poništi više radnji.
+Autorska prava © {{YEAR}} voidtools
+&Dnevnik indeksa...
+Prikaži sve promene u indeksu.
+Omogući izostavljanje rezultat&a
+Sakrij izostavljene datoteke i fascikle iz rezultata pretrage.
+Obriši izostavljanje rezultata&
+Randomize
+Content
+Zatvori panel
+&Ažuriraj indekse
+Prati promene u indeksima i ažuriraj rezultate.
+&Pauziraj ažuriranja
+Nastavi sa praćenjem promena u indeksima, ali ažuriraj rezultate tek kada se pauza ukloni.
+&Zaustavi ažuriranje
+Zaustavi praćenje promena u indeksima. Promene na FAT volumenima, mrežnim diskovima i indeksima fascikli mogu biti propuštene dok je zaustavljeno.
+Ažuriraj indeksirana svojst&va
+Pročitaj svojstva sa diska.
+Pauziraj indeksiranje svojsta&va
+Zaustavi čitanje svojstava sa diska.
+&Drugo...
+Izaberi svojstvo po kom će se sortirati.
+&Izmešaj datoteke i fascikle
+Sortiraj datoteke i fascikle zajedno.
+Pronađi &duplikate {{NAME}}
+Dodaci
+Boja akcenta:
+Definišite boju akcenta za isticanje ove stavke.
+B
+Datum izmene izvora
+ANSI Content
+UTF-8 Content
+UTF-16 Content
+UTF-16BE Content
+Text/Plain Content
+&Razmera:
+Veličina prozora, kontrola i fontova.\nZahteva ponovno pokretanje.
+%
+(Koristi &podrazumevano prikazivanje)
+Izostavi
+Dodaj trenutni izbor na listu izostavljanja rezultata.
+Izostavi ekstenziju
+Dodaj ekstenziju trenutno izabrane datoteke na listu izostavljanja rezultata.
+Ukloni izostavljanje rezultata
+Ukloni trenutni izbor sa liste izostavljanja rezultata.
+Metapodaci
+Datoteka
+Indeks
+Sadržaj
+Volumen
+Poređaj izostavljanje rezultat&a...
+Upravljaj listom izostavljanja rezultata.
+Pretraga
+Sistem svojstava
+&Ponovo skeniraj
+Sadrži komande za ponovno skeniranje FAT volumena, mrežnih diskova i indeksa fascikli.
+Ponovo skeniraj sve
+Ponovo skeniraj sve FAT volumene, mrežne diskove i indekse fascikli.
+Pregled
+Automatski pokreni "Everything" kada se prijavite na Windows.\nNeoznačeno = onemogućeno.\nOznačeno = omogućeno.\nNeodređeno = delimično instalirano.
+Vruća stavka
+Roditelj vruće stavke
+Izaberi
+Izaberi stavku: {{FILENAME}}
+Uključi/isključi izbor
+Poništi izbor
+Kopiraj vrednost kolone
+Kopiraj {{PROPERTY}} iz: {{FILENAME}}
+Otvori: {{FILENAME}}
+Pretraži {{NAME}}.
+Istraži: {{FILENAME}}
+Pretraži {{NAME}} iz: {{FILENAME}}
+Kopiraj ime: {{FILENAME}}
+Kopiraj putanju: {{FILENAME}}
+Kopiraj punu putanju: {{FILENAME}}
+Izostavi: {{FILENAME}}
+Izostavi ekstenziju: {{EXTENSION}}
+Iseci stavku: {{FILENAME}}
+Kopiraj stavku: {{FILENAME}}
+Nalepi u: {{FILENAME}}
+Obriši: {{FILENAME}}
+Preimenuj: {{FILENAME}}
+Prikaži svojstva za: {{FILENAME}}
+Mrežni disk
+Napredno &preimenovanje...
+Preimenuj više datoteka.
+Nedavne liste datoteka
+Otvori nedavno otvorenu listu datoteka.
+Premesti traku filtera &levo
+Premesti traku filtera &desno
+Uvezi i izvezi &podešavanja...
+Napravi rezervnu kopiju, vrati ili resetuj podešavanja.
+Pronađi istoriju pretrage...
+Pronađi i vrati prethodnu pretragu.
+Pronađi marker...
+Sledeći marker
+Prethodni marker
+Fokus na sledeću kolonu
+Fokus na prethodnu kolonu
+ID
+Datum
+Akcija
+Ime
+Putanja
+Novo ime
+Nova putanja
+Veličina
+Datum izmene
+Datum kreiranja
+Datum pristupa
+Atributi
+Datum izmene roditelja
+Novi datum izmene roditelja
+Istorija pokretanja...
+Organizuj istoriju datoteka i fascikli otvorenih u Everything.
+Odmah pređi na nove kartice pretrage
+Kada otvarate pretragu u novoj kartici, odmah pređi na nju.
+Meni
+Traka alata
+Polje za pretragu
+Traka filtera
+Zaglavlje
+Lista rezultata
+Statusna traka
+Pregled
+&Otklanjanje grešaka
+Sadrži komande za otklanjanje grešaka u Everything.
+Kopiraj vrednost kolone na kojoj je pokazivač
+Kopiraj {{PROPERTY}} u klipbord.
+Prikazuje ili sakriva konzolu za otklanjanje grešaka.
+Prethodna stavka
+Sledeća stavka
+Fokus na prethodnu stavku
+Fokus na sledeću stavku
+Proširi izbor na prethodnu stavku
+Proširi izbor na sledeću stavku
+Fokus i proširi izbor na prethodnu stavku
+Fokus i proširi izbor na sledeću stavku
+Kopiraj putanju sa navodnicima
+Kopiraj punu putanju sa navodnicima
+Od
+Za
+Datum prijema
+Datum slanja
+Imena datoteka u kontejneru
+Broj datoteka u kontejneru
+Poveži liste datoteka Everything (EFU datoteke) sa "Everything".\nNeoznačeno = nije instalirano.\nOznačeno = instalirano.\nNeodređeno = delimično instalirano.
+Nulto
+&Fascikle
+Prikazuje ili sakriva bočnu traku fascikli.
+Custom Property 0
+Custom Property 1
+Custom Property 2
+Custom Property 3
+Custom Property 4
+Custom Property 5
+Custom Property 6
+Custom Property 7
+Custom Property 8
+Custom Property 9
+Allocation Size
+SFV CRC-32
+Sidecar MD5
+Sidecar SHA-1
+Sidecar SHA-256
+SFV Pass
+Sidecar MD5 Pass
+Sidecar SHA-1 Pass
+Sidecar SHA-256 Pass
+Alternate Data Stream ANSI
+Alternate Data Stream UTF-8
+Alternate Data Stream UTF-16
+Alternate Data Stream UTF-16BE
+Alternate Data Stream Text/Plain
+Alternate Data Stream Hex
+Percipirani tip
+Tip sadržaja
+Opened By
+Target Machine
+Nije moguće kreirati USN dnevnik na {{VOLUME}}\n\nGreška {{ERROR}}
+Nije moguće obrisati USN dnevnik na {{VOLUME}}\n\nGreška {{ERROR}}
+Pretraži u Everything
+Pretraži putanju u Everything
+Bočna traka fascikli
+Bočna traka filtera
+Bočna traka markera
+&Prozor
+Sledeći okvir
+Prethodni okvir
+Kopiraj punu putanju sa kosim crtama
+Traka &filtera
+Filter&i
+Prikazuje ili sakriva bočnu traku filtera.
+Sidecar SHA-512
+Sidecar SHA-512 Pass
+(Podrazumevano)
+Roditelj
+Pregled
+Parent Path
+First 256 Bytes
+First 512 Bytes
+Last 256 Bytes
+Last 512 Bytes
+Panel
+Online
+Pro&širi
+Sku&pi
+Proširi ili skupi izabranu fasciklu.
+Pomeri se gore
+Pomeri se dole
+Pomeri se levo
+Pomeri se desno
+Pomeri stranicu gore
+Pomeri stranicu dole
+Pomeri stranicu levo
+Pomeri stranicu desno
+Pretraži {{NAME}}...
+Uvećaj broj pokretanja
+Umanji broj pokretanja
+Obriši broj pokretanja
+Column 0
+Column 1
+Column 2
+Column 3
+Column 4
+Column 5
+Column 6
+Column 7
+Column 8
+Column 9
+Istraži u Everything
+Pređi na izabranu fasciklu u bočnoj traci fascikli.
+Istraži putanju u Everything
+Istraži u Everything: {{FILENAME}}
+application/zip
+audio/flac
+audio/midi
+audio/mpeg
+audio/ogg
+audio/wav
+audio/x-ape
+image/bmp
+image/gif
+image/jpeg
+image/png
+image/tiff
+image/vnd.adobe.photoshop
+image/webp
+image/x-icon
+image/x-pcx
+image/x-tga
+text/plain
+video/avi
+video/x-flv
+video/mp4
+video/x-matroska
+application/x-msdownload
+application/pdf
+Privremeno izostavi
+Privremeno izostavi izabrane rezultate dok se prozor za pretragu ne zatvori.
+Privremeno izostavi: {{FILENAME}}
+Pretraži u Everything za: {{FILENAME}}
+Otvori sa glagolom otvaranja
+Privremeno izostavi ekstenziju
+Privremeno izostavi ekstenziju izabrane stavke dok se prozor za pretragu ne zatvori.
+Nadređene fascikle
+Sadrži komande za rad sa nadređenim fasciklama.
+Pronađi duplikate imena
+Pronađi duplikate veličine
+Zatvori panel
+Zone ID
+Referrer URL
+Host URL
+Kodiranje znakova
+&Uvezi...
+Uvezi imena datoteka iz datoteke.
+&Izvezi...
+Izvezi trenutnu listu datoteka u datoteku.
+&Otvori\tEnter
+Otvori izabranu stavku.
+Otvori putanju\tCtrl+Enter
+Otvori fasciklu koja sadrži izabranu stavku.
+Isec&i\tCtrl+X
+Iseci izabrana imena datoteka u klipbord.
+&Kopiraj\tCtrl+C
+Kopiraj izabrana imena datoteka u klipbord.
+&Nalepi\tCtrl+V
+Nalepi imena datoteka iz klipborda u listu datoteka.
+Preimenuj unos\tF2
+Izmeni putanju izabranog unosa.
+&Alatke
+Sadrži komande alatki.
+&Ažuriraj
+Ponovo skeniraj osnovne fascikle u listi datoteka.
+Izračunaj &veličinu fascikle
+Izračunaj veličinu za svaku fasciklu iz datoteka u listi datoteka.
+Ukloni &duplikate
+Ukloni duplirana imena datoteka iz liste datoteka.
+Zaglavlje
+Root Name
+Used Disk Size
+Volume Path
+application/x-ole-storage
+Obriši
+Obriši sledeću reč
+Postavi listu datoteka u slot 0
+Postavi listu datoteka u slot 1
+Postavi listu datoteka u slot 2
+Postavi listu datoteka u slot 3
+Postavi listu datoteka u slot 4
+Postavi listu datoteka u slot 5
+Postavi listu datoteka u slot 6
+Postavi listu datoteka u slot 7
+Postavi listu datoteka u slot 8
+Postavi listu datoteka u slot 9
+Navedite ime porodice fonta za izabranu stavku.
+Navedite veličinu fonta za izabranu stavku.
+Osveži pretragu, sve proširene informacije, ikone i sličice.
+Postavi pretragu na ovu vrednost kada se ovaj marker otvori.\nKoristi $param: za pozivanje parametra prosleđenog makrou.\nKoristi Shift + Enter za dodavanje novog reda.
+Sintaksa regularnih izraza
+Sintaksa pretrage
+\r\nOperatori:\r\n\r\n\tspace\tI\r\n\t|\tILI\r\n\t!\tNE\r\n\t< >\tGrupisanje\r\n\t" "\tEkraniranje operatorskih znakova.\r\n\r\nPoklapanje džokerima:\r\n\r\n\t*\tPoklapa bilo koji znak (osim ) nula ili više puta.\r\n\t**\tPoklapa bilo koji znak nula ili više puta.\r\n\t?\tPoklapa bilo koji jedan znak (osim ).\r\n\tCelo ime datoteke se poklapa kada se koristi džoker.\r\n\r\nEntiteti znakova:\r\n\r\n\t&sp:\tDoslovni razmak ( )\r\n\t&vert:\tDoslovna vertikalna crta (|)\r\n\t&excl:\tDoslovni uzvičnik (!)\r\n\t&lt:\tDoslovno manje od (<)\r\n\t&gt:\tDoslovno veće od (>)\r\n\t&quot:\tDoslovni dvostruki navodnici (")\r\n\t&#<n>:\tDoslovni Unicode znak <n> u dekadnom zapisu.\r\n\t&#x<n>:\tDoslovni Unicode znak <n> u heksadekadnom zapisu.\r\n\r\nMakroi:\r\n\r\n\taudio:\tPretraga audio datoteka.\r\n\tzip:\tPretraga kompresovanih datoteka.\r\n\tdoc:\tPretraga dokumenata.\r\n\texe:\tPretraga izvršnih datoteka.\r\n\timage:\tPretraga slika.\r\n\tvideo:\tPretraga video datoteka.\r\n\r\nModifikatori:\r\n\r\n\tbinary:\tPoklapaj kao bajt strim, \\\\ = \\ \\xff = heksadekadni bajt.\r\n\tcase:\tPoklapaj velika i mala slova.\r\n\tdiacritics:\tPoklapaj dijakritičke znakove.\r\n\tendwith:\tPoklapaj kraj imena datoteke ili svojstva.\r\n\tfile:\tPoklapaj samo datoteke.\r\n\tfolder:\tPoklapaj samo fascikle.\r\n\thex:\tKonvertuj dvostruke heksadekadne znakove u bajtove.\r\n\thighlight:\tIstakni termin za pretragu.\r\n\tignorepunc:\tZanemari interpunkciju u imenu datoteke ili svojstvu.\r\n\tignorews:\tZanemari razmake u imenu datoteke ili svojstvu.\r\n\tlen:\tPoklapaj dužinu imena datoteke ili svojstva u UTF-16 znakovima.\r\n\tfromdisk:\tPretražuj svojstva i sadržaj sa diska.\r\n\ttonumber:\tKonvertuj tekst u broj za poređenje.\r\n\tpath:\tPoklapaj punu putanju.\r\n\tprefix:\tPoklapaj početak reči.\r\n\tregex:\tOmogući regularne izraze.\r\n\tstartwith:\tPoklapaj početak imena datoteke ili svojstva.\r\n\tsuffix:\tPoklapaj kraj reči.\r\n\ttostring:\tKonvertuj svojstvo u prikazni string za poređenje.\r\n\twhole:\tPoklapaj celo ime datoteke ili svojstvo.\r\n\tww:\tPoklapaj samo cele reči.\r\n\twildcards:\tOmogući džokere u sadržaju.\r\n\tOnemogućite modifikator pomoću no prefiksa.\r\n\tModifikatori se mogu kombinovati i koristiti sa funkcijama pretrage.\r\n\tStavite ? ispred modifikatora da biste ga globalno omogućili.\r\n\r\nwildcards: sintaksa modifikatora pretrage:\r\n\r\n\t*\tPoklapa bilo koji znak nula ili više puta.\r\n\t?\tPoklapa bilo koji jedan znak.\r\n\t#\tPoklapa bilo koju jednu cifru (0-9).\r\n\t[ ]\tPoklapa bilo koji od znakova navedenih u skupu.\r\n\t[! ]\tPoklapa bilo koji jedan znak koji nije naveden u skupu.\r\n\t\\\tEkranira sledeći znak.\r\n\r\nFunkcije:\r\n\r\n\talbum:\tPretraga medijskih datoteka gde svojstvo albuma sadrži navedeni tekst.\r\n\tartist:\tPretraga medijskih datoteka gde svojstvo izvođača sadrži navedeni tekst.\r\n\tattrib:\tPretraga datoteka i fascikli gde atributi uključuju sve navedene flagove.\r\n\tbitdepth:\tPretraga medijskih datoteka gde svojstvo dubine boje odgovara navedenom broju.\r\n\tchild:\tPretraga fascikli gde ime datoteke deteta sadrži navedeni tekst.\r\n\tchild-count:\tPretraga fascikli gde broj podfascikli i datoteka odgovara navedenom broju.\r\n\tchild-file-count:\tPretraga fascikli gde broj datoteka odgovara navedenom broju.\r\n\tchild-folder-count:\tPretraga fascikli gde broj podfascikli odgovara navedenom broju.\r\n\tcomment:\tPretraga medijskih datoteka gde svojstvo komentara sadrži navedeni tekst.\r\n\tcontent:\tPretraga datoteka gde sadržaj sadrži navedeni tekst.\r\n\tcount:\tOgraniči broj rezultata na navedeni broj.\r\n\tdc:\tPretraga datoteka i fascikli gde datum kreiranja odgovara navedenom datumu.\r\n\tdepth:\tPretraga datoteka i fascikli gde broj roditelja odgovara navedenom broju.\r\n\tdm:\tPretraga datoteka i fascikli gde datum izmene odgovara navedenom datumu.\r\n\tdupe:\tPretraga datoteka i fascikli gde su vrednosti navedenog tipa svojstva duplirane.\r\n\tempty:\tPretraga fascikli gde je broj podfascikli i datoteka nula.\r\n\text:\tPretraga datoteka gde je ekstenzija u navedenoj listi razdvojenoj tačka-zarezom.\r\n\tfilelist:\tPretraga datoteka i fascikli gde je ime datoteke u navedenoj listi razdvojenoj tačka-zarezom.\r\n\tfilelist-filename:\tPretraga datoteka i fascikli gde ime datoteke matične liste datoteka sadrži navedeni tekst.\r\n\tfrn:\tPretraga datoteka i fascikli gde referentni broj datoteke odgovara navedenom broju.\r\n\tgenre:\tPretraga medijskih datoteka gde svojstvo žanra sadrži navedeni tekst.\r\n\theight:\tPretraga medijskih datoteka gde svojstvo visine odgovara navedenom broju u pikselima.\r\n\tindex-type:\tPretraga datoteka i fascikli gde svojstvo tipa indeksa sadrži navedeni tekst.\r\n\tlength:\tPretraga medijskih datoteka gde svojstvo trajanja odgovara navedenom trajanju.\r\n\tname:\tPretraga datoteka i fascikli gde deo imena sadrži navedeni tekst.\r\n\torientation:\tPretraga medijskih datoteka gde je odnos širine i visine pejzažni ili portretni.\r\n\tparent:\tPretraga datoteka i fascikli gde roditelj odgovara navedenoj putanji.\r\n\tpath-part:\tPretraga datoteka i fascikli gde deo putanje sadrži navedeni tekst.\r\n\troot:\tPretraga datoteka i fascikli bez roditeljske fascikle.\r\n\trun-count:\tPretraga datoteka i fascikli gde svojstvo broja pokretanja odgovara navedenom broju.\r\n\tsi:\tPretraga sistemskog indeksa sa navedenom sintaksom naprednog upita.\r\n\tsize:\tPretraga datoteka i fascikli gde veličina odgovara navedenom broju bajtova.\r\n\tstar-rating:\tPretraga medijskih datoteka gde svojstvo ocene odgovara navedenoj vrednosti (1-5).\r\n\tstem:\tPretraga datoteka i fascikli gde ime bez ekstenzije sadrži navedeni tekst.\r\n\ttag:\tPretraga medijskih datoteka gde svojstvo oznake sadrži navedeni tekst.\r\n\ttitle:\tPretraga medijskih datoteka gde svojstvo naslova sadrži navedeni tekst.\r\n\ttrack:\tPretraga medijskih datoteka gde svojstvo numere odgovara navedenom broju.\r\n\ttype:\tPretraga datoteka i fascikli gde tip odgovara navedenom tekstu.\r\n\twidth:\tPretraga medijskih datoteka gde svojstvo širine odgovara navedenom broju u pikselima.\r\n\r\nSintaksa funkcija:\r\n\r\n\tfunction:value\tJednako vrednosti u okviru navedene granularnosti.\r\n\tfunction:<=value\tManje ili jednako vrednosti.\r\n\tfunction:<value\tManje od vrednosti.\r\n\tfunction:=value\tTačno jednako vrednosti.\r\n\tfunction:==value\tTačno jednako vrednosti.\r\n\tfunction:>value\tVeće od vrednosti.\r\n\tfunction:>=value\tVeće ili jednako vrednosti.\r\n\tfunction:!=value\tNije jednako vrednosti.\r\n\tfunction:!value\tNije jednako vrednosti sa navedenom granularnošću.\r\n\tfunction:start..end\tJe u opsegu vrednosti od početka do kraja (uključujući).\r\n\tfunction:start-end\tJe u opsegu vrednosti od početka do kraja (uključujući).\r\n\tfunction:<val1 val2>\tPoklapa val1 I val2\r\n\tfunction:<val1 | val2>\tPoklapa val1 ILI val2\r\n\tfunction:val1;val2\tPoklapa val1 ILI val2\r\n\r\nSintaksa veličine:\r\n\r\n\tsize[kb|mb|gb]\r\n\r\nKonstante veličine:\r\n\r\n\tempty\t0 bajtova\r\n\ttiny\t0 KB < veličina <= 10 KB\r\n\tsmall\t10 KB < veličina <= 100 KB\r\n\tmedium\t100 KB < veličina <= 1 MB\r\n\tlarge\t1 MB < veličina <= 16 MB\r\n\thuge\t16 MB < veličina <= 128 MB\r\n\tgigantic\tveličina > 128 MB\r\n\tunknown\r\n\r\nSintaksa trajanja:\r\n\r\n\t[[[DD:]HH:]MM:]SS[.sss]\r\n\t[<n><d|day|days>][<n><h|hour|hours>][<n><m|min|mins|minute|minutes>][<n><s|sec|secs|second|seconds>]\r\n\tP[n]Y[n]M[n]DT[n]H[n]M[n]S\r\n\tP[n]W\r\n\tPYYYYMMDDThhmmss\r\n\tP[YYYY]-[MM]-[DD]T[hh]:[mm]:[ss]\r\n\r\nKonstante trajanja:\r\n\r\n\tvery-short\tIspod 1 minuta.\r\n\tshort\t1 - 5 minuta.\r\n\tmedium\t5 - 30 minuta.\r\n\tlong\t30 - 60 minuta.\r\n\tvery-long\tPreko 60 minuta.\r\n\tunknown\r\n\r\nSintaksa datuma:\r\n\r\n\tyear\r\n\tmonth/year ili year/month u zavisnosti od lokalnih podešavanja\r\n\tday/month/year, month/day/year ili year/month/day u zavisnosti od lokalnih podešavanja\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMMDD[Thh[mm[ss[.sss]]]]]\r\n\tYYMMDD\r\n\tFILETIME (>99999999)\r\n\r\nKonstante datuma:\r\n\r\n\ttoday\r\n\tyesterday\r\n\t<last|current|this|coming|next><year|month|week>\r\n\t<last|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tpast[x]<year[s]|month[s]|week[s]|day[s]|hour[s]|minute[s]|min[s]|second[s]|sec[s]>\r\n\t<prev|previous>[x]<year[s]|month[s]|week[s]>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tmtd|ytd\r\n\tunknown\r\n\r\nKonstante atributa:\r\n\r\n\tA\tArhivski\r\n\tC\tKompresovan\r\n\tD\tDirektorijum\r\n\tE\tEnkriptovan\r\n\tH\tSkriven\r\n\tI\tNije indeksirano za sadržaj\r\n\tL\tReparsna tačka\r\n\tM\tPoziv pri pristupu podacima\r\n\tN\tNormalno\r\n\tO\tVan mreže\r\n\tP\tZakačeno\r\n\tR\tSamo za čitanje\r\n\tS\tSistemski\r\n\tT\tPrivremeno\r\n\tU\tOtkačeno\r\n\tV\tIntegritet toka podataka\r\n\tX\tBez čišćenja podataka\r\n\r\nDelovi imena datoteke:\r\n\r\n\tPuna putanja\tC:\\folder\\file.txt\r\n\tIme\tfile.txt\r\n\tPutanja\tC:\\folder\r\n\tOsnova\tfile\r\n\tEkstenzija\ttxt\r\n\r\nPrimeri:\r\n\r\n\tc:\tPretraga datoteka i fascikli na C: disku.\r\n\td:|e:\tPretraga datoteka i fascikli na D: ILI E: disku.\r\n\t!f:\tPretraga datoteka i fascikli NIJE na F: disku.\r\n\t\\downloads\tPretraga datoteka i fascikli u fascikli Downloads.\r\n\t!\\appdata\tPretraga datoteka i fascikli NIJE u fascikli appdata.\r\n\tc:\\windows\\\tPretraga datoteka i fascikli u C:\\Windows.\r\n\t"c:\\Program Files\\"\tPretraga datoteka i fascikli u C:\\Program Files.\r\n\tsize:>1gb\tPretraga datoteka i fascikli gde je veličina veća od 1 GB.\r\n\tsize:10mb..50mb\tPretraga datoteka i fascikli gde je veličina između 10 MB i 50 MB.\r\n\tsize:<1mb\tPretraga datoteka i fascikli gde je veličina manja od 1 MB.\r\n\tdm:today\tPretraga datoteka i fascikli gde je datum izmene danas.\r\n\tdm:>2022\tPretraga datoteka i fascikli gde je datum izmene posle 2022.\r\n\tdm:2021-07..2022-06\tPretraga datoteka i fascikli gde je datum izmene između jula 2021 i juna 2022.\r\n\tdm:<2020\tPretraga datoteka i fascikli gde je datum izmene pre 2020.\r\n\t*.mp3\tPretraga mp3 datoteka.\r\n\text:jpg;png\tPretraga datoteka gde se ekstenzija poklapa sa jpg ili png.\r\n\tattrib:h\tPretraga datoteka i fascikli gde atributi sadrže skriveni flag.\r\n\tlength:>1hour\tPretraga medijskih datoteka gde je trajanje duže od 1 sata.\r\n\tlength:10mins..30mins\tPretraga medijskih datoteka gde je trajanje između 10 minuta i 30 minuta.\r\n\tlength:<1min\tPretraga medijskih datoteka gde je trajanje manje od 1 minuta.\r\n\tcontent:abc\tPretraga datoteka gde sadržaj sadrži abc.\r\n\tcontent:<abc 123>\tPretraga datoteka gde sadržaj sadrži abc I 123.\r\n\tregex:content:^foo\tPretraga datoteka gde sadržaj počinje sa foo.\r\n
+Opcije komandne linije
+\r\nSintaksa:\r\n\tEverything.exe [filename] [-options]\r\n\r\nfilename:\r\n\tPretraga navedene datoteke ili fascikle.\r\n\r\n\r\n\r\nPretraživanje:\r\n\r\n\t-basename <path>\r\n\t\tPretraga osnovnog imena (uključujući ekstenziju) iz navedene putanje.\r\n\r\n\t-bookmark <name>\r\n\t\tOtvori marker.\r\n\r\n\t-case\r\n\t-no-case\r\n\t\tOmogući ili onemogući poklapanje velikih i malih slova.\r\n\r\n\t-diacritics\r\n\t-no-diacritics\r\n\t\tOmogući ili onemogući poklapanje dijakritika.\r\n\r\n\t-explore <path-list>\r\n\t\tPostavi izbor u bočnoj traci fascikli na navedenu listu putanja razdvojenu tačka-zarezom (;).\r\n\r\n\t-explore-expand\r\n\t\tKombinuj sa: -explore ili -explore-path\r\n\t\tProširi istraženu stavku u bočnoj traci fascikli.\r\n\r\n\t-explore-sub-folders\r\n\t-no-explore-sub-folders\r\n\t\tKombinuj sa: -explore ili -explore-path\r\n\t\tOmogući ili onemogući pretragu podfascikli u bočnoj traci fascikli.\r\n\r\n\t-extension <filename>\r\n\t\tPretraga datoteka sa istom ekstenzijom kao navedeno ime datoteke.\r\n\r\n\t-filename <filename>\r\n\t\tPretraga datoteke ili fascikle.\r\n\r\n\t-filter <name>\r\n\t\tIzaberi filter pretrage.\r\n\r\n\t-home\r\n\t\tOtvori početnu pretragu.\r\n\r\n\t-ignore-punctuation\r\n\t-no-ignore-punctuation\r\n\t\tPoklapaj ili zanemari interpunkciju u imenima datoteka.\r\n\r\n\t-ignore-white-space\r\n\t-no-ignore-white-space\r\n\t\tPoklapaj ili zanemari razmake u imenima datoteka.\r\n\r\n\t-local\r\n\t\tUčitaj lokalnu bazu podataka.\r\n\r\n\t-match-path\r\n\t-no-match-path\r\n\t\tPoklapaj punu putanju ili samo ime.\r\n\r\n\t-omit-results\r\n\t-no-omit-results\r\n\t\tOmogući ili onemogući izostavljanje rezultata.\r\n\r\n\t-path <path>\r\n\t-p <path>\r\n\t\tPretraga putanje.\r\n\r\n\t-path-part <filename>\r\n\t\tPretraga dela putanje iz navedenog imena datoteke.\r\n\r\n\t-parent <path>\r\n\t\tPretraga datoteka i fascikli direktno u navedenoj fascikli.\r\n\r\n\t-prefix\r\n\t-no-prefix\r\n\t\tPoklapaj početak reči.\r\n\r\n\t-regex\r\n\t-no-regex\r\n\t\tOmogući regularne izraze.\r\n\r\n\t-search <text>\r\n\t-s <text>\r\n\t\tPostavi pretragu.\r\n\r\n\t-search* ...\r\n\t-s* ...\r\n\t\tPostavi ostatak komandne linije kao pretragu.\r\n\t\tOstatak komandne linije se tretira kao doslovan.\r\n\r\n\t-search-file-list <filename>\r\n\t\tPretraži navedenu tekstualnu datoteku za listu imena datoteka.\r\n\r\n\t-stem <filename>\r\n\t\tPretraga osnove iz navedenog imena datoteke.\r\n\r\n\t-suffix\r\n\t-no-suffix\r\n\t\tPoklapaj kraj reči.\r\n\r\n\t-temp-omit-results\r\n\t-no-temp-omit-results\r\n\t\tOmogući ili onemogući privremeno izostavljanje rezultata.\r\n\r\n\t-whole-words\r\n\t-ww\r\n\t-no-whole-words\r\n\t-no-ww\r\n\t\tOmogući ili onemogući poklapanje celih reči.\r\n\r\n\t-url <[es:]search>\r\n\t\tPostavi pretragu iz es: URL-a.\r\n\r\n\r\n\r\nRezultati:\r\n\r\n\t-columns <property-list>\r\n\t-add-columns <property-list>\r\n\t-remove-columns <property-list>\r\n\t\tPostavi, dodaj ili ukloni navedenu listu kolona razdvojenu tačka-zarezom (;).\r\n\r\n\t-details\r\n\t\tPrikaži rezultate u detaljnom prikazu.\r\n\r\n\t-select <filename>\r\n\t\tFokusiraj i izaberi navedeni rezultat.\r\n\r\n\t-select-bottom-result\r\n\t-select-last-run-result\r\n\t-select-most-run-result\r\n\t-select-top-result\r\n\t\tFokusiraj i izaberi navedeni rezultat.\r\n\r\n\t-sort <name>\r\n\t\tPostavi sortiranje na navedeno ime svojstva.\r\n\r\n\t-sort-ascending\r\n\t-sort-descending\r\n\t\tSortiraj u rastućem ili opadajućem redosledu.\r\n\r\n\t-secondary-sort <name>\r\n\t\tPostavi sekundarno sortiranje na navedeno ime svojstva.\r\n\r\n\t-secondary-sort-ascending\r\n\t-secondary-sort-descending\r\n\t\tPostavi redosled sekundarnog sortiranja.\r\n\r\n\t-tertiary-sort <name>\r\n\t\tPostavi tercijarno sortiranje na navedeno ime svojstva.\r\n\r\n\t-tertiary-sort-ascending\r\n\t-tertiary-sort-descending\r\n\t\tPostavi redosled tercijarnog sortiranja.\r\n\r\n\t-thumbnails\r\n\t\tPrikaži rezultate u prikazu sličica.\r\n\r\n\t-thumbnail-size <size>\r\n\t\tNavedi veličinu sličica u pikselima.\r\n\r\n\r\n\r\nProzor:\r\n\r\n\t-bookmarks-sidebar\r\n\t-folders-sidebar\r\n\t-preview\r\n\t-filters-sidebar\r\n\t-no-bookmarks-sidebar\r\n\t-no-folders-sidebar\r\n\t-no-preview\r\n\t-no-filters-sidebar\r\n\t\tPrikaži ili sakrij navedenu bočnu traku.\r\n\r\n\t-close\r\n\t\tZatvori trenutni prozor pretrage.\r\n\r\n\t-close-all\r\n\t\tZatvori sve prozore pretrage.\r\n\r\n\t-filters-bar\r\n\t-no-filters-bar\r\n\t\tPrikaži ili sakrij traku filtera.\r\n\r\n\t-filter-bar-right-align\r\n\t-no-filter-bar-right-align\r\n\t\tPrikaži traku filtera levo ili desno od polja za pretragu.\r\n\r\n\t-filters-sidebar\r\n\t-no-filters-sidebar\r\n\t\tPrikaži ili sakrij bočnu traku filtera.\r\n\r\n\t-focus-folders-sidebar\r\n\t-focus-result-list\r\n\t-focus-search-edit\r\n\t\tFokusiraj navedenu kontrolu.\r\n\r\n\t-fullscreen\r\n\t-no-fullscreen\r\n\t\tPrikaži prozor pretrage preko celog ekrana ili kao normalan prozor.\r\n\r\n\t-invert-layout\r\n\t-no-invert-layout\r\n\t\tObrni redosled čitanja.\r\n\r\n\t-maximize\r\n\t-no-maximize\r\n\t\tMaksimizuj ili vrati prozor pretrage.\r\n\r\n\t-menu\r\n\t-fullscreen-menu\r\n\t-no-menu\r\n\t-no-fullscreen-menu\r\n\t\tPrikaži ili sakrij meni.\r\n\r\n\t-minimize\r\n\t-unminimize\r\n\t\tMinimizuj ili vrati prozor pretrage.\r\n\r\n\t-minimize-all\r\n\t-unminimize-all\r\n\t\tMinimizuj ili vrati sve prozore pretrage.\r\n\r\n\t-new-window\r\n\t-no-new-window\r\n\t\tNapravi novi prozor pretrage ili ponovo koristi postojeći prozor.\r\n\r\n\t-new-tab\r\n\t-no-new-tab\r\n\t\tNapravi novu karticu ili ponovo koristi postojeći prozor.\r\n\r\n\t-ontop\r\n\t-no-ontop\r\n\t\tOmogući ili onemogući uvek na vrhu.\r\n\r\n\t-standard-theme\r\n\t-dark-theme\r\n\t\tPostavi standardnu ili tamnu temu.\r\n\r\n\t-status-bar\r\n\t-no-status-bar\r\n\t\tPrikaži ili sakrij statusnu traku.\r\n\r\n\t-toggle-window\r\n\t\tSakriva trenutni prozor pretrage u prvom planu ili prikazuje prozor pretrage.\r\n\r\n\t-x <x>\r\n\t-y <y>\r\n\t-width <width>\r\n\t-height <height>\r\n\t\tPostavi poziciju i veličinu prozora u koordinatama ekrana.\r\n\r\n\t-zoom <percent>\r\n\t\tPostavi skaliranje prozora na navedeni procenat.\r\n\r\n\r\n\r\nBaza podataka:\r\n\r\n\t-add-exclude-folders <folder-path-list>\r\n\t-exclude-folders <folder-path-list>\r\n\t\tDodaj ili postavi navedenu listu putanja fascikli razdvojenu tačka-zarezom (;) za isključivanje iz indeksa.\r\n\r\n\t-add-filelists <filelist-filename-list>\r\n\t-filelists <filelist-filename-list>\r\n\t\tDodaj ili postavi navedenu listu lista datoteka razdvojenu tačka-zarezom (;) za indeksiranje.\r\n\r\n\t-add-folders <folder-path-list>\r\n\t-folders <folder-list>\r\n\t\tDodaj ili postavi navedenu listu fascikli razdvojenu tačka-zarezom (;) za indeksiranje.\r\n\r\n\t-add-network-indexes <host-list>\r\n\t-network-indexes <host-list>\r\n\t\tDodaj ili postavi navedenu listu mrežnih indeksa razdvojenu tačka-zarezom (;) za indeksiranje.\r\n\r\n\t-add-properties <list>\r\n\t-properties <list>\r\n\t\tDodaj ili postavi navedenu listu svojstava razdvojenu tačka-zarezom (;) za indeksiranje.\r\n\r\n\t-add-volumes <volume-list>\r\n\t-volumes <volume-list>\r\n\t\tDodaj ili postavi navedenu listu volumena razdvojenu tačka-zarezom (;) za indeksiranje.\r\n\r\n\t-db <filename>\r\n\t\tIme datoteke baze podataka.\r\n\r\n\t-load-delay <milliseconds>\r\n\t\tKašnjenje u milisekundama pre učitavanja baze podataka.\r\n\r\n\t-monitor-pause\r\n\t-monitor-resume\r\n\t\tPrati indekse za promene, ali ne ažuriraj rezultate.\r\n\t\tDok je pauzirano, Everything će nastaviti da prati promene na volumenima.\r\n\r\n\t-monitor-start\r\n\t-monitor-stop\r\n\t\tPočni ili prestani sa praćenjem promena na indeksima.\r\n\t\tPromene na nekim indeksima će biti propuštene kada je zaustavljeno.\r\n\r\n\t-no-auto-include\r\n\t\tNe uključuj automatski volumene.\r\n\r\n\t-no-db\r\n\t\tNe čuvaj u ili ne učitavaj iz datoteke baze podataka "Everything".\r\n\r\n\t-read-only\r\n\t\tUčitava bazu podataka u režimu samo za čitanje.\r\n\r\n\t-reindex\r\n\t\tPrisili ponovnu izgradnju baze podataka.\r\n\r\n\t-rescan <path>\r\n\t\tPonovo skeniraj FAT, mrežni disk ili indeks fascikle iz navedene putanje.\r\n\r\n\t-rescan-all\r\n\t\tPonovo skeniraj sve FAT, mrežne diskove ili indekse fascikli.\r\n\r\n\t-save-db\r\n\t-save-db-now\r\n\t\tSačuvaj bazu podataka na disk.\r\n\t\tKoristi -save-db-now da blokiraš dok se baza podataka ne sačuva na disk.\r\n\r\n\r\n\r\nLista datoteka:\r\n\r\n\t-create-file-list <filename> <path-list>\r\n\t\tNapravi listu datoteka od navedene liste putanja na disku razdvojene tačka-zarezom (;).\r\n\r\n\t-create-file-list-exclude-files <list>\r\n\t\tIsključi datoteke koje odgovaraju bilo kom od filtera sa džokerima razdvojenih tačka-zarezom (;).\r\n\r\n\t-create-file-list-exclude-folders <list>\r\n\t\tIsključi fascikle koje odgovaraju bilo kom od filtera sa džokerima razdvojenih tačka-zarezom (;).\r\n\r\n\t-create-file-list-include-only-files <list>\r\n\t\tUključi samo datoteke koje odgovaraju bilo kom od filtera sa džokerima razdvojenih tačka-zarezom (;).\r\n\r\n\t-create-file-list-include-only-folders <list>\r\n\t\tUključi samo fascikle koje odgovaraju bilo kom od filtera sa džokerima razdvojenih tačka-zarezom (;).\r\n\r\n\t-create-file-list-no-files\r\n\t\tNe uključuj datoteke.\r\n\r\n\t-create-file-list-no-folders\r\n\t\tNe uključuj fascikle.\r\n\r\n\t-create-file-list-no-subfolders\r\n\t\tNe prolazi kroz podfascikle.\r\n\r\n\t-edit <filename>\r\n\t\tOtvori listu datoteka u uređivaču liste datoteka.\r\n\r\n\t-filelist <filename>\r\n\t\tOtvori listu datoteka.\r\n\r\n\t-filelist-editor\r\n\t\tPrikaži uređivač liste datoteka.\r\n\r\n\r\n\r\nETP:\r\n\r\n\t-admin-server-share-links\r\n\t\tKoristi \\\\Server\\C$ linkove za ETP konekcije.\r\n\r\n\t-connect <user:pass@host:port>\r\n\t\tPoveži se na ETP server.\r\n\r\n\t-drive-links\r\n\t\tKoristi C: linkove za ETP konekcije.\r\n\r\n\t-ftp-links\r\n\t\tKoristi ftp://host/C: linkove za ETP konekcije.\r\n\r\n\t-server-share-links\r\n\t\tKoristi \\\\Server\\C: linkove za ETP konekcije.\r\n\r\n\r\n\r\nInstalacija:\r\n\r\n\t-app-data\r\n\t-no-app-data\r\n\t\tČuvaj podatke u %APPDATA%\\Everything ili na istoj lokaciji kao Everything.exe.\r\n\r\n\t-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\r\n\t\tNapravi USN dnevnik na navedenom volumenu.\r\n\t\tNavedi maksimalnu veličinu i delta veličinu u bajtovima.\r\n\r\n\t-delete-usn-journal <volume>\r\n\t\tObriši USN dnevnik.\r\n\r\n\t-enable-run-as-admin\r\n\t-disable-run-as-admin\r\n\t\tOmogući ili onemogući pokretanje kao administrator.\r\n\r\n\t-enable-index-as-admin\r\n\t-disable-index-as-admin\r\n\t\tOmogući ili onemogući indeksiranje kao administrator.\r\n\r\n\t-enable-update-notification\r\n\t-disable-update-notification\r\n\t\tOmogući ili onemogući obaveštenje o ažuriranju pri pokretanju.\r\n\r\n\t-install-client-service\r\n\t-uninstall-client-service\r\n\t\tInstaliraj ili deinstaliraj "Everything" klijent kao servis.\r\n\r\n\t-install-config <filename>\r\n\t\tInstaliraj navedenu ini datoteku.\r\n\r\n\t-install-desktop-shortcut\r\n\t-uninstall-desktop-shortcut\r\n\t\tInstaliraj ili deinstaliraj prečicu na radnoj površini.\r\n\r\n\t-install-efu-association\r\n\t-uninstall-efu-association\r\n\t\tInstaliraj ili deinstaliraj EFU asocijaciju datoteka.\r\n\r\n\t-install-folder-context-menu\r\n\t-uninstall-folder-context-menu\r\n\t\tInstaliraj ili deinstaliraj kontekstni meni fascikle.\r\n\r\n\t-install-language <language-id>\r\n\t\tIzaberi navedeni jezik.\r\n\r\n\t-install-quick-launch-shortcut\r\n\t-uninstall-quick-launch-shortcut\r\n\t\tInstaliraj ili deinstaliraj prečicu za brzo pokretanje.\r\n\r\n\t-install-run-on-system-startup\r\n\t-uninstall-run-on-system-startup\r\n\t\tPokreni "Everything" pri pokretanju sistema.\r\n\r\n\t-install-service\r\n\t-uninstall-service\r\n\t\tInstaliraj ili deinstaliraj "Everything" servis.\r\n\r\n\t-install-service-pipe-name <name>\r\n\t\tKoristi navedeno ime za ime cevi "Everything" servisa.\r\n\r\n\t-install-service-security-descriptor\r\n\t\tNavedi bezbednosni deskriptor cevi.\r\n\r\n\t-install-start-menu-shortcuts\r\n\t-uninstall-start-menu-shortcuts\r\n\t\tInstaliraj ili deinstaliraj "Everything" prečice iz Start menija.\r\n\r\n\t-install-url-protocol\r\n\t-uninstall-url-protocol\r\n\t\tInstaliraj ili deinstaliraj URL protokol.\r\n\r\n\t-setup\r\n\t\tPokreni Everything instaler.\r\n\r\n\t-start-client-service\r\n\t-stop-client-service\r\n\t\tPokreni ili zaustavi "Everything" klijent servis.\r\n\r\n\t-start-service\r\n\t-stop-service\r\n\t\tPokreni ili zaustavi "Everything" servis.\r\n\r\n\t-unsetup\r\n\t\tPokreni Everything deinstaler.\r\n\r\n\tInstalacione komande se vraćaju odmah.\r\n\r\n\r\n\r\nOpšte:\r\n\r\n\t-?\r\n\t-help\r\n\t-h\r\n\t\tPrikaži ovu pomoć.\r\n\r\n\t-add-config\r\n\t\tUčitaj konfiguracionu datoteku.\r\n\t\tPonovno pokretanje "Everything" može biti potrebno za primenu nekih podešavanja.\r\n\r\n\t-admin\r\n\t\tPokreni "Everything" kao administrator.\r\n\r\n\t-config <filename>\r\n\t\tIme datoteke ini fajla.\r\n\r\n\t-debug\r\n\t\tPrikaži konzolu za otklanjanje grešaka.\r\n\r\n\t-debug-log\r\n\t\tEvidentiraj informacije za otklanjanje grešaka na disk.\r\n\r\n\t-exit\r\n\t\tIzađi iz "Everything".\r\n\r\n\t-index-as-admin\r\n\t\tPokreni dodatni proces indeksiranja kao administrator.\r\n\r\n\t-instance <name>\r\n\t\tIme "Everything" instance.\r\n\r\n\t-language <language-id>\r\n\t\tIzaberi navedeni jezik.\r\n\r\n\t-rename <filename1> <...>\r\n\t-copy-to <filename1> <...>\r\n\t-move-to <filename1> <...>\r\n\t\tPrikaži alatku za preimenovanje više datoteka sa navedenim imenima datoteka.\r\n\r\n\t-rename-list <file-list.txt>\r\n\t-copy-to-list <file-list.txt>\r\n\t-move-to-list <file-list.txt>\r\n\t\tPrikaži alatku za preimenovanje više datoteka sa listom imena datoteka iz navedene tekst/plain liste datoteka.\r\n\r\n\t-restart\r\n\t\tPonovo pokreni Everything.\r\n\r\n\t-restore-previous-session\r\n\t\tVrati prethodnu sesiju.\r\n\r\n\t-restore-session <session.json>\r\n\t\tVrati sesiju iz navedene JSON datoteke sesije.\r\n\r\n\t-safemode\r\n\t\tPokreni "Everything" sa onemogućenim dodacima.\r\n\r\n\t-startup\r\n\t\tPokreni "Everything" u pozadini.\r\n\r\n\t-svc\r\n\t\tUlazna tačka "Everything" servisa.\r\n\r\n\t-verbose\r\n\t-no-verbose\r\n\t\tPrikaži sve poruke za otklanjanje grešaka ili samo osnovne poruke.\r\n\r\n\t-wait\r\n\t\tSačekaj da postojeći Everything proces izađe pre nego što se vrati.\r\n\t\tKombinuj sa -exit\r\n\r\nSrednje crtice (-) u opcijama komandne linije mogu se izostaviti.\r\n
+Pretraži ovaj tekst kada je filter aktivan.\nKoristi $param: za pozivanje parametra prosleđenog makrou.
+Instaliraj ili deinstaliraj "Everything" servis.\nEverything servis ili proces indeksiranja kao administrator je potreban za indeksiranje NTFS volumena sa standardnim korisničkim nalogom.\nPokretanje procesa indeksiranja kao administrator nije potrebno kada instalirate Everything servis.\nPokretanje kao administrator nije potrebno kada instalirate Everything servis.\nOmogućavanje servisa će dozvoliti SVIM lokalnim korisničkim nalozima da indeksiraju sva imena datoteka na NTFS volumenima.\nNeoznačeno = nije instalirano.\nOznačeno = instalirano i radi.\nNeodređeno = instalirano, ali ne radi.
+Komanda za ovu stavku kontekstnog menija.\n<pathpart:filename> vraća deo putanje.\n<basename:filename> vraća deo imena sa ekstenzijom.\n%1 = izabrano ime datoteke.
+Format za poklapanje starih imena datoteka.\nCelo ime datoteke se poklapa kada se koristi promenljiva.
+Automatsko otkrivanje će pokušati da pročita sadržaj datoteke sa pridruženim IFilter-om.\nDatoteke će se tretirati kao tekst/običan ako nema pridruženog IFilter-a.
+iFilter Content
+Max Child Depth
+Traka za pronalaženje
+Informacije za rešavanje proble&ma
+Prikaži tehničke informacije koje mogu biti korisne za rešavanje problema.
+Nova fascikla
+Nivo gore
+Total Child Size
+Row
+Child Occurrence Count
+Ponovo indeksiraj svojstva
+Kopiraj {{NAME}}
+Volume Name
+Column A
+Column B
+Column C
+Column D
+Column E
+Column F
+Pronađi i &izaberi...
+Fokus na prethodno izabrano
+Fokus na sledeće izabrano
+$s?{$s - }$t$i?{ ($i)}
+Obriši pronalaženje duplikata
+Napredno
+Nova &kartica
+Napravi novu karticu.
+&Zatvori karticu
+Zatvori ovu karticu.
+Kartice
+Omogući korisnicima da pretražuju i pristupaju vašim datotekama iz veb pregledača
+Omogući korisnicima da pretražuju i pristupaju vašim datotekama pomoću ETP/FTP klijenta
+Everything Server
+Omogući udanjenima korisnicima da pristupe vašem indeksu pomoću "Everything"
+https://www.voidtools.com/everything/plugins/
+Descendant Occurrence Count
+Marke&ri
+Prikazuje ili sakriva bočnu traku markera.
+Uključi/isključi rastući redosled
+Opcije
+Object ID
+Birth Volume ID
+Birth Object ID
+Domain ID
+Dodaj "Pretraži Everything..." u kontekstni meni fascikle.\nNeoznačeno = nije instalirano.\nOznačeno = instalirano.\nNeodređeno = delimično instalirano.
+Pronađi i aktiviraj filter.
+Pronađi i otvori marker.
+Nedavne kolone
+Vrati najskorije uklonjenu kolonu
+Prilagođeno otvaranje 1
+Prilagođeno otvaranje 2
+Prilagođeno otvaranje 3
+Prilagođeno otvaranje 4
+Prilagođeno otvaranje 5
+Prilagođeno otvaranje 6
+Prilagođeno otvaranje 7
+Prilagođeno otvaranje 8
+Prilagođeno otvaranje 9
+Prilagođeno otvaranje 10
+Prilagođeno otvaranje 11
+Prilagođeno otvaranje 12
+application/vnd.rar
+application/x-7z-compressed
+Kopiraj vrednost kolone
+Prikaži fascikle
+Prikaži markere
+Prikaži filtere
+Prikaži pregled
+Privremeno izostavi ekstenziju: {{EXTENSION}}
+Obriši izbor
+&Obriši privremeno izostavljanje rezultata
+Prikaži traku filtera
+Folder Data CRC-32
+Folder Data CRC-64
+Folder Data MD5
+Folder Data SHA-1
+Folder Data SHA-256
+Folder Data SHA-512
+Folder Data and Names CRC-32
+Folder Data and Names CRC-64
+Folder Data and Names MD5
+Folder Data and Names SHA-1
+Folder Data and Names SHA-256
+Folder Data and Names SHA-512
+Folder Names CRC-32
+Folder Names CRC-64
+Folder Names MD5
+Folder Names SHA-1
+Folder Names SHA-256
+Folder Names SHA-512
+Folder Data CRC-32 From Disk
+Folder Data CRC-64 From Disk
+Folder Data MD5 From Disk
+Folder Data SHA-1 From Disk
+Folder Data SHA-256 From Disk
+Folder Data SHA-512 From Disk
+Folder Data and Names CRC-32 From Disk
+Folder Data and Names CRC-64 From Disk
+Folder Data and Names MD5 From Disk
+Folder Data and Names SHA-1 From Disk
+Folder Data and Names SHA-256 From Disk
+Folder Data and Names SHA-512 From Disk
+Folder Names CRC-32 From Disk
+Folder Names CRC-64 From Disk
+Folder Names MD5 From Disk
+Folder Names SHA-1 From Disk
+Folder Names SHA-256 From Disk
+Folder Names SHA-512 From Disk
+Long Name
+Long Full Path
+Ime digitalnog potpisa
+Vremenska oznaka digitalnog potpisa
+Uključi/isključi podfascikle
+Broj audio zapisa
+Broj video zapisa
+Broj titlova
+Host mrežnog indeksa
+Prijava &greške...
+Pošalji voidtools anonimni izveštaj o grešci iz svog veb pregledača.
+Kopiraj svojstvo
+Kopiraj vrednosti navedenih svojstava iz trenutnog izbora u klipbord.
+Original Location
+Date Deleted
+Sledeća kartica
+Prethodna kartica
+DB Everything baza podataka
+Kopiraj sva svojstva kao vrednosti razdvojene tabulatorom
+Uredi...
+Da li ste sigurni da želite da nalepite u {{COUNT}} fascikli?
+Status
+Pretraži datoteke i fascikle na izabranoj lokaciji.
+<TEXTJOIN:" - ",TRUE,$s,$a,$d,$f>
+&Otvori pretrage u karticama
+Napravi novu karticu pri pokretanju Everything.exe sa pretragom, URL-om ili listom datoteka.\nPretrage se otvaraju u novoj kartici umesto u novim prozorima.
+M3U Winamp plejlista
+M3U8 Winamp plejlista (UTF-8)
+message/rfc822
+Omogući &privremeno izostavljanje rezultata
+Sakrij privremeno izostavljene datoteke i fascikle iz rezultata pretrage dok se prozor za pretragu ne zatvori.
+Vorbis Comment
+QuickTime Metadata
+QuickTime metapodaci
+Resetuj kolone
+Vrati prethodnu sesiju
+Ponovo otvori iste prozore i kartice iz poslednje sesije.
+Nedavno zatvorene kartice
+Sadrži komande za vraćanje nedavno zatvorenih kartica.
+Nedavno zatvoreni prozori
+Sadrži komande za vraćanje nedavno zatvorenih prozora.
+Vrati nedavno zatvorenu karticu
+Vrati nedavno zatvoreni prozor
+Obriši nedavne liste datoteka
+Ukloni sva imena datoteka iz istorije nedavnih lista datoteka.
+Ukloni sve datoteke i fascikle sa liste privremenog izostavljanja rezultata.
+&Detaljno
+Prikaži sav izlaz za otklanjanje grešaka ili samo osnovni izlaz.
+Pokreni &beleženje otklanjanja grešaka
+Upiši izlaz za otklanjanje grešaka u %TEMP%\\Everything Debug Log.txt
+Zaustavi beleženje otklanjanja greša&ka
+Zaustavi upisivanje izlaza za otklanjanje grešaka u %TEMP%\\Everything Debug Log.txt i otvori ovu datoteku u svom uređivaču teksta.
+Konf&iguracija
+Otvori datoteku postavki Everything u svom uređivaču teksta.
+Poništi sve izbore
+Kreira novu, praznu fasciklu.
+Ponovo otvori sve kartice
+Ponovo otvori sve nedavno zatvorene kartice.
+Ponovo otvori sve prozore
+Ponovo otvori sve nedavno zatvorene prozore.
+Izaberi karticu 1
+Izaberi karticu 2
+Izaberi karticu 3
+Izaberi karticu 4
+Izaberi karticu 5
+Izaberi karticu 6
+Izaberi karticu 7
+Izaberi karticu 8
+Izaberi karticu 9
+Izaberi karticu 10
+Slika
+Ponovo otvori zatvorenu karticu
+Pretraži u Everything (Novi prozor)
+Pretraži u Everything (Nova kartica)
+Pretraži putanju u Everything (Novi prozor)
+Pretraži putanju u Everything (Nova kartica)
+Istraži u Everything (Novi prozor)
+Istraži u Everything (Nova kartica)
+Istraži putanju u Everything (Novi prozor)
+Istraži putanju u Everything (Nova kartica)
+Parent Size
+Root Size
+JSON JavaScript Object Notation
+HTML veb stranica
+Otkačeno
+Zakačeno
+Poziv pri pristupu podacima
+Izaberi i proširi fokus
+Uključi/isključi proširenje izbora fokusa
+Pretraži {{PROPERTY}}
+Dovrši reč
+&Dupliraj karticu
+(Prazno)
+Izaberi nasumični rezultat
+Pokreni proces indeksiranja kao administrator
+Pokreni dodatni Everything proces indeksiranja kao administrator za indeksiranje i praćenje NTFS volumena.\nEverything servis nije potreban kada se proces indeksiranja pokreće kao administrator.\nPokretanje kao administrator nije potrebno kada se proces indeksiranja pokreće kao administrator.
+Ništa
+Maksimalna veličina:
+Održavajte dnevnik manjim od ove veličine u KB.\nStarije stavke se brišu da bi se napravilo mesta za nove.\n1 KB = 1024 bajta.
+Omogući dnevnik
+Omogući beleženje promena u Everything bazi podataka.
+&Tema:
+Izaberite između tamne i standardne teme.
+Sta&vka:
+Izaberite stavku da vidite njena podešavanja.\nSve stavke nasleđuju (Podrazumevana) podešavanja.
+Standard &veličine:
+Prikaži veličine sa binarnim ili decimalnim prefiksima.\nOvo podešavanje će takođe uticati na pretrage veličine.\nJEDEC: 1 KB = 1024 bajta.\nIEC: 1 KiB = 1024 bajta.\nMetric: 1 kB = 1000 bajtova.
+JEDEC
+IEC
+Metric
+MB
+ 
+Kašnjenje &pretrage:
+Odredite milisekunde čekanja pre početka pretrage.\n0 = Bez kašnjenja.
+milisekundi
+&Poklapaj prefiks:
+Poklapaj prefiks kada otvarate novi prozor pretrage.
+Poklapaj sufi&ks:
+Poklapaj sufiks kada otvarate novi prozor pretrage.
+Zanemari interpunkciju:
+Zanemari interpunkciju u imenima datoteka kada otvarate novi prozor pretrage.
+Zanemari razmake:
+Zanemari razmake u imenima datoteka kada otvarate novi prozor pretrage.
+Kolone:
+Izaberite koje su kolone vidljive i kojim redosledom su prikazane.
+Izaberi kolone...
+Izaberi...
+Napredno sortiranje
+Sortiraj po
+Zatim po
+(ništa)
+Drugo...
+Rastuće
+Opadajuće
+Postavi primarni tip sortiranja.
+Postavi sekundarni tip sortiranja.
+Postavi tercijarni tip sortiranja.
+Sortiraj u rastućem ili opadajućem redosledu.
+Istorija poništavanja
+&Poništi
+Poništi izabrane stavke.
+&Pretraga:
+&Akcija:
+Sve akcije
+Brisanje
+Preimenovanje
+Premeštanje
+Kopiranje
+Datum
+Akcija
+Ime
+Putanja
+Novo ime
+Nova putanja
+&Otvori novu putanju
+Otvori &putanju
+&Kopiraj novu punu putanju
+Kopiraj &punu putanju
+&Obriši
+Preimenu&j
+Dnevnik indeksa
+&Otvori putanju
+Otvori lokaciju trenutno izabrane stavke.\nNova putanja se otvara za premeštene datoteke/fascikle.
+&Poništi
+Poništi ovu akciju.\nObrisane datoteke/fascikle se ne mogu poništiti.
+&Obriši
+Obriši izabrane stavke.\nDržite shift za trajno brisanje.
+&Izvezi...
+Izvezi promene u CSV datoteku.
+&Pretraga:
+&Akcija:
+Sve akcije
+Kreiranje fascikle
+Brisanje fascikle
+Preimenovanje fascikle
+Premeštanje fascikle
+Izmena fascikle
+Kreiranje datoteke
+Brisanje datoteke
+Preimenovanje datoteke
+Premeštanje datoteke
+Izmena datoteke
+Izvezi istoriju indeksa
+&Otvori novu putanju
+Otvori &putanju
+&Kopiraj novu punu putanju
+Kopiraj punu putanju
+&Kopiraj punu putanju
+Preimenu&j
+Dnevnik indeksa
+O programu
+Pokreni &servis "Everything"
+{{NAME}} (preporučeno)
+Pokreni proces indeksiranja kao administ&rator
+Pokreni dodatni Everything proces indeksiranja kao administrator.\nGlavni Everything UI proces će nastaviti da radi kao standardni korisnik.
+Instaliraj i pokreni Everything servis.
+Pokreni Everything kao administrator.
+Onemogući automatsko indeksiranje NTFS volumena.\nRučno indeksiraj NTFS volumene iz Everything opcija.
+Poklapaj putanju
+Poklapaj punu putanju ili samo ime.
+Poklapa ovaj napredni &upit na sistemskom indeksu:
+Pretraži sistemski indeks sa navedenom sintaksom naprednog upita.
+Pronađi duplirane datoteke i fascikle sa navedenim svojstvom.
+Kombinuj sa drugim filterima za najbolje performanse.
+Izaberi...
+Kliknite da izaberete novu ikonu.
+Izaberi...
+Kliknite da izaberete kolone.
+Poklapaj &velika i mala slova:
+Poklapaj &dijakritike:
+Poklapaj &celu reč:
+Poklapaj &putanju:
+Poklapaj prefi&ks:
+Poklapaj samo početak reči.
+Poklapaj sufi&ks:
+Poklapaj samo kraj reči.
+Zanemari interpunkciju:
+Zanemari ili poklapaj interpunkciju.
+Zanemari razmake:
+Zanemari ili poklapaj razmake.
+Regularni &izrazi:
+Ikona:
+&Pretraga:
+&Filter:
+Kolone:
+Prikaži samo ove kolone kada se marker otvori.
+Sortiranje:
+Sortiraj u rastućem ili opadajućem redosledu.
+&Prikaz:
+&Indeks:
+Otvori ovaj indeks kada se izabere ovaj marker.
+Lista &datoteka:
+&ETP server:
+(Bez promene)
+Omogućeno
+Onemogućeno
+Prilagođeno
+Lokalna baza podataka
+Lista datoteka
+ETP server
+Izaberi kolone...
+Novi marker
+Prečica na tastaturi trenutno koristi:\n{{NAME}}
+Makro trenutno koristi:\n{{NAME}}
+&Pretraga:
+Ime
+Pretraga
+Makro
+Taster
+(Separator)
+Markeri
+Nova fascikla
+Markeri
+&Otvori
+Otvori sve markere
+&Otvori sve markere
+Otvori u novoj kartici
+Otvori u &novom prozoru
+&Dodaj na pretragu
+Isec&i
+&Kopiraj
+&Nalepi
+&Preimenuj
+Novi &marker...
+Nova &fascikla...
+Novi &separator
+Sku&pi
+Pro&širi
+Nije moguće preimenovati fasciklu markera.\n\nNavedeno ime fascikle markera već postoji.
+Sortiraj po &imenu
+Izaberi marker
+&Pretraga:
+&Otvori
+Otvori sve markere
+Otvori u novoj kartici
+Otvori u &novom prozoru
+&Dodaj na pretragu
+&Kopiraj pretragu
+Sku&pi
+Pro&širi
+Marker | {{NAME}}
+Brisanje markera
+Da li ste sigurni da želite da obrišete ovaj marker?\n\n{{NAME}}
+{{NAME}} ({{NUMBER}})
+Markeri
+Pretraži markere
+Pro&širi
+Sku&pi
+Proširi sve
+Skupi sve
+&Otvori
+Otvori u novoj kartici
+Otvori u &novom prozoru
+&Dodaj na pretragu
+&Uredi...
+&Kopiraj
+&Obriši
+Obriši
+Pretraga
+Kolona
+&Uredi...
+Promeni izabranu kolonu.
+&Resetuj
+Vrati podrazumevane kolone.
+Izaberi kolone
+Isec&i
+&Kopiraj
+&Nalepi
+Otvori listu datoteka
+Uvezi listu datoteka
+Konzola za otklanjanje grešaka
+Pretraži {{NAME}}
+Kopiraj {{NAME}}
+Nova kartica
+Postavi pretragu u ovoj kartici
+Istraži u novoj &kartici
+Istraži i &dodaj
+&Istraži
+Otvori &listu datoteka
+&Dodaj ime datoteke
+Pretraži &celo ime datoteke
+Pretraži ime datoteke u novoj &kartici
+Pretraži ime datoteke u novom prozoru
+&Pretraži ime datoteke
+Otkaži
+Pretraži &ime
+Pretraži celo i&me
+&Pretraži tekst
+Pretraži tekst u novoj &kartici
+Pretraži tekst bez &interpunkcije
+&Dodaj tekst
+Uredi listu datoteka {{NUMBER}}
+Dodaj &fasciklu...
+Potraži fasciklu za dodavanje u listu datoteka.
+Dodaj datoteku(e)...
+Potraži datoteke za dodavanje u listu datoteka.
+&Novo...
+Napravi novi unos imena datoteke u listi datoteka.
+&Uredi...
+Uredi izabrano ime datoteke.
+Ukloni
+Ukloni izabrana imena datoteka iz liste datoteka.
+&Uvezi...
+Uvezi imena datoteka iz CSV datoteke.
+&Izvezi...
+Izvezi sva imena datoteka u CSV datoteku.
+&Ukloni sve
+Ukloni sva imena datoteka iz liste datoteka.
+Ime datoteke
+Novo ime datoteke
+Uvezi listu datoteka
+Izvezi listu datoteka
+Isec&i
+&Kopiraj
+&Nalepi
+Dodaj fasciklu
+Dodaj datoteke
+Ime datoteke:
+Puna putanja i ime datoteke ili osnovno ime.\nDžokeri su podržani.
+Filter | {{NAME}}
+{{NAME}} ({{NUMBER}})
+Izaberi...
+Kolone:
+Privremeno dodaj ove kolone dok je ovaj filter aktivan.
+Sortiranje:
+Privremeno postavi redosled sortiranja dok je ovaj filter aktivan.
+&Prikaz:
+Privremeno postavi prikaz dok je ovaj filter aktivan.
+Poklapaj &prefiks
+Poklapaj samo početak imena datoteka.
+Poklapaj sufi&ks
+Poklapaj samo kraj imena datoteka.
+Zanemari interpunkciju
+Zanemari znakove interpunkcije u imenima datoteka.
+Zanemari razmake
+Zanemari znakove razmaka u imenima datoteka.
+(Bez promene)
+Dodaj kolone...
+Ime
+Pretraga
+Makro
+Taster
+Filteri
+Isec&i
+&Kopiraj
+&Nalepi
+&Preimenuj
+Izaberi filter
+&Pretraga:
+&Aktiviraj
+&Kopiraj pretragu
+Brisanje filtera
+Da li ste sigurni da želite da obrišete ovaj filter?\n\n{{NAME}}
+Filteri
+&Aktiviraj
+&Uključi/isključi
+&Uredi...
+&Kopiraj
+&Obriši
+Zatvori traku za pronalaženje
+Prethodno
+Pronađi prethodno pojavljivanje
+Sledeće
+Pronađi sledeće pojavljivanje
+Istakni &sve
+Poklapaj &velika i mala slova
+&Poklapaj dijakritike
+Poklapaj &cele reči
+Dostignut vrh rezultata, nastavljeno od dna.
+Dostignut kraj rezultata, nastavljeno od vrha.
+Sledeći navedeni tekst nije pronađen: {{TEXT}}
+Brzo pronalaženje
+Pronađi u rezultatima
+Fascikle
+Podfascikle
+Everything
+Skupi sve
+Proširi sve
+Prikaži prečicu za brzo pokretanje.\nNeoznačeno = nije instalirano.\nOznačeno = instalirano.\nNeodređeno = delimično instalirano.
+Nova fascikla ({{NUMBER}})
+Nova fascikla
+Podfascikle
+Istraži fasciklu iz klipborda
+{{LABEL}} ({{PATH}})
+Idi na rezultat
+Idi &na šta:
+Datoteka ili fascikla
+Fascikla
+Datoteka
+Postavi novi indeks rezultata.\nMože biti izraz npr: 1 + 2\nKoristi +/- za određivanje pomaka npr: +5
+Broj rezultata
+Broj rezultata fascikle
+Broj rezultata datoteke
+{{WHAT}} (1 - {{END}}):
+{{WHAT}} (0):
+Pretraži &za {{NAME}}
+Pronađi &duplikate (uključujući prvi)
+Pronađi duplikate (&osim prvog)
+Pronađi jedinstvene (&uključujući prvi duplikat)
+Pronađi &jedinstvene (nisu duplirani)
+Regpokl0
+Regpokl1
+Regpokl2
+Regpokl3
+Regpokl4
+Regpokl5
+Regpokl6
+Regpokl7
+Regpokl8
+Regpokl9
+BPM
+BPP
+&Kopiraj
+&Pronađi...
+Pronađi &sledeće
+Izaberi &sve
+Informacije za rešavanje problema
+https://www.voidtools.com/bugreport/
+Uređivanje liste
+Dodaj &fasciklu...
+Potraži fasciklu za dodavanje na listu.
+Dodaj datoteke...
+Potraži datoteke za dodavanje na listu.
+Dodaj fi&lter...
+Napravi novi filter.
+&Uredi...
+Uredi izabranu stavku.
+Ukloni
+Ukloni izabrane stavke sa liste.
+&Uvezi...
+Uvezi stavke iz tekstualne datoteke.
+&Izvezi...
+Izvezi stavke u tekstualnu datoteku.
+&Ukloni sve
+Ukloni sve stavke sa liste.
+Stavka
+Novi filter
+Izaberi datoteku
+Izaberi fasciklu
+Dodaj fasciklu
+Dodaj datoteke
+Uredi filter
+Uvezi listu
+Izvezi listu
+Isec&i
+&Kopiraj
+&Nalepi
+Filter:
+Unesite filter sa džokerima.\n** = poklapa bilo koji znak bilo koji broj puta.\n* = poklapa bilo koji znak osim \\ bilo koji broj puta.\nCelo ime datoteke se poklapa.\nUključite separator putanje (\\) za poklapanje punih putanja i imena datoteka.\nregex: = poklapa regularni izraz.
+Licenca
+Nova &fascikla
+Pretraži {{NAME}}
+Nevažeći karakter
+Ime makroa ne može da sadrži dve tačke (:)
+ - 
+(Prazno)
+Organizuj izostavljanje rezultata
+Ime datoteke
+Tip
+Datum dodavanja
+Dodaj &fasciklu...
+Potraži fascikle za dodavanje na listu izostavljenih rezultata.\nPodfascikle i datoteke se takođe izostavljaju.
+Dodaj datoteku(e)...
+Potraži datoteke za dodavanje na listu izostavljenih rezultata.
+Dodaj fi&lter...
+Dodaj prilagođeni filter na listu izostavljenih rezultata.
+&Uredi...
+Uredi izabrano izostavljanje rezultata.
+Ukloni
+Ukloni izabrane stavke sa liste izostavljenih rezultata.
+&Uvezi...
+Uvezi imena datoteka iz CSV datoteke.
+&Izvezi...
+Izvezi izostavljanja rezultata u CSV datoteku.
+&Ukloni sve
+Ukloni sve datoteke, fascikle i filtere sa liste izostavljenih rezultata.
+&Pretraga:
+Omogući
+Onemogući
+Otvori putanju
+Isec&i
+&Kopiraj
+&Nalepi
+Izvezi izostavljene rezultate
+Uvezi izostavljene rezultate
+Izostavi rezultate
+Uredi filter za izostavljanje rezultata
+Dodaj filter za izostavljanje rezultata
+&Filter:
+Unesite filter sa džokerima.\n** = poklapa bilo koji znak bilo koji broj puta.\n* = poklapa bilo koji znak (osim \\) bilo koji broj puta.\n? = poklapa jedan znak.\nCelo ime datoteke se poklapa.\nUključite separator putanje za poklapanje punih putanja.\nregex: = Omogućava regularne izraze.
+Izostavi datoteke &i fascikle
+Poklapaj datoteke i fascikle sa ovim filterom.
+&Izostavi fascikle
+Poklapaj samo fascikle sa ovim filterom.
+Izostavi datote&ke
+Poklapaj samo datoteke sa ovim filterom.
+Ime fascikle
+Filter fascikle
+Ime datoteke
+Filter datoteke
+Filter datoteke i fascikle
+Da li ste sigurni da želite da obrišete sva izostavljanja rezultata?
+Sve datoteke, fascikle i filteri će biti uklonjeni sa liste izostavljanja rezultata.\n\nOva radnja se ne može poništiti.
+&Uredi...
+Ponovo &indeksiraj
+Ponovo skeniraj &sada
+Napre&dno
+&Niti
+(Koristi &podrazumevano)
+&Više niti
+Posebna nit &uređaja
+&Jedna nit
+&Ukloni
+&Dodaj...
+Dodaj &fasciklu...
+Dodaj fi&lter...
+Dodaj prilagođeno...
+{{NAME}} ({{FILENAME}})
+{{LABEL}} ({{PATH}})
+{{NAME}} (Prilagođeno)
+{{NAME}} (Van mreže)
+{{NAME}} ({{DEFAULT}})
+...
+Otvori uređivač liste.
+Ručno ponovno pokretanje
+Izađi iz Everything?
+Kliknite Da da izađete iz Everything.\nMolimo ponovo pokrenite Everything da bi radio kao standardni korisnik.
+{{NAME}} (Korisnički podrazumevano)
+{{CATEGORY}} | {{COMMAND}}
+{{PARENT}} | {{CATEGORY}} | {{COMMAND}}
+Nije moguće upisati u lokaciju baze podataka:\n\n{{PATH}}\n\nMolimo izaberite drugu lokaciju baze podataka.
+Prečice za izabranu komandu
+{{COMMAND}} ({{USE_IN}})
+Automatski uključi nove &fiksne volumene
+Everything će ponovo izgraditi bazu podataka da uključi novi fiksni volumen.
+Automatski uključi nove &uklonjive volumene
+Everything će ponovo izgraditi bazu podataka da uključi novi uklonjivi volumen.
+Automatski &ukloni vanmrežne volumene
+Automatski ukloni uključene volumene iz indeksa kada postanu van mreže.
+&Lokalni FAT/FAT32/exFAT volumeni:
+&Ukloni
+Ukloni izabrani vanmrežni FAT volumen sa liste.
+Ponovo skeniraj &sada
+Ponovo skeniraj izabrani FAT volumen sada.
+Ponovo skeniraj &sve sada
+Ponovo skeniraj sve FAT volumene sada.
+&Uključi u bazu podataka
+Uključi ovaj volumen u Everything bazu podataka.\nAko nije označeno, Everything neće automatski uključiti ovaj volumen.
+Uključi &samo:
+Lista fascikli na ovom volumenu za uključivanje, razdvojenih tačka-zarezom (;).\nPrazno = Uključi sve fascikle.\nPrimer: C:\\Windows;C:\\Program Files
+Pokušaj &praćenja promena
+Pokušaj da prati promene na ovom FAT volumenu.\nVišestruke promene koje se dese u kratkom vremenskom periodu mogu biti propuštene.
+Veličina &bafera:
+Veličina bafera za čuvanje promena na ovom FAT volumenu.\nPromene će biti propuštene ako Everything ne može dovoljno brzo da obradi ovaj bafer.\n1 KB = 1024 bajta.
+Ponovo skeniraj kada je &bafer pun
+Ponovo skeniraj ceo FAT volumen ako je bafer promena pun.
+Ponovo &skeniraj
+Ponovo skeniraj ovaj FAT volumen u određeno vreme određenog dana.
+Navedite dan za ponovno skeniranje.
+u
+Navedite vreme dana za ponovno skeniranje.
+Ponovo skeniraj &svakih
+Ponovo skeniraj ovaj FAT volumen periodično u određenom vremenskom intervalu.
+Navedite značenje vrednosti intervala ponovnog skeniranja u minutima ili satima.
+Navedite vrednost intervala ponovnog skeniranja.
+Nikad ne &skeniraj ponovo
+Nikad ne skeniraj ponovo ovaj FAT volumen, kliknite na "Ponovo skeniraj sada" za ručno skeniranje.
+Podešavanja za {{NAME}}
+Podešavanja za izabrani lokalni FAT volumen
+Automatski uključi nove mapirane mrežne diskove
+Everything će ponovo izgraditi bazu podataka da uključi novi mrežni disk.
+Automatski ukloni vanmrežne mapirane mrežne diskove
+Automatski ukloni mrežne diskove iz indeksa kada postanu van mreže.
+Mapirani mrežni &diskovi:
+&Ukloni
+Ukloni izabrani vanmrežni mrežni disk sa liste.
+Ponovo skeniraj &sada
+Ponovo skeniraj izabrani mrežni disk sada.
+Ponovo skeniraj &sve sada
+Ponovo skeniraj sve mrežne diskove sada.
+&Uključi u bazu podataka
+Uključi ovaj mrežni disk u Everything bazu podataka.
+Uključi &samo:
+Lista fascikli na ovom mrežnom disku za uključivanje, razdvojenih tačka-zarezom.\nPrazno = Uključi sve fascikle.\nPrimer: C:\\Windows;C:\\Program Files
+Pokušaj &praćenja promena
+Pokušaj da prati promene na ovom mrežnom disku.\nVišestruke promene koje se dese u kratkom vremenskom periodu mogu biti propuštene.
+Veličina &bafera:
+Veličina bafera za čuvanje promena na ovom mrežnom disku.\nPromene će biti propuštene ako Everything ne može dovoljno brzo da obradi ovaj bafer.\n1 KB = 1024 bajta.
+Ponovo skeniraj kada je &bafer pun
+Ponovo skeniraj ceo mrežni disk ako je bafer promena pun.
+&Brzo ponovno skeniranje
+Skeniraj ponovo samo fascikle koje su izmenjene od poslednjeg skeniranja.\nCiljna deljena fascikla na serveru MORA biti na NTFS volumenu ili kompatibilnom volumenu.\nZahteva indeksiranje datuma izmene.
+Ponovo &skeniraj
+Ponovo skeniraj ovaj mrežni disk u određeno vreme određenog dana.
+Navedite dan za ponovno skeniranje.
+u
+Navedite vreme dana za ponovno skeniranje.
+Ponovo skeniraj &svakih
+Ponovo skeniraj ovaj mrežni disk periodično u određenom vremenskom intervalu.
+Navedite značenje vrednosti intervala ponovnog skeniranja u minutima ili satima.
+Navedite vrednost intervala ponovnog skeniranja.
+Nikad ne &skeniraj ponovo
+Nikad ne skeniraj ponovo ovaj mrežni disk, kliknite na "Ponovo skeniraj sada" za ručno skeniranje.
+Podešavanja za {{NAME}}
+Podešavanja za izabrani mrežni disk
+Dodaj prilagođeno...
+Dodaj virtuelnu fasciklu ili putanju sa promenljivom okruženja.
+&Indeksiraj podfascikle
+Rekurzivno indeksiraj podfascikle.
+Brzo ponovno &skeniranje
+Skeniraj ponovo samo fascikle koje su izmenjene od poslednjeg skeniranja.\nFAT volumeni nisu podržani.\nZahteva indeksiranje datuma izmene.
+Dodaj fasciklu
+Dodati NTFS fasciklu?
+Ova fascikla je već indeksirana pod NTFS karticom.
+Skeniranje: {{PATH}}
+Dodaj prilagođenu putanju
+Uredi prilagođenu putanju
+&Putanja:
+Puna putanja, na primer:\nD:\\\n\\\\Server\nKontrolna tabla\nftp://server/share\n%TEMP%
+&Pretraži...
+Potraži fasciklu.
+Udaljeni Everything inde&ksi:
+&Dodaj...
+Dodaj udaljeni Everything indeks.
+&Ukloni
+Ukloni izabrani udaljeni Everything indeks.
+&Lozinka:
+Postavi lozinku za prijavu.\nLozinka razlikuje velika i mala slova.
+&Uključi samo:
+Lista fascikli za uključivanje.\nUključene fascikle mogu biti mapirane na drugu putanju.\nNa primer, mapiraj D:\\media na \\\\server\\media\nOstavi prazno za indeksiranje svih datoteka i fascikli.
+Dodaj &fasciklu...
+Dodaj fasciklu za uključivanje.\nOpciono premapiraj fasciklu na novu putanju.
+&Uredi...
+Uredi izabrano uključivanje fascikle.
+Ukloni
+Ukloni izabranu fasciklu sa liste uključivanja.
+&Prati promene
+Prati promene na udaljenom Everything indeksu.
+Podešavanja za {{NAME}}
+Podešavanja za izabrani udaljeni Everything indeks
+{{NAME}} (Prijava nije uspela)
+{{PATH}} ({{MOUNT}})
+Dodaj udaljeni Everything indeks
+Uredi udaljeni Everything indeks
+&Host:
+Host i port Everything servera.\nSintaksa: host:port\nhost: Ime hosta ili IP adresa.\nport: Port servera (opciono).\nPodrazumevani port je 14630
+&Korisničko ime:
+Korisničko ime za prijavu.
+&Lozinka:
+Lozinka za prijavu.\nLozinka razlikuje velika i mala slova.
+Nije moguće {{ACTION}} mrežni indeks
+urediti
+dodati
+Dodaj uključi samo
+Uredi uključi samo
+&Putanja:
+Putanja fascikle na serveru koja će biti uključena.\nNa primer: D:\\Media
+&Montiraj kao:
+Postavi Everything lokaciju montiranja za ovu putanju.\nOstavi prazno da se montira na istu lokaciju kao putanja.\nNa primer: \\\\Server\\Media
+&Svojstva
+&Dodaj...
+Dodaj svojstvo za indeksiranje.
+&Ukloni
+Ukloni izabrano svojstvo iz indeksa.
+Uključi &fascikle
+Indeksiraj izabrano svojstvo za fascikle.
+Uključi datote&ke
+Indeksiraj izabrano svojstvo za datoteke.
+Uključi &samo fascikle:
+Lista filtera sa džokerima razdvojenih tačka-zarezom za koje fascikle uključiti.\n** = poklapa bilo koji znak bilo koji broj puta.\n* = poklapa bilo koji znak osim \\ bilo koji broj puta.\nPodfascikle su uključene.\nUključite obrnutu kosu crtu (\\) za poklapanje punih putanja i imena datoteka. U suprotnom, poklapaj samo ime.\nPrazno = Uključi sve fascikle.\nregex: = Regularni izrazi.\nPrimer: C:\\Downloads;D:\\My Documents;E:\\
+&Isključi fascikle:
+Lista filtera sa džokerima razdvojenih tačka-zarezom za koje fascikle isključiti.\n** = poklapa bilo koji znak bilo koji broj puta.\n* = poklapa bilo koji znak osim \\ bilo koji broj puta.\nUključite obrnutu kosu crtu (\\) za poklapanje punih putanja i imena datoteka. U suprotnom, poklapaj samo ime.\nPrazno = Nijedna fascikla nije isključena.\nregex: = Regularni izrazi.\nPrimer: C:\\Windows;D:\\Temp;E:\\
+&Uključi samo datoteke:
+Lista filtera sa džokerima razdvojenih tačka-zarezom za koje datoteke uključiti.\n** = poklapa bilo koji znak bilo koji broj puta.\n* = poklapa bilo koji znak osim \\ bilo koji broj puta.\nUključite obrnutu kosu crtu (\\) za poklapanje punih putanja i imena datoteka. U suprotnom, poklapaj samo ime.\nPrazno = Uključi sve datoteke.\nregex: = Regularni izrazi.\nPrimer: *.jpg;*.png;D:\\**.gif
+Isključi &datoteke:
+Lista filtera sa džokerima razdvojenih tačka-zarezom za koje datoteke isključiti.\n** = poklapa bilo koji znak bilo koji broj puta.\n* = poklapa bilo koji znak osim \\ bilo koji broj puta.\nUključite obrnutu kosu crtu (\\) za poklapanje punih putanja i imena datoteka. U suprotnom, poklapaj samo ime.\nPrazno = Nijedna datoteka nije isključena.\nregex: = Regularni izrazi.\nPrimer: *.tmp;*.db;D:\\Images\\**(BAD)*.gif
+Isključi &nije indeksirano za sadržaj
+Isključi datoteke i fascikle sa atributom "nije indeksirano za sadržaj".
+Isključi &poziv pri pristupu podacima
+Isključi datoteke i fascikle sa atributom "poziv pri pristupu podacima".\nOmogućite da biste sprečili preuzimanje sadržaja iz oblaka.
+Maksimalna &veličina:
+Svojstva će biti ignorisana za datoteke veće od navedene.\n0 = Uključi sve.\n1 KB = 1024 bajta.\n1 MB = 1024 KB.\n1 GB = 1024 MB.
+Brzo &sortiranje
+Uključi/isključi brzo sortiranje za ovaj tip svojstva.\nKada je omogućeno, sortiranje po ovom svojstvu biće trenutno i trajno.
+Podešavanja za {{NAME}}
+Podešavanja za izabrano svojstvo
+Indeksiranje: {{FILENAME}}
+Nije moguće dodati svojstvo
+Svojstva imena i putanje se uvek indeksiraju.
+Veličina, datum kreiranja, datum izmene, datum pristupa i atributi mogu se indeksirati pod karticom Indeks.
+Indeksiraj &sadržaj datoteke
+Indeksiraj sadržaj datoteke za navedene datoteke.\nEverything će čuvati sadržaj u memoriji.\nZa najbolje performanse, molimo koristite filtere za isključivanje sadržaja da biste ograničili broj datoteka za indeksiranje sadržaja.
+Uključi &samo fascikle:
+Lista filtera sa džokerima razdvojenih tačka-zarezom za koje fascikle uključiti.\n** = poklapa bilo koji znak bilo koji broj puta.\n* = poklapa bilo koji znak osim \\ bilo koji broj puta.\nPodfascikle su uključene.\nUključite obrnutu kosu crtu (\\) za poklapanje punih putanja i imena datoteka. U suprotnom, poklapaj samo ime.\nPrazno = Uključi sve fascikle.\nregex: = Regularni izrazi.\nPrimer: C:\\Downloads;D:\\My Documents;E:\\
+&Isključi fascikle:
+Lista filtera sa džokerima razdvojenih tačka-zarezom za koje fascikle isključiti.\n** = poklapa bilo koji znak bilo koji broj puta.\n* = poklapa bilo koji znak osim \\ bilo koji broj puta.\nUključite obrnutu kosu crtu (\\) za poklapanje punih putanja i imena datoteka. U suprotnom, poklapaj samo ime.\nPrazno = Nijedna fascikla nije isključena.\nregex: = Regularni izrazi.\nPrimer: C:\\Windows;D:\\Temp;E:\\
+&Uključi samo datoteke:
+Lista filtera sa džokerima razdvojenih tačka-zarezom za koje datoteke uključiti.\n** = poklapa bilo koji znak bilo koji broj puta.\n* = poklapa bilo koji znak osim \\ bilo koji broj puta.\nUključite obrnutu kosu crtu (\\) za poklapanje punih putanja i imena datoteka. U suprotnom, poklapaj samo ime.\nPrazno = Uključi sve datoteke.\nregex: = Regularni izrazi.\nPrimer: *.docx;*.pdf;D:\\**.txt
+Isključi &datoteke:
+Lista filtera sa džokerima razdvojenih tačka-zarezom za koje datoteke isključiti.\n** = poklapa bilo koji znak bilo koji broj puta.\n* = poklapa bilo koji znak osim \\ bilo koji broj puta.\nUključite obrnutu kosu crtu (\\) za poklapanje punih putanja i imena datoteka. U suprotnom, poklapaj samo ime.\nPrazno = Nijedna datoteka nije isključena.\nregex: = Regularni izrazi.\nPrimer: *.tmp;*.db;D:\\Docs\\**(BAD)*.txt
+Isključi &nije indeksirano za sadržaj
+Isključi datoteke i fascikle sa atributom "nije indeksirano za sadržaj".
+Isključi &poziv pri pristupu podacima
+Isključi datoteke i fascikle sa atributom "poziv pri pristupu podacima".\nOmogućite da biste sprečili preuzimanje sadržaja iz oblaka.
+Maksimalna &veličina:
+Sadržaj će biti ignorisan za datoteke veće od navedene.\n0 = Uključi sve.\n1 KB = 1024 bajta.\n1 MB = 1024 KB.\n1 GB = 1024 MB.
+Tekst sadržaja se čuva u memoriji.
+Postavite filtere za isključivanje sadržaja za najbolje performanse.
+&Omogući dodatke
+Omogući ili onemogući učitavanje dodataka.\nZahteva ponovno pokretanje.
+&Dodaci:
+{{NAME}} ({{FILENAME}})
+&Ukloni
+Ukloni izabrani dodatak.\nZahteva ponovno pokretanje.
+&Opis:
+Autor:
+&Verzija:
+&Link:
+Omogući &dodatak
+Omogući ili onemogući izabrani dodatak.\nZahteva ponovno pokretanje.
+&Pronađi više dodataka...
+Otvori voidtools veb-stranicu dodataka u veb pregledaču.
+Podešavanja za {{NAME}}
+Podešavanja za izabrani dodatak
+(omogući za prikaz)
+Ukloni dodatak
+Da li ste sigurni da želite da uklonite sledeći dodatak?\n\n{{NAME}}\n\nDodatak će biti trajno obrisan.\nEverything će se ponovo pokrenuti da ukloni dodatak.
+Prikaži samo izmenjena &podešavanja
+Prikaži sva podešavanja ili samo izmenjena podešavanja.
+&Prikaži podešavanja koja sadrže:
+Pretraži podešavanja koja sadrže ovaj tekst.
+&tačno
+&netačno
+U&redi...
+&Resetuj
+Resetuj izabrano podešavanje na podrazumevanu vrednost.
+Ime
+Vrednost
+&Vrati podrazumevano
+Vrati sva podešavanja na ovoj stranici u podrazumevano stanje.
+Izaberi boju.
+Uključi/isključi
+&Kopiraj
+Vrednost za {{NAME}}
+Vrednost za izabrano podešavanje
+https://www.voidtools.com/everything/options/advanced/
+Dodaj NTFS volumen
+Uredi NTFS volumen
+Dodaj ReFS volumen
+Uredi ReFS volumen
+Dodaj FAT volumen
+Uredi FAT volumen
+Dodaj mrežni disk
+Uredi mrežni disk
+&UNC putanja:
+Putanja mrežnog deljenja.\nNa primer: \\\\server\\share
+&Ime volumena:
+Ime volumena ili ime datoteke slike.\nNa primer: \\\\?\\Volume{GUID}\nKliknite Izaberi... da odaberete postojeće ime volumena po slovu diska.
+&Putanja montiranja:
+Putanja montiranja u Everything indeksu.\nNa primer: C:
+&Koren:
+Korena fascikla za indeksiranje na ovom volumenu, relativno u odnosu na koren volumena.\nOstavi prazno za indeksiranje svih datoteka i fascikli.\nNa primer: Program Files\\Everything
+&Izaberi...
+&Pretraži...
+NTFS volumen već postoji.
+ReFS volumen već postoji.
+FAT volumen već postoji.
+Mrežni disk već postoji.
+Izaberi volumen
+&Volumeni:
+{{NAME}} ({{PATH}})
+Prikaži &napredna svojstva
+{{VALUE}} kbps
+{{VALUE}} kHz
+{{VALUE}} fps
+{{VALUE}} dpi
+{{VALUE}} m
+{{VALUE}} bcps
+{{VALUE}} step
+f/{{VALUE}}
+1/{{VALUE}} sek
+{{VALUE}} sek
+{{VALUE}} mm
+mm:ss
+hh:mm:ss
+d:hh:mm:ss
+{{WIDTH}} x {{HEIGHT}}
+Da
+Ne
+Preimenuj
+&Lokacija:
+&Novo ime:
+Unesite novo ime datoteke.
+&Pretpodešavanja
+Učitaj ili sačuvaj unapred definisanu operaciju.
+Poklapaj &dijakritike
+Poklapaj ili zanemari dijakritike u starom formatu.
+Zanemari &ekstenziju
+Zanemari ekstenziju za datoteke.\nStari format će biti ponovo generisan kada se ovo uključi/isključi.
+Ubaci izraz u stari format. (Ctrl+Space)
+Ubaci izraz u novi format. (Ctrl+Space)
+Sledeće ime datoteke je nevažeće ili predugačko:\n\n{{FILENAME}}\n\nMolimo izaberite drugo ime datoteke.
+{{NAME}}   Redni broj imena datoteke
+{{NAME}}   Ukupan broj imena datoteka
+{{NAME}}   Preuzmi deo putanje
+{{NAME}}   Preuzmi osnovno ime
+{{NAME}}   Preuzmi relativnu putanju od korena
+{{NAME}}   Pretvori u velika slova
+{{NAME}}   Pretvori u mala slova
+{{NAME}}   Pretvori u naslovna slova
+Ubaci svojstvo...
+Dodaj u pretpodešavanja...
+Organizuj pretpodešavanja...
+Ime datoteke je nevažeće ili predugačko.
+Ime datoteke ne može sadržati više od 255 karaktera.
+Ime datoteke ne može sadržati nijedan od sledećih znakova:\n\t \\ / : * ? " < > |
+Organizuj pretpodešavanja
+Ime
+Stari format
+Novi format
+&Novo
+Napravi novo pretpodešavanje.
+&Uredi...
+Uredi izabrano pretpodešavanje.
+Pomeri &gore
+Pomeri izabrano pretpodešavanje za jedno mesto nagore.\n(Alt + Strelica gore)
+&Pomeri dole
+Pomeri izabrano pretpodešavanje za jedno mesto nadole.\n(Alt + Strelica dole)
+&Obriši
+Obriši izabrano pretpodešavanje.
+&Uvezi
+Uvezi pretpodešavanja iz CSV datoteke.
+&Izvezi
+Izvezi pretpodešavanja u CSV datoteku.
+Isec&i
+&Kopiraj
+&Nalepi
+&Preimenuj
+Uvezi pretpodešavanja
+Izvezi pretpodešavanja
+Pretpodešavanja preimenovanja
+Uredi pretpodešavanje
+Novo pretpodešavanje
+&Ime:
+Opisno ime ovog pretpodešavanja.
+Stari &format:
+Novi for&mat:
+Poklapaj &velika i mala slova
+Poklapaj &dijakritike
+&Regularni izrazi
+Zanemari &ekstenziju
+Istorija pokretanja
+&Pretraga:
+&Otvori
+Otvori izabrane stavke
+Otvori &putanju
+Otvori lokaciju izabrane stavke.
+&Ukloni
+Ukloni izabrane stavke iz istorije pokretanja
+&Uvezi...
+Uvezi istoriju pokretanja iz CSV datoteke.
+&Izvezi...
+Izvezi istoriju pokretanja u CSV datoteku.
+Ukloni &sve
+Ukloni sve stavke iz istorije pokretanja
+Uvezi istoriju pokretanja
+Izvezi istoriju pokretanja
+Istorija pokretanja
+Ime
+Putanja
+Broj pokretanja
+Datum pokretanja
+&Kopiraj
+Pretraga
+Uredi slot liste datoteka...
+Uredi listu datoteka...
+Izaberi datoteku za uključivanje...
+Izaberi listu datoteka za uključivanje...
+Izaberi listu putanja...
+&Poništi
+Isec&i
+&Kopiraj
+&Nalepi
+Nalepi i idi
+&Obriši
+Izaberi &sve
+&Redosled čitanja zdesna nalevo
+Operator pretrage
+I\tspace\tI
+ILI\t|\tILI
+NE\t!\tNE
+Grupa\t< >\tGrupa
+Navodnici\t" "\tNavodnici
+Modifikator pretrage
+Poklapaj velika i mala slova\tcase:\tPoklapaj velika i mala slova
+Poklapaj dijakritike\tdiacritics:\tPoklapaj dijakritike
+Poklapaj cele reči\tww:\tPoklapaj cele reči
+Poklapaj putanju\tpath:\tPoklapaj putanju
+Poklapaj prefiks\tprefix:\tPoklapaj prefiks
+Poklapaj sufiks\tsuffix:\tPoklapaj sufiks
+Zanemari interpunkciju\tnopunc:\tZanemari interpunkciju
+Zanemari razmake\tnows:\tZanemari razmake
+Regularni izrazi\tregex:\tRegularni izrazi
+Funkcija pretrage
+Pretraga sadržaja\tcontent:\tPretraga sadržaja
+Locirano u...
+Datum izmene pre\tdm:<\tDatum izmene pre
+Datum izmene posle\tdm:>\tDatum izmene posle
+Veličina manja od\tsize:<\tVeličina manja od
+Veličina veća od\tsize:>\tVeličina veća od
+Pretraga svojstava...
+Istorija pretrage
+Otvori u novoj &kartici
+Otvori u &novom prozoru
+&Kopiraj
+Izaberi istoriju pretrage
+&Pretraga:
+Pretraga
+Broj pretraga
+Datum poslednje pretrage
+&Otvori
+Otvori u novoj &kartici
+Otvori u &novom prozoru
+&Kopiraj
+Postavi vreme datoteke
+Postavi datum kreiranja
+Prilagođeno:
+Bez &promene
+&Datum izmene
+Datum &pristupa
+&Sada
+Postavi datum izmene
+Prilagođeno:
+Bez &promene
+Datum kr&eiranja
+Datum &pristupa
+S&ada
+Postavi datum pristupa
+Prilagođeno:
+Bez promene
+Datum kr&eiranja
+Datum &izmene
+S&ada
+Unesite ISO 8601 datum:\nYYYY-MM-DDThh:mm:ss\nNajranije vreme se koristi za izostavljene informacije.\nNa primer: {{NOW}}\nKoristite $ime-svojstva: za pristup vrednostima svojstava iz trenutne datoteke.\nNa primer: $date-taken:
+Nije moguće postaviti vreme datoteke za:\n\n{{FILENAME}}\n\nGreška {{ERROR}}
+Datoteka je otvorena u drugom programu, a ime datoteke je nevažeće ili predugačko.
+Ime datoteke je nevažeće ili predugačko.
+Datoteka nije pronađena.
+Putanja nije pronađena.
+Datoteka već postoji.
+Pristup odbijen.
+Želite li da prepišete "{{FILENAME}}"?
+Želite li da preimenujete "{{OLD_FILENAME}}" u "{{NEW_FILENAME}}"?
+Već postoji datoteka sa istim imenom na ovoj lokaciji.
+Prepisivanje postojeće datoteke nije uspelo.
+Datoteka nije pronađena ili je ime datoteke nevažeće ili predugačko.
+Brisanje
+Ime datoteke je predugačko.\n\nDržite Shift tokom brisanja da biste trajno obrisali ovu datoteku ili fasciklu.
+Ime datoteke ima tačku na kraju (.)\n\nDržite Shift tokom brisanja da biste trajno obrisali ovu datoteku ili fasciklu.
+Da li ste sigurni da želite trajno da obrišete ovih {{COUNT}} stavki?
+Kopiranje
+Premeštanje
+Prepisati postojeću datoteku?
+Sledeća datoteka već postoji:\n\n{{NEW_FILENAME}}\n\nŽelite li da je zamenite sa:\n\n{{OLD_FILENAME}}
+Nije moguće {{ACTION}}:\n\n{{OLD_FILENAME}}\n\nu:\n\n{{NEW_FILENAME}}\n\nGreška {{ERROR}}
+Nije moguće {{ACTION}}:\n\n{{OLD_FILENAME}}\n\nu:\n\n{{NEW_FILENAME}}\n\nGreška {{ERROR}}: {{MESSAGE}}
+Nije moguće {{ACTION}}:\n\n{{FILENAME}}\n\nGreška {{ERROR}}: {{MESSAGE}}
+Nije moguće {{ACTION}}:\n\n{{FILENAME}}\n\nGreška {{ERROR}}
+Nije moguće {{ACTION}}\n\nGreška {{ERROR}}: {{MESSAGE}}
+kopira
+premesti
+preimenuj
+obriši
+trajno obriši
+Greška operacije sa datotekom: {{ERROR}}
+{{STEM}} ({{NUMBER}}){{EXTENSION}}
+IZOSTAVI
+Rezultati mogu biti izostavljeni.\nDvaput kliknite da onemogućite izostavljanje rezultata.\nAlt + dvostruki klik za uređivanje izostavljanja.
+PRIVR. IZOSTAVI
+Rezultati mogu biti privremeno izostavljeni.\nDvaput kliknite da obrišete privremeno izostavljene rezultate.
+DUPL
+JEDIN
+RAZLIČ
+!RAZLIČ
+PAUZIRANO
+ZAUSTAVLjENO
+{{ACTION}}:
+Indeksiranje svojstava
+Indeksiranje svojstava (PAUZIRANO)
+Indeksiranje
+Pretraga sadržaja
+Pretraga svojstava
+Pretraga svojstava
+Sortiranje
+Čitanje proširenih informacija datoteke
+Čekanje na Everything servis...
+Uvećanje: {{PERCENT}}%
+Izgradnja liste stavki...
+Indeksiranje otkazano.
+Otkaži indeksiranje
+Pauziraj indeksiranje svojstava
+Nastavi indeksiranje svojstava
+Otkaži pretragu sadržaja
+Otkaži pretragu svojstava
+Otkaži pretragu svojstava
+Otkaži sortiranje
+Otkaži čitanje proširenih informacija datoteke
+Otkaži ponovno skeniranje
+{{ACTION}}: {{PERCENT}}%
+{{ACTION}}: {{PERCENT}}%\n{{DETAIL}}
+KOREN
+   |   
+{{KEY}}: {{VALUE}}
+{{STATUS}} ({{JUMP_TO_LABEL}}: {{JUMP_TO_TEXT}})
+{{DB_STATUS}} {{STATUS}}
+Prikaži sve kartice
+Otvori novu karticu
+Zatvori karticu
+Zatvori &više kartica
+Zatvori kartice &levo
+Zatvori kartice d&esno
+Zatvori &ostale kartice
+Nova kartica
+{{COMMAND}} ({{KEY}})
+Uredi tabelu
+Dodaj stavku...
+Napravi novu stavku.
+&Uredi...
+Uredi izabranu stavku.
+Ukloni
+Ukloni izabrane stavke.
+&Uvezi...
+Uvezi stavke iz tekstualne datoteke.
+&Izvezi...
+Izvezi stavke u tekstualnu datoteku.
+&Ukloni sve
+Ukloni sve stavke.
+Uvezi tabelu
+Izvezi tabelu
+Isec&i
+&Kopiraj
+&Nalepi
+Nova stavka
+Uredi stavku
+&Pokušaj ponovo
+&Preskoči
+Preskoči &sve
+&Da
+&Ne
+&Sačekaj
+&Prekini
+Idi unazad na prethodnu pretragu
+Idi napred na sledeću pretragu
+&Sledeće
+&Nazad
+Izaberite jezik
+Licencni ugovor
+Slažem &se
+Lokacija instalacije
+Opcije instalacije
+Opcije instalacije
+&Instaliraj
+&Završi
+Instaliranje
+Instalacija završena
+Deinstaliraj
+Deinstalacija
+Deinstaliranje
+Deinstalacija završena
+Izaberite akciju sa podešavanjima
+Izvezi podešavanja
+&Izvezi
+Izvoz završen
+Uvezi podešavanja
+&Uvezi
+Uvoz završen
+Resetuj podešavanja
+&Resetuj
+Resetovanje završeno
+Da li ste sigurni?\n\nTrenutna podešavanja će biti izgubljena.
+&Dodaj
+Dodaj dodatak
+Everything {{VERSION}} podešavanje
+Everything {{VERSION}} podešavanja
+Nije moguće dodati dodatak\n\nGreška {{ERROR}}
+Nije moguće pokrenuti komandu za dodavanje dodatka:\n\n{{COMMAND}}\n\nGreška {{ERROR}}
+Jezik:
+Licencni ugovor:
+Fascikla za &instalaciju:
+&Pretraži...
+Instalacija će zahtevati najmanje {{SIZE_IN_MB}} MB slobodnog prostora na disku.
+Lokacija podešavanja i podataka
+%&APPDATA%\\Everything
+&Fascikla za instalaciju
+Molimo proverite da Everything ima dozvolu za upis u fasciklu za instalaciju pre omogućavanja.
+{{NAME}} (preporučeno)
+NTFS indeksiranje
+Instaliraj Everything &servis
+Indeksiraj i prati NTFS volumene iz servisa dok glavni program radi kao standardni korisnik.
+Pokreni proces indeksiranja kao administ&rator
+Pokreni zaseban proces za indeksiranje i praćenje NTFS volumena.
+&Pokreni kao administrator
+&Ručna konfiguracija
+Podesite NTFS indeksiranje kasnije pod Alatke -> Opcije -> NTFS.
+Automatski indeksiraj &NTFS volumene
+Automatski indeksiraj FAT &volumene
+Pokreni "Everything" pri pokretanju sistema za trenutnog korisnika.
+Dodaj "Pretraži Everything..." u kontekstni meni fascikle za trenutnog korisnika.
+Napravi prečicu u Start meniju za sve korisnike.
+Napravi prečicu na radnoj površini za trenutnog korisnika.
+Napravi prečicu za brzo pokretanje na traci zadataka za trenutnog korisnika.
+Otvori "Everything" iz es: URL adresa za trenutnog korisnika.
+Poveži EFU datoteke (Everything liste datoteka) sa "Everything" za trenutnog korisnika.
+Pokretanje instalacione &skripte:
+Everything je instaliran.
+&Pokreni Everything
+Deinstaliraj Everything &sa:
+Pokretanje skripte za deinstalaciju:
+Everything je deinstaliran.
+&Izvezi podešavanja
+&Uvezi podešavanja
+&Resetuj podešavanja
+Istorija pretrage, istorija pokretanja, filteri i markeri nisu uključeni u podešavanja.
+&Pretraži...
+Izvezi &datoteku:
+Everything je uspešno izvezao vaša podešavanja.
+&Pretraži...
+Uvezi &datoteku:
+Everything je uspešno uvezao vaša podešavanja.
+&Ponovo pokreni Everything
+Everything će resetovati vaša podešavanja na podrazumevane vrednosti
+Everything je resetovao vaša podešavanja
+Ime:
+Opis:
+Autor:
+Verzija:
+Link:
+&Ponovo pokreni Everything
+{{NAME}} ({{FILENAME}})
+Podešavanje
+Podešavanje
+Nije moguće pokrenuti administratorsku komandu.\n\nGreška {{ERROR}}
+Nije moguće pokrenuti korisničku komandu.\n\nGreška {{ERROR}}
+Izaberite fasciklu za instalaciju Everything
+Uvezi i izvezi podešavanja
+Podešavanje dodatka
+Nije moguće čitati iz:\n\n{{FILENAME}}\n\nGreška {{ERROR}}
+KiB
+MiB
+GiB
+TiB
+PiB
+kB
+MB
+GB
+TB
+PB
+Nije moguće povezati se sa mrežnim indeksom. Greška {{ERROR}}
+Nije moguće rezolvirati host mrežnog indeksa. Greška {{ERROR}}
+Neispravno korisničko ime ili lozinka.
+Dostignut vrh rezultata, nastavljeno od dna.
+Dostignut kraj rezultata, nastavljeno od vrha.
+Nije pronađena izabrana stavka.
+Izaberi listu datoteka
+Izaberi tekstualnu datoteku
+Ponovo učitati konfiguracionu datoteku?
+{{FILENAME}}\n\nEverything konfiguraciona datoteka je izmenjena van Everything-a.\nŽelite li ponovo da učitate izmenjenu konfiguracionu datoteku?\n\nEverything će se ponovo pokrenuti da bi ponovo učitao izmenjenu konfiguracionu datoteku.
+Da li ste sigurni da želite da obrišete celu istoriju nedavnih lista datoteka?\n\nOva radnja se ne može poništiti.
+{{TITLE}} (i 1 druga kartica)
+{{TITLE}} (i {{NUMBER}} drugih kartica)
+{{NAME}} ({{CANONICAL_NAME}})
+Migracija...
+Učitavanje .metadata.efu...
+Učitavanje izostavljanja rezultata...
+Everything baza podataka je oštećena. Kliknite U redu za izlaz. Ponovo pokrenite Everything da biste ponovo izgradili bazu. Greška {{MESSAGE}}
+Povezivanje sa {{HOST}}...
+Izgradnja liste indeksa...
+Izgradnja hijerarhije fascikli...
+Prekinuti postojeću Everything instancu?
+Everything se još uvek gasi.\nMožda će potrajati nekoliko sekundi da se završi.
+Vreme je isteklo dok se čekalo da se Everything.exe zatvori.
+Nije moguće alocirati {{SIZE}} bajtova
+Podfascikle i datoteke
+Izvezi samo izbor
+{{LABEL}} ({{PATH}})
+{{NAME}} ({{PATH}})
+Pruža usluge NTFS indeksiranja i USN dnevnika Everything klijentu za pretragu.
+{{FILE}}({{LINE}}): {{FUNCTION}}(): Fatalna greška: {{MESSAGE}}
+{{KEY}} ({{USE_IN}})
+...
+INI datoteke
+https://www.voidtools.com/everything/beta-update.ini
+{{TITLE}} [Administrator]
+{{TITLE}} [Samo za čitanje]
+{{TITLE}} [Bezbedni režim]
+$s?{$s - }$a?{$a - }$d?{$d - }$f?{$f - }$t$i?{ ($i)}
+Omogući Everything Server
+Omogući ili onemogući Everything Server.
+&Veži za interfejse:
+Osluškuj nove konekcije na navedenoj listi interfejsa razdvojenih tačka-zarezom.\nPrazno = Osluškuj na svim interfejsima.
+&Port:
+Broj porta Everything servera
+&Korisnički nalozi:
+Lista korisničkih naloga.\nKlijenti moraju da se prijave sa akreditivima jednog od ovih korisničkih naloga.
+&Dodaj...
+Napravi novi korisnički nalog sa specifičnim pristupom datotekama.
+&Ukloni
+Ukloni izabrani korisnički nalog.
+Podešavanja za izabrani korisnički nalog
+&Lozinka:
+Postavi lozinku za izabrani korisnički nalog.
+&Uključi samo:
+Lista putanja za uključivanje (i opciono premapiranje)\nPrazno = uključi sve.
+Dodaj &fasciklu...
+Napravi novo uključi samo i opciono premapiranje.
+&Uredi...
+Uredi izabrano uključi samo.
+Ukloni
+Ukloni izabrano uključi samo.
+Omogući dnevnik indeksa?
+Dnevnik indeksa je neophodan da bi klijentski indeksi ostali ažurni.
+Povećati veličinu dnevnika indeksa na {{SIZE_IN_MB}} MB?
+Preporučuje se veličina dnevnika indeksa od najmanje {{SIZE_IN_MB}} MB.
+Onemogućiti automatsko uključivanje novih volumena?
+Onemogućite da biste sprečili da klijenti imaju neželjeni pristup novim volumenima.
+Nije moguće pokrenuti Everything Server
+(prazno)
+{{PATH}} ({{MOUNT}})
+Nelicencirano
+Licencirano za: {{NAME}}
+Važi do: {{DATE}}
+Licenca istekla: {{DATE}}
+Registruj...
+Unesite informacije o licenci.
+Promeni...
+Obnovi...
+Dodaj korisnika
+Uredi korisnika
+Ime:
+Korisničko ime kome se daje pristup.\nMože biti prazno.
+Dodaj uključi samo
+Uredi uključi samo
+&Putanja:
+Lokalna putanja indeksirane fascikle za uključivanje.\nNa primer: D:\\Media
+Premapiraj &na:
+Premapiraj lokalnu putanju na ovu novu udaljenu lokaciju.\nNa primer: \\\\Server\\Media\nOstavi prazno za bez premapiranja.
+Registracija licence Everything Server-a
+&Organizacija:
+Unesite naziv kompanije, preduzeća ili neprofitne organizacije.
+&Ključ:
+Unesite licencni ključ.
+Kupi sajt licencu
+Otvorite voidtools sajt za kupovinu Everything Server Site licence.
+Prikaži prečicu u Start meniju.\nNeoznačeno = nije instalirano.\nOznačeno = instalirano.\nNeodređeno = delimično instalirano.
+Prikaži prečicu na radnoj površini.\nNeoznačeno = nije instalirano.\nOznačeno = instalirano.\nNeodređeno = delimično instalirano.
+{{NAME}} (Nelicencirano)
+Automatski uključi fiksne NTFS volumene u svoj indeks.
+Automatski uključi fiksne FAT volumene u svoj indeks.
+Kopirati podešavanja i podatke Everything 1.5a
+Označite polje ako prvi put nadograđujete sa Everything 1.5a.

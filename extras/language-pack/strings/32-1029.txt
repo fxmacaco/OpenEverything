@@ -1,0 +1,3777 @@
+1029	Čeština	0	1639
+Everything
+Verze %s
+Copyright © 2026 voidtools
+David Carpenter
+OK
+O aplikaci %s
+Opravdu chcete seřadit %d položek?\nShromáždění a seřazení dat může trvat několik minut.
+Potvrdit řazení
+Nelze vytvořit deník USN ve svazku \\\\.\\%c:
+Vytvořit deník USN
+Nelze odstranit deník USN v oddílu \\\\.\\%c:
+Odstranit deník USN
+Nelze otevřít svazek \\\\.\\%c:
+Otevřít deník USN
+Na serveru ETP/FTP byly provedeny změny\nChcete restartovat ETP/FTP server?
+Restartovat server ETP/FTP?
+Načítání databáze...
+Aktualizace databáze...
+Dotaz do databáze...
+Nelze načíst vytvořenou databázi: %s
+Cesta k databázi neexistuje
+Soubor databáze neexistuje
+Nelze otevřít soubor databáze pro čtení
+Databázový stream nelze komprimovat
+Databáze není platná databáze aplikace Everything
+Nepodporovaná verze databáze %08x
+Nelze načíst soubor databáze
+Databáze je zastaralá
+Databáze je poškozena
+Odstraňování deníku USN...
+Vytváření databáze...
+Dotazování deníku změn USN v %s (%c:)
+Vytváření deníku změn USN v %s (%c:)
+Prohledávání %s (%c:)
+Přidělování indexů složek...
+Řazení indexů referenčních čísel složek...
+Převod referenčních čísel nadřazených složek na ukazatele složek...
+Odebírání oddělených složek...
+Hledání vyloučených složek...
+Opětovné sestavení indexů složek...
+Řazení názvů složek...
+Nastavení posunů názvů složek...
+Přidělování indexů souborů...
+Převod referenčních čísel souborů na ukazatele složek...
+Odebírání oddělených souborů...
+Řazení názvů souborů...
+Výpočet dekódované velikosti...
+Ukládání na disk...
+Seznam souborů nenalezen
+Nepodařilo se otevřít seznam souborů
+Nepodařilo se dekomprimovat kompresní datový proud seznamu souborů
+Nepodařilo se otevřít svazek \\\\.\\%c: pro čtení
+Nepodařilo se otevřít pro čtení %c:\\
+Nepodařilo se zadat dotaz nebo vytvořit deník USN v \\\\.\\%c
+Nepodařilo se získat informace o svazku %c:\\
+Umístění databáze %s neexistuje
+Nepodařilo se vytvořit soubor Everything.db.tmp pro zápis v %s
+Zápis do souboru Everything.db.tmp v %s se nezdařil
+Databázi se nepodařilo komprimovat
+Nepodařilo se nahradit soubor Everything.db souborem Everything.db.tmp v %s
+Ukládání na disk...
+Řazení...
+Připojování k serveru EPT...
+Spouštění Winsock...
+Připojit k serveru ETP
+Nepodařilo se připojit k %s.\n%s
+Spuštění Winsock se nezdařilo.
+Načítání názvu hostitele...
+Nepodařilo se načíst název místního hostitele.
+Vytváření soketu...
+Vytvoření soketu se nezdařilo.
+Vyhledávání %s...
+Vyhledání hostitele se nezdařilo.
+Hostitel nebyl nalezen.
+Připojení bylo odmítnuto.
+Připojování k %s...
+Připojení se nezdařilo.
+Připojeno k %s, čeká se na odezvu...
+Připojení bylo resetováno serverem.
+Požadavek na název počítače...
+Čeká se na odezvu...
+Požadavek na název počítače selhal.
+Odesílání uživatelského jména...
+Neplatné uživatelské jméno.
+Odesílání hesla...
+Neplatné heslo.
+Odesílání dotazu...
+Dotaz na server ETP
+Nepodařilo se zadat dotaz serveru ETP %s.\n%s
+Vytváření vlákna...
+Zkontrolovat aktualizace
+Nepodařilo se zkontrolovat aktualizace: %s
+Vytvoření vlákna se nezdařilo.
+Odesílání požadavku na verzi...
+Odesílání požadavku na verzi selhalo.
+Přijetí verze se nezdařilo.
+Informace o nejnovější verzi nebyla nalezena.
+Hledání Everything
+Hledat
+Celková velikost
+ \tVolné místo
+Název
+Cesta
+Velikost
+Datum změny
+Neautorizováno
+Chyba
+Nenalezeno
+Byly provedeny změny HTTP serveru\nChcete restartovat HTTP server?
+Restartovat HTTP server?
+Místní disk
+Vyměnitelný disk
+Textové soubory
+Všechny soubory
+KB
+&Nové okno hledání
+Spustit server &HTTP
+Spustit server &ETP/FTP
+&Připojit k serveru ETP...
+&Možnosti...
+&Konec
+&Soubor
+&Upravit
+&Hledat
+Nás&troje
+&Nápověda
+&Kopírovat sem
+&Přesunout sem
+Vy&tvořit zástupce
+Storno
+1 vybraná položka
+%s vybraných položek
+1 položka
+%s položek
+Přejít na
+&Nové okno hledání
+&Zavřít
+&Vyjmout
+&Kopírovat
+V&ložit
+Vybr&at vše
+&Invertovat výběr
+Velikost &písma
+Z&většit
+Z&menšit
+Výcho&zí
+Rozlišovat vel&ikost písmen
+Pouze &celá slova
+Shoda v c&estě
+Re&gulární výraz
+Spustit &HTTP Server
+Spustit server &ETP/FTP
+&Připojit k serveru ETP...
+&Odpojit ze serveru ETP
+&Možnosti...
+&Nápověda Everything
+&Webová stránka
+Zkontrolovat akt&ualizace...
+&O aplikaci Everything...
+Datum změny
+Datum vytvoření
+Poslední přístup
+Atributy
+Kopírovat &cestu do schránky
+&Kopírovat celý název do schránky
+Prozkoumat cestu
+Prozkoumat
+Otevřít &cestu
+Ot&evřít
+Opravdu chcete otevřít %d souborů?
+Potvrzení otevření 
+Možnosti Everything
+Storno
+Použít
+Obecné
+Zobrazení
+NTFS
+Server ETP/FTP
+Server HTTP
+Žádný
+%s\n(%s výchozí)
+Zapnuto
+Vypnuto
+Prázdné
+&Jazyk:
+Nastavení jazyka uživatelského rozhraní aplikace Everything.\nVyžaduje restartování aplikace.
+Výchozí nastavení
+Při spuštění zkontrolovat akt&ualizace
+Zobrazí upozornění, pokud je dostupná aktualizace na %s.
+Spustit na &pozadí
+Trvale spuštěno na pozadí, deaktivace políčka ukončí aplikaci Everything, pokud není otevřeno vyhledávací okno.
+Spustit &Everything při spuštění systému
+Automaticky spustí aplikaci Everything po přihlášení k systému Windows.\nPokud nedojde ke spuštění, ujistěte se, že je vypnuta volba "Spustit jako správce".
+Zobrazit &kontextovou nabídku u složek
+Přidá položku "Hledání Everything..." do kontextové nabídky u složek.
+Zástupce v &nabídce Start
+Vytvoří zástupce v nabídce Start.
+Zástupce na p&loše
+Vytvoří zástupce na ploše.
+Zástupce v panelu Sna&dné spuštění
+Vytvoří zástupce v panelu Snadné spuštění.
+Za&hrnout cestu pokud řetězec obsahuje oddělovač cesty
+Zahrne do hledání úplnou cestu souborů a složek, pokud hledaný řetězec obsahuje zpětné lomítko (\\).
+Nové okno hledání po &každém spuštění
+Vytvoří nové nebo zobrazí existující okno hledání po každém spuštění aplikace Everything.
+Povolit spuštění více &instancí
+Povolí spuštění více instancí programu Everything.
+&Uvolnit databázi z paměti při neaktivitě
+Databáze bude načtena při otevření okna aplikace Everything. Aktualizace databáze po načtení může chvíli trvat. Sledování změn bude probíhat pouze po načtení databáze.
+&Potvrdit rozsáhlé řazení
+Zobrazí potvrzovací dialogové okno před spuštěním rozsáhlého řazení.
+Modifikační klávesa zkratky pro &nové okno:
+Klávesová zkratka pro vytvoření nového okna, vytvořená kombinací modifikační a další klávesy. Modifikační klávesa může být: \nKlávesa Windows\nCtrl\nAlt\nShift
+&Klávesová zkratka pro nové okno:
+Kód virtuální klávesy klávesové zkratky.
+Nečinný
+Nízká
+Nižší než normální
+Normální
+Vyšší než normální
+Vysoká
+Reálný čas
+Akt&ualizovat zobrazení ihned po posouvání
+Aktualizuje zobrazení ihned po posunu v okně hledání. Po zapnutí je posouvání seznamu plynulejší s negativním dopadem na rychlost posouvání. S vypnutou volbou je posouvání rychlejší.
+Automatické posouvání seznamu při výběru &myší
+Automaticky posouvá seznam při výběru, když je ukazatel myši přetažen mimo okno seznamu. Při vypnutí je seznam posouván pouze po přetažení a dalším pohybu ukazatele.
+Zobrazi&t nápovědné texty
+Zobrazí tyto nápovědné texty.
+Zvýraznit řádek pod ukazatelem &myši
+Zvýrazní řádek nad kterým je ukazatel myši.
+Zvýraznit &hledaný řetezec
+Zobrazí nalezené řetezce tučným písmem.
+Zo&brazit vybranou položku ve stavovém řádku
+Zobrazí podrobnosti k vybranému souboru nebo složce ve stavovém řádku.
+Priorita načítání &ikon:
+Priorita vlákna pro načítání ikon.
+Maximální veliko&st mezipaměti ikon:
+Maximální velikost mezipaměti indexů ikon, v kilobytech. 0 = bez omezení.
+Priorita načítání rozšířených i&nformací:
+Priorita vlákna pro načítání rozšířených informací.
+Maximální veliko&st mezipaměti rozšířených informací:
+Maximální velikost mezipaměti rozšířených informací, v kilobytech. 0 = bez omezení.
+Umístění &databáze:
+Zadejte umístění souboru databáze.\nPonechejte toto pole prázdné pro uložení souboru databáze do výchozího umístění pro místní data aplikací.\n
+Vyhledat složku s databází.
+Místní s&vazky NTFS:
+Vyberte svazek pro úpravu nastavení.
+Povolit deník &USN
+Přepnout použití deníku USN (Update Sequence Number) na tomto svazku.
+Maximální veliko&st:
+Maximální velikost deníku změn USN v kilobytech.
+Rozdíl &alokace:
+Velikost přidělené paměti v kilobytech, která je přidána na konec a odebrána ze začátku deníku změn USN.
+&Zahrnout do databáze
+Zahrnout tento svazek do databáze Everything.
+Sledovat z&měny
+Sleduje změny názvů souborů v tomto svazku.
+Nastavení pro vybraný svazek NTFS
+Nastavení pro %s
+Vyberte složku pro uložení databáze:
+Naslouchání na &portu:
+Naslouchání pro nová připojení na zadaném portu.
+&Heslo:
+Heslo serveru ETP/FTP.\nPrázdné = heslo ignorováno.
+Brána firewall serveru &ETP/FTP:
+Brána firewall serveru ETP/FTP.\nPokud je nastaveno a server ETP/FTP zahájí pasivní režim přenosu, je použit hostitel:port pro naslouchání datového připojení.\n(Prázdné = aktivní)
+Port firewallu serveru &ETP/FTP:
+Port firewallu serveru ETP/FTP.\nPokud nejsou nastaveny údaje serveru ETP/FTP, je volba ignorována.\n
+Povol&it protokolování
+Protokolovat všechna připojení, požadavky a odpovědi serveru ETP/FTP.
+Soubor protoko&lu:
+Nastavení názvu souboru protokolu serveru ETP/FTP.\nPrázdné = protokol \\Logs\\ETP_Server_Log.txt ve výchozím umístění pro data aplikací.
+Spustit server ETP/FTP při spuštění aplikace
+Spustí server ETP/FTP při spuštění aplikace Everything.\n
+Vybrat soubor protokolu serveru ETP/FTP.
+Maximální velikost souboru protokolu serveru ETP v kilobytech. (0 = neomezená)
+Velikost přidělené paměti v kilobytech, která je přidána na konec a odebrána ze začátku souboru protokolu serveru ETP/FTP.\n
+Vybrat soubor protokolu serveru ETP/FTP
+Naslouchání na &portu:
+Naslouchání pro nová připojení na zadaném portu.
+&Uživatelské jméno:
+Uživatelské jméno pro ověření základního přístupu.\nPrázdné = uživatelské jméno ignorováno.
+&Heslo:
+Heslo pro ověření základního přístupu.\nPrázdné = heslo ignorováno.
+Povol&it protokolování
+Protokolovat všechny požadavky a odpovědi serveru HTTP.
+Soubor protoko&lu:
+Nastavení názvu souboru protokolu serveru HTTP.\nPrázdné = protokol \\Logs\\HTTP_Server_Log.txt ve výchozím umístění pro data aplikací.
+Spustit server HTTP při spuštění aplikace
+Spustí server HTTP při spuštění aplikace Everything.
+Vybrat soubor protokolu serveru HTTP.
+Maximální velikost souboru protokolu serveru HTTP v kilobytech. (0 = neomezená)
+Velikost přidělené paměti v kilobytech, která je přidána na konec a odebrána ze začátku souboru protokolu serveru HTTP.
+Vybrat soubor protokolu serveru HTTP
+Změna jazyka
+Změna jazyka se projeví po restartování aplikace Everything.
+Je dostupná verze %d.%d.%d.%d aplikace Everything.\n\n%s\n\nChcete otevřít stránku pro stahování?
+Je dostupná verze %d.%d.%d.%d.\n\nChcete zahájit stahování?
+Aplikace Everything je aktuální!
+Obsahuje příkazy pro práci s aplikací Everything.
+Obsahuje příkazy pro úpravu výsledků hledání.
+Obsahuje přepínače hledání.
+Obsahuje příkazy nástrojů.
+Obsahuje příkazy nápovědy.
+Zobrazí témata nápovědy na webové stránce aplikace Everything.
+Vybere veškerý text.
+Vybere všechny položky.
+Invertuje výběr položek.
+Vyjme vybraný text a zkopíruje ho do schránky.
+Zkopíruje vybraný text do schránky.
+Otevře nové okno hledání.
+Zavře aktuální okno.
+Přepíná režim rozlišování malých a velkých písmen při hledání.
+Přepíná režim rozpoznávání celých slov nebo jen částí.
+Přepíná režim hledání shody v názvech souborů nebo v názvech souborů a plných cestách.
+Zobrací informace o aplikaci, číslo verze a autorská práva.
+Vyjme vybrané položky a zkopíruje je do schránky.
+Zkopíruje vybrané položky do schránky.
+Vloží zkopírované nebo vyjmuté položky ze schránky do vybraného umístění.
+Vytvoří zástupce položkám zkopírovaným nebo vloženým ze schránky do vybraného umístění.
+Odpojení od serveru ETP.
+Vloží zkopírovaný nebo vyjmutý text ze schránky do vybraného umístění.
+Upravení možností.
+Spustí server ETP/FTP, který umožní vzdáleným uživatelům hledání a přístup k místním složkám a souborům přes klienta ETP/FTP.
+Připojení k serveru ETP, který umožní hledání a přístup k hostitelovým složkám a souborům.
+Spustí server HTTP, který umožní vzdáleným uživatelům hledání a přístup k místním složkám a souborům přes webový prohlížeč.
+Připojí se k webové stránce aplikace Everything a zkontroluje aktualizace produktu.
+Otevře webovou stránku aplikace Everything v prohlížeči.
+Přepíná režim hledání pomocí regulárních výrazů.
+Zvětší velikost písma a ikon.
+Zmenší velikost písma a ikon.
+Obnoví výchozí velikost písma a ikon.
+Otevře stránku stahování s jazykovými balíčky.
+Ho&stitel:
+&Port:
+&Uživatelské jméno:
+&Heslo:
+Odkazy FTP:
+Vyloučit
+Seznam cest
+Seznam cest.
+&Zkontrolovat médium
+Zkontroluje přítomnost média v jednotce.
+Vybrat složku pro vyloučení
+Odebrat složku
+Odebere vybranou složku ze seznamu vyloučených.
+Přidat složku
+Přidá vybranou složku do seznamu vyloučených.
+Přípona
+Typ
+Povolit stahování sou&borů přes HTTP
+Povolí stahování souborů klientům HTTP.
+Po&volit stahování souborů
+Povolí stahování souborů vzdáleným klientům ETP/FTP.
+Hledání vyloučených souborů...
+Opětovné sestavení indexů souborů...
+E&xportovat...
+Připraven
+&Uživatelské jméno:
+Uživatelské jméno serveru ETP/FTP.\nPrázdné = uživatelské jméno ignorováno.
+!Vytvořil\nDavid Carpenter\n\n!Přispěvatelé\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nSacher Collado Benitez (ScB)\nMateus Scherer Cardoso\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nde4dcod3\ndis1\nalyzeedus dwadeh\nÅke Engelbrektson\nshai horn\nReza Jelodar\njeieaJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nOdyssey\nozzii\nStefano Piccardi\nrexx\nSam\nJulian Seward\nDenis Sjostrom\nHenry Spencer\nStamimail\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\nUniversity of Cambridge\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nDmitry Yerokhin\nCarl Yuan\n\n\n\n\n\nDěkujeme, že používáte aplikaci Everything!
+&Typ
+&Hodnota
+&Použít na
+Zahrnout
+Zahrne tuto položku do databáze.\nUživatelský výběr složek a souborů, které v databázi budou zahrnuty.
+&Zahrnout
+Zahrne tuto položku do databáze.
+Vyloučit
+Vyloučí tuto položku z databáze.\nDatabáze obsahuje všechny soubory a složky, kromě uživatelem vyloučených.
+&Vyloučit
+Vyloučí tuto položku z databáze.
+&Tento soubor
+&Soubory a složky
+Vztahuje se na soubory a složky.
+Jen s&oubory
+Vztahuje se jen na soubory. (Výchozí)
+Jen s&ložky
+Vztahuje se jen na složky.
+Tato &složka, podsložky a soubory
+Vztahuje se na tuto složku, podsložky a soubory. (Výchozí)
+Jen tato sl&ožka
+Vztahuje se jen na tuto složku.
+Jen tato složka a soubor&y uvnitř složky.
+Vztahuje se jen na tuto složku a soubory uvnitř složky.
+Za&hrnout skryté soubory a složky
+Zahrne do databáze skryté soubory a složky.
+Zahrnout &systémové soubory a složky
+Zahrne do databáze systémové soubory a složky.
+Zapnout s&eznam vyloučených položek
+Zapne seznam vyloučených položek.
+Seznam pravidel určujících, jaké soubory či složky jsou zahrnuty nebo vyloučeny z databáze.\nZahrnout nebo vyloučit lze pouze položky, které se v dabázi normálně zobrazují.\nPravidla jsou použita v pořadí od shora dolů.\n\nK zahrnutí jen zvolených souborů a složek je třeba nastavit první pravidlo na zahrnutí typu.\n\nK zahrnutí všech souborů a složek kromě zvolených, je třeba nastavit první pravidlo na vyloučení typu.\n\n(Prázdné = nejsou vyloučeny žádné soubory ani složky)
+Při&dat složku
+Zahrne nebo vyloučí složku.
+Přidat &soubor
+Zahrne nebo vyloučí soubor.
+Přidat filt&r
+Zahrne nebo vyloučí filtr zástupných znaků pro soubory nebo složky.
+Přesunout na&horu
+Přesunout do&lů
+O&dstranit
+Zahrnout nebo vyloučit složku
+Zahrnout nebo vyloučit soubor
+Zahrnout nebo vyloučit filtr
+S&ložka:
+&Soubor:
+&Filtr:
+&Poděkování
+sekundy
+<i>Everything</i>
+<b>%s</b> výsledek pro <b>
+<b>%s</b> výsledků pro <b>
+výsledků <b>%s</b> - <b>%s</b> z <b>%s</b> pro <b>
+Vyhledat soubor
+Vyhledat složku
+Zadejte složku.\nMohou být použity zástupné znaky.
+Zadejte soubor.\nMohou být použity zástupné znaky.
+Zadejte filtr zástupných znaků.\n* odpovídá žádnému nebo více znakům.\n? odpovídá jednomu znaku.\nZahrnutí oddělovače cesty hledá shodu v plné cestě.
+S&krýt výsledky pokud není zadán vyhledávaný řetězec
+Zobrazuje výsledky v okně hledání pouze pokud je zadán vyhledávaný řetězec.
+Vyloučit s&kryté soubory a složky
+Vyloučí z databáze skryté soubory a složky.\nPro opětovné zobrazení složek může být vyžadováno nové sestavení databáze.
+Vyloučit &systémové soubory a složky
+Vyloučí z databáze systémové soubory a složky.\nPo odstranění systémového atributu ze složek může být vyžadováno nové sestavení databáze.
+Exportovat seznam výsledků
+Exportuje aktuální seznam výsledků do zvoleného souboru.
+Everything Help
+Odinstalovat Everything
+Nelze přejmenovat databázi
+Přejmenovat databázi
+Otevře vybraný soubor nebo složku.
+Otevře cílovou složku.
+Otevřít ve výchozím prohlížeči souborů.
+Otevře cílovou složku ve výchozím prohlížeči souborů.
+Zkopíruje do schránky úplnou cestu a název souboru.
+Zkopíruje do schránky úplnou cestu .
+Obsahuje příkazy pro úpravu velikosti písma a ikon.
+MB
+GB
+Seznamy souborů
+VELIKOST PÍSMEN
+CELÁ SLOVA
+CESTA
+REGEX
+Vybráno %s z %s položek
+Vybrána 1 z 1 položky
+Klávesnice
+&Příkazy:
+Seznam příkazů
+Zkratka pro příkaz %s
+Seznam klávesových zkratek pro vybraný příkaz.
+Přid&at...
+Přidá klávesovou zkratku k vybranému příkazu.
+&Upravit...
+Upraví vybranou klávesovou zkratku.
+O&dstranit
+Odstraní vybranou klávesovou zkratku
+&Obnovit výchozí
+Obnoví všechna nastavení v této záložce do výchozího stavu.
+Přidat klávesovou zkratku
+Upravit klávesovou zkratku
+Po&užívat zkratku:
+Zadejte rozsah působnosti klávesové zkratky.\nGlobálně = kdekoli v okně aplikace Everything.
+Globálně
+Seznam výsledků
+Pole hledání
+Editor
+&Klávesová zkratka:
+Stiskněte klávesy nové klávesové zkratky.
+Zo&brazit
+Obsahuje příkazy pro práci se zobrazením.
+Syntaxe &hledání
+Zobrazí nápovědu k syntaxi hledání.
+Otevří&t jedním kliknutím v oznamovací oblasti
+Otevře aplikaci Everything jedním kliknutím v oznamovací oblasti hlavního panelu.
+Zobrazit &ikonu v oznamovací oblasti
+Přepíná zobrazení ikony aplikace Everything v oznamovací oblasti hlavního panelu.
+Přidat &uvozovky do kopírované cesty
+Přidá do kopírované cesty počáteční a koncové uvozovky.
+Rychlé hledání &ASCII
+Používá jednobajtové porovnávání při hledání textu ASCII.\nMapování velikosti znaků nepocházejících ze sady ASCII do sady ASCII bude ignorováno.\nVypnutí volby umožní nalezení shody např. malého písmene i a tureckého I s tečkou (při hledání bez rozlišení velikosti písmen).\nZapnutí volby zrychlí vyhledávání, obzvlášť při zapnutém režimu Shoda v diakritice.
+&Zavřít okno po vykonání příkazu
+Zavře okno po vykonání příkazu ve výsledcích hledání.
+&Jednotky velikosti:
+V závislosti na velikost zobrazí velikost v bytech/KB/MB (Automaticky), nebo trvale v bytech či KB.
+Automaticky
+Byty
+KB
+Otevřít &cestu dvojitým kliknutím
+Otevře cestu dvojitým kliknutím na položku ve sloupci Cesta.
+Provést v odděleném vlákně
+Automaticky zobrazovat shody v historii hledání
+Řadit nejprve od nejnovějšího data/času k nejstaršímu
+Řadit nejprve od největší velikosti k nejmenší
+Zapamatovat si po&slední hledání
+Pamatuje si hledání mezi relacemi aplikace Everything.
+Automaticky zah&rnout nové vyměnitelné svazky
+Aplikace Everything znovu sestaví databázi, do které zahrne nové vyměnitelné svazky.
+Automaticky zahrnout nové p&evné svazky
+Aplikace Everything znovu sestaví databázi, do které zahrne nové pevné svazky.
+Zobrazit &celkový počet položek s počtem vybraných
+Zobrazí ve stavovém řádku s počtem vybraných položek i celkový počet položek.
+Vybrat text v poli hledání při kliknutí &myší
+Vybere veškerý text v poli hledání při získání fokusu kliknutím myši.
+Nastavit &fokus na pole hledání při aktivaci
+Nastaví fokus na pole hledání po aktivaci okna aplikace.
+Obdé&lník výběru:
+Zobrazí obdélník výběru jako průsvitnou masku nebo jako tečkovaný obrys.
+Výchozí nastavení systému
+Průsvitná maska
+Tečkovaný obrys
+&Obnovit výchozí
+Obnoví všechna nastavení v této záložce do výchozího stavu.
+Dotazování deníku změn USN v %s (%s)
+Prohledávání %s (%s)
+Nelze vytvořit deník USN v %s
+Nelze odstranit deník USN v %s
+Nové okno hledání při otevření z o&znamovací oblasti
+Vytvoří nové nebo zobrazí stávající okno aplikace Everything při otevření z oznamovací oblasti hlavního panelu.
+&Nové okno hledání:
+Stiskněte klávesovou zkratku určenou k vytvoření nového okna hledání.\nPro vymazání stiskněte klávesu Backspace.
+&Zobrazit okno hledání:
+Stiskněte klávesovou zkratku určenou k zobrazení okna hledání.\nPokud okno neexistuje, je vytvořeno nové.\nPro vymazání stiskněte klávesu Backspace.
+&Seznamy souborů:
+Přehled seznamů souborů zahrnutých do indexu Everything.
+Přid&at...
+Přidat seznam souborů.
+O&dstranit
+Odstranit vybraný seznam souborů.
+&Editor seznamu souborů
+Otevřít editor seznamu souborů aplikace Everything pro vytvoření nového, nebo úpravu existujícího seznamu souborů.
+Vybrat seznam souborů aplikace Everything
+Soubory CSV
+Seznam souborů Everything EFU
+&Protokol URL
+Otevřít Everything z ES: adresy_URL.
+Rozbalit &proměnné prostředí
+Rozbalí proměnné prostředí uzavřené mezi znaky %.
+&Velikost okna
+Obsahuje příkazy pro nastavení velikosti okna.
+&Automaticky přizpůsobit
+Automaticky nastaví šířku sloupců a velikost okna.
+&Malé
+Nastaví malou velikost okna.
+&Střední
+Nastaví střední velikost okna.
+&Velké
+Nastaví velkou velikost okna.
+Shoda v &diakritice
+Přepíná režim rozlišování diakritických znamének při hledání.
+DIAKRITIKA
+Písma a barvy
+Indexy
+Přidružit soubory typu E&FU
+Přidruží seznamy souborů Everything (soubory typu EFU) k aplikaci Everything.
+Otevřít v programu
+Složky
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+Příliš mnoho chyb při vytváření databáze
+Nelze vytvořit %s
+Nelze zapisovat do %s
+Možnosti &příkazového řádku
+Zobrazí nápovědu k příkazovému řádku.
+Otevírání seznamu souborů...
+Otevření seznamu souborů %s se nezdařilo
+Základní text
+Zvýrazněný text
+Aktuální řazení
+Aktuální řazení (zvýrazněný)
+Cíl přetažení
+Cíl přetažení (zvýrazněný)
+Výběr
+Výběr (zvýrazněný)
+Neaktivní výběr
+Neaktivní výběr (zvýrazněný)
+Pod ukazatelem myši
+Pod ukazatelem myši (zvýrazněný)
+Aktuální řazení pod ukazatelem myši
+Aktuální řazení pod ukazatelem myši (zvýrazněný)
+Sudé řádky
+Sudé řádky (zvýrazněný)
+Sudé řádky - aktuální řazení
+Sudé řádky - aktuální řazení (zvýrazněný)
+&Písmo:
+Udává typ písma, použitý ve výsledcích hledání.
+&Velikost:
+Udává velikost písma použitou ve výsledcích hledání.
+(Výchozí)
+Po&ložky:
+Seznam stavů položek
+Nastavení položky: %s
+&Barva popředí:
+Ba&rva pozadí:
+&Styl písma:
+Ukázka:
+Výchozí
+Vlastní
+Tučné
+AaBbCcXxYyZz
+&Obnovit výchozí
+Obnoví všechna nastavení v této záložce do výchozího stavu.
+Použít výchozí barvu popředí pro vybranou položku.
+Použít výchozí barvu pozadí pro vybranou položku.
+Použít výchozí styl písma pro vybranou položku.
+Použít zadanou barvu popředí pro vybranou položku.
+Použít výchozí barvu pozadí pro vybranou položku.
+Použít zadaný styl písma pro vybranou položku.
+Zadání barvy popředí pro vybranou položku.
+Zadání barvy pozadí pro vybranou položku.
+Zadání stylu písma barvu pro vybranou položku.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+david@voidtools.com
+www.voidtools.com
+http://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+http://support.voidtools.com/everything/Search_syntax
+http://support.voidtools.com/everything/Command_line_options
+http://support.voidtools.com/everything/Search_commands
+Načíst rozšířené &informace
+Načte u aktuálního výběru velikost souboru, datum změny, datum vytvoření a atributy.
+Načítání rozšířených informací...
+O&dstranit
+Odstraní vybrané položky.
+Pře&jmenovat
+Přejmenuje vybrané položky.
+&Vlastnosti
+Zobrazí vlastnosti vybraných položek.
+&Aktualizovat
+Aktualizuje všechny rozšířené informace, ikony a mezipaměť miniatur.
+Nelze otevřít svazek %s pro čtení...
+Vyl&oučit složky:
+&Zahrnout pouze soubory:
+Vylo&učit soubory:
+Při&dat složku...
+Vyhledat složku určenou k přidání do seznamu vyloučených složek.
+Přidat filt&r...
+Zadání filtru zástupných znaků pro složky určené k přidání do seznamu vyloučených složek.
+O&dstranit
+Odstranit vybranou položku ze seznamu vyloučených složek.
+Vyhledat složku
+Seznam složek vyloučených z databáze.\nPrázdné = není vyloučena žádná složka.
+Středníkem oddělené filtry zástupných znaků pro soubory, které mají být zahrnuty do databáze.\nPrázdné = zahrnout všechny soubory.
+Středníkem oddělené filtry zástupných znaků pro soubory, které mají být vyloučeny z databáze.\nPrázdné = není vyloučen žádný soubor.
+Přidat filtr zástupných znaků
+Upravit filtr zástupných znaků
+&Filtr:
+Zadejte filtr zástupných znaků.\n* odpovídá žádnému nebo více znakům.\n? odpovídá jednomu znaku.\nZahrnutí oddělovače cesty hledá shodu v plné cestě.
+Středníkem oddělený seznam složek na tomto svazku, které mají být zahrnuty do databáze.\nPrázdné = zahrnout všechny složky.
+&Záložky
+Obsahuje příkazy pro práci se záložkami.
+Přid&at do záložek...
+Přidá aktuální hledání do záložek.
+Usp&ořádat záložky...
+Otevře správce záložek.
+Nová záložka
+Upravit záložku
+&Název:
+Zapamatovat veliko&st písmen:
+Rozlišovat vel&ikost písmen
+Zapamatovat ce&lá slova:
+Pouze &celá slova
+Zapamatovat sh&odu v cestě:
+Shoda v c&estě
+Zapamatovat shodu v di&akritice:
+Shoda v &diakritice
+Zapamatovat &regulární výraz:
+Re&gulární výraz
+Zapamatovat řa&zení:
+%s (vzestupně)
+%s (sestupně)
+&Hledat:
+&Nová...
+&Upravit...
+O&dstranit
+Přesunout na&horu
+Přesu&nout do&lů
+Uspořádat záložky
+&Importovat...
+E&xportovat...
+Importovat záložky
+Exportovat záložky
+&Makro:
+&Klávesová zkratka:
+Název nové záložky
+Zapamatuje si nastavení režimu rozlišení velikosti písmen v této záložce. Zapnutí umožní výběr požadovaného režimu. Při vypnutí je používáno výchozí nastavení.
+Přepíná režim rozlišování malých a velkých písmen, použitý při otevření této záložky.
+Zapamatuje si nastavení režimu rozpoznávání celých slov v této záložce. Zapnutí umožní výběr požadovaného režimu. Při vypnutí je používáno výchozí nastavení.
+Přepíná režim rozpoznávání celých slov nebo jen částí, použitý při otevření této záložky.
+Zapamatuje si nastavení režimu hledání shody v názvech souborů nebo v názvech souborů a plných cestách v této záložce. Zapnutí umožní výběr požadovaného režimu. Při vypnutí je používáno výchozí nastavení.
+Přepíná režim hledání shody v názvech souborů nebo v názvech souborů a plných cestách, použitý při otevření této záložky.
+Zapamatuje si nastavení režimu rozlišování diakritických znamének v této záložce. Zapnutí umožní výběr požadovaného režimu. Při vypnutí je používáno výchozí nastavení.
+Přepíná režim rozlišování diakritických znamének, použitý při otevření této záložky.
+Zapamatuje si nastavení režimu hledání pomocí regulárních výrazů v této záložce. Zapnutí umožní výběr požadovaného režimu. Při vypnutí je používáno výchozí nastavení.
+Přepíná režim hledání pomocí regulárních výrazů, použitý při otevření této záložky.
+Zapamatuje si řazení v této záložce. Zapnutí umožní výběr požadovaného pole pro řazení. Při vypnutí je používáno výchozí nastavení.
+Seřadit výsledky podle vybraného pole při otevření této záložky.
+Nastaví hledaný řetězec na zadanou hodnotu při otevření této záložky.
+Zapsání zadané fráze do pole hledání následované dvojtečkou (:), nahradí frázi hledáním uloženým v této záložce.\nPrázdné = žádné makro.
+Stiskněte klávesovou zkratku pro tuto záložku.\nPro vymazání stiskněte klávesu Backspace.
+Seznam záložek.\nPro editaci stiskněte klávesu F2 nebo dvakrát klikněte na stávající záložce.\nPro vymazání stiskněte klávesu Delete na stávající záložce.
+Vytvořit novou záložku.
+Upravit vybranou záložku.
+Odstranit vybranou záložku.
+Posunout vybranou záložku o jednu pozici nahoru.
+Posunout vybranou záložku o jednu pozici dolů.
+Importovat záložky ze souboru ve formátu CSV (hodnoty oddělené čárkami).
+Exportovat záložky do souboru ve formátu CSV (hodnoty oddělené čárkami).
+&Konec
+Ukončí aplikaci Everything.
+Odstranit (trvale)
+Upravit
+Otevřít výběr a zavřít Everything
+Otevřít nový
+Otevřít v programu
+Otevřít ve výchozím programu
+Přehrát
+Náhled
+Tisk
+Tisk do
+Spustit jako
+Celá obrazovka
+Konzola
+&Editor seznamu souborů...
+Otevře editor seznamu souborů aplikace Everything.
+O položku nahoru
+O položku dolů
+O stránku nahoru
+O stránku dolů
+Na začátek seznamu
+Na konec seznamu
+Rozšířit o položku nahoru
+Rozšířit o položku dolů
+Rozšířit o stránku nahoru
+Rozšířit o stránku dolů
+Rozšířit na začátek seznamu
+Rozšířit na konec seznamu
+Fokus o položku nahoru
+Fokus o položku dolů
+Fokus o stránku nahoru
+Fokus o stránku dolů
+Fokus na začátek seznamu
+Fokus na konec seznamu
+Rozšířit fokus o položku nahoru
+Rozšířit fokus o položku dolů
+Rozšířit fokus o stránku nahoru
+Rozšířit fokus o stránku dolů
+Rozšířit fokus na začátek seznamu
+Rozšířit fokus na konec seznamu
+Fokus na pole hledání
+Fokus na seznam výsledků
+Přizpůsobit všechny slou&pce
+Kontextová nabídka
+Posunout vlevo / o miniaturu vlevo
+Posunout vpravo / o miniaturu vpravo
+Posunout o stránku doleva / fokus miniatury vlevo
+Posunout o stránku doprava / fokus miniatury vpravo
+Fokus výběru
+Přepnout fokus výběru
+Odstranit předchozí slovo
+Další okno aplikace Everything
+Předchozí okno aplikace Everything
+Seřadit podle názvu
+Seřadit podle cesty
+Seřadit podle velikosti
+Seřadit podle přípony
+Seřadit podle typu
+Seřadit podle data změny
+Seřadit podle data vytvoření
+Seřadit podle atributů
+Zobrazit/skrýt sloupec Cesta
+Zobrazit/skrýt sloupec Velikost
+Zobrazit/skrýt sloupec Přípona
+Zobrazit/skrýt sloupec Typ
+Zobrazit/skrýt sloupec Datum změny
+Zobrazit/skrýt sloupec Datum vytvoření
+Zobrazit/skrýt sloupec Atributy
+Zahrnout p&ouze:
+&Procházet...
+&Vynutit nové sestavení
+Vynutí nové sestavení databáze
+&Obnovit výchozí
+Obnoví všechna nastavení v této záložce do výchozího stavu.
+Stá&hnout...
+Uživatelské rozhraní
+8
+400
+0
+0
+MS Shell Dlg
+Editor seznamu souborů Everything
+&Soubor
+Obsahuje příkazy pro práci se seznamem souborů.
+&Upravit
+Obsahuje příkazy pro úpravu seznamu souborů.
+&Nápověda
+Obsahuje příkazy nápovědy.
+&Nový\tCtrl+N
+Vytvoří nový seznam souborů.
+&Otevřít...\tCtrl+O
+Otevře existující seznam souborů.
+&Uložit\tCtrl+S
+Uloží aktuální seznam souborů.
+Uložit &jako...
+Uloží aktuální seznam souborů pod novým názvem.
+&Zavřít\tCtrl+W
+Zavře editor seznamu souborů.
+O&dstranit\tDelete
+Odstraní aktuální výběr.
+Přidat s&ložku...
+Přidá složku včetně podsložek a souborů do seznamu.
+Přidat &soubor(y)...
+Přidá soubory do seznamu.
+Načíst rozšířené &informace\tCtrl+E
+Načte u aktuálního výběru velikost souboru, datum změny, datum vytvoření a atributy.
+Vybr&at vše\tCtrl+A
+Vybere všechny soubory a složky.
+Témata &nápovědy\tF1
+Zobrazí témata nápovědy.
+&O aplikaci\tCtrl+F1
+O aplikaci Editor seznamu souborů Everything.
+Ukládání...
+Chyba při ukládání seznamu souborů.
+Bez názvu
+Seznam souborů %s byl změněn.\n\nChcete uložit změny?
+Otevírání...
+Chyba při otevírání seznamu souborů.
+Prohledávání...
+Vybrat složku pro přidání do seznamu.
+Vybrat soubory pro přidání do seznamu
+Řazení...
+Načítání rozšířených informací...
+Název souboru
+Velikost
+Přípona
+Typ
+Datum změny
+Datum vytvoření
+Atributy
+&Otevřít seznam souborů...
+Otevře existující seznam souborů.
+Zavřít seznam souborů
+Zavře otevřený seznam souborů.
+&Zobrazit okno hledání
+&Obnovit výchozí
+Obnoví všechna nastavení v této záložce do výchozího stavu.
+&Obnovit výchozí
+Obnoví všechna nastavení v této záložce do výchozího stavu.
+Nevybírat příponu při př&ejmenování
+Při přejmenování vybere pouze název souboru bez přípony, jinak je vybrán celý název souboru.
+Řadit &datum nejprve sestupně
+Při výběru sloupce seřadí datum od nejnovějšího k nejstaršímu.
+Řadit veliko&st nejprve sestupně
+Při výběru sloupce seřadí velikost od největší k nejmenší.
+Přichytit k okrajům p&lochy při vzdálenosti
+Okraje okna aplikace Everything se přichytí k okrajům plochy, pokud dojde k přiblížení okna na zadanou vzdálenost.\nKlávesa Shift dočasně přepíná tuto volbu při přesunu nebo změně velikosti okna.
+pixelů
+Počet pixelů od kraje plochy, při jejichž dosažení dojde k přichycení okna.
+&Fokus seznamu výsledků:
+Pevný: Fokus nelze přesunout nad první a pod poslední položku výsledků hledání.\nDokola: Při přesunutí nad první položku přeskočí fokus na konec výsledků hledání, při přesunutí pod poslední položku přeskočí na začátek.\nDokola + hledání: Při přesunutí nad první nebo pod poslední položku přeskočí fokus do pole hledání, poté zase zpět.
+Pevný
+Dokola
+Dokola + hledání
+Povolit te&xtové operátory
+Povolí použití operátorů AND, OR a NOT.
+&Obnovit výchozí
+Obnoví všechna nastavení v této záložce do výchozího stavu.
+Použít &double buffering
+Použití vyrovnávací paměti mimo obrazovku, pro zabránění blikání při vykreslování výsledků hledání.
+Zvýr&aznit sudé řádky
+Zobrazí sudé řádky s jinou barvou pozadí.
+Přid&at...
+Přidat složku do seznamu.
+O&dstranit
+Odstranit vybranou složku ze seznamu.
+Akt&ualizovat složku
+Znovu prohledat vybranou složku.
+A&ktualizovat vše
+Znovu prohledat všechny složky.
+&Složky:
+Seznam složek zahrnutých do indexu Everything.
+Pokusit se sledovat z&měny
+Pokusí se sledovat změny ve vybrané složce.\nPokud dojde k více změnám v krátkém časovém rámci, nemusí být tyto změny zachyceny.
+Aktual&izovat každých
+Aktualizuje vybranou složku pravidelně v určitém časovém intervalu.
+Aktuali&zovat
+Aktualizuje vybranou složku v určitém čase a v určitý den.
+&v
+Udává čas aktualizace.
+Každý den
+Každou neděli
+Každé pondělí
+Každé úterý
+Každou středu
+Každý čtvrtek
+Každý pátek
+Každou sobotu
+Udává den aktualizace.
+Udává interval mezi aktualizacemi.
+Minut
+Hodin
+Udává časové jednotky intervalu mezi aktualizacemi - hodiny nebo minuty.
+&Neaktualizovat
+Nikdy neaktualizuje vybranou složku. Pro ruční aktualizaci stiskněte tlačítko Aktualizovat složku.
+Nastavení pro %s
+Nastavení pro vybranou složku
+Vybrat složku
+Seznam souborů Everything
+Exportování...
+Načítání %s...
+Prohledávání %s...
+Povolit o&krouhlé závorky pro seskupování operátorů
+Povolí levou okrouhlou závorku '(' a pravou okrouhlou závorku ')' pro seskupování operátorů.
+Vlastní příkaz 1
+Vlastní příkaz 2
+Vlastní příkaz 3
+Vlastní příkaz 4
+Vlastní příkaz 5
+Vlastní příkaz 6
+Vlastní příkaz 7
+Vlastní příkaz 8
+Vlastní příkaz 9
+Vlastní příkaz 10
+Vlastní příkaz 11
+Vlastní příkaz 12
+Vy&tvořit zástupce
+Vytvoří zástupce k vybraným položkám.
+Syntaxe re&gulárních výrazů
+Zobrazí nápovědu k syntaxi regulárních výrazů.
+Syntaxe regulárních výrazů - Everything
+\r\n\nSyntaxe regulárních výrazů:\r\n\r\n\tVyhledá:\r\na|b\ta nebo b\r\ngr(a|e)y\tgray nebo grey\r\n.\tlibovolný jeden znak\r\n[abc]\tznak a, b nebo c\r\n[^abc]\tlibovolný znak kromě a, b nebo c\r\n[a-z]\tznak z rozsahu a..z\r\n[a-zA-Z]\tznak z rozsahů a..z a A..Z\r\n^\tzačátek názvu souboru\r\n$\tkonec názvu souboru\r\n( )\tdefinuje označený dílčí výraz\r\n\\n\tvyhledá znovu dílčí výraz n ve výsledku hledání, kde n je číslo od 1 do 9\r\n\\b\tzačátek nebo konec slova (hranice slov)\r\n*\tnula nebo více výskytů předchozího řetězce\r\n?\tnula nebo jeden výskyt předchozího řetězce\r\n+\tjeden nebo více výskytů předchozího řetězce\r\n*?\tnula nebo více výskytů předchozího řetězce, vybere co nejméně opakování\r\n+?\tjeden nebo více výskytů předchozího řetězce, vybere co nejméně opakování\r\n{x}\tpřesně x opakování předchozího řetězce\r\n{x,}\tx nebo více opakování předchozího řetězce\r\n{x,y}\tod x do y opakování předchozího řetězce\r\n\\\tescape sekvence (vrací metaznaku původní význam)\r\n\r\n
+Syntaxe hledání - Everything
+\r\n\nOperátory:\r\n\tmezera\tAND\r\n\t|\tOR\r\n\t!\tNOT\r\n\t< >\tSeskupování výrazů.\r\n\t" "\tHledání přesného výrazu.\r\n\r\nZástupné znaky:\r\n\t*\tŽádný nebo více libovolných znaků.\r\n\t?\tJeden libovolný znak.\r\n\r\nMakra:\r\n\tquot:\tLiterál dvojité uvozovky (")\r\n\tapos:\tLiterál apostrof (')\r\n\tamp:\tLiterál ampersand (&)\r\n\tlt:\tLiterál menší než (<)\r\n\tgt:\tLiterál větší než (>)\r\n\t#<n>:\tLiterál znaku ve formátu Unicode pro kód <n> decimálně.\r\n\t#x<n>:\tLiterál znaku ve formátu Unicode pro kód <n> hexadecimálně.\r\n\taudio:\tHledat zvukové soubory.\r\n\tzip:\tHledat komprimované soubory.\r\n\tdoc:\tHledat soubory dokumentů.\r\n\texe:\tHledat spustitelné soubory.\r\n\tpic:\tHledat soubory obrázků.\r\n\tvideo:\tHledat videosoubory.\r\n\r\nPřepínače:\r\n\tascii:\tPovolit rychlé hledání ASCII.\r\n\tcase:\tRozlišovat velká a malá písmena.\r\n\tdiacritics:\tRozlišovat diakritická znaménka.\r\n\tfile:\tPouze soubory.\r\n\tfolder:\tPouze složky.\r\n\tnoascii:\tZakázat rychlé hledání ASCII.\r\n\tnocase:\tNerozlišovat velká a malá písmena.\r\n\tnodiacritics:\tNerozlišovat diakritická znaménka.\r\n\tnofileonly:\tNepovolit pouze soubory.\r\n\tnofolderonly:\tNepovolit pouze složky.\r\n\tnopath:\tNezahrnovat cestu.\r\n\tnoregex:\tZakázat regulární výrazy.\r\n\tnowfn:\tNerozlišovat shodu v celém názvu souboru.\r\n\tnowholefilename:\tNerozlišovat shodu v celém názvu souboru.\r\n\tnowholeword:\tNerozlišovat pouze celá slova.\r\n\tnowildcards:\tZakázat zástupné znaky.\r\n\tnoww:\tNerozlišovat pouze celá slova.\r\n\tpath:\tShoda v cestě a názvu souboru.\r\n\tregex:\tPovolit regulární výrazy.\r\n\tutf8:\tZakázat rychlé hledání ASCII.\r\n\twfn:\tRozlišovat shodu v celém názvu souboru.\r\n\twholefilename:\tRozlišovat shodu v celém názvu souboru.\r\n\twholeword:\tPouze celá slova.\r\n\twildcards:\tPovolit zástupné znaky.\r\n\tww:\tPouze celá slova.\r\n\r\nFunkce:\r\n\talbum:<text>\tHledat text v metadatech Album u mediálních souborů (ID3/FLAC).\r\n\tansicontent:<text>\tHledat text v obsahu souboru ANSI.\r\n\tartist:<text>\tHledat text v metadatech Umělec (Artist) u mediálních souborů.\r\n\tattrib:<atributy>\tHledat soubory a složky se zadanými atributy.\r\n\tattribdupe:\tHledat soubory a složky se shodnými atributy.\r\n\tattributes:<atributy>\tHledat soubory a složky se zadanými atributy.\r\n\tbitdepth:<barevná hloubka>   Hledat obrázky se zadanou barevnou hloubkou v bitech na pixel.\r\n\tchild:<název souboru>\tHledat složky obsahující podsložky nebo soubory se zadaným názvem souboru.\r\n\tchildcount:<počet>\tHledat složky obsahující zadaný počet podsložek a souborů.\r\n\tchildfilecount:<počet>\tHledat složky obsahující zadaný počet souborů.\r\n\tchildfoldercount:<počet>   Hledat složky obsahující zadaný počet podsložek.\r\n\tcomment:<text>\tHledat text v metadatech Komentář (Comment) u mediálních souborů.\r\n\tcontent:<text>\tHledat text v obsahu souboru.\r\n\tcount:<max.>\tOmezit počet výsledků na zadanou hodnotu.\r\n\tdateaccessed:<datum>\tHledat soubory a složky se zadaným datem posledního přístupu.\r\n\tdatecreated:<datum>\tHledat soubory a složky se zadaným datem vytvoření.\r\n\tdatemodified:<datum>\tHledat soubory a složky se zadaným datem poslední změny.\r\n\tdaterun:<datum>\tHledat soubory a složky se zadaným datem posledního spuštění.\r\n\tda:<datum>\tHledat soubory a složky se zadaným datem posledního přístupu.\r\n\tdadupe:\tHledat soubory a složky se shodným datem posledního přístupu.\r\n\tdc:<datum>\tHledat soubory a složky se zadaným datem vytvoření.\r\n\tdcdupe:\tHledat soubory a složky se shodným datem vytvoření.\r\n\tdimensions:<š>X<v>\tHledat obrázky se zadanou šířkou a výškou v pixelech.\r\n\tdm:<datum>\tHledat soubory a složky se zadaným datem poslední změny.\r\n\tdmdupe:\tHledat soubory a složky se shodným datem poslední změny.\r\n\tdr:<datum>\tHledat soubory a složky se zadaným datem posledního spuštění.\r\n\tdupe:\tHledat duplicitní názvy souborů.\r\n\tempty:\tHledat prázdné složky.\r\n\tendwith:<text>\tHledat názvy souborů (včetně přípony) končící zadaným textem.\r\n\text:<ext1;ext2;...>\tHledat soubory s příponami, které jsou zadány ve středníky odděleném seznamu přípon.\r\n\tfilelist:<fn1|fn2|...>\tHledat názvy souborů, které jsou zadány ve svislou čarou (|) odděleném seznamu názvů souborů.\r\n\tfilelistfilename:<název>\tHledat název indexovaného seznamu souborů podle zadaného řetězce, zobrazí soubory a složky uvnitř seznamu.\r\n\tfrn:<frn>\tHledat soubory a složky se zadaným referenční číslem souboru.\r\n\tfsi:<index>\tHledat soubory a složky v zadaném interním indexu systému souborů (počítáno od nuly).\r\n\tgenre:<text>\tHledat text v metadatech Žánr (Genre) u mediálních souborů.\r\n\theight:<výška>\tHledat obrázky se zadanou výškou v pixelech.\r\n\tinfolder:<cesta>\tHledat soubory a složky v zadané cestě s vyloučením podsložek.\r\n\tlen:<délka>\tHledat soubory a složky se zadanou délkou názvu.\r\n\tnamepartdupe:<název>\tHledat soubory a složky se shodnou částí v názvu souboru nebo cestě.\r\n\torientation:<typ>\tHledat obrázky se zadanou orientací (landscape nebo portrait).\r\n\tparent:<cesta>\tHledat soubory a složky v zadané cestě s vyloučením podsložek.\r\n\tparents:<počet>\tHledat soubory a složky se zadaným počtem nadřazených složek.\r\n\trc:<datum>\tHledat soubory a složky se zadaným nedávno změněným datem.\r\n\trecentchange:<datum>\tHledat soubory a složky se zadaným nedávno změněným datem.\r\n\troot:\tHledat soubory a složky bez nadřazených složek.\r\n\truncount:<počet>\tHledat soubory a složky se zadaným počtem spuštění.\r\n\tshell:<název>\tHledat v zadané složce prostředí, včetně podsložek a souborů.\r\n\tsize:<velikost>\tHledat soubory se zadanou velikostí v bytech.\r\n\tsizedupe:\tHledat duplicitní velikosti.\r\n\tstartwith:<text>\tHledat názvy souborů začínající zadaným textem.\r\n\ttitle:<text>\tHledat text v metadatech Název (Title) u mediálních souborů.\r\n\ttrack:<číslo>\tHledat zadané číslo skladby (Track) u mediálních souborů.\r\n\ttype:<type>\tHledat soubory a složky zadaného typu.\r\n\tutf16content:<text>\tHledat text UTF-16 v obsahu souboru.\r\n\tutf16becontent:<text>\tHledat text UTF-16 Big Endian v obsahu souboru.\r\n\tutf8content:<text>\tHledat text UTF-8 v obsahu souboru.\r\n\twidth:<width>\tHledat obrázky se zadanou šířkou v pixelech.\r\n\r\nSyntaxe u funkcí:\r\n\tfunkce:hodnota\tRovná se zadané hodnotě.\r\n\tfunkce:<=hodnota\tJe menší nebo rovno zadané hodnotě.\r\n\tfunkce:<hodnota\tJe menší než zadaná hodnota.\r\n\tfunkce:=hodnota\tRovná se zadané hodnotě.\r\n\tfunkce:>hodnota\tJe větší než zadaná hodnota.\r\n\tfunkce:>=hodnota\tJe větší nebo rovno zadané hodnotě.\r\n\tfunkce:začátek..konec\tJe v rozsahu zadaných hodnot od začátku do konce.\r\n\tfunkce:začátek-konec\tJe v rozsahu zadaných hodnot od začátku do konce.\r\n\r\nSyntaxe u velikosti:\r\n\tsize[kb|mb|gb]\r\n\r\nKonstanty velikosti:\r\n\tempty\r\n\ttiny\t0 KB < velikost <= 10 KB\r\n\tsmall\t10 KB < velikost <= 100 KB\r\n\tmedium\t100 KB < velikost <= 1 MB\r\n\tlarge\t1 MB < velikost <= 16 MB\r\n\thuge\t16 MB < velikost <= 128 MB\r\n\tgigantic\tvelikost > 128 MB\r\n\tunknown\r\n\r\nSyntaxe u kalendářního data:\r\n\trok\r\n\tměsíc/rok nebo rok/měsíc, závisí na nastavení národního prostředí\r\n\tden/měsíc/rok, měsíc/den/rok nebo rok/měsíc/den, závisí na nastavení národního prostředí\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMM[DD[Thh[mm[ss[.sss]]]]]\r\n\r\nKonstanty kalendářního data:\r\n\ttoday\r\n\tyesterday\r\n\ttomorrow\r\n\t<last|past|prev|current|this|coming|next><year|month|week>\r\n\t<last|past|prev|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tunknown\r\n\r\nKonstanty atributů:\r\n\tA\tArchivovat (Archive)\r\n\tC\tKomprimovaný (Compressed)\r\n\tD\tAdresář (Directory)\r\n\tE\tZašifrovaný (Encrypted)\r\n\tH\tSkrytý (Hidden)\r\n\tI\tBez indexovaného obsahu (Not content indexed)\r\n\tL\tSpojovací bod (Reparse point)\r\n\tN\tNormal (Normal)\r\n\tO\tOffline (Offline)\r\n\tP\tŘídký soubor (Sparse file)\r\n\tR\tJen pro čtení (Read only)\r\n\tS\tSystémový (System)\r\n\tT\tDočasný (Temporary)\r\n\tV\tZařízení (Device)\r\n
+Možnosti příkazového řádku - Everything
+\r\n\nEverything.exe [název_souboru] [-možnosti]\r\n\r\nnázev_souboru\tOtevřít zadaný seznam souborů.\r\n\r\n-?\tZobrazit tuto nápovědu.\r\n-admin\tSpustit Everything jako správce.\r\n-admin-server-share-links\tPoužít odkazy typu \\\\Server\\C$ pro připojení ETP.\r\n-app-data\tUkládat data a nastavení do %APPDATA%Everything.\r\n-bookmark <název>\tOtevřít záložku.\r\n-case\tRozlišovat velikost písmen.\r\n-choose-language\tZobrazit záložku nastavení s výběrem jazyka.\r\n-choose-volumes\tNeindexovat svazky automaticky.\r\n-close\tZavřít aktuální okno hledání.\r\n-config <název_souboru>\tNázev konfiguračního souboru ini.\r\n-connect <uživatel:heslo@hostitel:port>   Připojit k serveru ETP.\r\n-console\tZobrazit konzolu ladění.\r\n-copyto <název_souboru_1> <...>\tZobrazit dialog pro hromadné kopírování se zadanými názvy souborů.\r\n-create-filelist <název_soub.> <cesta>   Vytvořit seznam souborů zadané cesty.\r\n-create-file-list-exclude-files <seznam>\tVyloučit soubory odpovídající filtrům ze zástupných znaků oddělených středníkem.\r\n-create-file-list-exclude-folders <list>\tVyloučit složky odpovídající filtrům ze zástupných znaků oddělených středníkem.\r\n-create-file-list-include-only-files <list>\tZahrnout pouze soubory odpovídající filtrům ze zástupných znaků oddělených středníkem.\r\n-create-usn-journal <svazek> <max-velikost-v-bytech> <rozdíl-alokace-v-bytech>\r\n-db <název_souboru>\tNázev souboru databáze.\r\n-debug\tZobrazit konzolu ladění.\r\n-debug-log\tProtokolovat ladící informace na disk.\r\n-delete-usn-journal <svazek>\tOdstranit deník USN.\r\n-details\tZobrazit výsledky v režimu podrobného zobrazení.\r\n-diacritics\tRozlišovat diakritická znaménka.\r\n-disable-run-as-admin\tZakázat spouštění jako správce.\r\n-disable-update-notification\tZakázat upozornění na dostupné aktualizace po spuštění.\r\n-drive-links\tPoužít odkazy typu C: pro připojení ETP.\r\n-edit <název_souboru>\tOtevřít zadaný seznam souborů v editoru seznamu souborů.\r\n-enable-run-as-admin\tPovolit spouštění jako správce.\r\n-enable-update-notification\tPovolit upozornění na dostupné aktualizace po spuštění.\r\n-exit\tUkončit aplikaci Everything.\r\n-first-instance\tSpustit pouze pokud se jedná o první instanci aplikace Everything.\r\n-filelist <název_souboru>\tOtevřít seznam souborů.\r\n-filename <název_souboru>\tHledat soubor nebo složku podle názvu souboru.\r\n-filter <název>\tVybrat filtr hledání.\r\n-focus-bottom-result\tFokus na konec seznamu výsledků.\r\n-focus-last-run-result\tFokus na poslední spuštění v seznamu výsledků.\r\n-focus-most-run-result\tFokus na nejvyšší počet spuštění v seznamu výsledků.\r\n-focus-results\tFokus na seznam výsledků.\r\n-focus-top-result\tFokus na začátek seznamu výsledků.\r\n-ftp-links\tPoužít odkazy typu ftp://host/C: pro připojení ETP.\r\n-fullscreen\tZobrazit okno hledání v režimu na celé obrazovce.\r\n-h\tZobrazit tuto nápovědu.\r\n-help\tZobrazit tuto nápovědu.\r\n-home\tOtevřít nastavené výchozí hledání.\r\n-install <umístění>\tInstalovat Everything do nového umístění.\r\n-install-client-service\tInstalovat klienta Everything jako službu.\r\n-install-config <název_souboru>\tInstalovat zadaný konfigurační soubor ini.\r\n-install-desktop-shortcut\tVytvořit zástupce na ploše.\r\n-install-efu-association\tPřidružit soubory typu EFU.\r\n-install-folder-context-menu\tPřidat kontextovou nabídku u složek.\r\n-install-quick-launch-shortcut\tVytvořit zástupce v panelu Snadné spuštění.\r\n-install-run-on-system-startup\tSpustit Everything při spuštění systému.\r\n-install-service\tInstalovat a spustit službu Everything.\r\n-install-service-pipe-name <název>\tInstalovat službu Everything se zadaným názvem kanálu.\r\n-install-service-security-descriptor <sd>   Instalovat službu Everything se zadaným popisovačem zabezpečení.\r\n-install-start-menu-shortcuts\tVytvořit zástupce Everything v nabídce Start.\r\n-install-url-protocol\tInstalovat protokol URL.\r\n-instance <název>\tNázev instance Everything.\r\n-l\tNačíst místní databázi.\r\n-language <langID>\tNastavit jazyk podle zadaného ID jazyka.\r\n-load-delay <milisekundy>\tProdleva před načtením databáze v milisekundách.\r\n-local\tNačíst místní databázi.\r\n-matchpath\tZapnout režim hledání shody v názvech souborů a plných cestách.\r\n-maximized\tMaximalizovat okno hledání.\r\n-minimized\tMinimalizovat okno hledání.\r\n-moveto <název_souboru_1> <...>\tZobrazit dialog pro hromadné přesouvání se zadanými názvy souborů.\r\n-name-part <název_souboru>\tHledat zadanou část názvu souboru.\r\n-newwindow\tVytvořit nové okno hledání.\r\n-noapp-data\tUkládat data a nastavení do složky s programem.\r\n-nocase\tNerozlišovat velikost písmen.\r\n-nodb\tNeukládat nebo nenačítat z databázového souboru Everything.\r\n-nodiacritics\tNerozlišovat diakritická znaménka.\r\n-nofullscreen\tZobrazit okno hledání v režimu okna.\r\n-nomatchpath\tZapnout režim hledání shody pouze názvech souborů.\r\n-nomaximized\tZruší zobrazení maximalizoného okna hledání.\r\n-nominimized\tZruší zobrazení minimalizoného okna hledání.\r\n-nonewwindow\tZobrazí existující okno hledání.\r\n-noontop\tVypnout režim okna vždy nahoře.\r\n-noregex\tVypnout režim hledání pomocí regulárních výrazů.\r\n-noverbose\tZobrazit pouze základní zprávy ladění.\r\n-nowholeword\tVypnout režim rozpoznávání celých slov.\r\n-noww\tVypnout režim rozpoznávání celých slov.\r\n-ontop\tZapnout režim okna vždy nahoře.\r\n-p <cesta>\tHledat cestu.\r\n-parent <cesta>\tHledat soubory a složky v zadané cestě.\r\n-parentpath <cesta>\tHledat nadřazenou složku zadané cesty.\r\n-path <cesta>\tHledat cestu.\r\n-quit\tUkončit aplikaci Everything.\r\n-read-only\tNačíst databázi v režimu jen pro čtení.\r\n-regex\tZapnout režim hledání pomocí regulárních výrazů.\r\n-reindex\tVynutit nové sestavení databáze.\r\n-rename <název_souboru_1> <...>\tZobrazit dialog pro hromadné přejmenování se zadanými názvy souborů.\r\n-s <text>\tNastavit hledání.\r\n-search <text>\tNastavit hledání.\r\n-search-file-list <název_souboru>\tHledat názvy souborů podle názvů souborů obsažených v zadaném seznamu.-select <název_souboru>\tNastavit fokus a vybrat zadaný výsledek hledání.\r\n-server-share-links\tPoužít odkazy typu \\\\Server\\C: pro připojení ETP.\r\n-service-pipe-name <name>\tPřipojit se ke službě Everything pomocí zadaného názvu kanálu.\r\n-sort <název>\tSeřadit podle zadaného názvu.\r\n-sort-ascending\tSeřadit vzestupně.\r\n-sort-descending\tSeřadit sestupně.\r\n-start-client-service\tSpustit službu klienta Everything.\r\n-start-service\tSpustit službu Everything.\r\n-startup\tSpustit Everything na pozadí.\r\n-stop-client-service\tZastavit službu klienta Everything.\r\n-stop-service\tZastavit službu Everything.\r\n-svc\tSpustit Everything jako službu.\r\n-svc-pipe-name <název>\tHostitel kanálu serveru se zadaným názvem.\r\n-svc-security-descriptor <sd>\tHostitel kanálu serveru se zadaným popisovačem zabezpečení.\r\n-thumbnail-size <velikost>\tNastavit velikost miniatur v pixelech.\r\n-thumbnails\tZobrazit výsledky v režimu zobrazení miniatur.\r\n-toggle-window\tZobrazit/skrýt aktuální okno hledání.\r\n-uninstall [cesta]\tOdinstalovat Everything ze zadané cesty.\r\n-uninstall-client-service\tOdinstalovat službu klienta Everything.\r\n-uninstall-desktop-shortcut\tOdstranit zástupce na ploše.\r\n-uninstall-efu-association\tOdstranit přidružení souborů typu EFU.\r\n-uninstall-folder-context-menu\tOdstranit z kontextové nabídky u složek.\r\n-uninstall-quick-launch-shortcut\tOdstranit zástupce v panelu Snadné spuštění.\r\n-uninstall-run-on-system-startup\tNespouštět Everything při spuštění systému.\r\n-uninstall-service\tOdinstalovat službu Everything.\r\n-uninstall-start-menu-shortcuts\tOdstranit zástupce Everything z nabídky Start.\r\n-uninstall-url-protocol\tOdinstalovat protokol URL.\r\n-uninstall-user\tOdinstalovat uživatelské soubory.\r\n-update\tUložit databázi na disk.\r\n-url <[es:]hledat>\tNastavit hledání z ES: adresy_URL.\r\n-verbose\tZobrazit všechny zprávy ladění.\r\n-wholeword\tZapnout režim rozpoznávání celých slov.\r\n-ww\tZapnout režim rozpoznávání celých slov.\r\n
+Přepnou&t okno hledání:
+Stiskněte klávesovou zkratku určenou k přepnutí okna hledání.\nPokud okno neexistuje, je vytvořeno nové.\nPro vymazání stiskněte klávesu Backspace.
+&Filtry
+Přepíná zobrazení panelu filtru.
+Seřadit p&odle
+Obsahuje příkazy pro řazení výsledků hledání.
+&Vzestupně
+&Sestupně
+Zo&brazit příkazy obsahující:
+Vyhledá příkazy obsahující zadaný řetězec.
+&Filtry
+Obsahuje příkazy pro práci s filtry.
+Přid&at k filtrům...
+Přidá aktuální hledání k vlastním filtrům.
+Usp&ořádat filtry...
+Otevře správce filtrů.
+Nový filtr
+Upravit filtr
+&Název:
+Rozlišovat vel&ikost písmen
+Pouze &celá slova
+Shoda v c&estě
+Shoda v &diakritice
+Re&gulární výraz
+&Hledat:
+&Nový...
+&Upravit...
+O&dstranit
+Přesunout na&horu
+Přesunout do&lů
+Uspořádat filtry
+&Importovat...
+E&xportovat...
+Importovat filtry
+Exportovat filtry
+&Makro:
+&Klávesová zkratka:
+Název nového filtru.
+Přepíná režim rozlišování malých a velkých písmen.
+Přepíná režim rozpoznávání celých slov nebo jen částí.
+Přepíná režim hledání shody v názvech souborů nebo v názvech souborů a plných cestách.
+Přepíná režim rozlišování diakritických znamének.
+Přepíná režim hledání pomocí regulárních výrazů.
+Vyhledá zadaný řetězec při aktivaci filtru.
+Zapsání zadané fráze do pole hledání následované dvojtečkou (:), nahradí frázi tímto vyhledávacím filtrem.\nPřidání funkce <Název> k makru nahradí všechny výskyty Název: ve vyhledávacích filtrech, za parametry předané při volání makra.\nPrázdné = žádné makro.
+Stiskněte klávesovou zkratku pro tento filtr.\nPro vymazání stiskněte klávesu Backspace.
+Seznam filtrů.\nPro editaci stiskněte klávesu F2 nebo dvakrát klikněte na stávajícím filtru.\nPro vymazání stiskněte klávesu Delete na stávajícím filtru.
+Vytvořit nový filtr.
+Upravit vybraný filtr.
+Odstranit vybraný filtr.
+Posunout vybraný filtr o jednu pozici nahoru.
+Posunout vybraný filtr o jednu pozici dolů.
+Importovat filtry ze souboru ve formátu CSV (hodnoty oddělené čárkami).
+Exportovat filtry do souboru ve formátu CSV (hodnoty oddělené čárkami).
+&Výchozí
+Obnovit výchozí filtry.
+Vše
+Audio
+Archivy
+Dokumenty
+Spustitelné
+Složky
+Obrázky
+Video
+Zapamatovat &filtr:
+Zapamatuje si nastavený filtr v této záložce. Zapnutí umožní výběr požadovaného filtru. Při vypnutí je používáno výchozí nastavení.
+Nastaví vybraný filtr při otevření této záložky.
+Stavový řáde&k
+Přepíná zobrazení stavového řádku.
+Automatické dokončování hledání
+Historie
+&Hledat během zadávání
+Při zapnutí jsou výsledky hledání aktualizovány po každé změně pole hledání, jinak pouze po stisknutí klávesy Enter.
+Víceuživatelský název souboru data&báze
+Použije formát názvu souboru databáze: "Everything.<Počítač>.<Uživatel>.db".
+Zobrazit historii hledání
+Zobrazit úplnou historii hledání
+Pře&jít na
+Obsahuje příkazy pro procházení historie hledání.
+&Předchozí
+Přejde na předchozí hledání.
+&Další
+Přejde na další hledání.
+Přizpůsobit seznam výsledků
+Přizpůsobit &sloupec
+Historie hledání
+Povolit historii hl&edání
+Přepíná režim ukládání historie hledání.
+&Udržovat historii
+dní
+Udržuje historii hledání zadaný počet dní.
+&Vymazat nyní
+Vymazat celou historii hledání na disku a v paměti.
+Opravdu chcete vymazat celou historii hledání?\n\nTuto akci nelze vrátit zpět.
+&Obnovit výchozí
+Obnoví všechna nastavení v této záložce do výchozího stavu.
+Vždy zobr&azovat návrhy hledání
+Při zápisu do pole hledání zobrazí seznam návrhů hledání.\nPokud je vypnuta volba "Hledat během zadávání", jsou návrhy hledání zobrazovány vždy.\nNávrhy hledání lze zobrazit také přes automatické dokončování hledání (Ctrl+Mezerník).
+&Komprimovat databázi
+Komprimuje databázi při ukládání na disk.\nPovolení komprese zvýší rychlost načítání a ukládání databáze na pomalých discích.
+Zrušit aktuální dotaz?
+Kontextová nabídka
+Nelze otevřít službu Everything: %d
+Nelze vytvořit službu Everything: %d
+Nelze otevřít správce služeb: %d
+Nelze spustit službu Everything: %d
+Nelze zastavit službu Everything: %d
+Nelze odebrat službu Everything: %d
+Nahradit &lomítka zpětnými lomítky
+Lomítka (/) jsou při hledání nahrazeny zpětnými lomítky (\\).
+Služba E&verything
+Instaluje nebo odinstaluje službu Everything.\nSlužba Everything je nutná pro indexování NTFS svazků se standardním uživatelským účtem.\nPovolení služby umožní VŠEM místním uživatelským účtům indexovat všechny názvy souborů na NTFS svazcích.
+P&ort služby:
+Udává port síťové služby pro localhost připojení.
+Nastavení pro položku %s
+Otevřít (Složky)
+Otevřít (Soubory)
+Položky konte&xtové nabídky:
+&Obnovit výchozí
+Obnoví všechna nastavení v této záložce do výchozího stavu.
+&Zobrazit tuto položku
+Zobrazí vybranou položku v kontextové nabídce.
+Zobrazit tuto položku při stis&knuté klávese Shift
+Zobrazí vybranou položku v kontextové nabídce, pokud je stisknuta klávesa Shift.
+&Nezobrazovat tuto položku
+Nezobrazí vybranou položku v kontextové nabídce.
+&Příkaz:
+Příkaz pro vybranou položku kontextové nabídky.\n$exec(parametry aplikace) - spustí aplikaci se zadanými parametry\n$openpath(název souboru) - otevře složku obsahující zadaný soubor a vybere název souboru\n$parent(název souboru) - vrátí nadřazenou složku zadaného souboru nebo složky\n$pathpart(název souboru) - vrátí nadřazenou složku zadaného souboru nebo složky\n$namepart(název souboru) - vrátí název zadaného souboru nebo složky\n%1 = název vybraného souboru\n$$ = $\n$( = (\n$) = )
+Výsledky
+&Obnovit výchozí
+Obnoví všechna nastavení v této záložce do výchozího stavu.
+Uložit nastavení a d&ata do %APPDATA%\\Everything
+Ukládá nastavení a datové soubory do složky %APPDATA%\\Everything.\nPři vypnutí jsou nastavení a datové soubory ukládány do složky s programem Everything.exe
+Index z 
+Přejít o úroveň výše...
+%s výsledek
+%s výsledků
+%s až %s z %s výsledků
+< Předchozí
+Další >
+Vazba na &rozhraní:
+Naslouchat pro nová připojení na zadaném seznamu rozhraní odděleném středníky.\nPrázdné = Naslouchat ve všech rozhraních.
+$s?{$s - }$t
+&Vybrat...
+Pos&kytovat stránky z:
+Vyberte složku, z které mají být načítány soubory HTTP.\nTyto soubory nemusí být zahrnuty v databázi.\nPrázdné = Poskytuje soubory z podsložek serveru HTTP ve výchozím umístění pro data aplikací (%APPDATA%\\Everything\\HTTP Server).
+&Procházet...
+Vyhledat kořenovou složku serveru HTTP.
+Výcho&zí stránka:
+Nastavit výchozí stránku.\nPrázdné = Zobrazí seznam svazků.
+V&ybrat...
+Vybrat výchozí stránku.
+Ma&ximální velikost:
+&Obnovit výchozí
+Obnoví všechna nastavení v této záložce do výchozího stavu.
+Vybrat kořenovou složku serveru HTTP
+Vybrat výchozí stránku
+Vazba na &rozhraní:
+Naslouchat pro nová připojení na zadaném seznamu rozhraní odděleném středníky.\nPrázdné = Naslouchat ve všech rozhraních.
+Ma&ximální velikost:
+&Vybrat...
+&Obnovit výchozí
+Obnoví všechna nastavení v této záložce do výchozího stavu.
+Unable to start ETP server: %s
+Nelze spustit server HTTP: %s
+Nelze se připojit k serveru ETP: %s
+Odpojeno od serveru ETP: %s
+IP adresa nebo název hostitele serveru ETP
+Číslo portu serveru ETP
+Uživatelské jméno serveru ETP.\nPrázdné = anonymní
+Heslo serveru ETP.
+&Typ odkazu:
+Vyberte typ odkazu.
+C:
+\\\\Server\\C
+\\\\Server\\C$
+ftp://host/C:
+chyba naslouchání %d
+vazba se nezdařila %d
+připojení se nezdařilo %d
+getaddrinfo se nezdařilo %d
+Připojení bylo ukončeno serverem
+operace se soketem se nezdařila %d
+chyba u příkazu WSAStartup %d
+Nepodporováno WSADATA %d %d
+recv se nezdařilo %d
+send se nezdařilo %d
+Spojení nelze navázat.
+Neplatné uživatelské jméno nebo heslo.
+Název seznamu souborů
+Zobrazit/skrýt sloupec Název seznamu souborů
+Kopírovat jako &CSV
+Zrušit probíhající operaci řazení?
+Zrušit načítání rozšířených informací?
+Na&hoře
+Obsahuje příkazy pro nastavení zobrazení okna.
+&Nikdy
+Jiná okna mohou toto okno překrývat.
+&Vždy
+Toto okno se bude zobrazovat nad všemi ostatními okny.
+Při &hledání
+Toto okno se bude zobrazovat nad všemi ostatními okny při zápisu do pole hledání.
+Nelze otevřít seznam souborů: %s
+%s nebyl nalezen.
+%s není platný seznam souborů.
+Zapamatovat inde&x:
+Zapamatuje si nastavení indexu v této záložce. Zapnutí umožní výběr požadovaného indexu. Při vypnutí je používán aktuální index.
+Místní da&tabáze
+Načte místní databázi při otevření této záložky.
+Seznam so&uborů:
+Otevře vybraný seznam souborů při otevření této záložky.
+&Procházet...
+Vybrat seznam souborů.
+Ser&ver ETP:
+Připojí se k zadanému serveru ETP při otevření této záložky.\nuživatelské_jméno:heslo@hostitel:port
+&Typ odkazu:
+Vyberte typ odkazu.
+Z&rušit výběr při hledání
+Zruší výběr ve výsledcích hledání při změně vyhledávacích parametrů. Při vypnutí zachová výběr mezi hledáními.
+Povolit &server ETP/FTP
+Povolí vzdáleným uživatelům vyhledávání a přístup k místním složkám a souborům přes klienta ETP/FTP.
+Povolit &server HTTP
+Povolí vzdáleným uživatelům vyhledávání a přístup k místním složkám a souborům přes webový prohlížeč.
+Klávesová zkratka je používána:
+Seznam příkazů přiřazených k zadané klávesové zkratce.\nPřidání nové klávesové zkratky odebere existující zkratku, pokud používá shodnou kombinaci kláves ve stejném rozsahu působnosti.
+Nelze spustit s oprávněními správce
+Nelze aktualizovat službu Everything: %d
+Počet spuštění
+Nedávno změněné datum
+Zobrazit/skrýt sloupec Počet spuštění
+Zobrazit/skrýt sloupec Nedávno změněné datum
+Dotazování...
+&Načíst poslední změny z deníku USN
+Načte všechny soubory a složky z deníku změn USN do databáze posledních změn.\nPovolení může snížit výkon při spouštění aplikace Everything.\nMusí být povolena volba Indexovat nedávné změny.
+bytů
+ Historie spouštění 
+Povolit &historii spouštění
+Přepíná zaznamenávání historie spouštění.\nHistorie spouštění zaznamenává, kolikrát byl výsledek otevřen.\nStisknutí klávesy Enter v poli hledání nastaví fokus na výsledek s nejvyšším počtem spuštění.
+U&držovat historii
+dní
+Udržuje historii spouštění zadaný počet dní.
+V&ymazat nyní
+Vymazat celou historii spouštění na disku a v paměti.
+Opravdu chcete vymazat celou historii spouštění?\n\nTuto akci nelze vrátit zpět.
+Nastavit počet spuštění
+Počet spuštění:
+Nastavte, kolikrát byla vybraná položka spuštěna.\nZadejte 0 pro vymazání počtu spuštění.
+Nastavit počet spuštění...
+Nastaví počet spuštění u vybraných položek.
+Zobrazit/skrýt sloupec Poslední přístup
+Výchozí hledání
+Použít poslední hodnotu
+Zapnuto
+Vypnuto
+Rozlišovat vel&ikost písmen:
+Režim rozlišování velikosti písmen při otevření nového okna hledání.
+Pouze &celá slova:
+Režim rozpoznávání celých slov nebo jen částí při otevření nového okna hledání.
+Shoda v c&estě:
+Režim hledání shody v názvech souborů nebo v názvech souborů a plných cestách při otevření nového okna hledání.
+Shoda v &diakritice:
+Režim rozlišování diakritických znamének při otevření nového okna hledání.
+Re&gulární výraz:
+Režim hledání pomocí regulárních výrazů při otevření nového okna hledání.
+&Hledat:
+Nastaví hledaný řetězec na zadanou hodnotu.
+Použít vybrané hledání při otevření nového okna hledání.
+&Filtr:
+Použít vybraný filtr při otevření nového okna hledání.
+Řa&zení:
+Použít vybrané řazení při otevření nového okna hledání.\nPro řazení podle poslední hodnoty budou použita pouze rychlá řazení.
+Inde&x:
+Použít vybraný index při otevření nového okna hledání.
+Seznam so&uborů:
+Otevřít vybraný seznam souborů při otevření nového okna hledání.
+&Procházet...
+Vybrat seznam souborů.
+Ser&ver ETP:
+Připojí se k zadanému serveru ETP při otevření nového okna hledání.\nuživatelské_jméno:heslo@hostitel:port
+&Typ odkazu:
+Vyberte typ odkazu.
+Vlastní
+Místní databáze
+Seznam souborů
+Server ETP
+&Obnovit výchozí
+Obnoví všechna nastavení v této záložce do výchozího stavu.
+&Výchozí hledání
+Přejde na nastavené výchozí hledání.
+Shoda v celém názvu souboru při použití &zástupných znaků
+Při zapnutí musí výraz ze zástupných znaků vykazovat shodu v celém názvu souboru, při vypnutí stačí shoda kdekoli v názvu souboru.\nPro potlačení nastavení lze použít parametry wholefilename: nebo nowholefilename:.
+Datum spuštění
+Zobrazit/skrýt sloupec Datum spuštění
+Spusti&t jako správce
+Zajistí, že aplikace Everything bude spuštěna s oprávněními správce.\nSlužba Everything není v tomto případě vyžadována.\nVarování: Pokud je volba zapnuta, programy spuštěné z aplikace Everything budou také spuštěny s oprávněními správce.\nVyžaduje restartování aplikace.
+Přepnout směr zápisu &LTR/RTL
+Přepíná směr čtení textu v aplikaci Everything zleva doprava nebo zprava doleva.
+Přístup byl odepřen: Pro indexování tohoto svazku nainstalujte službu Everything nebo spusťte aplikaci s oprávněními správce.
+Everything vyžaduje oprávnění správce pro indexování NTFS svazků. Spusťte aplikaci s oprávněními správce nebo nainstalujte službu Everything.
+Zvolte možnost:
+Spustit j&ako správce
+Instalovat &službu Everything
+&Neindexovat svazky NTFS
+Po&drobnosti
+Zobrazí informace o každé položce.
+Střední &miniatury
+Zobrazí položky pomocí středních miniatur.
+Ve&lké miniatury
+Zobrazí položky pomocí velkých miniatur.
+N&ejvětší miniatury
+Zobrazí položky pomocí největších miniatur.
+Priorita načítání minia&tur:
+Priorita vlákna pro načítání miniatur.
+Rozšířit doleva
+Rozšířit doprava
+Rozšířit fokus doleva
+Rozšířit fokus doprava
+Aktivní
+Aktivní (zvýrazněný)
+Aktivní výběr
+Aktivní výběr (zvýrazněný)
+O&dstranit
+Odstranit vybraný offline svazek NTFS ze seznamu.
+TB
+PB
+Priori&ta operátorů:
+Vyšší priorita OR: A B | C D = A (B | C) D\nVyšší priorita AND: A B | C D = (A B) | (C D)
+OR > AND
+AND > OR
+Miniatura pod ukazatelem myši
+Miniatura pod ukazatelem myši (zvýrazněný)
+Otevřít &jedním kliknutím:
+Otevřít položku jedním nebo dvěma kliknutími myši.
+Použít nastavení systému
+Jedno kliknutí
+Dvojité kliknutí
+Podtrhnout názvy ikon:
+Udává, za jakých podmínek jsou podtrhávány názvy ikon. Musí být zapnutá volba otevřít jedním kliknutím.
+Použít nastavení systému
+Vždy
+Nikdy
+Při přechodu myší
+Výběr &celého řádku
+Rozšíří hranice výběru položky na celý řádek.
+Indexování %s...
+Opravdu chcete trvale odstranit tento soubor?\n\n%s
+Chyba %d: Nelze trvale odstranit:\n%s\n\nOpakovat?
+ReFS
+O&dstranit
+Odstranit vybraný offline svazek ReFS ze seznamu.
+Místní s&vazky ReFS volumes:
+Vyberte svazek pro úpravu nastavení.
+Zahrnout p&ouze:
+Středníkem oddělený seznam složek na tomto svazku, které mají být zahrnuty do databáze.\nPrázdné = zahrnout všechny složky.
+Nastavení pro vybraný svazek ReFS
+Nastavení pro %s
+Automaticky zah&rnout nové vyměnitelné svazky
+Aplikace Everything znovu sestaví databázi, do které zahrne nové vyměnitelné svazky.
+Automaticky zahrnout nové p&evné svazky
+Aplikace Everything znovu sestaví databázi, do které zahrne nové pevné svazky.
+Povolit deník &USN
+Zapíná/vypíná deník USN (Update Sequence Number) na tomto svazku.
+Maximální veliko&st:
+Maximální velikost deníku změn v kilobytech.
+Rozdíl &alokace:
+Velikost přidělené paměti v kilobytech, která je přidána na konec a odebrána ze začátku deníku změn USN, pokud byla překročena maximální velikost.
+&Zahrnout do databáze
+Zahrnout tento svazek do databáze Everything.
+Sledovat z&měny
+Sleduje změny názvů souborů v tomto svazku.
+Přístup byl odepřen: Pro indexování tohoto svazku nainstalujte službu Everything nebo spusťte aplikaci s oprávněními správce.
+Zahrnout de&ník USN do sledování posledních změn
+Zahrne do seznamu sledování posledních změn všechny soubory a složky v deníku USN na vybraném svazku.\nPři vypnutí volby jsou sledovány změny jen od spuštění aplikace.\nPovolení může snížit výkon při spouštění aplikace Everything.\nMusí být povolena volba Indexovat nedávné změny.
+&Náhled
+Přepíná zobrazení podokna náhledu.
+Náhled
+&Zobrazit velikost ve stavovém řádku
+Zobrazí celkovou velikost vybraných souborů ve stavovém řádku. Vyžaduje také zapnutí indexování velikosti souborů. Volba snižuje výkon aplikace Everything.
+Fokus na nejvyšší počet spuštění
+Fokus na poslední spuštění
+Seřadí výsledky hledání podle názvu.
+Seřadí výsledky hledání podle cesty.
+Seřadí výsledky hledání podle velikosti.
+Seřadí výsledky hledání podle přípony.
+Seřadí výsledky hledání podle typu.
+Seřadí výsledky hledání podle data změny.
+Seřadí výsledky hledání podle data vytvoření.
+Seřadí výsledky hledání podle atributů.
+Seřadí výsledky hledání podle názvu seznamu souborů.
+Seřadí výsledky hledání podle počtu spuštění.
+Seřadí výsledky hledání podle nedávno změněného data.
+Seřadí výsledky hledání podle data posledního přístupu.
+Seřadí výsledky hledání podle data spuštění.
+Seřadí výsledky hledání vzestupně.
+Seřadí výsledky hledání sestupně.
+Z&pracovat oznámení o aktualizaci adresáře
+Prohledá znovu složku, podsložky a soubory po obdržení oznámení o aktualizaci adresáře.\nK oznámení o aktualizaci adresáře dochází po mnoha provedených změnách.\nZapnutí může snížit výkon indexování složek.
+Sledovat z&měny
+Znovu načte seznam souborů, pokud je upraven.
+Nastavení pro %s
+Nastavení pro vybraný seznam souborů
+Uspořádat historii hledání
+&Hledat:
+Filtruje seznam podle zadaného řetězce.
+Seznam předchozích hledání.
+&Otevřít
+Otevřít vybrané hledání.
+O&dstranit
+Odstranit vybrané hledání.
+Odstr&anit vše
+Odstranit všechna hledání.
+&Importovat...
+Importovat hledání ze souboru ve formátu CSV (hodnoty oddělené čárkami). Existující položky budou aktualizovány.
+E&xportovat...
+Exportovat hledání do souboru ve formátu CSV (hodnoty oddělené čárkami).
+Hledání
+Počet hledání
+Datum posledního hledání
+Importovat historii hledání
+Exportovat historii hledání
+Zobrazit celou &historii
+Otevře správce historie hledání.
+Indexovat ve&likost souborů
+Ukládá a udržuje v indexu informace o velikosti souborů. Vyžaduje dodatečných %d bytů paměti pro každý soubor.
+Indexovat velikost &složek
+Ukládá a udržuje v indexu informace o velikosti složek. Povolení může snížit výkon aplikace Everything. Vyžaduje dodatečných %d bytů paměti pro každou složku.
+Indexovat datum v&ytvoření
+Ukládá a udržuje v indexu informace o datech vytvoření souborů a složek. Vyžaduje dodatečných %d bytů paměti pro každý soubor a složku.
+Indexovat datum &změny
+Ukládá a udržuje v indexu informace o datech poslední změny souborů a složek. Vyžaduje dodatečných %d bytů paměti pro každý soubor a složku.
+Indexovat datum přís&tupu
+Ukládá a udržuje v indexu informace o datech posledního přístupu k souborům a složkám. Vyžaduje dodatečných %d bytů paměti pro každý soubor a složku.
+Indexovat &atributy
+Ukládá a udržuje v indexu informace o atributech souborů a složek. Vyžaduje dodatečné %d byty paměti pro každý soubor a složku.
+Rychlé řazení - vel&ikost
+Umožní okamžité seřazení podle velikosti. Vyžaduje dodatečné %d byty paměti pro každý soubor a složku.\nŘazení podle velikosti snižuje vyhledávací výkon aplikace Everything.
+Rychlé řazení - vytvoř&ení
+Umožní okamžité seřazení podle data vytvoření. Vyžaduje dodatečné %d byty paměti pro každý soubor a složku.\nŘazení podle data vytvoření snižuje vyhledávací výkon aplikace Everything.
+Rychlé řazení - z&měna
+Umožní okamžité seřazení podle data poslední změny. Vyžaduje dodatečné %d byty paměti pro každý soubor a složku.\nŘazení podle data poslední změny snižuje vyhledávací výkon aplikace Everything.
+Rychlé řazení - příst&up
+Umožní okamžité seřazení podle data posledního přístupu. Vyžaduje dodatečné %d byty paměti pro každý soubor a složku.\nŘazení podle data posledního přístupu snižuje vyhledávací výkon aplikace Everything.
+Rychlé řazení - at&ributy
+Umožní okamžité seřazení podle atributů. Vyžaduje dodatečné %d byty paměti pro každý soubor a složku.\nŘazení podle atributů snižuje vyhledávací výkon aplikace Everything.
+Rychlé řazení - &cesta
+Umožní okamžité seřazení podle cesty. Vyžaduje dodatečné %d byty paměti pro každý soubor a složku.\nŘazení podle cesty snižuje vyhledávací výkon aplikace Everything.
+Rychlé řazení - přípo&na
+Umožní okamžité seřazení podle přípony. Vyžaduje dodatečné %d byty paměti pro každý soubor a složku.\nŘazení podle přípony snižuje vyhledávací výkon aplikace Everything.
+Přejmenovat
+Původní &formát:
+Formát odpovídající původním názvům souborů.\nPorovnáván je celý název souboru.
+Nový for&mát:
+Formát pro nové názvy souborů.\nNázvy souborů, které neodpovídají starému formátu, nebudou novým formátem ovlivněny.\nZměna výrazu v novém formátu vygeneruje nové názvy souborů.
+Pův&odní názvy souborů:
+Seznam původních názvů souborů.
+&Nové názvy souborů:
+Seznam nových názvů souborů vygenerovaných pomocí nového formátu.
+Chyba %d: Nelze přejmenovat:\n%s\nna:\n%s\n\nOpakovat?
+<Původní název souboru neodpovídá původnímu formátu>
+<Duplicitní nový název souboru>
+&Rozšířené hledání...
+Umožňuje provádět složitější hledání, například hledání podle velikosti, data a typu souboru, hledání v obsahu souboru atd.
+Rozšířené hledání
+Rozlišovat velikost písmen
+Přepíná režim rozlišování malých a velkých písmen.
+Pouze celá slova
+Přepíná režim rozpoznávání celých slov nebo jen částí.
+Shoda v diakritice
+Přepíná režim rozlišování diakritických znamének.
+do
+Názvy souborů obsahující...
+všechn&a slova:
+Mezery oddělují jednotlivá slova.\n* odpovídá žádnému nebo více znakům.\n? odpovídá jednomu znaku.
+př&esnou frázi:
+Mezery jsou součástí hledaného řetězce.
+některé ze sl&ov:
+Mezery oddělují jednotlivá slova.
+žád&né ze slov:
+Mezery oddělují jednotlivá slova.
+Slovo nebo fráze uvnitř souboru:
+Hledá zadané slovo nebo frázi v obsahu souboru.
+Obsah souborů není indexován. Kombinujte s dalšími filtry pro dosažení optimálního výkonu.
+Typ obsahu:
+Automatická detekce
+ANSI
+UTF-8
+UTF-16
+UTF-16 big endian
+Automatická detekce se pokusí načíst obsah souboru přidruženým filtrem IFilter. Pokud není přidružen žádný IFilter, je použito kódování UTF-8.
+&Umístěno v:
+Omezí hledání na zadanou cestu.
+&Procházet...
+Vyhledat cestu...
+Umístěno v
+Včetně podsložek
+Zahrne do hledání i podsložky zadané cesty.
+&Datum změny:
+Počáteční a koncové datum poslední změny.\nPro hledání všech souborů ponechte nezaškrtnuté.\nZadejte pouze počáteční datum pro hledání od zadaného data.\nZadejte pouze koncové datum pro hledání do zadaného data.\nZadejte obě data pro hledání v zadaném rozmezí.
+Datum změny není indexováno. Kombinujte s dalšími filtry pro dosažení optimálního výkonu nebo zapněte volbu Indexovat datum změny.
+Datum vytvoření:
+Počáteční a koncové datum vytvoření.\nPro hledání všech souborů ponechte nezaškrtnuté.\nZadejte pouze počáteční datum pro hledání od zadaného data.\nZadejte pouze koncové datum pro hledání do zadaného data.\nZadejte obě data pro hledání v zadaném rozmezí.
+Datum vytvoření není indexováno. Kombinujte s dalšími filtry pro dosažení optimálního výkonu nebo zapněte volbu Indexovat datum vytvoření.
+Datum posledního přístupu:
+Počáteční a koncové datum posledního přístupu.\nPro hledání všech souborů ponechte nezaškrtnuté.\nZadejte pouze počáteční datum pro hledání od zadaného data.\nZadejte pouze koncové datum pro hledání do zadaného data.\nZadejte obě data pro hledání v zadaném rozmezí.
+Datum posledního přístupu není indexováno. Kombinujte s dalšími filtry pro dosažení optimálního výkonu nebo zapněte volbu Indexovat datum přístupu.
+Nedávno změněné datum:
+Počáteční a koncové datum nedávné změny.\nPro hledání všech souborů ponechte nezaškrtnuté.\nZadejte pouze počáteční datum pro hledání od zadaného data.\nZadejte pouze koncové datum pro hledání do zadaného data.\nZadejte obě data pro hledání v zadaném rozmezí.
+&Filtr:
+Hledání s předdefinovaným filtrem.
+&Typ:
+Hledání zadaného typu souboru nebo omezení hledání pouze na složky.
+(Všechny soubory a složky)
+Soubory všech typů
+Soubory bez přípon
+Složky
+Prázdné složky
+Kořenové složky
+Přípona:
+Hledání zadaných přípon (bez teček), které jsou uvedeny ve středníky (;) odděleném seznamu.
+Veliko&st:
+Minimální a maximální velikost.\nPro hledání všech souborů ponechte nezadané.\nZadejte pouze minimální velikost pro hledání od zadané velikosti.\nZadejte pouze maximální velikost pro hledání do zadané velikosti.\nZadejte obě hodnoty pro hledání velikostí v zadaném rozmezí.
+Velikost není indexována. Kombinujte s dalšími filtry pro dosažení optimálního výkonu nebo zapněte volbu Indexovat velikost.
+Bytů
+KB
+MB
+GB
+Vyberte jednotky velikosti.\nKB = 1024 bytů.\nMB = 1024 KB.\nGB = 1024 MB.\n
+Atri&buty:
+Archivovat (Archive)
+Komprimovaný (Compressed)
+Adresář (Directory)
+Zašifrovaný (Encrypted)
+Skrytý (Hidden)
+Bez indexovaného obsahu (Not content indexed)
+Spojovací bod (Reparse point)
+Normal (Normal)
+Offline (Offline)
+Řídký soubor (Sparse file)
+Jen pro čtení (Read only)
+Systémový (System)
+Dočasný (Temporary)
+Zařízení (Device)
+Vyberte požadované atributy.\nPro hledání všech souborů ponechte atributy nezaškrtnuté.\n
+Atributy nejsou indexovány a shromáždění požadovaných informací bude nějaký čas trvat. Kombinujte s dalšími filtry pro dosažení optimálního výkonu nebo zapněte volbu Indexovat atributy.
+Odpovídá &regulárnímu výrazu:
+Hledá shodu podle zadaného regulárního výrazu.
+Délka názvu souboru:
+Délka názvu souboru podle počtu znaků.
+Včetně cesty
+Zahrnuje délku plné cesty a názvu souboru.
+&Počet nadřazených složek:
+Hledat soubory a složky se zadaným počtem nadřazených složek.
+Počet sp&uštění:
+Počet otevření souboru nebo složky z aplikace Everything.
+Datum spuštění:
+Počáteční a koncové datum spuštění.\nPro hledání všech souborů ponechte nezaškrtnuté.\nZadejte pouze počáteční datum pro hledání od zadaného data.\nZadejte pouze koncové datum pro hledání do zadaného data.\nZadejte obě data pro hledání v zadaném rozmezí.
+Složky s podsložkami nebo soubory obsahujícími:
+Hledá pouze složky obsahující podsložky nebo soubory se zadaným názvem souboru.
+Složky obsahující počet podsložek a souborů:
+Hledá složky obsahující zadaný počet podsložek a souborů.
+Složky obsahující počet souborů:
+Hledá složky obsahující zadaný počet souborů.
+Složky obsahující počet podsložek:
+Hledá složky obsahující zadaný počet podsložek.
+Duplicity:
+Název
+Datum změny
+Datum vytvoření
+Datum posledního přístupu
+Velikost
+Atributy
+Hledá duplicitní soubory a složky.\nDuplicity souborů a složek jsou hledány v celém indexu (ne v aktuálních výsledcích hledání).\nPro dosažení optimálních výsledků vyberte jeden druh duplicity společně se zadanou příponou nebo typem.
+V tomto režimu jsou dostupné pouze položky, které mají zapnuté indexování a rychlé řazení.
+Název seznamu souborů obsahu&jící:
+Hledá název indexovaného seznamu souborů obsahující zadaný řetězec, zobrazí soubory a složky obsažené v nalezeném seznamu/seznamech souborů.
+&Hledat názvy podle zadaného seznamu:
+Hledá názvy souborů a složek, které jsou zadány ve svislou čarou (|) odděleném seznamu. Názvy mohou obsahovat zpětné lomítko (\\) pro zahrnutí plné cesty.
+Procházet...
+Vyberte soubor, ze kterého se načte seznam názvů souborů.\nV textovém souboru musí být každý název uveden na samostatném řádku.\nV souborech efu nebo csv definuje názvy souborů každý řádek ve sloupci "Filename".
+Vyhledat seznam souborů
+Zvětšit velikost miniatur
+Zmenšit velikost miniatur
+&Darovat
+Pomozte podpořit budoucí vývoj aplikace Everything.
+https://www.voidtools.com/donate/
+Hledání Everything...
+Kopírovat název do schránky
+Zkopíruje do schránky název bez přípony.
+Otevřít výběr a nezavírat Everything
+Automaticky odstranit o&ffline svazky
+Automaticky odstraní zahrnuté svazky z indexu, pokud přejdou do režimu offline.
+Automaticky odstranit o&ffline svazky
+Automaticky odstraní zahrnuté svazky z indexu, pokud přejdou do režimu offline.
+Aktivní výběr v pozadí
+Aktivní výběr v pozadí (zvýrazněný )
+Zapamatovat zo&brazení:
+Zapamatuje si nastavení zobrazení v této záložce. Zapnutí umožní výběr požadovaného režimu. Při vypnutí je používáno výchozí nastavení.
+Nastaví režim zobrazení, použitý při otevření této záložky.
+Podrobnosti
+Miniatury (%d x %d)
+Miniatury (%d x %d) (Střední)
+Miniatury (%d x %d) (Velké)
+Miniatury (%d x %d) (Největší)
+Zapamatovat &hledání:
+Zapamatuje si hledaný řetězec v této záložce. Zapnutí umožní zadání hledaného řetězce. Při vypnutí zůstává hledání beze změn.
+&Upravit...
+Upravit vybranou vyloučenou složku nebo filtr.
+Otevřít nejvíce spouštěný
+Nastavení nelze uložit.\n\nUložit nastavení a data do složky %APPDATA%\\Everything?
+Při zapnutí udržuje historii hledání po zadaný počet dní.\nPři vypnutí udržuje historii hledání trvale.
+Při zapnutí udržuje historii spouštění po zadaný počet dní.\nPři vypnutí udržuje historii spouštění trvale.
+Inde&xovat nedávné změny
+Ukládá do indexu informace o nedávných změnách.\nUmožňuje vyhledávání a třídění podle pole Nedávno změněné datum.\nPovolení může snížit výkon aplikace Everything.\nIndexování nedávných změn je podobné indexování datumu změny, ale indexovány jsou pouze nedávno změněné soubory.\n
+Další možnosti hledání:
+Zahrnout další možnosti vyhledávání na konci rozšířeného hledání.
+&Seřadit historii hledání podle:
+Zobrazí historii hledání seřazenou podle zadaného kriteria, po kliknutí na tlačítko rozevíracího seznamu v poli hledání.
+Datum hledání
+Počet hledání
+Hledání
+Nahradit
+Seznam názvů souborů.\nKaždý řádek představuje jeden soubor.\nPočet řádků se musí shodovat s původním počtem souborů.
+&Nahradit...
+Najít a nahradit text.
+Kopírovat do &složky...
+Zkopíruje vybrané soubory do jiného umístění.
+Přesunout do s&ložky...
+Přesune vybrané soubory do jiného umístění.
+Kopírovat do
+Přesunout do
+Náhled
+Fokus na Náhled
+&Licence
+Licence - Everything
+\r\nEverything\r\n\r\n\tCopyright (c) 2005-2017 David Carpenter\r\n\t\r\n\tPermission is hereby granted, free of charge, to any person obtaining a copy of\r\n\tthis software and associated documentation files (the "Software"), to deal in \r\n\tthe Software without restriction, including without limitation the rights to \r\n\tuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\r\n\tof the Software, and to permit persons to whom the Software is furnished to do\r\n\tso, subject to the following conditions:\r\n\t\r\n\tThe above copyright notice and this permission notice shall be included in all\r\n\tcopies or substantial portions of the Software.\r\n\t\r\n\tTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR \r\n\tIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, \r\n\tFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE \r\n\tAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER \r\n\tLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, \r\n\tOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE \r\n\tSOFTWARE.\r\n\r\nPerl-Compatible Regular Expressions\r\n\r\n\tCopyright (c) 1997-2012 University of Cambridge\r\n\t\r\n\tRedistribution and use in source and binary forms, with or without\r\n\tmodification, are permitted provided that the following conditions are met:\r\n\t\r\n\t* Redistributions of source code must retain the above copyright notice,\r\n\t  this list of conditions and the following disclaimer.\r\n\t\r\n\t* Redistributions in binary form must reproduce the above copyright\r\n\t  notice, this list of conditions and the following disclaimer in the\r\n\t  documentation and/or other materials provided with the distribution.\r\n\t\r\n\t* Neither the name of the University of Cambridge nor the names of its\r\n\t  contributors may be used to endorse or promote products derived from\r\n\t  this software without specific prior written permission.\r\n\t\r\n\tTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"\r\n\tAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\r\n\tIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\r\n\tARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\r\n\tLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\r\n\tCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\r\n\tSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\r\n\tINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\r\n\tCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\r\n\tARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\r\n\tPOSSIBILITY OF SUCH DAMAGE.\r\n
+Rozlišovat vel&ikost písmen
+Přepíná režim rozlišování malých a velkých písmen.\nGenerovaný původní formát vždy rozlišuje malá a velká písmena.
+Re&gulární výraz
+Přepíná režim přejmenování pomocí regulárních výrazů.\nPo přepnutí je znovu vygenerován původní formát.
+Regulární výraz odpovídající původním názvům souborů.\nV názvu souboru budou nahrazeny všechny výskyty.
+Názvy souborů, které odpovídají výrazu v původním formátu, budou nahrazeny tímto výrazem.\nZměna výrazu v novém formátu vygeneruje nové názvy souborů.
+%s [Probíhá aktualizace]
+Zo&brazení:
+Použít vybrané zobrazení při otevření nového okna hledání.
+&Rozšířené
+Obsahuje rozšířené příkazy.
+Rozšířené kopírování do &složky...
+Zkopíruje vybrané soubory do jiného umístění.
+Rozšířené přesunutí do s&ložky...
+Přesune vybrané soubory do jiného umístění.
+&Velikost vyrovnávací paměti:
+Velikost vyrovnávací paměti pro ukládání změn provedených ve vybrané složce, podsložkách a souborech.\nZměny nebudou zachyceny pokud Everything nebude moci zpracovat vyrovnávací pamět dostatečně rychle.\nSíťové jednotky jsou omezeny velikostí 64 kB.
+Načíst znovu při zaplnění vyrovnávací paměti
+Načte znovu celou složku, podsložky a soubory v případě, že dojde k zaplnění vyrovnávací paměti změn, protože došlo příliš rychle k příliš mnoha změnám.
+Vyhledat složku
+Vyhledat složku...
+(.*?) Vyhledá a uloží libovolný počet znaků (non-greedy)
+(.*)  Vyhledá a uloží libovolný počet znaků (greedy)
+.    Libovolný jeden znak
+*    Nula nebo více výskytů
++    Jeden nebo více výskytů
+^    Začátek názvu souboru
+$    Konec názvu souboru
+\\b   Hranice slova
+[ ]  Libovolný jeden znak v sadě znaků
+[^ ] Libovolný jeden znak neobsažený v sadě znaků
+|    Nebo
+\\    Escape sekvence řídících znaků
+( )  Uložení odpovídajícího podvýrazu
+Nápověda...\tF1
+\\0   Text odpovídající původnímu formátu
+\\%d   Uložený podvýraz %d
+Nápověda...\tF1
+%%%d   Odpovídá libovolnému počtu znaků, uloží výsledek do proměnné %d
+%%   Odpovídá jednomu literálu %
+%%%d   Nahradit výsledkem uloženým v proměnné %d
+$pathpart(x)   Část cesty x
+$strippath(x)   Odstranit část cesty x
+$striproot(x)   Odstranit kořenovou složku x
+$uppercase(x)   Převést x na velká písmena
+$lowercase(x)   Převést x na malá písmena
+$titlecase(x)   Převést x na velká počáteční písmena
+%%   Jeden literál %
+$$   Jeden literál $
+$(   Jeden literál (
+$)   Jeden literál )
+\0
+\0
+\0
+\0
+Otevřít naposled spuštěný
+Offline disk
+%S %S
+Původní &formát:
+Formát odpovídající původním plným cestám a názvům souborů.\nPorovnávána je plná cesta a název souboru.
+Nový for&mát:
+Formát pro nové plné cesty a názvy souborů.\nPlné cesty a názvy souborů, které neodpovídají starému formátu, nebudou novým formátem ovlivněny.\nZměna výrazu v novém formátu vygeneruje nové plné cesty a názvy souborů.
+Pův&odní plné cesty a názvy souborů:
+Seznam původních plných cest a názvů souborů.
+&Nové plné cesty a názvy souborů:
+Seznam nových plných cest a názvů souborů vygenerovaných pomocí nového formátu.
+%S %S
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0

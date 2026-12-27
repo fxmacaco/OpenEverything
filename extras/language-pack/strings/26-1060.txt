@@ -1,0 +1,3777 @@
+1060	Slovenščina	0	1639
+Everything
+Različica %s
+Avtorske pravice © 2026 voidtools
+Jadran Rudec
+Vredu
+Vizitka %s
+Ali ste prepričani, da želite razvrstiti %d vnosov?\nZbiranje podatkov in Razvrstitev lahko traja nekaj minut.
+Potrdi Razvrstitev
+Ni mogoče ustvarite USN dnevnik na nosilcu \\\\.\\%c:
+Ustvari USN dnevnik
+Ni mogoče izbrisati USN dnevnik na particiji \\\\.\\%c:
+Izbriši USN dnevnik
+Ni mogoče odpreti nosilca \\\\.\\%c:
+Odpri USN dnevnik
+Na strežniku ETP/FTP so bile narejene spremembe\nAli želite znova zagnati strežnik ETP/FTP?
+Znova zaženem strežnik ETP/FTP?
+Nalaganje zbirke podatkov...
+Posodobitev zbirke podatkov...
+Poizvedba zbirke podatkov...
+Ustvarjene zbirke podatkov ni bilo mogoče naložiti: %s
+Pot zbirke podatkov ne obstaja
+Datoteka zbirke podatkov ne obstaja
+Datoteke zbirke podatkov ni mogoče odpreti za branje
+Toka zbirke podatkov ni mogoče stisniti
+Zbirka podatkov ni veljavna zbirka podatkov Everythinga
+Nepodprta različica zbirke podatkov %08x
+Ni mogoče prebrati datoteke zbirke podatkov
+Zbirka podatkov je zastarela
+Zbirka podatkov je poškodovana
+Brisanje dnevnika USN...
+Ustvarjanje zbirke podatkov...
+Poizvedba dnevnika sprememb USN na %s (%c:)
+Ustvarjanje dnevnika sprememb USN na %s (%c:)
+Pregled %s (%c:)
+Dodelitev indeksov map...
+Razvrstitev indeksov FRN mape...
+Pretvorba nadrejenih FRN-jev mape v kazalce na mape...
+Odstranitev osirotelih map...
+Iskanje izključenih map...
+Ponovna izgradnja indeksov map...
+Razvrstitev imen map...
+Nastavitev odmikov imena mape...
+Dodelitev indeksov datotek...
+Pretvorba FRN-jev datotek v kazalce mape...
+Odstranitev osirotelih datotek...
+Razvrstitev imen datotek...
+Izračun velikosti dekodiranja...
+Shranjevanje na disk...
+Seznam datotek ni bil najden
+Seznama datotek ni bilo mogoče odpreti
+Ni uspelo razpakirati toka stiskanja seznama datotek
+Nosilca ni bilo mogoče odpreti \\\\.\\%c: za branje
+%c:\\ ni bilo mogoče odpreti za branje
+Ni bilo mogoče poizvedovati ali ustvariti dnevnika USN na \\\\.\\%c
+Podatkov o nosilcuni bilo mogoče pridobiti na %c:\\
+Ne obstaja mesto zbirke podatkov %s
+Everything.db.tmp ni bilo mogoče ustvariti v %s za pisanje
+Ni uspelo pisati v Everything.db.tmp na %s
+Ni uspelo stisniti zbirke podatkov
+Everything.db ni bilo mogoče zamenjati z Everything.db.tmp v %s
+Shranjevanje na disk...
+Razvrstitev...
+Povezavovanje s strežnikom ETP...
+Zagon Winsocka...
+Poveži se s strežnikom ETP
+Ni uspala povezava z %s.\n%s
+Ni uspel zagon Winsock.
+Pridobivanje imena gostitelja...
+Lokalnega imena gostitelja ni bilo mogoče pridobiti.
+Ustvarjanje vtičnice...
+Ustvarjanje vtičnice ni uspelo.
+Iščem %s...
+Iskanje gostitelja ni uspelo.
+Gostitelj ni najden.
+Povezava je zavrnjena.
+Povezovanje z %s...
+Povezave ni bila mogoča.
+Povezan z %s čaka na odgovor...
+Povezavo je ponastavil strežnik.
+Zahtevanje imena računalnika...
+Čakanje na odgovor...
+Zahteva imena računalnika ni uspela.
+Pošiljanje uporabnika...
+Neveljavno uporabniško ime.
+Pošiljanje gesla...
+Neveljavno geslo.
+Pošiljanje poizvedbe...
+Poizvedba strežnika ETP
+Poizvedba strežnika ETP %s ni uspela.\n%s
+Ustvarjanje niti...
+Preveri obstoj posodobitev
+Ni mogoče preveriti obstoja posodobitev: %s
+Ni uspelo ustvariti niti.
+Pošiljanje zahteve za različico...
+Zahteve za različico ni bilo mogoče poslati.
+Različice ni bilo mogoče prejeti.
+Podatki o najnovejši različici niso najdeni.
+Poišči z Everything
+Poišči
+Skupna velikost
+Prosti prostor
+Ime
+Pot
+Velikost
+Datum spremembe
+Nepooblaščeno
+Napaka
+Ni bila najdena
+Na strežniku HTTP so bile narejene spremembe\nAli želite znova zagnati strežnik HTTP?
+Znova zaženem strežnik HTTP?
+Lokalni disk
+Odstranljiv disk
+Besedilne datoteke
+Vse datoteke
+KB
+&Novo iskalno okno
+Zaženi strežnik &HTTP
+Zaženi strežnik &ETP/FTP
+&Poveži se s strežnikom ETP...
+&Možnosti...
+Iz&hod
+&Datoteka
+&Uredi
+Po&išči
+&Orodja
+Po&moč
+&Kopiraj sem
+P&remakni sem
+Tukaj ustvari &bBližnjico
+Prekliči
+1 izbrani predmet
+%s izbranih predmetov
+1 predmet
+%s predmetov
+Skoči na
+&Novo iskalno okno
+&Zapri
+I&zreži
+&Kopiraj
+&Prilepi
+Izberi &vse
+&Obrni izbiro
+Po&večava
+Po&večaj
+Po&manjšaj
+Po&nastavi
+U&jemanje
+Ujemaj &cele besed
+Ujemaj &pot
+Omogoči &Regex
+Zaženi strežnik &HTTP
+Zaženi strežnik &ETP/FTP
+Pov&eži se s strežnikom ETP...
+Pre&kini povezavo s strežnikom ETP
+&Možnosti...
+Everything po&moč
+Sp&letna stran Everything
+Preveri o&bstoj posodobitev...
+&Vizitka Everythinga...
+Datum spremembe
+Datum ustvarjanja
+Datum dostopa
+Atributi
+Kopiraj p&ot v odložišče
+Kopiraj po&lno pot v odložišče
+Razišči pot
+Razišči
+Odpri pot
+&Odpri
+Ali ste prepričani, da želite odpreti %d datotek?
+Potrdi odpiranje
+Možnosti Everythinga
+Prekliči
+Uporabi
+Splošno
+Prikaz
+NTFS
+Strežnik ETP/FTP
+Strežnik HTTP
+Brez
+%s\n(%s privzeto)
+Omogočeno
+Onemogočeno
+Prazno
+&Jezik:
+Nastavite jezik Everythinga bo uporabljen za prikaz besedila.\nZahteva ponovni zagon.
+Uporabniško privzeto
+Preveri obstoj &posodobitev, ob zagonu
+Obvesti me, ko so na voljo posodobitve z %s.
+Zaženi v &ozadju
+Vedno se izvaja v ozadju. Če to onemogočite boste zaprli Everything, ko nobeno okno ni odprto.
+Zaženi Everything ob &zagonu sistema
+Samodejno zaženite "Everything", ko se prijavite v Windows.\nPrepričajte se, da je zagon kot skrbnik onemogočen, če se Everything ne zažene ob zagonu sistema.
+Prikaži vnos priročnega menija 'Poišli z Everything'
+Dodaj "Poišči z Everythingom..." v priročnih menijih map.
+Bližnjice &začetnega menija
+Prikažite bližnjice začetnega menija.
+Bližnjica na &namizju
+Prikažite bližnjico na namizju.
+&Bližnjica za hitri zagon
+Prikažite bližnjico za hitri zagon.
+Ujemaj &pot, ko iskalni izraz vsebuje ločilo poti
+Poiščite po vseh poteh, ko iskalni izraz vsebuje levo nazaj (\\).
+Ustvari &novo okno, med izvajanjem Everythinga
+Ustvarite novo okno ali prikažite obstoječe okno, ko zaženete Everything.
+Dovoli več &primerkov
+'Dovoli več primerkov' ustvari novo iskanje, kadar koli zaženete Everything.
+&Odstrani zbirko podatkov, ko je neaktivna
+Zbirka podatkov se naloži samo, če so odprta okna "Everythinga". Nadzor bo izveden samo, ko je zbirka podatkov naložena. Zbirka podatkov se posodobi, ko se naloži in lahko traja nekaj sekund.
+&Potrdi veliko Razvrstitev
+Prikažite potrditveno pogovorno okno, preden izvedete veliko Razvrstitev.
+Novo okno in spreminjevalec hitrih tipk:
+Kombinacija spreminjevalca hitrih tipk. Spreminjevalec hitrih tipk je lahko kombinacija naslednjih vrednosti.\nTipka Windows\nControl\nAlt\nShift
+&Vroča tipk za novo okno:
+Koda navidezne vroče tipke.
+Nedejavna
+Najnižja
+Pod običajna
+Običajna
+Nad običajna
+Visoka
+Časovno kritična
+&Posodobi prikaz takoj po pomikanju
+Po pomikanju posodobite zaslon. Omogočanje tega lahko zmanjša učinkovitost pomikanja.
+Samodejno pomakni in p&rikaži
+Občasno se pomikajte po oknu, ko miško povlečete izven vidnega območja.
+Prikaži &namige
+Prikažite te namige.
+Prikaži vrstico ob prehodu miške
+Označite vrstico, nad kateri je kazalec.
+Prikaži &označene iskalne izraze
+Krepko označite iskalne izraze v rezultatih.
+Prikaži izbrani vnos v s&tatusni vrstici
+Prikažite podrobnosti za izbrane datoteke ali mape v statusni vrstici.
+Prioriteta nalaganja &ikon:
+Prioriteta niti za nalaganje ikon.
+Največja &velikost predpomnilnika ikon:
+Največja velikost predpomnilnika indeksov sistemskih ikon, v kilobajtih. 0 = neomejeno.
+Prioriteta nalaganja razširjenih in&formacij:
+Prioriteta niti za nalaganje razširjenih podatkov.
+Največja &velik predpomnilnika podatkov o datoteki:
+Največja velikost predpomnilnika podatkov o datoteki, v kilobajtih. 0 = neomejeno.
+Mesto z&birke podatkov:
+Določite mesto datoteke zbirke podatkov.\nPustite prazno, če želite datoteko zbirke podatkov shraniti na privzeto mesto za podatke lokalne aplikacije.\n
+Poiščite mesto zbirke podatkov.
+&Lokalni nosilci NTFS:
+Izberite nosilec, da spremenite njegove vrednosti.
+Omogoči &USN dnevnik
+Omogočite ali onemogočite dnevnik posodobitve zaporedne številke (USN) tega nosilca.
+Največja &velikost:
+Ciljna največja velikost dnevnika sprememb v kilobajtih.
+Dodelitev &delta:
+Velikost dodelitve pomnilnika, ki je dodana na konec in odstranjena ob začetku sprememb dnevnika, v kilobajtih.
+&Vključi v zbirko podatkov
+Vključite ta nosilec v zbirko podatkov Everythinga.
+&Spremljaj spremembe
+Spremljajte spremembe imena datoteke na tem nosilcu.
+Nastavitve izbranega lokalnega nosilca NTFS
+Nastavitve %s
+Izberite mapo, kamor želite shraniti zbirko podatkov:
+Poslušaj na &vratih:
+Poslušajte nove povezave na določenih vratih.
+&Geslo:
+Geslo strežnika ETP/FTP.\nPrazno = Geslo je prezrto.
+Gos&titelj požarnega zidu strežnika ETP/FTP:
+Gostitelj požarnega zidu strežnika ETP/FTP.\nČe je to nastavljeno in strežnik ETP/FTP preide v pasivni način, bo uporabil gostitelj:vrata za poslušanje podatkovnih povezav.\n(prazno = aktivno)
+Vrata požarnega zidu strežnika ETP/FTP:
+Vrata požarnega zidu strežnika ETP/FTP.\nPrezrto, če podatkovni gostitelj strežnika ETP/FTP ni nastavljen.\n
+Omogoči &vodenje dnevnika
+Zapišite vse povezave s strežnikom ETP/FTP, zahteve in odgovore.
+D&atoteka dnevnika:
+Nastavite ime datoteke dnevnika strežnika ETP/FTP.\nPrazno = Dnevnik za vodenje dnevnikov\\ETP_Server_Log.txt na privzetem mestu za podatke aplikacije.
+Zaženi strežnik ETP/FTP ob zagonu
+Zaženi strežnik ETP/FTP ob zagonu Vsega.\n
+Izberite datoteko dnevnika strežnika ETP/FTP.
+Največja velikost datoteke dnevnika strežnika ETP, v kilobajtih. (0 = neomejeno)
+Velikost dodelitve pomnilnika, ki je odstranjena z začetka dnevnika strežnika ETP/FTP, v kilobajtih.\n
+Shrani datoteko dnevnika strežnika ETP/FTP:
+Poslušaj na &vratih:
+Poslušajte nove povezave na določenih vratih.
+&Uporabniško ime:
+Uporabniško ime za preverjanje pristnosti osnovnega dostopa.\nPrazno = uporabniško ime je prezrto.
+&Geslo:
+Geslo za osnovno preverjanje pristnosti dostopa.\nPrazno = Geslo prezrto.
+Omogoči &vodenje dnevnika
+Zapišite dnevnik vseh zahtev in odgovorov strežnika HTTP.
+D&atoteka dnevnika:
+Nastavite ime datoteke dnevnika strežnika HTTP.\nPrazno = Prijavite se v dnevnike\\HTTP_Server_Log.txt na privzetem mestu za podatke aplikacije.
+Zaženi strežnik HTTP ob zagonu
+Zaženite strežnik HTTP ob zagonu Everything.
+Izberi datoteko dnevnika strežnika HTTP.
+Največja velikost datoteke dnevnika strežnika HTTP, v kilobajtih. (0 = neomejeno)
+Velikost dodelitve pomnilnika, ki je odstranjena z začetka dnevnika strežnika HTTP, v kilobajtih.
+Izberi datoteko dnevnika strežnika HTTP
+Sprememba jezika
+Spremembe jezika bodo izvedene, ko se Everything naslednjič zažene.
+Različica Everything %d.%d.%d.%d je na voljo.\n\n%s\n\nAli želite zdaj odpreti stran za prenos?
+Različica %d.%d.%d.%d je na voljo.\n\nAli ga želite prenesti zdaj?
+Everything je posodobljen!
+Vsebuje ukaze za delo z Everything.
+Vsebuje ukaze za urejanje rezultatov iskanja.
+Vsebuje preklopi iskanja.
+Vsebuje ukaze orodij.
+Vsebuje ukaze pomoči.
+Ogled tem pomoči.
+Izbere celotno besedilo.
+Izbere vse vnose.
+Obrne, kateri vnosi so izbrani in kateri ne.
+Odstrani izbrano besedilo in ga kopira v odložišče.
+Kopira izbrano besedilo v odložišče. Da ga postavite na novo mesto, uporabite ukaz 'Prilepi'.
+Odpre novo iskalno okno.
+Zapre to okno.
+Preklopi iskanje, da se ujema z velikimi ali malimi črkami.
+Preklopi iskanje, da se ujema samo s celimi besedami, ali omogoči iskanje ujemanja znotraj besed.
+Preklopi iskanje tako, da vključuje celotno pot in ime datoteke ali samo ime datoteke.
+Prikaže podatke o programu, številko različice in avtorskih pravicah.
+Odstrani izbrane vnose in jih kopira v odložišče.
+Kopira izbrane vnose v odložišče. Da jih postavite na novo mesto, uporabite ukaz 'Prilepi'.
+Izbrane vnose, ki ste jih kopirali ali izrezali, vstavite na izbrano mesto.
+Ustvari bližnjice do vnosov, ki ste jih kopirali ali izrezali na izbrano mesto.
+Prekine povezavo s povezanim strežnikom ETP.
+Vstavite besedilo, ki ste ga kopirali ali izrezali na izbrano mesto.
+Možnosti urejanja.
+Zažene strežnik ETP/FTP, ki omogoča oddaljenim uporabnikom iskanje in dostop do vaših map in datotek z odjemalcem ETP/FTP.
+Poveže se s strežnikom ETP, kar vam omogoča iskanje in dostop do gostiteljskih map in datotek.
+Zažene strežnik HTTP, ki omogoča oddaljenim uporabnikom iskanje in dostop do vaših map in datotek s spletnim brskalnikom.
+Poveže se s spletno stranjo Everything in preverja posodobitve programa.
+Odpri spletno stran Everything v svojem spletnem brskalniku.
+Omogoči regularne izraze.
+Povečaj velikost pisave in ikone.
+Zmanjšaj velikost pisave in ikone.
+Obnovi pisavo in velikost ikone na privzeto velikost pisave in ikone namizja.
+Odpre stran za prenos jezikovnega paketa
+&Gostitelj:
+&Vrata:
+&Uporabniško ime:
+&Geslo:
+Uporabi povezave FTP
+Izključi
+Seznam poti
+Seznam poti
+&Preveri medij
+Dostop do tega medija nosilca
+Izberi mapo za izključitev
+Odstrani mapo
+Odstrani izbrano pot s seznama za izključitev.
+Dodaj mapo
+Dodaj mapo na seznam za izključitev.
+Končnica
+Vrsta
+&Dovoli prenos datotek
+Odjemalcem HTTP dovoli prenos datotek.
+&Dovoli prenos datotek
+Oddaljenim odjemalcem ETP/FTP dovoli prenos datotek.
+Iskanje izključenih datotek...
+Obnova indeksov datotek...
+&Izvozi...
+Pripravljen
+&Uporabniško ime:
+Uporabniško ime strežnika ETP/FTP.\nPrazno = Uporabniško ime je prezrto.
+!Ustvaril\nDavid Carpenter\n\n!Prevajalci - sodelavci\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nSacher Collado Benitez (ScB)\nMateus Scherer Cardoso\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nde4dcod3\nDinoTechno\ndis1\nalyzeedus dwadeh\nÅke Engelbrektson\nshai horn\nReza Jelodar\njeiea\nJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nOdyssey\nozzii\nStefano Piccardi\nrexx\nJadran Rudec\nSam\nJulian Seward\nDenis Sjostrom\nHenry Spencer\nStamimail\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\nUniversity of Cambridge\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nDmitry Yerokhin\nCarl Yuan\n\n\n\n\n\nHvala, ker uporabljate Everything!
+V&rsta
+&Vrednost
+&Uporabite za
+Vključi
+Vključite ta vnos v zbirko podatkov.\nNaj sam izberem, katere mape in datoteke so vključene.
+V&ključi
+\0
+Izključi
+Izključite ta vnos iz zbirke podatkov.\nVključi vse datoteke in mape, razen datotek in map, ki jih izključujem.
+&Izključi
+Izključite ta vnos iz zbirke podatkov
+&Ta datoteka
+Datoteke in &mape
+Uporabite za datoteke in mape.
+Samo datoteke
+Uporabite samo za datoteke. (Privzeto)
+Samo mape
+Uporabite samo za mape.
+Ta mapa, &podmape in datoteke
+Uporabite za to mapo, podmape in datoteke. (Privzeto)
+Samo ta mapa
+Uporabite samo za to mapo.
+Samo ta mapa in datoteke v tej mapi
+Uporabite samo za to mapo in datoteke v tej mapi.
+Vključi &skrite datoteke in mape
+Vključi & skrite datoteke in mape v zbirko podatkov.
+Vključi &sistemske datoteke in mape
+Vključi &sistemske datoteke in mape v zbirko podatkov.
+&Omogoči izključitveni seznam
+Omogoči seznam za izključitev.
+Seznam pravil, ki določajo, katere datoteke ali mape so vključene ali izključene v zbirki podatkov.\nVključite ali izključite lahko samo datoteke ali mape, ki bi se običajno pojavile v zbirki podatkov.\nPravila se uporabljajo v vrstnem redu od zgoraj navzdol. n\nČe želite vključiti samo datoteke in mape, ki jih izberem, nastavite prvo pravilo na vrsto vključitve.\n\nČe želite vključiti vse datoteke in mape, razen datotek in map, ki jih izberem, nastavite prvo pravilo na vrsto izključitve.\n n(Prazno = Nobena datoteka ali mapa ni izključena)
+D&odaj mapo
+Vključite ali izključite mapo
+&Dodaj datoteko
+Vključite ali izključite datoteko
+Dodaj &filter
+Vključite ali izključite filter nadomestnih znakov za datoteke ali mape
+Premakni navz&gor
+Premakni Navz&dol
+Ods&trani
+Vključi ali izključi mapo
+Vključi ali izključi datoteko
+Vključi ali izključi filter
+&Mapa:
+&Datoteka:
+&Filter:
+Z&ahvala
+sekund
+<i>Everything</i>
+<b>%s</b> rezultat za <b>
+<b>%s</b> rezultatov za <b>
+rezultatov <b>%s</b> - <b>%s</b> <b>%s</b> za <b>
+Poiščite datoteko
+Poiščite mapo
+Določite mapo.\nNadomestne znake je mogoče uporabiti.
+Določite datoteko.\nNadomestne znake je mogoče uporabiti.
+Določite filter nadomestnih znakov.\n* se ujema z nič ali več znakov.\n? se ujema z enim znakom.\nVključite ločilo poti za ujemanje s celotnimi potmi
+Skri&j rezultate, ko je iskanje prazno
+Prikažite samo rezultate, ko vnašate pri iskanju.
+Izključi sk&rite datoteke in mape
+Izključite skrite datoteke in mape iz zbirke podatkov.\nPri razkrivanju mape bo morda potrebna ponovna izgradnja zbirke.
+Izključi &sistemske datoteke in mape
+Izključite sistemske datoteke in mape iz zbirke podatkov.\nPri odstranjevanju sistemskega atributa iz mape bo morda potrebna ponovna izgradnja zbirke.
+Izvozi seznam rezultatov
+Izvozi trenutni seznam rezultatov v datoteko.
+Pomoč Everything
+Odstrani Everything
+Ni bilo mogoče preimenovati zbirke podatkov
+Preimenuj zbirko podatkov
+Odpri
+Odprite vsebino mape
+Odprite v privzetem brskalniku datotek.
+Odprite vsebino mape v privzetem brskalniku datotek.
+Kopirajte celotno pot in ime datoteke v odložišče.
+Kopirajte celotno pot v odložišče.
+Vsebuje ukaze za prilagajanje pisave in velikosti ikon.
+MB
+GB
+Seznami datotek
+m/ črke
+CELA BESEDA
+POT
+REGEX
+Izbrano je %s od %s predmetov
+Izbran je 1 od 1 izbranih predmetov
+Tipkovnica
+&Ukazi:
+Seznam ukazov
+Bližnjice za ukaz %s 
+Seznam bližnjic s tipkovnico za izbrani ukaz.
+&Dodaj...
+Izbranemu ukazu dodaj bližnjico s tipkovnico.
+&Uredi...
+Uredi izbrano bližnjico s tipkovnico.
+&Odstrani
+Odstranite izbrano bližnjico s tipkovnico
+O&bnovi privzete nastavitve
+Obnovite vse nastavitve na tej strani na privzeto stanje.
+Dodaj bližnjico s tipkovnico
+Uredi bližnjico s tipkovnico
+&Uporabite bližnjico v:
+Določite zahtevan fokus.\nGlobalno = kateri koli fokus v Everything oknu.
+Globalno
+Seznam rezultatov
+Uredi iskanje
+Urejevalnik
+&Tipka bližnjice:
+Pritisnite novo bližnjico s tipkovnico.
+&Prikaz
+Vsebuje ukaze za upravljanje prikaza.
+S&intaksa iskanja
+Prikažite pomoč pri sintaksi iskanja.
+Pro&gramska vrstica z enim klikom
+Odprite Everything iz ikone programske vrstice z enim samim klikom.
+Prikaži &ikono programske vrstice
+Prikažite ali skrijte ikono Everything v območju za obvestila opravilne vrstice.
+Dvojne &narokovaje kopiraj kot
+Pri kopiranju poti vključite začetni in končni narekovaj.
+Hitro poišči &ASCII
+Uporabite enobajtne primerjave pri iskanju besedila ASCII.\nPreslikave velikih in malih črk iz ne-ASCII v ASCII bodo prezrte.\nOnemogočite to, da popravite ujemanje i in I s piko brez razlike med velikimi in malimi črkami.\nOmogočite hitro iskanje ASCII, da izboljšate uspešnost iskanja.
+&Zapri okno ob izvajanju
+Zaprite okno po izvedbi rezultata.
+Ob&lika velikosti:
+Prikaz velikosti v bajtih, KB ali MB, odvisno od velikosti, ali vedno prikazane velikosti v bajtih ali KB.
+Samoodejno
+Bajti
+KB
+Odpri &pot z dvojnim klikom v stolpcu poti
+Odprite pot v stolpcu poti z dvojnim klikom.
+Izvedi v ločeni niti
+Samodejno prikažite ujemanja zgodovine iskanja
+Najprej razvrsti od najnovejšega do najstarejšega datuma/časa
+Najprej razvrstite od največje do najmanjše velikosti
+Zapomni zadnje &iskanje
+Zapomnite iskanje med sejami Everythinga.
+Samodejno vključi nove &odstranljive nosilce
+Everything bo na novo zgradil zbirko podatkov z vključenim novim izmenljivim nosilcem.
+Samodejno vključi nove &stalne nosilce
+Everything bo na novo zgradilo zgradil zbirko podatkov z vključenim novim stalnim nosilcem.
+Prikaži rezultat s številom izbir
+Vključite število rezultatov pri prikazu števila izbranih vnosov.
+Izberi iskanje ob &kliku miške
+Izberite vse besedilo v urejanju iskanja, ko pridobi fokus s klikom miške.
+Fokusiraj iskanje pri &aktivaciji
+Osredotoči se na urejanje iskanja, ko je iskalno okno aktivirano.
+&Izbirni pravokotnik:
+Prikažite alfa mešano izbirno masko ali izbirno masko XOR.
+Uporabi sistemsko privzeto
+Prosojna maska
+Maska XOR
+Ob&novi na privzeto
+Obnovite vse nastavitve na tej strani na privzeto stanje.
+Poizvedba dnevnika sprememb USN na %s (%s)
+Pregled %s (%s)
+Ni mogoče ustvariti dnevnika USN na %s
+Ni mogoče izbrisati dnevnika USN na %s
+Ustvari novo &okno iz programske vrstice
+Ustvarite novo okno ali prikažite obstoječe okno, ko odprete Everything iz sistemske programske vrstice.
+&Vroča tipka za novo okno:
+Pritisnite novo bližnjico s tipkovnico, da ustvarite novo iskalno okno.\nZa čiščenje pritisnite vračalko.
+Prikaži vročo tipk&o okna:
+Pritisnite novo bližnjico s tipkovnico, da prikažete iskalno okno.\nČe iskalno okno ne obstaja, se ustvari novo okno.\nPritisnite vračalko, da počistite.
+&Seznami datotek:
+Seznam seznamov datotek za vključitev v indeks Everythinga.
+&Dodaj...
+Dodajte seznam datotek na seznam.
+&Odstrani
+Odstrani izbrani seznam datotek s seznama.
+Urejevalnik seznama datotek
+Odprite urejevalnik seznama datotek Vse, da ustvarite nove sezname datotek ali spremenite obstoječe sezname datotek.
+Izberi Everything seznam datotek
+Datoteke CSV
+Seznam datotek EFU Everything
+URL &protokol
+Odpri "Everything" iz ES: URL-ji.
+&Razširi spremenljivke okolja
+Razširite spremenljivke okolja znotraj % narekovajev.
+&Velikost okna
+Vsebuje ukaze za prilagajanje velikosti okna.
+&Samodejno prilagodi
+Samodejno prilagodite širine stolpcev in velikosti okna.
+&Malo
+Nastavite na majhno okno.
+&Srednje
+Nastavite na srednje veliko okno.
+&Veliko
+Nastavite na veliko okno.
+Ujemaj &naglasne znake
+Preklopi iskanje, da se ujema ali prezre naglasne znake.
+DIAKRITIČNI ZNAKI
+Pisave in barve
+Indeksi
+Povezava datotek EFU
+Poveži sezname datotek "Everything" (datoteke EFU) z "Everything"
+Odpri z
+Mape
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+Preveč napak pri ustvarjanju zbirk podatkov
+Ni uspelo ustvariti %s
+Ni uspelo pisanje v %s
+&Možnosti ukazne vrstice
+Prikaži pomoč pri možnostih ukazne vrstice.
+Odpiranje seznama datotek...
+Seznama datotek %s ni bilo mogoče odpreti
+Običajno
+Označeno
+Trenutna razvrstitev
+Trenutna razvrstitev (označeno)
+Spusti cilj
+Spusti cilj (označeno)
+Izbrano
+Izbrano (označeno)
+Neaktivno izbrano
+Neaktivno izbrano (označeno)
+Premaknite miško
+Prehod z miško (označeno)
+Trenutno Razvrstitev prehoda z miško
+Trenutno Razvrstitev prehoda z miško (označeno)
+Nadomestna vrstica
+Nadomestna vrstica (označeno)
+Trenutna nadomestna vrstica za Razvrstitev
+Trenutna nadomestna vrstica za Razvrstitev (označeno)
+&Pisava:
+Določite ime družine pisav, ki bo uporabljeno za seznam rezultatov.
+&Velikost:
+Določite velikost pisave seznama rezultatov.
+(Privzeto)
+&Stanja vnosa:
+Seznam stanj vnosov
+Nastavitve %s stanja vnosa
+Barva ospredja
+&Barva ozadja:
+S&log pisave:
+Primer:
+Privzeto
+Po meri
+Krepko
+AaBbCcXxYyZz
+&Obnovi privzete nastavitve
+Obnovite vse nastavitve na tej strani na privzeto stanje.
+Uporabite privzeto barvo ospredja za to stanje vnosa.
+Uporabite privzeto barvo ozadja za to stanje vnosa.
+Uporabite privzeti slog pisave za to stanje vnosa.
+Uporabite določeno barvo ospredja za to stanje vnosa.
+Uporabite določeno barvo ozadja za to stanje vnosa.
+Uporabite naveden slog pisave za to stanje vnosa.
+Določite barvo ospredja za to stanje vnosa.
+Določite barvo ozadja za to stanje vnosa.
+Določite slog pisave za to stanje vnosa.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+david@voidtools.com
+www.voidtools.com
+http://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+http://support.voidtools.com/everything/Search_syntax
+http://support.voidtools.com/everything/Command_line_options
+http://support.voidtools.com/everything/Search_commands
+Preberi razširjene &podatke
+Preberite velikost datoteke, datum spremembe, datum ustvarjanja in atribute trenutne izbire.
+Branje razširjenih podatkov...
+&Izbriši
+Izbriše izbrane vnose.
+Prei&menuj
+Preimenuje izbrane vnose.
+&Lastnosti
+Prikaže lastnosti izbranih vnosov.
+&Osveži
+Osvežite vse razširjene podatkove, predpomnilnik ikon in sličic.
+Ni mogoče odpreti nosilca %s za branje...
+Izk&ljuči mape:
+&Vključi samo datoteke:
+Iz&ključi datoteke:
+Dodaj &mapo...
+Poiščite mapo, ki jo želite dodati na seznam izključenih map.
+Dodaj &filter...
+Vnesite filter map z nadomestnimi znaki, ki ga želite dodati na seznam izključenih map.
+&Odstrani
+Odstranite izbrani vnos s seznama izključenih map.
+Poišči mapo
+Seznam map za izključitev.\nPrazno = Ni izključena nobena mapa.
+filtri z nadomestnimi znaki, ločeni s podpičjem, za katere datoteke je treba vključiti.\nPrazno = Vključi vse datoteke.
+filtri z nadomestnimi znaki, ločeni s podpičji, za katere datoteke je treba izključiti.\nPrazno = Nobena datoteka ni izključena.
+Dodaj filter nadomestnih znakov
+Uredi filter nadomestnih znakov
+&Filter:
+Vnesite filter\n* = ujemanje z nič ali več znakov\n? = ujemanje z nič ali več znaki\nVključitev poševnice (\\) v vašem filtru se bo ujemala s celotnimi potmi.
+s podpičjem ločen seznam map na tem nosilcu, ki jih je treba vključiti.\nPrazno = Vključi vse mape.
+&Zaznamki
+Vsebuje ukaze za delo z zaznamki.
+&Dodaj med zaznamke...
+Doda trenutno iskanje v vaše zaznamke.
+&Organiziraj zaznamke...
+Odpre upravitelja zaznamkov.
+Nov zaznamek
+Uredi zaznamek
+&Ime:
+Zapomni ujemanje V/m črk:
+Ujemaj V/m črke
+Zapomni ujemanje celega besedila:
+Ujemanje &cele besede
+Zapomni ujemanje &poti:
+Ujemaj &pot
+Zapomni ujemanje diakritikov:
+Ujemaj d&iakritike
+Zapomni &regularni izraz:
+Regu&larni izraz
+Zapomni raz&vrščanje:
+%s (naraščajoče)
+%s (padajoče)
+Po&išči:
+&Nov...
+&Uredi...
+Iz&briši
+Premakni navz&gor
+Premakni navz&dol
+Organiziraj zaznamke
+&Uvozi...
+&Ivozi...
+Uvozi datoteko z zaznamki
+Izvozi datoteko z zaznamki
+&Makro:
+&Bližnjica s tipkovnico:
+Ime tega zaznamka
+Zapomnite nastavitev ujemanja malih in velikih črk za ta zaznamek. Omogočite, da določite ujemanje malih in velikih črk za ta zaznamek. Onemogočite, da uporabite privzeto nastavitev ujemanja malih/velikih črk.
+Ujemajte ali prezrite velike in male črke, ko je ta zaznamek odprt.
+Zapomnite nastavitev ujemanja cele besede za ta zaznamek. Omogočite, da določite nastavitev ujemanja cele besede za ta zaznamek. Onemogočite, da uporabite privzeto nastavitev ujemanja cele besede.
+Ujemajte ali prezrite celotno besedo, ko je ta zaznamek odprt.
+Zapomnite nastavitev poti ujemanja za ta zaznamek. Omogočite, da določite nastavitev ujemanja poti za ta zaznamek. Onemogočite, da uporabite privzeto nastavitev ujemanja poti.
+Ujemajte ali prezrite pot, ko je ta zaznamek odprt.
+Zapomnite nastavitev ujemanja diakritičnih znakov za ta zaznamek. Omogočite, da določite nastavitev ujemanja diakritičnih znakov za ta zaznamek. Onemogočite, da uporabite privzeto nastavitev diakritičnih znakov.
+Ujemajte ali prezrite naglasne znake, ko je ta zaznamek odprt.
+Zapomnite nastavitev regularnega izraza za ta zaznamek. Omogočite, da določite nastavitev regularnega izraza za ta zaznamek. Onemogočite, da uporabite privzeto nastavitev regularnega izraza.
+Omogočite ali onemogočite regularni izraz, ko je ta zaznamek odprt.
+Zapomnite Razvrstitev za ta zaznamek. Omogoči to za Razvrstitev rezultatov po odprtju zaznamka. Onemogočite, če želite uporabiti privzeto Razvrstitev.
+Razvrstite rezultate po tem stolpcu, ko je ta zaznamek odprt.
+Nastavite iskanje na to vrednost, ko je ta zaznamek odprt.
+Ko vnesete to besedno zvezo v urejanje iskanja, ki mu sledi dvopičje (:), se besedna zveza nadomesti z iskanjem tega zaznamka.\nPrazno = Brez makra.
+Pritisnite novo bližnjico s tipkovnico za ta zaznamek.\nZa čiščenje pritisnite tipko 'Vračalka'.
+Seznam zaznamkov.\nPritisnite F2 ali dvokliknite za urejanje obstoječega zaznamka.\nPritisnite 'Izbriši', da izbrišete obstoječi zaznamek.
+Ustvarite nov zaznamek.
+Uredite izbrani zaznamek.
+Izbrišite izbrani zaznamek.
+Premaknite izbrani zaznamek za eno mesto navzgor.
+Premaknite izbrani zaznamek za eno mesto navzdol.
+Uvozite zaznamke iz datoteke z vrednostmi, ločenimi z vejico (CSV).
+Izvozite zaznamke v datoteko z vrednostmi, ločenimi z vejico (CSV).
+Iz&hod
+Zapre Everything.
+Izbriši (trajno)
+Uredi
+Odpri izbor in zapri vse
+Odpri novo
+Odpri z
+Odpri s privzetim glagolom
+Predvajaj
+Predogled
+Natisni
+Natisni v
+Zaženi kot
+Celozaslonsko
+Konzola
+U&rejevalnik seznama datotek...
+Odprite Everything Urejevalnik seznama datotek, da ustvarite ali spremenite sezname datotek.
+Vnos gor
+Vnos dol
+Stran navzgor
+Stran navzdol
+Začetek seznama
+Konec seznama
+Razširi vnos navzgor
+Razširi vnos navzdol
+Razširi stran navzgor
+Razširi stran navzdol
+Začetek razširitve seznama
+Konec razširitve seznama
+Fokus navzgor
+Fokus navzdol
+Fokus strani navzgor
+Fokus strani navzdol
+Fokus na začetek seznama
+Fokus na konec seznama
+Razširi fokus navzgor
+Razširi fokus navzdol
+Razširi fokus stran navzgor
+Razširi fokus stran navzdol
+Fokus na začetek razširitve seznama
+Fokus na konec razširitve seznama
+Fokus na urejanje iskanja
+Fokus na seznam rezultatov
+Velikost in vsi stolpci, da se prilegajo
+Kontekstni meni
+Pomakni se levo ali sličica levo
+Pomik desno ali sličico desno
+Pomakni stran levo ali sličico Fokus levo
+Pomakni stran desno ali sličico Fokus desno
+Izberi fokus
+Preklop izbire fokusa
+Izbriši prejšnjo besedo
+Naslednje okno Everythinga
+Prejšnje okno Everythinga
+Razvrsti po imenu
+Razvrsti po poti
+Razvrsti po velikosti
+Razvrsti po končnici
+Razvrsti po vrsti
+Razvrsti po datumu spremembe
+Razvrsti po datumu ustvarjanja
+Razvrsti po atributih
+Preklop stolpca 'Pot'
+Preklop stolpca 'Velikost'
+Preklop stolpca 'Končnice'
+Preklop stolpca 'Vrsta'
+Preklopi stolpec 'Datumske spremembe'
+Preklopi stolpec z 'Datumom ustvarjanja'
+Preklopi stolpec 'Atributi'
+Vključi &samo:
+Pre&brskaj...
+&Prisilno zgradi
+Znova zgradi zbirko podatkov
+&Obnovi privzete nastavitve
+Obnovite vse nastavitve na tej strani na privzeto stanje.
+P&renos...
+Uporabniški vmesnik
+8
+400
+0
+0
+MS Shell Dlg
+Everything Urejevalnik seznama datotek
+&Datoteka
+Vsebuje ukaze za delo s seznamom datotek.
+&Uredi
+Vsebuje ukaze za manipulacijo seznama datotek.
+Po&moč
+Vsebuje ukaze za pomoč.
+&Nov\tCtrl+N
+Ustvarite nov prazen seznam datotek.
+&Odpri...\tCtrl+O
+Odprite obstoječi seznam datotek.
+&Shrani\tCtrl+S
+Shranite trenutni seznam datotek.
+Shrami &kot...
+Shranite trenutni seznam datotek v določeno ime datoteke.
+&Zapri\tCtrl+W
+Zaprite urejevalnik seznama datotek.
+Ods&trani\tIzbriši
+Odstrani trenutni izbor.
+Dodaj m&apo...
+Dodajte mapo vključno s podmapami in datoteke, na seznam datotek.
+Dodaj datoteke...
+Dodajte več datotek na seznam datotek.
+Beri razširjene &infomacije\tCtrl+E
+Preberite velikost datoteke, datum spremembe, datum ustvarjanja in atribute trenutnega izbora.
+Izberi &vse\tCtrl+A
+Izberite vse datoteke in mape.
+&Teme pomoči\tF1
+Prikažite teme pomoči.
+&Vizitka Everything Urejevalnika seznama datotek\tCtrl+F1
+Vizitka Everything Urejevalnika seznama datotek.
+Shranjevanje...
+Napaka pri shranjevanju seznama datotek.
+Neimenovan
+Seznam datotek v datoteki %s se je spremenil.\n\nAli želite shraniti spremembe?
+Odpiranje...
+Napaka pri odpiranju seznama datotek.
+Pregled...
+Izberite mapo, ki jo želite dodati na seznam datotek.
+Izberite datoteke, ki jih želite dodati na seznam datotek.
+Razvrstitev...
+Branje razširjenih podatkov...
+Ime datoteke
+Velikost
+Končnica
+Vrsta
+Datum spremembe
+Datum ustvarjanja
+Atributi
+&Odpri seznam datotek...
+Odprite obstoječi seznam datotek.
+Zapri seznam datotek
+Zaprite odprt seznam datotek.
+&Prikaži iskalno okno
+&Obnovi privzete nastavitve
+Obnovite vse nastavitve na tej strani na privzeto stanje.
+O&bnovi privzete nastavitve
+Obnovite vse nastavitve na tej strani na privzeto stanje.
+Ne izberi &končnice pri preimenovanju
+Pri preimenovanju datoteke ne izberite končnice imen datoteke, sicer je izbrano celotno ime datoteke.
+Najprej razvrsti &datum padajoče
+Najprej razvrstite najnovejše proti najstarejšim datumom.
+Najprej razvrsti &velikost padajoče
+Najprej razvrstite največje proti najmanjšim.
+Pripni na robove namizja na
+Robovi Everything okna bodo prilepili na robove namizja, če jih premaknete ali povečate v določenem razponu.\nUporabite tipko Shift, da začasno preklopite to možnost med premikanjem ali spreminjanjem velikosti iskalnega okna.
+zaslon. pik
+Število zaslonskih pik, preden se iskalno okno prilepi na rob namizja.
+Fokus sez&nama rezultatov::
+Sponka: fokusa ni mogoče premakniti nad prvim vnosom ali nižje od zadnjega vnosa.\nPonovite: če premaknete fokus nad prvim vnosom, se premaknete na spodnji vnos, premaknite fokus pod zadnjim vnosom na zgornji vnos.\nPonovite z iskanjem: če premaknete fokus nad prvi vnos ali pod zadnjim vnosom, bo fokus uredil iskanje.
+Sponka
+Ponovi
+Ponovi z iskanjem
+&Dovoli dobesedne operatorje
+Dovolite uporabo AND, OR in NOT kot operaterjev.
+&Obnovi privzete nastavitve
+Obnovite vse nastavitve na tej strani na privzeto stanje.
+&Dvojni medpomnilnik
+Uporabite medpomnilnik izven zaslona pri upodabljanju seznama rezultatov, da preprečite utripanje.
+&Nadomestna barva vrstice
+Prikažite različne barve ozadja za vsako izmenično vrstico.
+&Dodaj...
+Dodajte mapo na seznam.
+Ods&trani
+Odstranite izbrano mapo s seznama.
+&Znova preglej zdaj
+Zdaj znova preglejte izbrano mapo.
+Zdaj z&nova preglej vse
+Zdaj znova preglejte vse mape.
+&Mape:
+Seznam map za vključitev v Everythingov indeks.
+Poskus spremljanja sprememb
+Poskusite spremljati spremembe v tej mapi.\nVeč sprememb, ki se zgodijo v kratkem časovnem okviru, je mogoče zamuditi.
+Zno&va preglej vsakih
+Občasno znova preglejte to mapo v določenem časovnem intervalu.
+Znova pre&glej
+Znova preglejte to mapo ob določenem času na določen dan.
+o&b
+Določite uro dneva za ponovni pregled.
+Vsak dan
+Vsako nedeljo
+Vsak ponedeljek
+Vsak torek
+Vsako sredo
+Vsak četrtek
+Vsak petek
+Vsako soboto
+Določite dan za ponovni pregled.
+Določite vrednost intervala ponovnega pregleda.
+Minut
+Ur
+Določite pomen časovne vrednosti intervala ponovnega pregleda v minutah ali urah.
+Nikoli ne preglej znova
+Nikoli ne spreglejte te mape znova. Kliknite 'Znova preglej zdaj', da ponovno pregledate ročno.
+Nastavitve za %s
+Nastavitve za izbrano mapo
+Izberi mapo
+Everythingov seznam datotek
+Izvoz...
+Nalaganje %s...
+Pregled %s...
+Dovoli združevanje v okrogle oklepaje
+Dovolite oklepaje '(' in zaklepaje ')' za grupiranje.
+Glagol po meri1
+Glagol po meri2
+Glagol po meri3
+Glagol po meri4
+Glagol po meri5
+Glagol po meri6
+Glagol po meri7
+Glagol po meri8
+Glagol po meri9
+Glagol po meri10
+Glagol po meri11
+Glagol po meri12
+Ustvari b&ližnjico
+Ustvari bližnjice do izbranih vnosov. 
+&Sintaksa regularnega izraza
+Prikažite pomoč za sintakso regularnih izrazov.
+Sintaksa regularnega izraza - Everything
+\r\nSintaksa regularnega izraza:\r\n\r\na|b\tUjema se z a ali b\r\ngr(a|e)y\tUjema sivo ali sivo \r\n.\tUjema se s katerim koli posameznim znakom\r\n[abc]\tUjema se z enim znakom a, b ali c\r\n[^abc]\tUjema se s katerim koli posameznim znakom, razen z a, b ali c\r\n[a-z]\tUjema se z enim znakom v razponu od a do z\r\n[a-zA-Z]\tUjema se z enim znakom v obsegu od a do z ali od A do Z\r\n^\tUjema se z začetkom imena datoteke\r\n$\tUjema se s koncem imena datoteke\r\n( )\tDefinira označen podizraz \r\n\\n\tSe ujema s čim se ujema n-ti označeni podizraz, kjer je n številka od 1 do 9\r\n\\b\tUjemi meje besed \r\n*\tUjema se s prejšnjim elementom nič ali večkrat\r\n?\tUjema se s prejšnjim elementom nič ali večkrat\r\n+\tUjema se s prejšnjim elementom nič ali večkrat\r\n*?\tLeno se ujema s prejšnjim elementom nič ali večkra\r\n+?\tLeno se ujema s prejšnjim elementom nič ali večkra\r\n{x}\tX-krat se ujema s prejšnjim elementom\r\n{x,}\tUjema se s prejšnjim elementom x ali večkrat s\r\n{x,y}\tUjema se s prejšnjim elementom med x in y-krat\r\n\\\tIzogibaj se posebnemu znaku\r\n
+Sintaksa iskanja - Everything
+\r\nOperatorji:\r\n\tspace\tAND\r\n\t|\tOR\r\n\t!\tNOT\r\n\t< >\tGrupiranje\r\n\t" "\tPoišči natančen izraz.\r\n\r\nNadomestni znaki:\r\n\t*\tUjema nič ali več znakov.\r\n\t?\tUjema en znak.\r\n\r\nMakri:\r\n\tquot:\tDobesedni dvojni narekovaj (")\r\n\tapos:\tDobesedni apostrof (')\r\n\tamp:\tDobesedni ampersand (&)\r\n\tlt:\tLiteral manj kot (<)\r\n\tgt:\tLiteral večji od (>)\r\n\t#<n>:\tDobesedni znak unicode <n> v decimalki.\r\n\t#x<n>:\tDobesedni znak unicode <n> v šestnajstiški obliki.\r\n\taudio:\tPoišči zvočne datoteke.\r\n\tzip:\tPoišči stisnjene datoteke.\r\n\tdoc:\tPoišči datoteke dokumentov.\r\n\texe:\tPoišči izvedljive datoteke.\r\n\tpic:\tPoišči slikovne datoteke.\r\n\tvideo:\tPoišči video datoteke.\r\n\r\nSpreminjevalci:\r\n\tascii:\tOmogoči hitre primerjave velikih in malih črk ASCII.\r\n\tcase:\tUjemaj V/m črke.\r\n\tdiacritics:\tUjemaj naglasne znake.\r\n\tfile:\tUjemaj samo datoteke.\r\n\tfolder:\tUjemaj samo mape.\r\n\tnoascii:\tOnemogoči hitre primerjave 'V' in 'm' črk ASCII.\r\n\tnocase:\tNe ujemaj V/m črke.\r\n\tnodiacritics:\tNe ujemaj naglasne znake.\r\n\tnofileonly:\tNe dovoli samo datoteke.\r\n\tnofolderonly:\tNe dovoli samo mape.\r\n\tnopath:\tNe ujemaj pot.\r\n\tnoregex:\tOnemogoči regularni izraz.\r\n\tnowfn:\tNe ujemaj celotno ime datoteke.\r\n\tnowholefilename:\tNe ujemaj celotno ime datoteke.\r\n\tnowholeword:\tNe ujemaj samo cele besede.\r\n\tnowildcards:\tOnemogoči nadomestne znake.\r\n\tnoww:\tNe ujemaj samo celotnih besed.\r\n\tpath:\tUjemaj pot in ime datoteke.\r\n\tregex:\tOmogoči regularni izraz.\r\n\tutf8:\tOnemogoči hitre primerjave velikih in malih črk ASCII.\r\n\twfn:\tUjemaj celotno ime datoteke.\r\n\twholefilename:\tUjemaj celotno ime datoteke.\r\n\twholeword:\tUjemaj samo cele besede.\r\n\twildcards:\tOmogoči nadomestne znake.\r\n\tww:\tUjemaj samo cele besede.\r\n\r\nFunkcije:\r\n\talbum:<text>\tPoišči metapodatke albuma v medijih. \r\n\tansicontent:<text>\tPoišči besedilo v vsebini datoteke ANSI.\r\n\tartist:<text>\tPoišči metapodatke izvajalca v mediju\r\n\tattrib:<attributes>\tPoišči datoteke in mape z določenimi atributi datoteke.\r\n\tattribdupe:\tPoišči datoteke in mape z enakimi atributi.\r\n\tattributes:<attributes>\tPoišči datoteke in mape z določenimi atributi.\r\n\tbitdepth:<bitdepth>\tPoišči slike z določenimi biti na zaslonsko piko .\r\n\tchild:<filename>\tPoišči mape, ki vsebujejo podrejeno z ustreznim imenom datoteke.\r\n\tchildcount:<count>\tPoišči mape, ki vsebujejo določeno število podmap in datotek .\r\n\tchildfilecount:<count>\tPoišči mape, ki vsebujejo določeno število datotek. \r\n\tchildfoldercount:<n>\tPoišči mape, ki vsebujejo določeno število podmap.\r\n\tcomment:<text>\tPoišči metapodatke komentarjev v mediju.\r\n\tcontent:<text>\tPoišči besedilo v vsebini datoteke.\r\n\tcount:<max>\tOmeji število rezultatov na največ\r\n\tdateaccessed:<date>\tPoišči datoteke in mape z določenim datumom dostopa.\r\n\tdatecreated:<date>\tPoišči datoteke in mape z določenim datumom ustvarjanja.\r\n\tdatemodified:<date>\tPoišči datoteke in mape z določenim datumom spremembe.\r\n\tdaterun:<date>\tPoišči datoteke in mape z določenim datumom zagona.\r\n\tda:<date>\tPoišči datoteke in mape z določenim datumom dostopa.\r\n\tdadupe:\tPoišči datoteke in mape z istim datumom dostopa.\r\n\tdc:<date>\tPoišči datoteke in mape z določenim datumom ustvarjanja.\r\n\tdcdupe:\tPoišči datoteke in mape z istim datumom ustvarjanja.\r\n\tdimensions:<w>X<h>\tPoišči slike z določeno širino in višino.\r\n\tdm:<date>\tPoišči datoteke in mape z določenim datumom spremembe.\r\n\tdmdupe:\tPoišči datoteke in mape z istim datumom spremembe.\r\n\tdr:<date>\tPoišči datoteke in mape z določenim datumom zagona.\r\n\tdupe:\tPoišči podvojena imena datoek.\r\n\tempty:\tPoišči prazne mape.\r\n\tendwith:<text>\tImena datotek (vključno s končnico), ki se končajo z besedilom.\r\n\text:<ext1;ext2;...>\tPoiščite datoteke z ujemajočo se končnico na določenem seznamu končnic, ločenih s podpičjem.\r\n\tfilelist:<fn1|fn2|...>\tPoišči seznam imen datotek v določenem seznamu datotek, ločenih s črto (|). \r\n\tfilelistfilename:<name>\tPoišči datoteke in mape ki pripada seznamu datotek z imeni datotek.\r\n\tfrn:<frn>\tPoišči datoteko in mape z navedeno referenčno številko datoteke.\r\n\tfsi:<index>\tPoišči datoteke in mape v navedenem indeksu notranjega datotečnega sistema na nič.\r\n\tgenre:<text>\tPoišči medij za žanrske meta podatke.\r\n\theight:<height>\tPoišči slike določene višine v zaslonskih pikah.\r\n\tinfolder:<path>\tPoišči datoteke in mape na določenih poteh, brez podmap.\r\n\tlen:<length>\tPoišči datoteke in mape, ki se ujemajo z določeno dolžino imena datoteke.\r\n\tnamepartdupe:\tPoišči datoteke in mape z istoimenskim delom. \r\n\torientation:<type>\tPoišči slike z določeno usmerjenostjo (položeno ali pokončno).\r\n\tparent:<path>\tPoišči datoteke in mape na določeni poti, brez podmap.\r\n\tparents:<count>\tPoišči datoteke in mape s določenim številom nadrejenih map.\r\n\trc:<date>\tPoišči datoteke in mape z navedenim nedavno spremenjenim datumom.\r\n\trecentchange:<date>\tPoišči datoteke in mape z navedenim nedavno spremenjenim datumom.\r\n\troot:\tPoišči datoteke in mape brez nadrejenih map.\r\n\truncount:<count>\tPoišči datoteke in mape z določenim številom zagonov.\r\n\tshell:<name>\tPoišči znano ime mape lupine, vključno s podmapami in datotekami.\r\n\tsize:<size>\tPoišči datoteke določene velikosti v bajtih.\r\n\tsizedupe:\tPoišči podvojene velikosti.\r\n\tstartwith:<text>\tPoiščiimena datotek, ki se začnejo z besedilom.\r\n\ttitle:<text>\tPoišči medij za metapodatke naslova.\r\n\ttrack:<number>\tPoišči predstavnostne datoteke z določeno številko skladbe.\r\n\ttype:<type>\tPoišči datoteke in mape določene vrste.\r\n\tutf16content:<text>\tPoišči besedilo v vsebini datoteke UTF-16\r\n\tutf16becontent:<text>\tPoišči besedilo v vsebini datoteke UTF-16 Big Endian\r\n\tutf8content:<text>\tPoišči besedilo v vsebini datoteke UTF-8.\r\n\twidth:<width>\tPoišči slike določene širine v zaslonskih pikah.\r\n\r\nSintaksa funkcije:\r\n\tfunction:value\tEnako kot vrednost.\r\n\tfunction:<=value\tManjše ali enako kot vrednost.\r\n\tfunction:<value\tManjše od vrednosti.\r\n\tfunction:=value\tEnako kot vrednost.\r\n\tfunction:>value\tVečje od vrednost.\r\n\tfunction:>=value\tVečje ali enako kot vrednost.\r\n\tfunction:start..end\tJe v območju vrednosti od začetka do konca.\r\n\tfunction:start-end\tJe v območju vrednosti od začetka do konca.\r\n\r\nSintaksa velikosti:\r\n\tvelikost[kb|mb|gb]\r\n\r\nKonstante velikosti:\r\n\tprazno\r\n\tdrobno\t0 KB < velikost <= 10 KB\r\n\tmajhno\t10 KB < velikost <= 100 KB\r\n\tsrednje\t100 KB < velikost <= 1 MB\r\n\tveliko\t1 MB < velikost <= 16 MB\r\n\togromno\t16 MB < velikost <= 128 MB\r\n\tgigantsko\tvelikost > 128 MB\r\n\tneznano\r\n\r\nSintaksa datuma:\r\n\tleto\r\n\tmesec/leto ali leto/mesec, odvisno od krajevnih nastavitev\r\n\tdan/mesec/leto, mesec/dan/leto ali leto/mesec/dan, odvisno od krajevnih nastavitev\r\n\tLLLL[-MM[-DD[Tuu[:mm[:ss[.sss]]]]]]\r\n\tLLLLMM[DD[Tuu[mm[ss[.sss]]]]]\r\n\r\nKonstante datuma:\r\n\tdanes\r\n\tvčeraj\r\n\tjutri\r\n\t<zadnje|preteklo|prejšnje|trenutno|to|prihajajoče|naslednje<leto|mesec|teden\r\n\t<zadnjih|preteklih|prejšnjih|naslednjih<x><let|mesecev|tednov|dni|ur|minut|minut|sekund|sekund>\r\n\tjanuar|februar|marec|april|maj|junij|julij|avgust|september|oktober|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|avg|sep|okt|nov|dec\r\n\tnedelja|ponedeljek|torek|sreda|četrtek|petek|sobota\r\n\tned|pon|tor|sre|čet|pet|sob\r\n\tneznano\r\n\r\nKonstante atributov :\r\n\tA\tArhivska\r\n\tC\tStisnjena\r\n\tD\tMapa\r\n\tE\tŠifrirana\r\n\tH\tSkrita\r\n\tI\tVsebina ni indeksirana\r\n\tL\tPonovna točka\r\n\tN\tObičajna\r\n\tO\tBrez povezave\r\n\tP\tRedka datoteka\r\n\tR\tSamo za branje\r\n\tS\tSistemska\r\n\tT\tZačasna\r\n\tV\tNaprava
+Možnosti ukazne vrstice - Everything
+\r\nEverything.exe [ime datoteke] [-možnosti]\r\n\r\nfilename\tOdpri določen seznam datotek.\r\n\r\n-?\tPrikaži to pomoč.\r\n-admin\tZaženi "Everything" kot skrbnik.\r\n-admin-server-share-links\tUporabi povezave \\\\strežnika\\C$ za povezave ETP.\r\n-app-data\tShrani podatke v podatke aplikacije.\r\n-bookmark <name>\tOdpri zaznamek.\r\n-case\tOmogoči ujemanje V/m črk.\r\n-choose-language\tPrikaži stran za izbiro jezika.\r\n-choose-volumes\tNe indeksiraj samodejno nosilcev.\r\n-close\tZapri trenutno iskalno okno.\r\n-config <filename>\tIme datoteke INI.\r\n-connect <upurabnik:prehod@gostitelj:vrata>\tPoveži se s strežnikom ETP.\r\n-console\tPrikaži konzolo za odpravljanje napak.\r\n-copyto <filename1> <...>\tPrikaži preimenovanje več datotek z določenimi imeni datotek.\r\n-create-file-list <filename> <path>\tUstvari seznam datotek s potjo.\r\n-create-file-list-exclude-files <list>\tizključi filter datotek z nadomestnimi znaki, ločeno s podpičjem.\r\n-create-file-list-exclude-folders <list>\tizključi filter map z nadomestnimi znaki, ločeno s podpičjem.r\n-create-file-list-include-only-files <list>\tvključi samo filter datotek ločeno s podpičjem z nadomestnim znaki.\r\n-create-usn-journal <nosilec> <najv. veliost bajtov> <dodelitev-delta-bajtov>\r\n-db <filename>\tIme datoteke zbirke podatkov.\r\n-debug\tPrikaži konzolo za odpravljanje napak.\r\n-debug-log\tZapiši dnevnik podatkov odpravljanja napak na disk\r\n-delete-usn-journal <volume>\tIzbriši USN dnevnik.\r\n-details\tPrikaži rezultate v podrobnem prikazu.\r\n-diacritics\tOmogoči ujemanje diakritičnih znakov.\r\n-disable-run-as-admin\tOnemogoči zagon kot skrbnik.\r\n-disable-update-notification\tOnemogoči obvestilo  o posodobitvi ob zagonu.\r\n-drive-links\tUporabite C: povezave za ETP povezave.\r\n-edit <filename>\tOdpri seznam datotek z urejevalnikom seznama datotek.\r\n-enable-run-as-admin\tOmogoči 'Zaženi kot sktbnik'.\r\n-enable-update-notification\tOmogoči obvestilo o posodobitvi ob zagonu..\r\n-exit\tZapri "Everything".\r\n-first-instance\tZaženi le, če je to prvi primerek "Everythinga".\r\n-filelist <filename>\tOdpri seznam datotek.\r\n-filename <filename>\tPoišči datoteko ali mapo po imenu datoteke.\r\n-filter <name>\tIzberi iskalni filter.\r\n-focus-bottom-result\tFokusiraj spodnji rezultat.\r\n-focus-last-run-result\tFokusiraj rezultat zadnjega zagona.\r\n-focus-most-run-result\tFokusiraj najboljši rezultat zagona.\r\n-focus-results\tFokusiraj seznam rezultatov.\r\n-focus-top-result\tFokusiraj vrhunski rezultat.\r\n-ftp-links\tUporabite ftp://host/C: povezave za ETP povezave.\r\n-fullscreen\tPrikaži celozaslonsko iskalno okno.\r\n-h\tPrikaži to pomoč.\r\n-help\tPrikaži to pomoč.\r\n-home\tOdpri domače iskanje.\r\n-install <lokacija>\tNamesti "Everything" na novo mesto.\r\n-install-client-service\tNamesti odjemalca "Everything" kot storitev.\r\n-install-config <filename>\tNamesti določeno datoteko INI.\r\n-install-desktop-shortcut\tNamesti bližnjico na Namizje.\r\n-install-efu-association\tNamesti EFU povezovanje datotek.\r\n-install-folder-context-menu\tNamesti priiročne menije mape.\r\n-install-quick-launch-shortcut\tNamesti bližnjico Hitrega zagona.\r\n-install-run-on-system-startup\tNamesti "Everything" ob zagonu sistema.\r\n-install-service\tNamesti in zaženi storitev "Everythinga".\r\n-install-service-pipe-name <name>\tUporabi določeno ime za ime servisne cevi "Everythinga".\r\n-install-service-security-descriptor\tDoloči opisovalec varnosti cevi.\r\n-install-start-menu-shortcuts\tNamesti "Everything" bližnjice iz začetnega menija.\r\n-install-url-protocol\tNamesti protokol URL.\r\n-instance <name>\tIme primerka "Everythinga".\r\n-l\tNaloži lokalno zbirko podatkov.\r\n-language <langID>\tNastavi jezik na določen ID jezika.\r\n-load-delay <milisekund>\tOdlog v milisekundah pred nalaganjem zbirke podatkov.\r\n-local\tNaloži lokalno zbirko podatkov.\r\n-matchpath\tOmogoči polno ujemanje poti.\r\n-maximized\tPovečaj iskalno okno.\r\n-minimized\tPomanjšaj iskalno okno.\r\n-moveto <filename1> <...>\tPrikaži preimenovanje več datotek z navedenimi imeni datotek.\r\n-name-part <filename>\tPoišči del imena imena datoteke.\r\n-newwindow\tUstvari novo iskalno okno.\r\n-noapp-data\tShrani podatke na izvedljivo mesto.\r\n-nocase\tOnemogoči ujemanje V/m črk.\r\n-nodb\tNe shranjuj ali nalagaj iz datoteke zbirke podatkov "Everythinga".\r\n-nodiacritics\tOnemogoči ujemanje diakritičnih znakov.\r\n-nofullscreen\tPrikaži iskalno okno v oku.\r\n-nomatchpath\tOnemogoči ujemanje polne poti.\r\n-nomaximized\tNe povečaj iskalno okno.\r\n-nominimized\tNe pomanjšuj iskalno okno.\r\n-nonewwindow\tPrikaži obstoječe iskalno okno.\r\n-noontop\tOnemogoči 'Vedno na zaslonu'.\r\n-noregex\tOnemogoči regularne izraze.\r\n-noverbose\tPrikaži samo osnovna sporočila za odpravljanje napak.\r\n-nowholeword\tOnemogoči ujemanje cele besede.\r\n-noww\tOnemogoči ujemanje cele besede.\r\n-ontop\tOmogoči 'Vedno na zaslonu'.\r\n-p <path>\tPoišči pot.\r\n-parent <path>\tPoišči datoteke in mape v določeni mapi.\r\n-parentpath <path>\tPoišči nadrejeno pot.\r\n-path <path>\tPoišči pot.\r\n-quit\tZapri "Everything".\r\n-read-only\tNaloži zbirko podatkov v načinu 'samo-za-branje'.\r\n-regex\tOmogoči Regularne izraze.\r\n-reindex\tPrisilno znova zgradi zbirko podatkov.\r\n-rename <filename1> <...>\tPrikaži preimenovanje več datotek z navedenimi imeni datotek.\r\n-rescan-all\tZnova preglej vse indekse map.\r\n-s <text>\tNastavi iskanje.\r\n-search <text>\tNastavi iskanje.\r\n-search-file-list <filename>\tPoišči določeno besedilno datoteko za seznam imen datotek.\r\n-select <filename>\tFokusiraj in izberi določen rezultat.\r\n-server-share-links\tUporabi \\\\Strežnik\\C: povezave za povezave ETP.\r\n-service-pipe-name <ime>\tpriključi na servisno cev z navedenim imenom.\r\n-sort <name>\tNastavi Razvrstitev določenih imen.\r\n-sort-ascending\tRazvrsti naraščajoče.\r\n-sort-descending\tRazvrsti padajoče.\r\n-start-client-service\tZaženi storitev odjemalca "Everything".\r\n-start-service\tUstavi storitev "Everythinga".\r\n-startup\tZaženi "Everything" v ozadju.\r\n-stop-client-service\tUstavi storitev odjemalca "Everything".\r\n-stop-service\tUstavi storitev "Everythinga".\r\n-svc\tZaženi "Everything" kot storitev.\r\n-svc-pipe-name <name>\tGostuj strežnik cevi z navedenim imenom.\r\n-svc-security-descriptor <sd>\tGostuj cevovodni strežnik z varnostnim opisovalcem.\r\n-thumbnail-size <size>\tDoloči velikost sličic v zaslonskih pikah.\r\n-thumbnails\tPrikaži rezultate v prikazu sličic.\r\n-toggle-window\tSkrije trenutno iskalno okno v ospredju ali prikaže iskalno okno. \r\n-uninstall [path]\tOdstrani "Everything" z navedene poti.\r\n-uninstall-client-service\tOdstrani storitev odjemalca "Everything".\r\n-uninstall-desktop-shortcut\tOdstrani bližnjico z namizja.\r\n-uninstall-efu-association\tOdstrani povezavo datotek EFU.\r\n-uninstall-folder-context-menu\tOdstrani priročne menije mape.\r\n-uninstall-quick-launch-shortcut\tOdstrani bližnjico Hitrega zagona.\r\n-uninstall-run-on-system-startup\tOdstrani "Everything" iz zagona sistema.\r\n-uninstall-service\tOdstrani storitev "Everything".\r\n-uninstall-start-menu-shortcuts\tOdstrani bližnjice "Everything" iz začetnega menija.\r\n-uninstall-url-protocol\tOdstrani protokol URL.\r\n-uninstall-user\tOdstrani uporabniške datoteke.\r\n-update\tShrani zbirko podatkov na disk.\r\n-url <[es:]search>\tNastavi iskanje iz ES: URL.\r\n-verbose\tPrikaži vsa sporočila za odpravljanje napak.\r\n-wholeword\tOmogoči ujemanje cele besede.\r\n-ww\tOmogoči ujemanje cele besede.
+&Preklopi vročo tipko okna:
+Pritisnite novo bližnjico s tipkovnico, da preklopite iskalno okno.\nČe iskalno okno ne obstaja, se ustvari novo okno.\nPritisnite vračalko, da počistite.
+&Filtri
+Prikaže ali skrije vrstico s filtri.
+Raz&vrsti po
+Vsebuje ukaze za Razvrstitev seznama rezultatov.
+N&araščajoče
+Pada&joče
+Prikaži vsebino &ukazov:
+Poiščite ukaze, ki vsebujejo to besedilo.
+&Filtri
+Vsebuje ukaze za working with filters.
+&Dodaj v filtre...
+Doda trenutno iskanje v vaše filtre.
+&Organiziraj filtre...
+Odpre Upravitelja filtrov.
+Novi filter
+Uredi filter
+&Ime:
+Ujemaj V/m čr&ke
+Ujemaj &cele besede
+Ujemaj &pot
+Ujemaj &naglasne znake
+&Regularni izraz
+Po&išči:
+&Nov...
+&Uredi...
+I&zbriši
+Premakni navz&gor
+Premakni navz&dol
+Organiziraj filtre
+&Uvozi...
+&Izvozi...
+Uvozi datoteko filtrov
+Izvozi datoteko filtrov
+&Makro:
+B&ližnjica s tipkovnico:
+Ime tega filtra
+Ujemaj ali prezri V/m črke.
+Ujemaj ali prezri celo besedo.
+Ujemaj ali prezri pot.
+Ujemaj ali prezri naglasne znake.
+Omogoči ali onemogoči regularni izraz.
+Poiščite to besedilo, ko je filter aktiven.
+Med tipkanjem te besedne zveze v iskalno urejanje, ki mu sledi dvopičje (:), se besedna zveza zamenja z iskanjem tega filtra.\nPripnite makro z <ime>, da zamenjate vse pojavitve imena: v iskanju s parametri, posredovanimi v klic makra.\nPrazno = Ni makra.
+Pritisnite novo bližnjico s tipkovnico za ta filter.\nDa počistite, pritisnite tipko Backspace.
+Seznam filtrov.\nPritisnite F2 ali dvokliknite, da uredite obstoječ filter.\nPritisnite 'Izbriši', da izbrišete obstoječi filter.
+Ustvari nov filter.
+Uredi izbrani filter.
+Izbriši izbrani filter.
+Premaknite izbrani filter za eno mesto navzgor.
+Premaknite izbrani filter za eno mesto navzdol.
+Uvozite filtre iz datoteke z vrednostmi, ločenimi z vejico (CSV).
+Izvozite filtre v datoteko z vrednostmi, ločenimi z vejico (CSV).
+Po&nastavi
+Obnovi privzete filtre.
+Everything
+Zvok
+Stisnjena
+Dokument
+Izvedljiva
+Mapa
+Slika
+Video
+Zapomni &filter:
+Zapomnite nastavitve filtra za ta zaznamek. Omogoči, da določite nastavitev filtra za ta zaznamek. Onemogočite, da uporabite privzeto nastavitev filtra.
+Določite filter, ki ga želite uporabiti pri odpiranju tega zaznamka .
+Statusna &vrstica
+Prikaže ali skrije statusno vrstico.
+Samodejno dokončanj iskanje
+Zgodovina
+Po&išči med tipkanjem 
+Ko je omogočeno, se rezultati iskanja posodobijo vsakič, ko se spremenijo parametri iskanja, sicer se iskanje posodobi samo, če v iskalnem polju pritisnete Enter.
+&Ime datoteke zbirke podatkov več uporabnikov 
+Uporabite ime datoteke zbirke podatkov: "Everything.Computer.User.db".
+Prikaži zgodovino iskanja 
+Prikaži vso zgodovino iskanja y
+Po&jdi na
+Vsebuje ukaze za brskanje po zgodovini iskanja.
+&Nazaj
+Pojdite na prejšnje iskanje.
+Nap&rej
+Pojdite na naslednje iskanje.
+Velikost seznama rezultatov za prileganje
+&Velikost stolpca za prileganje
+Zgodovina iskanja
+Omogoči z&godovino iskanja
+Omogočite ali onemogočite zgodovino iskanja.
+O&hrani zgodovino iskanja
+dni
+Ohranite zgodovino iskanja za določeno število dni, preden jo izbrišete.
+&Počisti zdaj
+Izbrišite vso zgodovino iskanja na disku in v pomnilniku.
+Ali ste prepričani, da želite izbrisati celotno zgodovino iskanja?\n\nTe akcije ni mogoče razveljaviti.
+Ob&novi na privzeto
+Obnovite vse nastavitve na tej strani na privzeto stanje. 
+&Vedno prikaži predloge iskanja
+Prikaži seznam predlaganih iskanj pri tipkanju iskanja.\nPredlogi iskanja so vedno prikazani, če je iskanje med tipkanjem onemogočeno.\nPredloge iskanja lahko prikažete tudi s samodejnim dokončanjem iskanja (Ctrl+preslednica).
+&Stisni zbirko podatkov
+Stisnite zbirko podatkov pri shranjevanju na disk.\nOmogočite stiskanje, da izboljšate delovanje nalaganja in shranjevanja na počasnih trdih diskih.
+Prekličem trenutno poizvedbo?
+Priročni meni
+Ni mogoče odpreti storitve Everythinga: %d
+Ni mogoče ustvariti storitve Everythinga: %d
+Ni mogoče odpreti Upravitelja nadzora storitev: %d
+Ni mogoče start the storitve Everythinga: %d
+Ni mogoče stop the storitve Everythinga: %d
+Ni mogoče delete the storitve Everythinga: %d
+Za&menjaj desne poševnice z levimi
+Desne poševnice (/) se zamenjajo z levimi (\\).
+S&toritev Everythinga
+Namestite ali odstranite storitev "Everythinga".\nStoritev Everythinga je potrebna za indeksiranje nosilcev NTFS s standardnim uporabniškim računom.\nOmogočitev storitve, boo VSEM lokalnim uporabniškim računom omogočila indeksiranje vseh imen datotek na nosilcih NTFS.
+Vrata st&oritve:
+Določite omrežna vrata storitve za povezave lokalnega gostitelja.
+Nastavitve za vnos priročnega menija %s
+Odpri (mape)
+Odpri (datoteke)
+&Vnosi priročnega menija:
+O&bnovi privzeto
+Obnovite vse nastavitve na tej strani na privzeto stanje. 
+Pri&kaži ta vnos
+Prikažite ta vnos v priročnem meniju.
+Pikaži ta vnos, ko je tipka Shift spuščena
+Prikažite ta vnos v priročnem meniju, ko držite tipko Shift.
+Ne prikaži tega vnosa
+Ne prikažite tega vnosa v priročnem meniju.
+&Ukaz:
+Ukaz za ta vnos priročnega menija.\n$exec(aplikacijski parametri) zaženejo aplikacijo s parametri.\n$openpath(ime datoteke) odprite mapo z imenom datoteke in izberite ime datoteke.\n$parent(ime datoteke) vrne nadrejeno mapo določene datoteke ali mape.\n$pathpart(ime datoteke) vrne nadrejeno mapo določene datoteke ali mape.\n$namepart(ime datoteke) vrne del imena določene datoteke ali mape.\n%1 = izbrano ime datoteke.\n$$ = $\n$( = (\n$) = )
+Rezultati
+O&bnovi na privzeto
+Obnovite vse nastavitve na tej strani na privzeto stanje. 
+Shrani nastavitve in podatke v %APPDATA%\\Everything
+Shranite nastavitve in podatke v %APPDATA%\\Everything.\nOnemogočite, da shranite nastavitve in podatke na isto mesto kot Everything.exe
+Indeks 
+Eno mapo navzgor...
+%s rezultat
+%s rezultatov
+%s vo %s od %s rezultatov
+< Prejšnji
+Naslednji >
+Poveži na &vmesnike:
+Poslušajte nove povezave na določenem s podpičjem razmejenem seznamu vmesnikov.\nPrazno = Poslušaj na vseh vmesnikih.
+$s?{$s - }$t
+Iz&beri...
+&Služi strani z:
+Nastavite mapo za nalaganje datotek http.\nNi nujno, da so te datoteke v zbirki podatkov.\nPrazno = strežniške datoteke iz podmape strežnika HTTP na privzetem mestu za podatke aplikacije.
+Pre&brskaj...
+Poiščite korensko mapo strežnika HTTP.
+P&rivzeta stran:
+Nastavite privzeto stran.\nPrazno = Prikaži seznam nosilcev.
+Izb&eri...
+Izberite privzeto stran.
+Največja velikost:
+&Obnovi na privzeto
+Obnovite vse nastavitve na tej strani na privzeto stanje.
+Izberite korensko mapo strežnika HTTP
+Izberi privzeto stran
+Veži na &vmesnike:
+Poslušaj nove povezave na določenem seznamu vmesnikov, ločenih s podpičjem.\nPrazno = Poslušaj na vseh vmesnikih.
+Najv. velikost:
+Iz&beri...
+&Obnovi privzeto
+Obnovite vse nastavitve na tej strani na privzeto stanje.
+Ni mogoče zagnati strežnika ETP: %s
+Ni mogoče zagnati strežnika HTTP: %s
+Ni mogoče vzpostaviti povezave s strežnikom ETP: %s
+Prekinjena povezava s strežnikom ETP: %s
+IP ali gostiteljsko ime strežnika ETP
+Številka vrat strežnika ETP
+Uporabniško ime ETP.\nPrazno = anonimno
+Geslo za ETP.
+&Vrsta povezave:
+Izberite oblikovanje poti.
+C:
+\\\\Strežnik\\C
+\\\\Strežnik\\C$
+ftp://gostitelj/C:
+poslušanje ni uspelo %d
+vezava ni uspela %d
+povezava ni uspela %d
+getaddrinfo ni uspel %d
+Povezavo je zaprl strežnik
+vtičnica ni uspela %d
+WSAStartup ni uspel %d
+Nepodprt WSADATA %d %d
+'recv' ni uspel %d
+pošiljanje ni uspelo %d
+Povezave ni bilo mogoče vzpostaviti.
+Neveljavno uporabniško ime ali geslo.
+Ime datoteke seznama datotek
+Preklop stolpca imena datoteke seznama datotek
+Kopiraj kot &CSV
+Prekličem trenutno Razvrstitev?
+Prekličite trenutno branje razširjenih podatkov?
+Na &vrhu
+Vsebuje ukaze za ohranjanje tega okna nad drugimi okni.
+&Nikoli
+Dovoli drugim oknom, da prekrivajo to okno.
+&Vedno
+To okno naj bo vedno nad drugimi okni.
+Med &iskanjem
+Med iskanjem ohranite to okno nad drugimi okni.
+Ni mogoče odpreti seznama datotek: %s
+%s ni bil najden.
+%s ni veljaven seznam datotek.
+Za&pomni indeks:
+Zapomnite kazalo za ta zaznamek. Omogočite, da določite indeks za ta zaznamek. Onemogočite, da indeks ostane nespremenjen.
+&Lokalna zbirka podatkov
+Naložite lokalno zbirko podatkov, ko odprete ta zaznamek
+Se&znam datotek:
+Odprite določen seznam datotek, ko odprete ta zaznamek.
+Prebrskaj...
+Izberite seznam datotek.
+Strežnik &ETP:
+Ko odprete ta zaznamek, se povežite z navedenim strežnikom ETP.\nuporabnisko_ime:geslo@gostitelj:vrata
+Vrsta povezave:
+Izberite oblikovanje poti.
+Počis&ti izbor pri iskanju 
+Počistite izbor rezultata in fokus, ko se spremenijo parametri iskanja.
+Omogoči strežnik &ETP/FTP
+Dovolite oddaljenim uporabnikom iskanje in dostop do vaših map in datotek z odjemalcem ETP/FTP.
+Omogoči strežnik &HTTP
+Dovolite oddaljenim uporabnikom iskanje in dostop do vaših map in datotek s spletnim brskalnikom.
+Tipko za bližnjico &trenutno uporablja:
+Seznam ukazov, ki so že dodeljeni bližnjični tipki.\nDodajanje nove tipk za bližnjico, bos odstranil vse obstoječe bližnjične tipke z enakim obsegom in tipko.
+Ni uspelo zagnati kot skrbnik
+Ni mogoče posodobiti storitve Everythinga: %d
+Število izvajanj
+Datum nedavno spremenjen
+Preklopi stolpec 'Število izvajanj'
+Preklopi stolpec 'Datum nedavno spremenjen'
+Poizvedovanje 
+&Naloži nedavne spremembe iz dnevnika USN
+Naložite vse datoteke in mape iz dnevnika sprememb USN v zbirko podatkov nedavnih sprememb.\nOmogočanje lahko zmanjša delovaje zagona "Everythinga".\nIndeks nedavnih sprememb mora biti omogočen.
+bajtov
+Zgodovina izvajanj
+Omogoči z&godovino izvajanja
+Omogočite ali onemogočite zgodovino izvajanja.\nRun history remembers how many times a result was opened.\nPressing enter from the search edit will focus the result with the highest run count.
+Ob&drži zgodovinin izvajanja za
+dni
+Ohranite zgodovino izvajanja za določeno število dni, preden jo izbrišete.
+Počis&ti zdaj
+Izbrišite vso zgodovino izvajanja na disku in v pomnilniku .
+Ali ste prepričani, da želite izbrisati vso zgodovino iskanja?\n\nTe akcije ni mogoče razveljaviti.
+Nastavi število zagonov
+Število zagonov:
+Nastavite, kolikokrat je bil ta vnos zagnan.\nNastavite na 0, da odstranite število zagonov.
+Nastavi število zagonov...
+Nastavite število zagonov izbranih vnosov.
+Preklopi stolpec 'Datuma dostopa'
+Domov
+Uporabi zadnjo vrednost
+Omogočeno
+Onemogočeno
+Ujemaj m/&V črke:
+Ujemanje malih in velikih črk pri odpiranju novega iskalnega okna.
+Ujemaj &celo besedo:
+Ujemanje cele besede pri odpiranju novega iskalnega okna.
+Ujemaj &pot:
+Ujemanje poti pri odpiranju novega iskalnega okna.
+Ujemaj &naglasne znake:
+Ujemanje naglasnih znakov pri odpiranju novega iskalnega okna.
+Ujemaj &regularni izraz:
+Ujemanje regularnega izraza pri odpiranju novega iskalnega okna.
+Po&išči:
+Nastavite iskanje po meri.
+Uporabite to iskanje, ko odpirate novo iskalno okno.
+&Filter:
+Uporabite ta filter pri odpiranju novega iskalnega okna.
+Raz&vrsti:
+Uporabite to razvrstitev pri odpiranju novega iskalnega okna. \nSamo hitra razvrstitev bo uporabljeno za zadnjo vrednost.
+In&deks:
+Določite indeks za uporabo pri odpiranju novega iskalnega okna.
+&Seznam datotek:
+Določite seznam datotek za uporabo pri odpiranju novega iskalnega okna.
+Pre&brskaj...
+Poiščite seznam datotek.
+Strežnik &ETP:
+Povežite se s strežnikom ETP pri odpiranju novega iskalnega okna.\nuporabniško ime:geslo@gostitelj:vrata
+Vrsta p&ovezave:
+Določite vrsto povezave.
+Po meri
+Lokalna zbirka podatkov
+Seznam datotek
+Strežnik ETP
+&Obnovi na privzeto
+Obnovite vse nastavitve na tej strani na privzeto stanje.
+&Domov
+Odprite domače iskanje.
+Ujemaj &celotno ime datoteke pri Uporabite nadomestnih znakov
+Če je onemogočeno, se lahko ujemanja z nadomestnimi znaki pojavijo kjer koli v imenu datoteke. Uporabite fullfilename: ali nowholefilename: za preglasitev.
+Datum zagona
+Preklopite stolpec 'Datum zagona'.
+Zaženi kot &skrbnik
+Zagotovite, da se Everything izvaja kot skrbnik.\nStoritev "Everything" ni potrebna med izvajanjem kot skrbnik.\nOpozorilo: Ko je omogočeno, se bodo aplikacije, ki se izvajajo iz "Everythinga", izvajale tudi kot skrbnik.\nPotreben je ponovni zagon.
+Preklop smeri LTR/RTL
+Preklopite postavitev smeri besedila Everythinga.
+Dostop zavrnjen: Namestite storitev Everything ali zaženite kot skrbnik, da indeksirate ta nosilec.
+"Everything" zahteva skrbniške pravice za indeksiranje nosilcev NTFS. Zaženite kot skrbnik ali namestite storitev Everything za indeksiranje nosilcev NTFS.
+Izberite možnost:
+Zaženi kot &skrbnik
+Namesti s&toritev "Everything"
+&Ne indeksiraj nosilcev NTFS
+&Podrobnosti
+Prikaže podatke o vsakem vnosu v oknu
+&Srednje sličice
+Prikaže vnose z uporabo srednjih sličic.
+&Velike sličice
+Prikaže vnose z uporabo velikih sličic.
+Pos&ebno velike sličice
+Prikaže vnose z uporabo zelo velikih sličic.
+Prioriteta nalaganja &sličic:
+Prioriteta niti za nalaganje sličic.
+Razširi levo
+Razširi desno
+Razširi fokus levo
+Razširi fokus desno
+Vroče
+Vroče (poudarjeno)
+Vroče izbrano
+Vroče izbrano (označeno)
+Ods&trani
+Odstranite izbrani nosilec NTFS brez povezave s seznama.
+TB
+PB
+&Prednost operaterja:
+Višja prednost ALI: A B | C D = A (B | C) D\nVišja prednost IN: A B | C D = (A B) | (C D)
+ALI > IN
+IN > ALI
+Sličica miške
+Sličica miške (označeno)
+Odpri z e&nim klikom:
+Odprite vnos z enim ali dvojnim klikom.
+Uporabi sistemske nastavitve
+En klik
+Dvojni klik
+&Podčrtaj naslove ikon:
+Določite, kdaj želite podčrtati naslove ikon. Omogočeno mora biti odpiranje z enim klikom.
+Uporabi sistemske nastavitve
+Vedno
+Nikoli
+Prehod čez
+&Izberi celotno vrstico
+Meje izbire vnosa razširijo celotno vrstico.
+Indeksiranje %s...
+Ali ste prepričani, da želite trajno izbrisati to datoteko?\n\n%s
+Napaka %d: ni mogoče trajno izbrisati:\n%s\n\nPonovim?
+ReFS
+Ods&trani
+Odstranite izbrani nosilec ReFS brez povezave, s seznama.
+&Lokalni nosilci ReFS:
+Izberite nosilec, da spremenite njegove vrednosti.
+Vključi &samo:
+s podpičjem ločen seznam map na tem nosilcu, za vključitev.\nPrazno = Vključi vse mape.
+Nastavitve za izbran lokalni nosilec ReFS
+Nastavitve za %s
+Samodejno vključi nove &odstranljive nosilce
+Everything bo na novo zgradilo zbirko podatkov za vključitev novega izmenljivi nosilca.
+Samodejno vključi nove &fiksne nosilce
+Everything bo na novo zgradil zbirko podatkov za vključitev novega fiksnega nosilca.
+Omogoči dnevnik U&SN
+Omogoči ali onemogoči dnevnik (USN) posodobitve zaporedne številke  na tem nosilcu.
+Na&jvečja velikost:
+Ciljna največja velikost dnevnika sprememb v kilobajtih.
+Dodelitev &delta:
+Velikost dodelitve pomnilnika, ki je dodana na konec in odstranjena z začetka dnevnika sprememb v kilobajtih.
+&Vključi v zbirko podatkov
+Vključi ta nosilec v Everything zbirko podatkov.
+&Spremljaj spremembe
+Spremljajte spremembe imena datoteke na tem nosilcu.
+Dostop zavrnjen: namestite storitev Everythinga ali ga zaženite kot skrbnik, da indeksirate ta nosilec.
+Vključi USN dnevnik v nedavne s&premembe
+Vključite vse datoteke in mape v USN dnevniku na tem nosilcu v nedavnih spremembah.\nOmogočanje lahko zmanjša delovanje zagona "Everythinga".\nNedavne spremembe indeksa morajo biti omogočene.
+Predo&gled
+Prikaže ali skrije podokno predogleda.
+Predogled
+Prikaži &velikost v statusni vrstici
+Prikažite skupno velikost izbire datoteke v statusnoj vrstici. Indeksiranje velikosti mora biti omogočeno. Omogočanje bo zmanjšalo delovanje Everythinga.
+Fokusiraj rezultat najvišjega števila zagonov
+Fokusiraj rezultat zadnjega zagona
+Razvrsti po imenu.
+Razvrsti po poti.
+Razvrsti po velikosti.
+Razvrsti po končnici.
+Razvrsti po vrsti.
+Razvrsti po datumu spremembe.
+Razvrsti po datumu ustvarjanja.
+Razvrsti po atributih.
+Razvrsti po imenu datoteke seznama datotek.
+Razvrsti po številki zagona.
+Razvrsti po datumu nedavne spremembe.
+Razvrsti po datumu dostopa.
+Razvrsti po datumu zagona.
+Razvrsti naraščajoče.
+Razvrsti padajoče.
+&Obdelaj obvestila o posodobitvah mape
+Po prejemu obvestila o posodobitvi mape znova preglejte mapo, podmape in datoteke.\nObvestilo o posodobitvah mape se bo prikazalo po prevelikih spremembah.\nOmogočanje lahko zmanjša delovanje indeksiranja map.
+&Spremljaj spremembe
+Znova naložite seznam datotek, če je bil spremenjen.
+Nastavitve za %s
+Nastavitve za izbrani seznam datotek
+Organiziraj zgodovino iskanja
+Poišči:
+Filtriraj seznam z iskanjem.
+Seznam vseh prejšnjih iskanj.
+&Odpri
+Odpri trenutni izbor.
+&Izbriši
+Izbrišite trenutni izbor.
+Izbriši &vse
+Izbrišite vsa iskanja.
+&Uvozi...
+Uvozite iskanja iz datoteke csv. Obstoječa iskanja bodo posodobljena.
+&Izvozi...
+Izvozite vsa iskanja v datoteko csv.
+Iskanje
+Število iskanj
+Datum zadnjega iskanja
+Uvozi zgodovino iskanja
+Izvozi zgodovino iskanja
+Prikaži &vso zgodovino
+Odpre Upravitelja zgodovine iskanja.
+Ve&likost indeksne datoteke
+Shrani in vzdržuje podatke o velikosti datotek v indeksu. Zahteva dodatnih %d bajtov pomnilnika za vsako datoteko.
+Veli&kost indeksne mape
+Shrani in vzdržuje podatke o velikosti map v indeksu. Omogočanje lahko zmanjša zmogljivost Vsega. Zahteva dodatnih %d bajtov pomnilnika za vsako mapo.
+Indeks &datuma ustvarjanja
+Shrani in vzdržuje podatke o datumu ustvarjanja za datoteke in mape v indeksu. Zahteva dodatnih %d bajtov pomnilnika za vsako datoteko in mapo.
+Indeks datuma s&premembe
+Shrani in vzdržuje podatke o datumu spremembe za datoteke in mape v indeksu. Zahteva dodatnih %d bajtov pomnilnika za vsako datoteko in mapo.
+Indeks datuma dos&topa
+Shrani in vzdržuje podatke o datumu dostopa za datoteke in mape. Zahteva dodatnih %d bajtov pomnilnika za vsako datoteko in mapo.
+Indeks &atributov
+Shrani in vzdržuje podatke o atributih za datoteke in mape v indeksu. Zahteva dodatnih %d bajtov pomnilnika za vsako datoteko in mapo.
+&Hitro Razvrstitev po velikosti
+Dovoli takojšnje Razvrstitev po velikosti. Zahteva dodatnih %d bajtov pomnilnika za vsako datoteko in mapo.\nZmogljivost iskanja Everythinga je zmanjšana pri razvrščanju po velikosti.
+Hitro Razvrstitev datumov ustvarjanja
+Dovoli takojšnje Razvrstitev po datumu ustvarjanja. Zahteva dodatnih %d bajtov pomnilnika za vsako datoteko in mapo.\nZmogljivost iskanja Everythinga se zmanjša pri razvrščanju po datumu ustvarjanja.
+Hitro Razvrstitev datumov s&prememb
+Dovoli takojšnje Razvrstitev po datumu spremembe. Zahteva dodatnih %d bajtov pomnilnika za vsako datoteko in mapo.\nZmogljivost iskanja Everythinga se zmanjša, če razvrščate po datumu spremembe.
+Hitro Razvrstitev po datumu dostopa
+Dovoli takojšnje Razvrstitev po datumu dostopa. Zahteva dodatnih %d bajtov pomnilnika za vsako datoteko in mapo\nZmogljivost iskanja Everythinga se zmanjša pri razvrščanju po datumu dostopa.
+Hitro Razvrstitev &atributov
+Dovoli takojšnje Razvrstitev po atributih. Zahteva dodatnih %d bajtov pomnilnika za vsako datoteko in mapo.\nZmogljivost iskanja Everythinga se zmanjša pri razvrščanju po atributih.
+Hitro Razvrstitev poti
+Dovoli takojšnje Razvrstitev po&teh. Zahteva dodatnih %d bajtov pomnilnika za vsako datoteko in mapo.\nZmogljivost iskanja Everythinga se zmanjša pri razvrščanju po poteh.
+Hitro Razvrstitev &končnic datotek
+Dovoli takojšnje Razvrstitev končnic datotek. Zahteva dodatnih %d bajtov pomnilnika za vsako datoteko in mapo.\nZmogljivost iskanja Everythinga se zmanjša pri razvrščanju po končnicah.
+Preimenuj
+S&tara oblika:
+Oblika za ujemanje s starimi imeni datotek.\nCelo ime datoteke se ujema
+No&va oblika:
+Oblika za nova imena datotek.\nNova oblika ne vpliva na imena datotek, ki se ne ujemajo s staro obliko.\nSprememba nove oblike bo ustvarila nova imena datotek.
+&Stara imena datotek:
+Seznam izvirnih imen datotek.
+&Nova imena datotek:
+Seznam novih imen datotek, ustvarjenih iz nove oblike.
+Napaka %d: Ni mogoče preimenovati:\n%s\nv:\n%s\n\nPoskusite znova?
+<Staro ime datoteke se ne ujema s staro obliko>
+<Podvojeno novo ime datoteke>
+&Napredno iskanje...
+Izvedite bolj zapletena iskanja, kot je iskanje vsebine datoteke, velikosti, datumov in vrst.
+Napredno iskanje
+Ujemaj V/m črke
+Ujemanje ali prezrtje velikih in malih črk.
+Ujemaj cele besede
+Ujemanje besed kjer koli ali samo celih besed.
+Ujej naglasne znake znakov
+Ujemanje ali prezrtje naglasnih znakov.
+v
+Imena datotek, ki vsebujejo...
+&vse te besede:
+Uporabite presledke za ločevanje besed.\nUporabite * za ujemanje nič ali več znakov\nUporabite ? za ujemanje enega samega znaka.
+ta &natančen stavek:
+Presledki so vključeni v iskanje.
+katera koli &od teh besed:
+Uporabite presledke za ločevanje besed.
+&nobena od teh besed:
+Uporabite presledke za ločevanje besed.
+Beseda ali besedna zveza &v datoteki:
+Poiščite vsebino datoteke za besedo ali besedno zvezo.
+Vsebina datoteke ni indeksirana. Kombinirajte z drugimi filtri za najboljšo učinkovitost.
+Vrsta vsebine:
+Samodejno zaznavanje
+ANSI
+UTF-8
+UTF-16
+UTF-16 big endian
+Samodejno zaznavanje bo poskušalo prebrati vsebino datoteke s pripadajočim IFilterjem.\nUTF-8 bo uporabljen, če ni povezanega IFiltra.
+&Nahaja se v:
+Omejite rezultate na določeno pot.
+Pre&brskaj...
+Poiščite pot...
+Nahaja se v
+Vključi podmape
+Vključite podmape na iskanem mestu.
+&Datum spremembe:
+Začetni in končni datum za datumsko spremenjeno obdobje.\nPustite oboje neoznačeno, če želite iskati po vseh datotekah.\nNastavite samo začetni datum za iskanje datotek, spremenjenih na določen datum ali po njem.\nNastavite samo končni datum za iskanje datoteke, spremenjene na določen datum ali pred njim.\nNastavite začetni in končni datum, da poiščete razpon datumov.
+Datum spremembe ni indeksiran. Kombinirajte z drugimi filtri za najboljšo učinkovitost ali omogočite indeksiranje po datumu spremembe.
+Datum ustvarjanja:
+Začetni in končni datum za ustvarjeno časovno obdobje.\nZa iskanje po vseh datotekah pustite oboje neoznačeno.\nNastavite samo začetni datum za iskanje datotek, ustvarjenih na ali po določenem datumu.\nNastavite samo končni datum za iskanje datoteke, ustvarjene na določen datum ali pred njim.\nNastavite začetni in končni datum za iskanje po obsegu datumov.
+Datum ustvarjanja ni indeksiran. Kombinirajte z drugimi filtri za najboljšo učinkovitost ali omogočite indeksiranje datuma ustvarjenja.
+Datum zadnjega dostopa:
+Začetni in končni datum za datumsko obdobje dostopa.\nPustite oboje neoznačeno za iskanje po vseh datotekah.\nNastavite samo začetni datum za iskanje datotek, do katerih ste dostopali na določen datum ali po njem.\nNastavite samo končni datum za iskanje datoteke, do katerih ste dostopali na določen datum ali pred njim.\nNastavite začetni in končni datum, da poiščete razpon datumov.
+Datum dostopa ni indeksiran. Kombinirajte z drugimi filtri za najboljšo učinkovitost ali omogočite indeksiranje po datumu dostopa.
+Datum nedavno spremenjen:
+Začetni in končni datum za obdobje nedavno spremenjenega datuma.\nČe želite poiskati vse datoteke, pustite oba odkljukana.\nNastavite samo začetni datum za iskanje nedavno spremenjenih datotek na določen datum ali po njem.\nNastavite samo končni datum na poiščite datoteke, ki so bile nedavno spremenjene na določen datum ali pred njim.\nNastavite začetni in končni datum, če želite poiskati vrsto datumov.
+&Filtriraj:
+Poiščite s pred določenim filtrom.
+&Vrsta:
+Poiščite vrsto datoteke ali omejite iskanje samo na mape.
+(Vse datoteke in mape)
+Vse vrste datotek
+Datoteke brez končnice
+Mape
+Prazne mape
+Korene
+&Končnica:
+Poiščite seznam končnic datotek.\nKončnice (razen pike) ločite s podpičjem (;).
+&Velikost:
+Najmanjša in največja velikost.\nPustite obe prazni za iskanje vseh datotek.\nNastavite samo najmanjšo velikost za iskanje datotek z natančno velikostjo ali večjo.\nNastavite samo največjo velikost za iskanje datotek z natančno velikostjo oz. manjše.\nNastavite najmanjšo in največjo velikost za iskanje različnih velikosti.
+Velikost ni indeksirana. Kombinirajte z drugimi filtri za najboljšo zmogljivost ali omogočite indeksiranje velikosti.
+bajtov
+KB
+MB
+GB
+Izberite obliko velikosti.\nKB = 1024 bajtov.\nMB = 1024 KB.\nGB = 1024 MB.\n
+Atri&buti:
+Arhivska
+Stisnjena
+Mapa
+Šifrirana
+Skrita
+Vsebina ni indeksirana
+Ponovna točka
+Običajna
+Brez povezave
+Redka datoteka
+Samo za branje
+Sistemska
+Začasna
+Naprava
+Preverite želene atribute.\nZa iskanje vseh datotek, pustite vse atribute neoznačene.\n
+Ti podatki niso indeksirani in bo trajalo nekaj časa, da se zberejo, združijo z drugimi filtri, za najboljšo učinkovitost ali omogočanje indeksiranje teh podatkov.
+Ujema se s tem &regularnim izrazom:
+Poiščite osnovni regularni izraz.\n
+&Dolžina imena datoteke:
+Dolžina imena datoteke v znakih.
+Vključi pot
+Uporabi dolžino celotne poti in imena datoteke.
+Globina mape:
+Število map globoko iz korenske mape.
+Š&tevilo zagonov:
+Kolikokrat je bila datoteka ali mapa odprta v "Everythingu".
+Datum izvajanja:
+Začetni in končni datum časovnega obdobja.\nZa iskanje po vseh datotekah pustite oboje neoznačeno.\nNastavite samo začetni datum za iskanje datotek, ki se izvajajo na določen datum ali po njem.\nNastavite samo končni datum za iskanje datoteke se izvajajo na določen datum ali pred njim.\nNastavite tako začetni kot končni datum, da poiščete razpon datumov.
+Mape s &podrejeno podmapo ali imenom datoteke, ki vsebuje:
+Poiščite samo mape, ki vsebujejo datoteko ali podmapo z določenim imenom datoteke.
+Mape s toliko podmapami in datotekami:
+Poiščite mape z določenim številom podmap in datotek.
+Mape s toliko datotekami:
+Poiščite mape z določenim številom datotek.
+Mape s toliko podmapami:
+Poiščite mape z določenim številom podmap.
+Podvojeno:
+Ime
+Datum spremembe
+Datum ustvarjanja
+Datum zadnjega dostopa
+Velikost
+Atributi
+Poiščite podvojene datoteke in mape.\nTo poišče podvojene datoteke in mape v celotnem indeksu (ne trenutnih rezultatih).\nZa najboljše rezultate uporabite eno možnost 'Podvojene' s končnico ali iskanje po vrsti.
+Možnosti 'Podvojeno' bodo delovale samo za podatke, ki so indeksirane in imajo omogočeno hitro Razvrstitev.
+Ime datoteke seznama datotek &vsebuje:
+Poiščite datoteke in mape, ki so na indeksiranem seznamu datotek, kjer se ime datoteke seznama datotek ujema s tem iskanjem.
+Po&išči seznam imen datotek:
+Poiščite seznam imen datotek.\nImena datotek ločite z navpično črto (|).\nVključite levo poševnico (\\), da se ujema s celotno potjo in imenom datoteke.
+Prebrskaj...
+Izberite datoteko za zapolnitev seznama imen datotek.\nVsaka vrstica v datoteki txt opisuje ime datoteke.\nVsaka vrstica pod stolpcem 'Ime datoteke' v datoteki efu ali csv opisuje ime datoteke.
+Poišči seznam datotek
+Povečaj velikost sličice
+Zmanjšaj velikost sličice
+&Doniraj
+Pomagajte podpreti prihodnji razvoj "Everythinga".
+https://www.voidtools.com/donate/
+Išči Everything...
+Kopiraj ime v odložišče
+Kopirajte samo del imena datoteke v odložišče.
+Odpri izbor in ne zapri Everything
+Samodejno &odstrani nosilce brez povezave
+Samodejno odstranite vključene nosilce iz indeksa, ko se izklopijo.
+Samodejno odstrani &nosilce brez povezave
+Samodejno odstranite vključene nosilce iz indeksa, ko se izklopijo.
+Izbrana vroča neaktivna
+Vroča neaktivna izbranoa (označeno)
+Zapomni p&rikaz:
+Zapomnie prikaz tega zaznamka. Omogočite to za nalaganje trenutnega prikaza, ko odprete zaznamek. Onemogočite, če želite uporabljati privzeti prikaz.
+Nastavite prikazd, ko je ta zaznamek odprt.
+Podrobnosti
+Sličice (%d x %d)
+Sličice (%d x %d) (srednje)
+Sličice (%d x %d) (velike)
+Sličice (%d x %d) (izjemno velike)
+Zapomni &iskanje:
+Zapomnite iskanje tega zaznamka. Omogočite, če želite določiti iskanje tega zaznamka. Onemogočite, da pustite iskanje nespremenjeno, ko odprete ta zaznamek.
+&Uredi...
+Spremenite izbrano izključeno mapo ali filter.
+Odpri največkrat zagnano
+Nastavitev ni mogoče shraniti.\n\nShrani nastavitve in podatke v %APPDATA%\\Everything?
+Omogočite shranjevanje zgodovine iskanja za določeno število dni.\nOnemogočite, če želite večno hraniti zgodovino iskanja.
+Omogočite ohranjanje zgodovine izvajanja za določeno število dni.\nOnemogočite, če želite večno hraniti zgodovino izvajanja.
+Indeksiraj nedavne spremembe
+Obdržite seznam sprememb v zbirki podatkov Everything.\nOmogoča iskanje in Razvrstitev po Datumu nedavno spremenjene.\nOmogočanje lahko zmanjša učinkovitost Everythinga.\nIndeksiranje zadnjih sprememb je podobno indeksiranju po datumu spremembe, le da so indeksirane samo nedavno spremenjene datoteke.\n
+Dodatne možnosti iskanja:
+Vključite dodatne možnosti iskanja na koncu naprednega iskanja.
+&Razvrsti vse rezultate zgodovine iskanja po:
+Ko kliknete spustni gumb pri urejanju iskanja, prikaži vse rezultate iskanja po tej vrsti razvrščanja.
+Datum iskanja
+Število iskanj
+Poišči
+Zamenjaj
+Seznam imen datotek.\nVsaka vrstica predstavlja eno datoteko.\nŠtevilo vrstic se mora ujemati z začetnim številom datotek.
+&Zamenjaj...
+Poiščite in zamenjaj besedilo.
+Kopiraj v &mapo...
+Kopirajte izbrane datoteke na drugo mesto.
+Premakni v mapo...
+Premaknite izbrane datoteke na drugo mesto.
+Kopiraj v
+Premakni v
+Predogled
+Predogled fokusa
+&Licenca
+Licenca - Everything
+\r\nEverything\r\n\r\n\tAvtorske pravice (c) 2021 David Carpenter\r\n\t\r\n\tDovoljenje je brezplačno podeljeno vsaki osebi, ki pridobi kopijo\r\n\ttega programa in povezane datoteke z dokumentacijo ("Programa"), za obravnavanje \r\n\tprograma brez omejitev, vključno brez omejitev s pravicami do \r\nuporabe, kopiranja, spreminjanja, spajanja, objavljanja, distribuiranja, podlicenciranja in/ali prodaje kopije\r\n\tprograma in dovoljenj osebam, ki jim je program na voljo\r\n\tso, pod naslednjimi pogoji:\r\n\t\r\n\tZgornje obvestilo o avtorskih pravicah in to obvestilo o dovoljenju bosta vključena v vse\r\n\tkopije ali znatne dele programa.\r\n\t\r\n\tPROGRAM JE ZAGOTOVLJEN "TAKŠEN KOT JE", BREZ KAKRŠNEGA KOLI JAMSTVA, IZRECNEGA ALI \r\n\tIMPLICIRANEGA, VKLJUČNO, A NE OMEJENO NA JAMSTVO ZA PRODAJNOST, \r\n\tPRIMERNOST ZA DOLOČEN NAMEN IN NEKRŠITEV. \r\nV NOBENEM PRIMERU \r\n\tAVTORJI ALI IMETNIKI AVTORSKIH PRAVIC NISO ODGOVORNI ZA KAKRŠNO KOLI TERJATEV, ŠKODO ALI DRUGO\r\n\tODGOVORNOST V AKCIJI POGODBE ALI DRUGEM, KI IZHAJA IZ \r\n\tALI V POVEZAVI S PROGRAMOM ALI UPORABO ALI DRUGIM POSLOVANJEM V \r\n\tPROGRAMU.\r\n\r\nPerl-združljivi regularni izrazi\r\n\r\n\tAvtorske pravice (c) 1997-2012 Univerza v Cambridgeu\r\n\t\r\n\tPonovna distribucija in uporaba v izvornih in dvojiških oblikah, z ali brez\r\n\tspremembe, so dovoljene, če so izpolnjeni naslednji pogoji:\r\n\t\r\n\t* Ponovne distribucije izvorne kode morajo ohraniti zgornje obvestilo o avtorskih pravicah,\r\n\t ta seznam pogojev in naslednja zavrnitev odgovornosti.\r\n\t\r\n\t* Ponovne distribucije v dvojiški obliki morajo reproducirati zgornje avtorske pravice\r\n\t obvestilo, ta seznam pogojev in naslednja zavrnitev odgovornosti v\r\n\t dokumentacija in/ali drugo gradivo, priloženo distribuciji.\r\n\t\r\n\t* Niti imena univerze v Cambridgeu niti imen njenih\r\n\t sodelujoči se lahko uporabljajo za podpiranje ali promocijo izdelkov, ki izhajajo iz\r\n\t ta programska oprema brez posebnega predhodnega pisnega dovoljenja.\r\n\t\r\n\tTA PROGRAM ZAGOTAVLJAJO IMETNIKI AVTORSKIH PRAV IN SODELAVCI "TAKŠEN KOT JE"\r\nIN BREZ KAKRŠNEGA KOLI IZRECNEGA ALI NAKAZANEGA JAMSTVA, VKLJUČNO, A NE OMEJENO NA\r\n\tIMPLICIRANA JAMSTVA ZA PRODAJNOST IN PRIMERNOST ZA POSEBEN NAMEN\r\n\tSO ZAVRNJENA. V NOBENEM PRIMERU NE BO LASTNIK AVTORSKIH PRAVIC ALI SODELAVCI\r\n\tODGOVOREN ZA KAKRŠNO KOLI NEPOSREDNO, POSREDNO, NAKLJUČNO, POSEBNO, ZGLEDNO ALI\r\n\tPOSLEDIČNO ŠKODO (VKLJUČNO, A NE OMEJENO NA NABAVO\r\n\tNADOMESTNEGA BLAGA ALI STORITVE; IZGUBO UPORABE, PODATKOV ALI DOBIČKA; ALI PREKINJENE POGODBE)\r\n\tKADAR JE POVZROČENA, IN NA KAKRŠNI KOLI TEORIJI ODGOVORNOSTI, ALI V\r\n\tPOGODBI, DOLOČENA STROGA ODGOVORNOST ALI ODŠKODNINA (VKLJUČNO Z MALOMARNOSTJO ALI DRUGAČE)\r\n\tIZVAJANJE UPORABE TEGA PROGRAMA, TUDI ČE JE SVETOVANA\r\n\tMOŽNOST TAKE ŠKODE.\r\n
+Ujemaj &V/m črke
+Ujemanje ali prezrtje ujemanja velikih/malih črk.\nUstvarjena stara oblika je vedno občutljiva na velike in male črke.
+&Regularni izraz
+Omogoči regularne izraze.\nStara oblika bo ponovno ustvarjena, ko preklopite.
+Regularni izraz za ujemanje s starimi imeni datotek.\nVsa ujemanja v imenu datoteke bodo zamenjana.\n
+Imena datotek, ki se ujemajo z izrazom v stari obliki, so zamenjana s tem izrazom.\nSprememba nove oblike bo ustvarila nova imena datotek.\n
+%s [ponovni pregled]
+&Prikaz:
+Uporabite ta prikaz pri odpiranju novega iskalnega okna.
+Napre&dno
+Vsebuje napredne ukaze.
+Napredno kopiraj v &mapo...
+Kopirajte izbrane datoteke na drugo masto.
+Napredno premak&ni v mapo...
+Premaknite izbrane datoteke na drugo masto.
+Velikost &medpomnilnika:
+Velikost medpomnilnika za shranjevanje sprememb v tej mapi, podmapi in datotekah.\nSpremembe bodo spregledane, če Everything ne bo mogel dovolj hitro obdelati tega medpomnilnika.\nOmrežni pogoni so omejeni na 64 KB.
+Znova pre&glej s polnim medpomnilnikom 
+Znova preglejte celotno mapo, podmape in datoteke, če je medpomnilnik sprememb poln, ker je  prehitro prišlo do preveč sprememb.
+Poišči mapo
+Poiščite mapo...
+(.*?) Ujemi in shrani poljubno število znakov (leno)
+(.*)  Ujemi in shrani poljubno število znakov (požrešno)
+.    Vsak posamezen znak
+*    Nič ali večkrat
++    Enkrat ali večkrat
+^    Začetek imena datoteke
+$    Konec imena datoteke
+\\b   Besedna meja
+[ ]  Vsak znak v nizu
+[^ ] Vsak znak, ki ni v nizu
+|    Ali
+\\    Izogibaj se posebnemu znaku 
+( )  Shrani ujemanje podizraza
+Pomoč...\tF1
+\\0   Besedilo se ujema v stari obliki
+\\%d   Shranjeno ujemanje %d
+Pomoč...\tF1
+%%%d   Ujemaj poljubno število znakov in shrani ujemanje v spremenljivko %d
+%%   Ujemaj en sam literal %
+%%%d   zamenjaj s shranjenim ujemanjem v spremenljivki %d
+$pathpart(x)   Del poti x
+$strippath(x)   Odstrani del poti x
+$striproot(x)   Odstrani koren x
+$uppercase(x)   Pretvori x v velike črke e
+$lowercase(x)   Pretvori x v male črke
+$titlecase(x)   Pretvori x v veliko začetnico
+%%   En sam literal %
+$$   En sam literal $
+$(   En sam literal (
+$)   En sam literal )
+\0
+\0
+\0
+\0
+Odpri zadnji zagon
+Disk brez povezave
+%S %S
+S&tara oblika:
+Oblika za ujemanje s starimi polnimi potmi in imeni datotek.\ncele polne poti in ime datoteke se ujemajo
+&Nova oblika:
+Oblika novih polnih poti in imen datotek.\nNova oblika ne vpliva na cele poti in imena datotek, ki se ne ujemajo s staro obliko, ne vplivajo na novo obliko.\nSprememba nove oblike bo ustvarila nove polne poti in imena datotek.
+S&tare polne poti in imena datotek:
+Seznam izvirnih polnih poti in imen datotek.
+Nov&e polne poti in imena datotek:
+Seznam novih polnih poti in imen datotek, ustvarjenih iz nove oblike.
+%S %S
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0

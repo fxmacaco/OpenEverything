@@ -1,0 +1,3777 @@
+2052	简体中文	0	3776
+Everything
+版本 V%s
+Copyright © 2026 David Carpenter
+David Carpenter
+确定
+关于 %s
+排序对象多达 %d？\n收集数据并排序可能需要几分钟，确认排序？
+确认排序
+无法创建 USN 日志于 \\\\.\\%c:
+创建 USN 日志
+无法删除 USN 日志于 \\\\.\\%c:
+删除 USN 日志
+无法打开 \\\\.\\%c:
+打开 USN 日志
+ETP/FTP 服务器发生了改变\n是否重启 ETP/FTP 服务器？
+重启 ETP/FTP 服务器？
+正在加载数据库...
+正在更新数据库...
+查询数据库...
+加载已创建的数据库 %s 失败
+数据库路径不存在
+数据库文件不存在
+无法打开数据库文件进行读取
+无法压缩数据库
+数据库不是合法的 Everything 数据库
+不支持的数据库版本 %08x
+无法读取数据库文件
+数据库过期
+数据库损坏
+正在删除 USN 日志...
+正在索引...
+正在查询 USN 变更日志，在 %s (%c:)
+正在创建 USN 变更日志，在 %s (%c:)
+正在扫描 %s (%c:)
+正在分配文件夹索引...
+正在排序文件夹 FRN 索引...
+把上级文件夹 FRN 转化为文件夹指针...
+正在移除孤立文件夹...
+正在查找排除文件夹...
+正在移除排除文件夹...
+正在排序文件夹名称...
+正在设定文件夹名偏移量...
+正在分配文件索引...
+正在转换文件 FRN 为文件夹指针...
+正在移除孤立文件...
+正在排序文件名称...
+正在计算解码空间...
+正在保存到磁盘...
+文件列表未找到
+无法打开文件列表
+无法解压文件列表压缩流
+打开磁盘\\\\.\\%c: 阅读时失败
+打开磁盘 %c:\\ 阅读时失败
+在 \\\\.\\%c 无法查询或创建 USN 日志
+无法得到磁盘信息 %c:\\
+数据库位置 %s 不存在
+无法在 %s 创建用于写入的临时文件 Everything.db.tmp
+无法在 %s 写入 Everything.db.tmp
+无法压缩数据库
+无法用 Everything.db.tmp 在 %s 覆盖 Everything.db
+正在保存到磁盘...
+正在排序...
+正在连接 ETP 服务器...
+正在启动 Winsock...
+连接 ETP 服务器
+无法连接 %s。\n%s
+无法启动 Winsock。
+正在获取主机名称...
+无法获得本地主机名称。
+正在创建 Socket...
+创建 Socket 失败。
+正在查找 %s...
+无法找到主机。
+未找到主机。
+连接被拒绝。
+正在连接 %s...
+连接失败。
+已连接 %s，等待响应...
+连接被服务器重置。
+正在请求计算机名称...
+正在等待响应...
+请求计算机名称失败。
+正在发送用户名...
+非法用户名。
+正在发送密码...
+非法密码。
+正在发送查询...
+查询 ETP 服务器
+查询 ETP 服务器 %s 失败。\n%s
+正在创建线程...
+检查更新
+检查更新失败: %s
+创建线程失败。
+正在发送版本请求...
+发送版本请求失败。
+接收版本号失败。
+未得到最新版本信息。
+输入关键词以搜索
+搜索
+总大小
+可用空间
+名称
+路径
+大小
+修改日期
+未授权
+错误
+未找到
+HTTP 服务器内容已变更。\n是否重启 HTTP 服务器？
+重启 HTTP 服务器？
+本地磁盘
+可移动磁盘
+文本文件
+全部文件
+KB
+新建搜索窗口(&N)
+启动 HTTP 服务器(&H)
+启动 ETP/FTP 服务器(&E)
+连接 ETP 服务器(&C)...
+选项(&O)...
+退出(&X)
+文件(&F)
+编辑(&E)
+搜索(&S)
+工具(&T)
+帮助(&H)
+复制此处(&C)
+移动此处(&M)
+创建快捷方式(&S)
+取消
+已选择 1 个对象
+已选择 %s 个对象
+1 个对象
+%s 个对象
+跳转到
+新建搜索窗口(&N)\tCtrl+N
+关闭搜索窗口(&D)\tEscape
+剪切(&T)\tCtrl+X
+复制(&C)\tCtrl+C
+粘贴(&P)\tCtrl+V
+全选(&A)\tCtrl+A
+反选(&I)
+字体缩放(&Z)
+增大(&I)\tCtrl++
+减小(&O)\tCtrl+-
+重置(&R)\tCtrl+0
+匹配大小写(&C)
+全字匹配(&W)
+匹配路径(&P)
+使用正则表达式(&R)
+启动 HTTP 服务器(&H)
+启动 ETP/FTP 服务器(&E)
+连接 ETP 服务器(&C)...
+断开 ETP 服务器(&D)
+选项(&O)...
+Everything 帮助(&H)\tF1
+Everything 官方网站(&W)
+检查更新(&U)...
+关于 Everything(&A)...
+修改时间
+创建时间
+访问时间
+属性
+复制路径
+复制完整路径
+浏览路径
+浏览
+打开路径
+打开(&O)
+是否打开 %d 个文件？
+确认打开
+Everything 选项
+取消
+应用
+常规
+视图
+NTFS
+ETP/FTP 服务器
+HTTP 服务器
+无
+%s\n(%s 默认)
+启用
+禁用
+空
+语言(&L):
+设定 Everything 界面语言。\n需要重启程序。
+用户默认
+启动时检查更新(&U)
+ %s 有更新时通知我。
+后台运行(&B)
+始终运行。禁用此项后，如果没有窗口打开，Everything 就会退出。
+随系统自启动(&S)
+让 "Everything" 随 Windows 一起启动。\n请确认以管理员身份运行。
+集成到文件夹资源管理器右键菜单(&M)
+添加 "使用 Everything 搜索..." 到文件夹右键上下文菜单。
+添加开始菜单快捷方式(&T)
+在开始菜单增加快捷方式。
+添加桌面快捷方式(&E)
+在桌面添加快捷方式
+添加快速启动栏快捷方式(&Q)
+在快速启动栏添加快捷方式
+匹配路径分隔符(&P)
+当搜索含有路径分隔符 (\\) 时，匹配完整路径。
+允许多个窗口运行(&W)
+运行 Everything 时，允许创建多个搜索窗口。
+允许多个实例(&I)
+运行 Everything 时，允许创建多个搜索进程。
+非激活时不加载数据库(&U)
+只有在窗口激活时，才加载数据库。而只有数据库加载时，才监测文件系统的更新。数据库在载入时进行更新，这可能需要几秒钟的时间。
+大量排序需确认(&C)
+在进行大量排序时，要求用户确认。
+新窗口快捷键-特殊键(&H):
+组合使用。\n可与以下特殊键组合:\nWindows 键\nControl\nAlt\nShift
+新窗口快捷键(&K):
+与特殊键一起按下的键值。
+空闲
+最低
+较低
+正常
+稍高
+最高
+紧急
+滚屏之后立即显示(&A)
+列表窗口滚动过程中，实时显示当前内容。禁用此项，可以得到更快的速度，更方便的滚动体验。启用此项，可以让滚动过程更加平滑。
+视图自动滚屏(&V)
+当光标脱离列表区域时，自动定期滚动窗口。
+显示提示信息(&T)
+选定后，会显示提示性帮助信息。
+高亮光标经过行(&R)
+高亮光标经过(无须按下选定)的行。
+搜索关键词高亮(&H)
+在搜索结果列表中，把匹配的字符串加粗显示。
+状态栏显示选定内容(&B)
+状态栏显示当前选定文件或文件夹详情
+图标显示优先级(&I):
+图标显示线程的优先级。
+图标缓存空间(&S):
+用于缓存图标的最大空间，单位 KB。0 表示无上限。
+读取文件信息优先级(&F):
+读取文件信息线程的优先级。
+文件信息缓存空间(&S):
+用于缓存文件信息的最大空间，单位 KB。0 表示无上限。
+数据库路径(&L):
+设定数据库文件的位置。Everything 将于此处保存和读取数据库。\n(留空表示 Everything 程序主文件夹)
+浏览数据库位置。
+本地 NTFS 卷(&L):
+选择卷以编辑其选项。
+启用 USN 日志(&U)
+启用或禁用 NTFS USN 日志功能。
+最大大小(&S):
+保存变动日志最多占用的空间，单位 KB。日志可能会超过这一限额，但在下次检查时，会清除部分内容以回到限额以内。
+变动幅度(&D):
+当日志空间进行变动时，每次在尾部新增，头部移除的变动值，单位 KB。在清除之前，日志空间可能超过最大空间加变动幅度。
+包含到数据库(&I)
+包含此卷到数据库。
+监测变化(&M)
+监控此卷中文件名变化。
+本地 NTFS 卷设置
+配置 %s
+选定保存数据库的文件夹:
+ETP/FTP 服务器端口(&P):
+ETP/FTP 服务器端口。
+ETP/FTP 服务器密码(&W):
+ETP/FTP 服务器密码。\n(留空表示不要密码)
+ETP/FTP 服务器防火墙(&E):
+ETP/FTP 服务器防火墙主机名。\n如果设定了此项，并且 ETP/FTP 服务器运行于被动模式，它将从主机:端口监听数据连结。\n留空 =激活。
+ETP/FTP 防火墙端口(&E):
+ETP/FTP 服务器防火墙端口。\n如果未设定 ETP/FTP 服务器，则此项被忽略。\n
+开启 ETP/FTP 日志(&L)
+记录所有 ETP/FTP 服务器连接。\n
+ETP/FTP 日志文件(&F):
+设定 ETP/FTP 服务器日志文件名称。\n
+自动运行
+Everything 启动时，自动运行 ETP/FTP 服务器。\n
+选定 ETP/FTP 服务器日志文件。
+保存 ETP/FTP 变动日志最多占用的空间，单位 KB。日志可能会超过这一限额，但在下次检查时，会清除部分内容以回到限额以内。\n0 表示无上限。
+当日志空间进行变动时，每次在尾部新增，头部移除的变动值，单位 KB。在清除之前，日志空间可能超过最大空间加变动幅度。\n
+保存 ETP/FTP 服务器日志文件:
+HTTP 服务器端口(&P):
+HTTP 服务器端口
+HTTP 服务器用户名(&U):
+HTTP 服务器用户名。\n留空表示无须用户名\n
+HTTP 服务器密码(&W):
+HTTP 服务器密码。\n留空表示无须密码\n
+启用 HTTP 服务器日志功能(&L)
+记录所有 HTTP 服务器连接。
+HTTP 服务器日志文件(&F):
+设定 HTTP 服务器日志文件名。\n(留空表示程序主文件夹\\Logs\\HTTP_Server_Log.txt)
+自动运行
+Everything 启动时，自动运行 HTTP 服务器。
+指定HTTP服务器日志文件。
+保存 HTTP 变动日志最多占用的空间，单位 KB。日志可能会超过这一限额，但在下次检查时，会清除部分内容以回到限额以内。\n0表示无上限。
+当日志空间进行变动时，每次在尾部新增，头部删除的变动值，单位 KB。
+保存 HTTP 服务器日志文件:
+改变语言
+改变语言，下次启动 Everything 才生效。
+最新版本 V %d.%d.%d.%d。\n\n%s\n\n是否下载?
+V%d.%d.%d.%d 可以下载。\n\n是否下载?
+Everything 已是最新 !
+包括一些工具和设置。
+包括对搜索结果进行编辑的命令。
+包括搜索的一些选项开关。
+包括工具命令。
+帮助
+查看帮助内容。
+选定全部内容。
+选定全部内容。
+将目前选定项取消，改选其余内容。
+移除选定对象，并将其内容复制到剪贴板。
+将选定内容复制到剪贴板。要把它复制到其他地方，请使用粘贴功能。
+打开一个新的搜索窗口。
+关闭当前窗口。
+是否匹配大小写 (默认不选定，即不区分)。
+只进行全字匹配，还是可以在文件名中匹配。默认为禁用，即部分匹配。例: 搜 txt 完整匹配只能搜到 txt.zip、abc.txt，部分匹配还可以搜到 atxt.xxx、txtyy.zz。
+是否也在路径中进行搜索。默认禁用。例: 搜 abc，不选定只搜到文件名含 abc 的对象；选定后，还会搜到文件夹名含 abc 的所有文件。
+显示程序信息、版本号、版权。
+移除选定内容，并复制到剪贴板。
+将选定内容复制到剪贴板。要把它复制到其他地方，请使用粘贴功能。
+将复制或剪切的内容插入此处。
+将复制或剪切的内容的快捷方式插入此处。
+断开与 ETP 服务器的连接。
+将复制或剪切的文本插入此处。
+编辑选项。
+启动 ETP/FTP 服务器，这样远程用户就可以通过 ETP/FTP 客户端来搜索和访问你的文件夹和文件。
+连接 ETP 服务器，以便于访问和搜索文件夹和文件。
+启动 HTTP 服务器，这样远程用户就可以通过浏览器来搜索和访问你的文件夹和文件。
+访问 Everything 网站，检查是否有更新。
+在默认的浏览器中打开 Everything 官方网站。
+启用正则表达式。
+增加字体和图标大小。
+减小字体和图标大小。
+重设字体大小为桌面默认值。
+打开语言包下载网页
+主机(&H):
+端口(&P):
+用户名(&U):
+密码(&W):
+使用 FTP 链接
+排除列表
+排除路径列表
+Everything 不搜索以下路径
+搜索本磁盘(&C)
+搜索范围包含本磁盘
+选定要排除的文件夹
+移除文件夹
+从排除列表中移除选定文件夹。
+添加文件夹
+添加选定文件夹到排除列表。
+扩展名
+类型
+允许 HTTP 文件下载(&A)
+允许远程客户通过 HTTP 下载文件。\n禁止此项后，用户只能搜索文件。
+允许 FTP 文件下载(&A)
+允许远程客户通过 FTP 下载文件。\n禁止此项后，用户只能搜索文件。
+正在检查排除文件...
+重新生成文件索引...
+导出(&E)...
+输入即搜索
+ETP/FTP 服务器用户名(&U):
+ETP/FTP 服务器用户名。\n(留空表示任意用户名)
+!灵感来自\nvoidtools\n\n!程序员\nDavid Carpenter\n\n!翻译与测试\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nKarl Beneder\nSacher Collado Benitez (ScB)\nEric Binet\nPoul Bundgaard\nMateus Scherer Cardoso\nQasim Chireh\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nSonam Dawa\nde4dcod3\nDinoTechno\ndis1\nDownzen\nalyzeedus dwadeh\nImre Kristoffer Eilertsen\nÅke Engelbrektson\nAbdulhamid Fadavi (hamid56)\nEgyed Ferenc\nChristian Arellano García\ngeogeo.gr\nIrshat Ghalip\nshai horn\nhorst.epp\njeiea\njekovcar\nReza Jelodar\nJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nTakuma Koga (koga2020)\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nNotNull\nOdyssey\nozzii\nStefano Piccardi\nMarko Puskaric\nrexx\nRicardo A. Rivas\nIgor Rückert\nJadran Rudec\nSam\nJulian Seward\nZafar Shamsiddinov\nDenis Sjostrom\nHenry Spencer\nStamimail\nsuperjohn\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\ntuska\nUniversity of Cambridge\nVeikkoM\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nXisterion\nBurak Yavuz (BouRock)\nDmitry Yerokhin\nCarl Yuan\nZubair Ibn Zamir\nZbigniew Zienko\nஅனிஷ் பிரபு தி.(Anish Prabu T.), Ashwin and Aarthi\nนิติกร คำภักดี\n\n\n\n\n\n感谢使用 Everything!
+类型(&T)
+值(&V)
+应用于(&A)
+包括
+数据库中包括此项。\n排除列表的第一项定义了文件和文件夹的默认行为。\n(文件和文件夹默认排除)
+包括(&I)
+数据库中包括此项。
+排除
+数据库中排除此项。\n排除列表的第一项定义了文件和文件夹的默认行为。\n(文件和文件夹默认包括)
+排除(&E)
+数据库中排除此项。
+该文件(&T)
+文件与文件夹(&S)
+应用于文件与文件夹。
+仅文件(&O)
+仅应用于文件。(默认)
+仅文件夹(&Y)
+仅应用于文件夹。
+文件夹、子文件夹、文件(&S)
+应用于本文件夹、子文件夹、文件。(默认)
+仅文件夹(&O)
+仅应用于本文件夹。
+本文件夹及其文件(&Y)
+仅应用于本文件夹、本文件夹中的文件。
+包含隐藏文件和文件夹(&H)
+数据库中包含隐藏文件和文件夹。
+包含系统文件和文件夹(&S)
+数据库中包含系统文件和文件夹。
+启用排除列表(&E):
+使用如下的排除列表。
+如下规则定义了哪些文件或文件夹，将被包括或排除在搜索范围内。\n这些规则将从上到下依次执行。\n\n如果要只搜索设定的文件和文件夹，请把首条规则设为“包括”。(文件和文件夹默认为排除)\n\n如果要搜索全部文件和文件夹，但不包含指定的部分，请将第一条规则设为排除。(文件和文件夹默认为包含)。\n\n(留空表示无文件或文件夹被排除)
+添加文件夹(&D)
+包含或排除一个文件夹
+添加文件(&L)
+包含或排除一个文件
+添加筛选器(&R)
+对文件或文件夹，包含或排除一个通配符筛选条件
+上移(&U)
+下移(&N)
+移除(&M)
+包含或排除文件夹
+包含或排除文件
+包含或排除筛选器
+文件夹(&D):
+文件(&L):
+筛选器(&R):
+致谢(&C)
+秒
+<i>Everything</i>
+<b>%s</b> 条结果，对<b>
+<b>%s</b> 条结果，对<b>
+结果<b>%s</b> - <b>%s</b> 在 <b>%s</b>，对<b>
+浏览一个文件
+浏览一个文件夹
+指定一个文件夹。\n可使用通配符。
+指定一个文件。\n可使用通配符。
+指定一个通配符筛选条件。\n* 代表0或多个任意字符。\n? 代表一个字符。\nInclude a path separator to match against full paths
+搜索关键词为空时隐藏搜索结果(&H)
+在输入搜索关键词后才显示搜索结果。
+排除隐藏文件和文件夹(&H)
+从数据库中排除隐藏属性的文件和文件夹。
+排除系统文件和文件夹(&S)
+从数据库中排除系统属性的文件和文件夹。
+导出结果列表
+把结果列表导出到文本文件中。
+Everything 帮助
+卸载 Everything
+无法重命名数据库
+重命名数据库
+打开
+打开所在文件夹
+用默认程序打开。
+用默认文件管理器打开所在文件夹。
+复制完整路径及文件名到剪贴板。
+复制完整路径到剪贴板。
+包含调整字体大小的命令。
+MB
+GB
+文件列表
+大小写
+全字符
+路径
+正则表达式
+已选择 %s (共 %s )个对象
+已选择 1(共1) 个对象
+快捷键
+命令(&C):
+命令列表
+ %s 的快捷键
+选定命令的快捷键列表
+添加(&D)...
+为选定命令添加快捷键。
+编辑(&E)...
+编辑选定快捷键。
+移除(&V)
+移除选定快捷键。
+恢复到默认(&R)
+恢复此页的所有设置到默认状态。
+添加快捷键
+编辑快捷键
+快捷键适用范围(&U):
+指定快捷键的适用范围。\n全局: 任意地方。\n结果列表: 只有在搜索结果列表中按下快捷键才生效。\n搜索输入框: 只有在搜索输入框中，按下快捷键才生效。
+全局
+结果列表
+搜索输入框
+编辑器
+快捷键(&K):
+按下键盘以设置快捷键。
+视图(&V)
+关于窗口显示设定的命令。
+搜索语法(&S)
+显示搜索语法的帮助。
+单击托盘图标打开搜索窗口(&T)
+单击 Everything 系统托盘图标，打开搜索窗口。
+显示托盘图标(&I)
+在任务栏提示区域，显示/隐藏 Everything 图标。
+复制路径包含双引号(&Q)
+复制路径时，是否添加双引号。
+快速 ASCII 搜索(&A)
+使用单字节对比搜索 ASCII 文本。\n从非 ASCII 文本到 ASCII 文本时，大小写区分将会被忽略。\n禁用此项来修正 i 和带点的 I 的大小写区分模糊。\n启用快速 ASCII 搜索以提升搜索性能。
+运行后关闭搜索窗口(&C)
+打开搜索结果中某项后，关闭搜索窗口。
+大小格式(&F):
+根据大小自动选择 Bytes、KB 或 MB。或一直采用 Bytes 或 KB 显示文件大小。
+自动
+Bytes
+KB
+双击路径列打开文件夹(&P)
+双击搜索结果的路径字段时，打开该文件夹。
+以独立线程中运行
+自动显示搜索历史的匹配项
+按时间排序时，默认从新到旧
+按文件大小排序时，默认从大到小
+记住上一次搜索(&S)
+在 Everything 会话之间记住搜索结果。
+自动包含新增可移动卷(&R)
+Everything 会重建数据库，以包含新增的可移动卷。
+自动包含新增固定卷(&F)
+Everything 会重建数据库，以包含新增的固定卷。
+显示选定数量和搜索结果总数(&C)
+显示选定数量和搜索结果总数。
+点击时选定所有文字(&M)
+鼠标点击搜索输入框时，自动选定所有文字。
+自动聚焦于输入框(&A)
+搜索窗口激活时，自动将焦点放在搜索输入框上。
+矩形选区样式(&S):
+显示一个 alpha 混合的选择蒙板或者 XOR 的选择蒙板。
+系统默认
+半透明蒙板
+XOR 蒙板
+恢复到默认(&R)
+恢复此页的所有设置到默认状态。
+正在查询 USN 变更日志在 %s (%s)
+正在扫描 %s (%s)
+无法创建 USN 日志在 %s
+无法删除 USN 日志在 %s
+从托盘图标新建搜索窗口(&W)
+从托盘图标打开 Everything 时，新建搜索窗口，还是显示原有窗口。
+新建窗口快捷键(&N):
+新建搜索窗口的快捷键。\n按下 Backspace 可清空。
+显示窗口快捷键(&S):
+指定快捷键，用于显示搜索窗口。\n若搜索窗口不存在，则新建。\nBackspace 键可清空。
+文件列表(&F):
+要包含在 Everything 索引中的文件列表清单。
+添加(&D)...
+增加一个文件列表。
+删除(&R)
+从清单中移除文件列表。
+文件列表编辑器(&E)
+打开 Everything 文件列表编辑器，来创建新文件列表，或修改已有列表。
+选择 Everything 文件列表
+CSV 文件
+EFU Everything 文件列表
+支持 URL 协议(&P)
+从 es: URLs 文件中打开 Everything。
+扩展系统环境变量(&E)
+扩展 % 引用中的系统环境变量。
+窗口大小(&W)
+是一系列设定窗口大小的命令。
+自动(&A)
+自动调整列宽，窗口大小。
+小(&S)
+设定为小窗口。
+中(&N)
+设定为中窗口。
+大(&L)
+设定为大窗口。
+匹配变音符(&D)
+搜索时是否匹配变音符。
+变音符
+字体与颜色
+索引
+关联 EFU 文件(&F)
+关联 EFU 文件到 "Everything"
+打开方式
+文件夹
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+创建数据库错误太多
+未能创建 %s
+未能写入 %s
+命令行选项(&C)
+显示命令行选项帮助。
+正在打开文件列表...
+打开文件列表 %s 失败
+常规
+高亮部分
+当前排序列
+选定排序列 (高亮部分)
+拖放目标
+拖放目标 (高亮部分)
+选定项
+选定项 (高亮部分)
+未激活的选定项
+未激活的选定项 (高亮部分)
+鼠标悬停
+鼠标悬停 (高亮部分)
+选定排序列鼠标悬停
+选定排序列鼠标悬停 (高亮部分)
+未选定交错行
+未选定交错行 (高亮部分)
+选定排序列交错行
+选定排序列交错行 (高亮部分)
+字体(&F):
+指定搜索结果显示字体。
+字号(&S):
+指定搜索结果显示字号。
+(默认)
+对象状态(&I):
+对象状态列表
+%s 状态设定
+前景色(&C):
+背景色(&B):
+字体样式(&Y):
+示例:
+默认
+自定义
+粗体
+AaBbCcXxYyZz
+恢复到默认(&R)
+恢复此页的所有设置到默认状态。
+为本项启用默认前景色。
+为本项启用默认背景色。
+为本项启用默认字型。
+为本项启用自定义前景色。
+为本项启用自定义背景色。
+为本项启用自定义字型。
+为本项指定前景色。
+为本项指定背景色。
+为本项指定字型。
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+support@voidtools.com
+www.voidtools.com
+https://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+https://support.voidtools.com/everything/Search_syntax
+https://support.voidtools.com/everything/Command_line_options
+https://support.voidtools.com/everything/Search_commands
+读取扩展信息(&I)
+读取选定对象的文件大小、修改日期、创建日期、属性。
+正在读取扩展信息...
+删除(&D)
+删除选定对象。
+重命名(&M)
+重命名选定对象名称。
+属性(&R)
+显示选定对象属性。
+刷新(&R)
+刷新所有扩展信息。
+无法打开和读入卷 %s ...
+排除文件夹(&O):
+仅包含文件(&I):
+排除文件(&X):
+添加文件夹(&F)...
+添加文件夹到排除列表中。
+添加筛选器(&L)...
+添加带通配符的筛选器到排除列表中。
+移除(&R)
+从排除列表中移除选定对象。
+浏览文件夹
+排除的文件夹列表。\n留空表示无文件夹要排除
+用分号区分多个含通配符文件，表示包含的内容。\n留空表示包含所有文件
+用分号区分多个含通配符文件，表示排除的内容。\n留空表示不排除任何文件
+添加通配符筛选器
+编辑通配符筛选器
+筛选器(&F):
+输入通配符筛选器。\n** = 匹配任意字符 0 次或多次。\n* = 匹配任意字符 0 次或多次(除了 \\)。\n匹配完整文件名。\n包含路径分隔符 (\\) 以匹配完整路径和文件名。\nregex: = 匹配正则表达式。
+本卷中要包含的文件夹，用分号分割。\n留空表示包含所有文件夹。
+书签(&B)
+与书签相关的命令。
+添加到书签(&A)...
+把当前搜索加入到书签。
+管理书签(&O)...
+打开书签管理器。
+添加书签
+编辑书签
+名称(&N):
+记忆大小写区分(&C):
+匹配大小写(&A)
+记忆全字匹配(&W):
+全字匹配(&H)
+记忆路径匹配(&P):
+路径匹配(&T)
+记忆变音符匹配(&D):
+变音符匹配(&I)
+记忆正则表达式(&R):
+正则表达式(&X)
+记忆排序(&O):
+%s (升序)
+%s (降序)
+搜索(&S):
+新建(&N)...
+编辑(&E)...
+删除(&D)
+上移(&V)
+下移(&M)
+管理书签
+导入(&I)...
+导出(&X)...
+导入书签文件
+导出书签文件
+宏(&M):
+快捷键(&K):
+书签名称
+记住此书签的大小写区分设置。启用此项以指定大小写区分情况。禁用则按默认设置处理。
+打开此书签时，是否匹配大小写。
+记住本书签的全字匹配设置。启用此项以指定是否全字匹配。禁用则按默认设置匹配。
+打开此书签时，全字匹配或者忽略全字匹配。
+记忆此书签的路径匹配设置。启用此项来指定此书签的路径匹配设置，禁用则使用默认设置。
+打开书签时,匹配或者忽略路径。
+记忆此书签的变音符匹配设置。启用此项来指定此书签的变音符匹配设置，禁用则使用默认设置。
+打开书签时，匹配或者忽略变音符。
+记忆此书签的正则表达式设置。启用此项来指定此书签的正则设置，禁用则使用默认设置。
+打开此书签时，启用或者禁用正则表达式。
+记忆此书签的排列结果。打开书签后启用此项来排列结果，禁用则使用默认排列。
+打开此书签时，排列当前栏的结果。
+打开此书签时，设定搜索到此值。
+当在搜索栏输入以冒号 : 结尾的关键词时,将自动打开此书签。\n留空表示没有宏.。
+按一个新的键盘键来设定此书签的快捷方式。\n按 Backspace 来清除。
+书签列表。\n按 F2 或者双击来编辑存在的书签。\n按 Delete 来删除存在的书签。
+创建一个新的书签。
+编辑选定书签。
+删除选定书签。
+向上移动选定书签。\n(Alt + 上箭头)
+向下移动选定书签。\n(Alt + 下箭头)
+从一个 CSV 文件导入书签。
+导出书签到一个 CSV 文件。
+退出(&X)
+退出 Everything。
+删除 (永久)
+编辑
+打开选定对象，退出 Everything
+新打开
+打开方式
+用默认方式打开
+播放
+预览
+打印
+打印到
+以...运行
+全屏
+命令行(&C)
+文件列表编辑器(&E)...
+打开 Everything 文件列表编辑器来创建或修改文件列表。
+上移
+下移
+上页
+下页
+列表开始
+列表结束
+向上连续选择
+向下连续选择
+向上逐页连续选择
+向下逐页连续选择
+连续选择至列表开头
+连续选择至列表结尾
+浏览上一项
+浏览下一项
+浏览上一页
+浏览下一页
+浏览至列表开头
+浏览至列表结尾
+向上逐条复选
+向下逐条复选
+向上逐页复选
+向下逐页复选
+复选至列表开头
+复选至列表结尾
+跳转到搜索框
+跳转到结果列表
+自动调整列宽
+上下文菜单
+向左移动
+向右移动
+向左移动一页
+向右移动一页
+跳转到选定项
+对焦选择开关
+删除上一个词
+下一窗口
+上一窗口
+按名称排序
+按路径排序
+按大小排序
+按扩展名排序
+按类型排序
+按修改日期排序
+按创建日期排序
+按属性排序
+路径列开关
+大小列开关
+扩展名列开关
+类型列开关
+修改日期列开关
+创建日期列开关
+属性列开关
+仅包含(&O):
+浏览(&B)...
+强制重建(&F)
+重建数据库
+恢复到默认(&R)
+恢复此页的所有设置到默认状态。
+下载(&D)...
+界面
+8
+400
+0
+0
+MS Shell Dlg
+Everything 文件列表编辑器
+文件(&F)
+文件列表帮助。
+编辑(&E)
+编辑文件列表的帮助。
+帮助(&H)
+帮助文件。
+新建(&N)\tCtrl+N
+创建一个新的空文件列表。
+打开(&O)...\tCtrl+O
+打开一个已存在的文件列表。
+保存(&S)\tCtrl+S
+保存当前文件列表。
+另存为(&A)...
+以一个特定的文件名保存当前的文件列表。
+关闭(&C)\tCtrl+W
+关闭文件列表编辑器。
+删除(&R)\tDelete
+移除当前的选定项。
+添加文件夹(&O)...
+添加包含子文件夹和文件的文件夹到文件列表。
+添加文件(&I)...
+添加多个文件到文件列表。
+读入附加信息(&I)\tCtrl+E
+读入选定内容的大小、修改日期、创建日期、文件属性。
+全选(&A)\tCtrl+A
+选定所有的文件和文件夹。
+帮助(&H)\tF1
+查看帮助内容。
+关于(&A)\tCtrl+F1
+关于 Everything 文件列表编辑器
+保存...
+保存文件列表错误。
+未命名
+在 %s 文件中的文件列表已改变。\n\n是否保存这些改变?
+打开...
+打开文件列表错误。
+扫描...
+选择文件夹并添加到文件列表。
+选择文件并添加到文件列表。
+排序...
+正在读取扩展信息...
+文件名
+大小
+扩展名
+类型
+修改日期
+创建日期
+属性
+打开文件列表(&O)...
+打开已存在的文件列表。
+关闭文件列表(&B)
+关闭此打开的文件列表。
+显示搜索窗口(&S)
+恢复到默认(&R)
+恢复此页的所有设置到默认状态。
+恢复到默认(&R)
+恢复此页的所有设置到默认状态。
+重命名时忽略扩展名(&E)
+重命名时不选择文件的扩展名，否则就会选择全部文件名。
+按日期降序排列(&D)
+按日期排序时，默认从新到旧排列
+按大小降序排列(&S)
+按大小排序时，默认从大到小排列
+吸附到桌面边缘，当距离小于(&G)
+当 Everything 窗口移动或缩放至指定范围时，Everything 窗口将吸附到 Windows 屏幕边缘。\n移动或缩放 Everything 窗口时，使用 Shift 键以临时触发此选项。
+像素
+当搜索窗口靠近屏幕边缘多少像素时，会被自动吸附。
+搜索结果列表焦点(&L:)
+基本: 从第一条搜索结果，到最后一条搜索结果。\n往复: 到达最后一条搜索结果时，再向下将回到第一条; 反之亦然。\n往复(含搜索框): 搜索结果第一条再向上(或最后一条再向下)，将到达搜索框。
+限制
+往复
+往复 (含搜索框)
+支持操作符(&L)
+允许使用 AND (与)、OR (或)、NOT (否)等操作符。
+恢复到默认(&R)
+恢复此页的所有设置到默认状态。
+使用双缓存(&D)
+渲染结果列表时关闭屏幕缓冲区，以避免屏幕闪烁。
+交错行颜色(&A)
+每个交替行显示不同的背景颜色。
+添加(&D)...
+添加选定文件夹到列表。
+移除(&R)
+从列表中移除选定文件夹。
+立即重扫描(&U)
+立即重新扫描选定文件夹。
+重扫描全部(&N)
+重新扫描全部文件夹。
+文件夹(&F):
+包含在 Everything 索引中的文件夹列表。
+尝试监测变化(&M)
+尝试去监控本地对此文件夹的变更。\n短时间内的多次变更会被忽略。
+重扫描周期(&E)
+在一个特定的时间周期重新扫描此文件夹。
+重扫描日期(&C)
+在一天中一个特定的时间点重新扫描此文件夹。
+时间(&T)
+指定每天重新扫描的时间。
+每天
+每周日
+每周一
+每周二
+每周三
+每周四
+每周五
+每周六
+指定重新扫描日期。
+指定重新扫描周期。
+分钟
+小时
+以分钟或者小时来指定重新扫描的周期时间。
+不自动扫描(&V)
+从不自动扫描文件夹，请单击手动扫描。
+ %s
+选定文件夹设置
+选定文件夹
+Everything 文件列表
+正在导出...
+正在加载 %s
+正在扫描 %s
+允许圆括号(&R)
+在括号中允许使用左括号'('和右括号')'。
+自定义动作 1
+自定义动作 2
+自定义动作 3
+自定义动作 4
+自定义动作 5
+自定义动作 6
+自定义动作 7
+自定义动作 8
+自定义动作 9
+自定义动作 10
+自定义动作 11
+自定义动作 12
+创建快捷方式(&S)
+为选定对象创建一个快捷方式。
+正则表达式语法(&R)
+显示正则表达式语法帮助。
+正则表达式语法 - Everything
+\r\n正则表达式语法: \r\n\t\r\n\ta|b\t \t匹配 a 或 b。\r\n\tgr(a|e)y\t \t匹配 gray 或 grey。\r\n\t.\t \t匹配任一字符。\r\n\t[abc]\t \t匹配任一字符: a 或 b 或 c。\r\n\t[^abc]\t \t匹配任一字符，但不包括 a、b、c。\r\n\t[a-z]\t \t匹配从 a 到 z 之间的任一字符。\r\n\t[a-zA-Z]\t \t匹配从 a 到 z，及从 A 到 Z 之间的任一字符。\r\n\t^\t \t匹配文件名的头部。\r\n\t$\t \t匹配文件名的尾部。\r\n\t( )\t \t匹配标记的子表达式。\r\n\t\\1 - \\9\t \t匹配第 nth 个标记的子表达式，nth 代表 1 到 9。\r\n\t*\t \t匹配前一项内容 0 或多次。\r\n\t?\t \t匹配前一项内容 0 或 1 次。\r\n\t+\t \t匹配前一项内容 1 或多次。\r\n\t*?\t \t匹配前一项内容 0 或多次 (懒人模式)。\r\n\t+?\t \t匹配前一项内容 1 或多次 (懒人模式)。\r\n\t{x}\t \t匹配前一项内容 x 次。\r\n\t{x,}\t \t匹配前一项内容 x 或多次。\r\n\t{x,y}\t \t匹配前一项内容次数介于 x 和 y 之间。\r\n\t\\\t \t特殊转义字符。\r\n\t\\Q...\\E\t \t非转义字符序列...\r\n\t\\a\t \t响铃符，BEL 字符(hex 07)。\r\n\t\\cx\t \t"Ctrl-x"，此处 x 表示任何 ASCII 字符。\r\n\t\\e\t \tESC 键(hex 1B)。\r\n\t\\f\t \tFF 换页符(hex 0C)。\r\n\t\\n\t \tLF 换行符(hex 0A)。\r\n\t\\r\t \t回车键(hex 0D)。\r\n\t\\t\t \tTab 制表符(hex 09)。\r\n\t\\0dd\t \t八进制字符 0dd。\r\n\t\\ddd\t \t八进制字符 ddd，或者反向引用。\r\n\t\\o{ddd..}\t \t八进制字符 ddd..。\r\n\t\\xhh\t \t十六进制字符 hh。\r\n\t\\x{hhh..}\t \t十六进制字符 hhh..。\r\n\t\\d\t \t任何十进制数字字符。\r\n\t\\D\t \t任何非十进制数字字符。\r\n\t\\h\t \t任何水平空白字符。\r\n\t\\H\t \t任何非水平空白字符。\r\n\t\\s\t \t任何空白字符。\r\n\t\\S\t \t任何非空白字符。\r\n\t\\v\t \t任何垂直空白字符。\r\n\t\\V\t \t任何非垂直空白字符。\r\n\t\\w\t \t任何单词字符。\r\n\t\\W\t \t任何非单词字符。\r\n\t\\p{xx}\t \t具备 xx 属性的字符。\r\n\t\\P{xx}\t \t不具备 xx 属性的字符。\r\n\t\\X\t \t一个 Unicode 扩展字形簇。\r\n\t\\b\t \t匹配字词边界。\r\n\t\\B\t \t匹配非字词边界。\r\n\t\\A\t \t匹配目标开头。\r\n\t\\Z\t \t匹配目标末尾、末尾换行符前。\r\n\t\\z\t \t仅匹配目标末尾。\r\n\t\\G\t \t匹配目标第一个匹配位置。\r\n
+搜索语法 - Everything
+\r\n操作符: \r\n\tspace\t与 (AND)\r\n\t|\t或 (OR)\r\n\t!\t非 (NOT)\r\n\t< >\t分组\r\n\t" "\t转义运算字符。\r\n\r\n通配符: \r\n\t*\t匹配 0 个或多个字符。\r\n\t?\t匹配 1 个字符。\r\n\r\n宏: \r\n\tquot:\t双引号 (")\r\n\tapos:\t单引号 (')\r\n\tamp:\t与号 (&)\r\n\tlt:\t小于号 (<)\r\n\tgt:\t大于号 (>)\r\n\t#<n>:\t十进制 Unicode 字符 <n>。\r\n\t#x<n>:\t十六进制 Unicode 字符 <n>。\r\n\taudio:\t搜索音频文件。\r\n\tzip:\t搜索压缩文件。\r\n\tdoc:\t搜索文档文件。\r\n\texe:\t搜索可执行文件。\r\n\tpic:\t搜索图片文件。\r\n\tvideo:\t搜索视频文件。\r\n\r\n修饰符: \r\n\tascii:\t启用快速 ASCII 大小写对比。\r\n\tcase:\t匹配大小写。\r\n\tdiacritics:\t匹配变音符。\r\n\tfile:\t仅匹配文件。\r\n\tfolder:\t仅匹配文件夹。\r\n\tnoascii:\t禁用快速 ASCII 大小写对比。\r\n\tnocase:\t不匹配大小写。\r\n\tnodiacritics:\t不匹配变音符。\r\n\tnofileonly:\t仅不允许文件。\r\n\tnofolderonly:\t仅不允许文件夹。\r\n\tnopath:\t不匹配路径。\r\n\tnoregex:\t禁用正则表达式。\r\n\tnowfn:\t不匹配完整文件名。\r\n\tnowholefilename:\t不匹配完整文件名。\r\n\tnowholeword:\t仅禁用全字匹配。\r\n\tnowildcards:\t禁用通配符。\r\n\tnoww:\t仅禁用全字匹配。\r\n\tpath:\t匹配路径和文件名。\r\n\tregex:\t启用正则表达式。\r\n\tutf8:\t禁用快速 ASCII 大小写对比。\r\n\twfn:\t匹配完整文件名。\r\n\twholefilename:\t匹配完整文件名。\r\n\twholeword:\t仅匹配全字符。\r\n\twildcards:\t启用通配符。\r\n\tww:\t仅全字匹配。\r\n\r\n函数: \r\n\talbum:<text>\t搜索媒体专辑元数据。\r\n\tansicontent:<text>\t搜索 ANSI 格式文本内容。\r\n\tartist:<text>\t搜索媒体艺术家元数据。\r\n\tattrib:<attributes>\t搜索指定的文件属性的文件和文件夹。\r\n\tattribdupe:\t搜索含有相同属性的文件和文件夹。\r\n\tattributes:<attributes>\t搜索指定的文件属性的文件和文件夹。\r\n\tbitdepth:<bitdepth>\t搜索指定像素密度的图片。\r\n\tchild:<filename>\t搜索包含匹配文件名文件的文件夹。\r\n\tchildcount:<count>\t搜索包含有指定数目子文件夹或文件的文件夹。\r\n\tchildfilecount:<count>\t搜索包含有指定数目文件的文件夹。\r\n\tchildfoldercount:<n>\t搜索包含有指定数目子文件的文件夹。\r\n\tcomment:<text>\t搜索媒体注释元数据。\r\n\tcontent:<text>\t搜索文本内容。\r\n\tcount:<max>\t指定搜索结果最大值。\r\n\tdateaccessed:<date>\t搜索指定访问时间的文件和文件夹。\r\n\tdatecreated:<date>\t搜索指定创建日期的文件和文件夹。\r\n\tdatemodified:<date>\t搜索指定修改日期的文件和文件夹。\r\n\tdaterun:<date>\t搜索指定打开时间的文件和文件夹。\r\n\tda:<date>\t搜索指定访问时间的文件和文件夹。\r\n\tdadupe:\t搜索含有相同访问时间的文件和文件夹。\r\n\tdc:<date>\t搜索指定创建日期的文件和文件夹。\r\n\tdcdupe:\t搜索含有相同创建时间的文件和文件夹。\r\n\tdimensions:<w>X<h>\t搜索指定长宽的图片。\r\n\tdm:<date>\t搜索指定修改日期的文件和文件夹。\r\n\tdmdupe:\t搜索含有相同修改时间的文件和文件夹。\r\n\tdr:<date>\t搜索指定打开时间的文件和文件夹。\r\n\tdupe:\t搜索重复的文件名。\r\n\tempty:\t搜索空文件夹。\r\n\tendwith:<text>\t搜索以指定文本结尾的文件 (包含扩展名)。\r\n\text:<ext1;ext2;...>\t搜索和列表中指定的扩展名匹配的文件 (扩展名以分号分隔)。\r\n\tfilelist:<fn1|fn2|...>\t搜索文件名列表中的文件。\r\n\tfilelistfilename:<name>\t搜索文件名列表中的文件和文件夹。\r\n\tfrn:<frn>\t搜索指定文件索引号的文件和文件夹。\r\n\tfsi:<index>\t搜索指定盘符索引中文件或文件夹 (索引 0 表示 C 盘，以此类推)。\r\n\tgenre:<text>\t搜索媒体流派元数据。\r\n\theight:<height>\t搜索指定像素高度的图片。\r\n\tinfolder:<path>\t搜索指定路径下的文件和文件夹 (不包含子文件夹)。\r\n\tlen:<length>\t搜索和指定的文件名长度相匹配的文件和文件夹。\r\n\tnamepartdupe:\t搜索含有相同名称部分的文件和文件夹。\r\n\torientation:<type>\t搜索指定方向的图片 (水平或竖直)。\r\n\tparent:<path>\t搜索指定路径下的文件和文件夹 (不包含子文件夹)。\r\n\tparents:<count>\t搜索有指定数目父文件夹的文件和文件夹。\r\n\trc:<date>\t搜索指定最近修改日期的文件和文件夹。\r\n\trecentchange:<date>\t搜索指定最近修改日期的文件和文件夹。\r\n\troot:\t搜索没有父文件夹的文件和文件夹。\r\n\truncount:<count>\t搜索指定打开次数的文件和文件夹。\r\n\tshell:<name>\t搜索已知的 Shell 文件夹名称，包括子文件夹和文件。\r\n\tsize:<size>\t搜索指定大小的文件 (以字节为单位)。\r\n\tsizedupe:\t搜索大小重复的文件。\r\n\tstartwith:<text>\t搜索指定文本开头的文件。\r\n\ttitle:<text>\t搜索媒体标题元数据。\r\n\ttrack:<number>\t搜索指定音轨号的媒体文件。\r\n\ttype:<type>\t搜索指定的文件类型的文件和文件夹。\r\n\tutf16content:<text>\t搜索 UTF-16 格式文本内容。\r\n\tutf16becontent:<text>\t搜索 UTF-16 BE 格式文本内容。\r\n\tutf8content:<text>\t搜索 UTF-8 格式文本内容。\r\n\twidth:<width>\t搜索指定像素宽度的图片。\r\n\r\n函数语法: \r\n\tfunction:value\t等于某设定值。\r\n\tfunction:<=value\t小于等于某设定值。\r\n\tfunction:<value\t小于某设定值。\r\n\tfunction:=value\t等于某设定值。\r\n\tfunction:>value\t大于某设定值。\r\n\tfunction:>=value\t大于等于某设定值。\r\n\tfunction:start..end\t在起始值和终止值的范围内。\r\n\tfunction:start-end\t在起始值和终止值的范围内。\r\n\r\n大小语法: \r\n\tsize[kb|mb|gb]\r\n\r\n大小常数: \r\n\tempty\r\n\ttiny\t0 KB < 大小 <= 10 KB\r\n\tsmall\t10 KB < 大小 <= 100 KB\r\n\tmedium\t100 KB < 大小 <= 1 MB\r\n\tlarge\t1 MB < 大小 <= 16 MB\r\n\thuge\t16 MB < 大小 <= 128 MB\r\n\tgigantic\t大小 > 128 MB\r\n\tunknown\r\n\r\n日期语法: \r\n\tyear\r\n\tmonth/year 或者 year/month 取决于本地设置\r\n\tday/month/year, month/day/year 或者 year/month/day 取决于本地设置\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMM[DD[Thh[mm[ss[.sss]]]]]\r\n\r\n日期常数: \r\n\ttoday\r\n\tyesterday\r\n\ttomorrow\r\n\t<last|past|prev|current|this|coming|next><year|month|week>\r\n\t<last|past|prev|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tunknown\r\n\r\n属性常数: \r\n\tA\t存档\r\n\tC\t压缩\r\n\tD\t文件夹\r\n\tE\t加密\r\n\tH\t隐藏\r\n\tI\t未索引的内容\r\n\tL\t重解析点\r\n\tN\t一般\r\n\tO\t离线\r\n\tP\t稀疏文件\r\n\tR\t只读\r\n\tS\t系统\r\n\tT\t临时\r\n\tV\t设备
+命令行选项- Everything
+\r\nEverything.exe [filename] [options]\r\n\r\nfilename\t      指定打开的文件列表。\r\n\r\n-?\t      显示帮助。\r\n-admin\t      以管理员身份运行 "Everything"。\r\n-admin-server-share-links\t      在 ETP 连接中使用 \\\\Server\\C$ 的链接形式。\r\n-app-data\t      保存数据到应用程序数据。\r\n-bookmark <name>\t      打开指定的书签。\r\n-case\t      启用大小写区分。\r\n-choose-language\t      显示语言选择窗口。\r\n-choose-volumes\t      禁用自动索引。\r\n-close\t      关闭当前搜索窗口。\r\n-config <filename>\t      指定 ini 文件的文件名。\r\n-connect <user:pass@host:port>\t      连接 ETP 服务器。\r\n-console\t      显示调试控制台。\r\n-copyto <filename1> <...>\t      显示使用指定文件名的多文件重命名工具。\r\n-create-file-list <filename> <path>\t      创建一个路径的文件列表。\r\n-create-file-list-exclude-files <list>\t      排除匹配筛选器的文件，筛选器用分号分隔。\r\n-create-file-list-exclude-folders <list>\t      排除匹配筛选器的文件夹，筛选器用分号分隔。\r\n-create-file-list-include-only-files <list>\t      仅包含匹配筛选器的文件，筛选器用分号分隔。\r\n-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\r\n-db <filename>\t      指定数据库的文件名。\r\n-debug\t      显示调试控制台。\r\n-debug-log\t      记录调试信息到本地硬盘。\r\n-delete-usn-journal <volume>\t      删除 USN 日志。\r\n-details\t      以详情视图显示结果。\r\n-diacritics\t      启用变音符匹配。\r\n-disable-run-as-admin\t      禁用以管理员身份运行。\r\n-disable-update-notification\t      禁用程序打开时更新通知。\r\n-drive-links\t      在 ETP 连接中使用 C: 的链接形式。\r\n-edit <filename>\t      用文件列表编辑器打开文件列表。\r\n-enable-run-as-admin\t      启用以管理员身份运行。\r\n-enable-update-notification\t      启用程序打开时更新通知。\r\n-exit\t      退出 "Everything"。\r\n-first-instance\t      仅当此为 "Everything" 第一个实例时运行。\r\n-filelist <filename>\t      打开指定的文件列表。\r\n-filename <filename>\t      搜索指定文件名的文件和文件夹。\r\n-filter <name>\t      选择指定的搜索筛选器。\r\n-focus-bottom-result\t      聚焦到底部结果。\r\n-focus-last-run-result\t      聚焦到上次运行结果。\r\n-focus-most-run-result\t      聚焦到最常运行结果。\r\n-focus-results\t      聚焦到结果列表。\r\n-focus-top-result\t      聚焦到顶部结果。\r\n-ftp-links\t      在 ETP 连接中使用 ftp://host/C: 的链接形式。\r\n-fullscreen\t      全屏显示搜索窗口。\r\n-h\t      显示帮助。\r\n-help\t      显示帮助。\r\n-home\t      打开搜索首页。\r\n-install <location>\t      安装 "Everything" 到指定路径。\r\n-install-client-service\t      安装 "Everything" 客户服务。\r\n-install-config <filename>\t      安装指定 ini 文件。\r\n-install-desktop-shortcut\t      创建桌面快捷方式。\r\n-install-efu-association\t      关联 EFU 文件。\r\n-install-folder-context-menu\t      安装文件夹右键菜单。\r\n-install-quick-launch-shortcut\t      添加到快速启动栏。\r\n-install-run-on-system-startup\t      添加 "Everything" 到启动项。\r\n-install-service\t      安装并开启 "Everything" 服务。\r\n-install-service-pipe-name <name>\t      指定 "Everything" 服务管道名称。\r\n-install-service-security-descriptor\t      指定管道安全描述。\r\n-install-start-menu-shortcuts\t      添加 "Everything" 到开始菜单。\r\n-install-url-protocol\t      安装 URL 协议。\r\n-instance <name>\t      指定 "Everything" 的实例名。\r\n-l\t      载入本地数据库。\r\n-language <langID>\t      指定语言代码以变更界面语言。\r\n-load-delay <milliseconds>\t      载入数据库之前，指定以毫秒为单位的延迟。\r\n-local\t      载入本地数据库。\r\n-matchpath\t      启用完整路径匹配。\r\n-maximized\t      最大化搜索窗口。\r\n-minimized\t      最小化搜索窗口。\r\n-moveto <filename1> <...>\t      显示使用指定文件名的多文件重命名工具。\r\n-name-part <filename>\t      搜索文件部分文件名。\r\n-newwindow\t      新建搜索窗口。\r\n-noapp-data\t      保存数据到应用程序路径。\r\n-nocase\t      禁用大小写区分。\r\n-nodb\t      不保存或载入 "Everything" 数据库。\r\n-nodiacritics\t      禁用变音符匹配。\r\n-nofullscreen\t      窗口化显示搜索窗口。\r\n-nomatchpath\t      禁用完整路径匹配。\r\n-nomaximized\t      非最大化搜索窗口。\r\n-nominimized\t      非最小化搜索窗口。\r\n-nonewwindow\t      显示存在的搜索窗口。\r\n-noontop\t      禁用总在最前。\r\n-noregex\t      禁用正则表达式。\r\n-noverbose\t      显示基本调制信息。\r\n-nowholeword\t      禁用全字匹配。\r\n-noww\t      禁用全字匹配。\r\n-ontop\t      启用总在最前。\r\n-p <path>\t      搜索指定的路径。\r\n-parent <path>\t      搜索指定文件夹中的文件和子文件夹。\r\n-parentpath <path>\t      搜索指定的父文件夹。\r\n-path <path>\t      搜索指定的路径。\r\n-quit\t      退出 "Everything"。\r\n-read-only\t      以只读模式载入数据库。\r\n-regex\t      使用正则表达式。\r\n-reindex\t      强制重建数据库。\r\n-rename <filename1> <...>\t      显示使用指定文件名的多文件重命名工具。\r\n-rescan-all\t      重扫描所有文件夹索引。\r\n-s <text>\t      搜索指定文本。\r\n-search <text>\t      搜索指定文本。\r\n-searchfilelist <filename>\t      在指定的文本搜索列表中的文件名。\r\n-select <filename>\t      聚焦且选定指定结果。\r\n-server-share-links\t      在 ETP 连接中使用 \\\\Server\\C: 的链接形式。\r\n-service-pipe-name <name>\t      链接到指定名称的安全管道。\r\n-sort <name>\t      以指定名称排列。\r\n-sort-ascending\t      升序排列。\r\n-sort-descending\t      降序排列。\r\n-start-client-service\t      开启 "Everything" 客户服务。\r\n-start-service\t      开启 "Everything" 服务。\r\n-startup\t      后台运行 "Everything"。\r\n-stop-client-service\t      停止 "Everything" 客户服务。\r\n-stop-service\t      停止 "Everything" 服务。\r\n-svc\t      以服务形式运行 "Everything"。\r\n-svc-pipe-name <name>\t      启用指定名称的管道服务器。\r\n-svc-security-descriptor <sd>\t      启用指定安全描述的管道服务器。\r\n-thumbnail-size <size>\t      指定图标大小。\r\n-thumbnails\t      以图标视图显示结果。\r\n-toggle-window\t      隐藏或显示前台搜索窗口。\r\n-uninstall [path]\t      指定 "Everything" 路径来卸载。\r\n-uninstall-client-service\t      移除 "Everything" 客户服务。\r\n-uninstall-desktop-shortcut\t      移除桌面快捷方式。\r\n-uninstall-efu-association\t      移除 EFU 文件关联。\r\n-uninstall-folder-context-menu\t      移除文件夹右键菜单。\r\n-uninstall-quick-launch-shortcut\t      从快速启动栏移除。\r\n-uninstall-run-on-system-startup\t      移除 "Everything" 启动项。\r\n-uninstall-service\t      移除 "Everything" 服务。\r\n-uninstall-start-menu-shortcuts\t      从开始菜单中移除 "Everything" 。\r\n-uninstall-url-protocol\t      卸载 URL 协议。\r\n-uninstall-user\t      移除用户文件。\r\n-update\t      更新数据库。\r\n-url <[es:]search>\t      搜索指定链接 es: URL。\r\n-verbose\t      显示所有调试信息。\r\n-wholeword\t      启用全字匹配。\r\n-ww\t      启用全字符匹配。
+切换窗口快捷键(&T):
+切换搜索窗口的快捷键。\n窗口已有则关闭，无则创建。\n按下 Backspace 清除。
+筛选器(&F)
+显示筛选栏。
+排序(&S)
+包含结果列表排序的命令。
+升序(&A)
+降序(&D)
+显示包含的命令(&C):
+包含在此文本中的命令。
+筛选器(&F)
+包含使用筛选器的帮助。
+添加到筛选(&A)...
+添加当前搜索到筛选器。
+管理筛选器...
+打开筛选管理器。
+新建筛选器
+编辑筛选器
+名称(&N):
+匹配大小写(&C)
+全字匹配(&W)
+匹配路径(&P)
+匹配变音符(&D)
+正则表达式(&R)
+搜索(&S):
+新建(&N)
+编辑(&E)
+删除(&D)
+上移(&V)
+下移(&M)
+管理筛选器
+导入(&I)...
+导出(&X)...
+导入筛选器文件
+导出筛选器文件
+宏(&M):
+键盘快捷键(&K):
+筛选器名称
+当使用筛选器时，区分或者忽略大小写。
+当使用筛选器时，全字匹配或者忽略全字匹配。
+当使用筛选器时，匹配或者忽略路径。
+当使用筛选器时，匹配或者忽略变音符。
+当使用筛选器时，启用或者禁用正则表达式。
+当使用筛选器时，设定搜索值。
+当在搜索栏输入以冒号 : 结尾的关键词时，将自动使用此筛选器。\n留空表示没有宏。
+为此筛选器设置一个新的键盘快捷键。\n按 Backspace 清除快捷键。
+筛选器列表。\n按 F2 或者 双击来编辑已存在的筛选器。\n按 Delete 来删除已存在的筛选器。
+创建一个新的筛选器。
+编辑选定筛选器。
+移除选定筛选器。
+移动选定筛选器上移一个位置。\n(Alt + 上箭头)
+移动选定筛选器下移一个位置。\n(Alt + 下箭头)
+从 CSV 文件中导入筛选器配置。
+导出筛选器配置到 CSV 文件。
+重置(&R)
+恢复到默认筛选器状态。
+所有
+音频
+压缩文件
+文档
+可执行文件
+文件夹
+图片
+视频
+记忆筛选器(&F):
+记住此书签的筛选器设置。启用就是指定筛选器设置。禁用就是使用默认筛选器设置。
+指定打开书签是使用的筛选器。
+状态栏(&B)
+显示或者隐藏状态栏。
+自动完成搜索
+历史
+实时搜索(&S)
+搜索参数变化时实时更新搜索结果。
+多用户数据库名称(&M)
+使用数据库文件名: "Everything.Computer.User.db"。
+显示搜索历史
+显示所有搜索历史
+前往(&G)
+包含浏览搜索历史的命令。
+返回
+返回到上一个搜索。
+前进
+前进到下一个搜索。
+自适应结果列宽(&W)
+自适应列宽(&S)
+搜索历史
+启用搜索历史(&E)
+启用或者禁用搜索历史。
+保存搜索历史到(&K)
+天
+指定被删除前搜索历史保存的天数。
+清除搜索历史(&C)
+删除所有搜索历史。
+是否确认删除所有搜索历史？\n\n此操作无法恢复。
+恢复到默认(&R)
+恢复此页的所有设置到默认状态。
+总是显示搜索建议(&A)
+在输入搜索参数时显示建议搜索列表。\n当禁用实时搜索时，将总是显示搜索建议。
+压缩数据库(&C)
+保存到硬盘时压缩数据库。\n启用此项来优化低速硬盘的数据库保存和载入性能。
+取消目前查询?
+上下文菜单
+无法打开 Everything 服务: %d
+无法创建 Everything 服务: %d
+无法打开服务控制管理器: %d
+无法开启 Everything 服务: %d
+无法停止 Everything 服务: %d
+无法移除 Everything 服务: %d
+允许前斜杠作为路径分隔符(&F)
+可用前斜杠 (/) 表示双斜杠 (\\) 作为路径分隔符。
+Everything 服务(&V)
+安装或者移除 Everything 服务。\nEverything 服务将会以单独用户账户索引 NTFS 卷。\n启用服务将会允许所有本地帐户索引 NTFS 卷所有文件名。
+服务端口(&O):
+指定本地主机连接的网络服务端口。
+配置上下文菜单 %s
+打开 (文件夹)
+打开 (文件)
+上下文菜单对象(&I):
+恢复到默认(&R)
+恢复此页的所有设置到默认状态。
+显示此项(&S)
+在上下文菜单中显示此项。
+当按下 Shift 键时显示此项(&K)
+当长按 Shift 键时显示此项。
+隐藏此项(&H)
+在上下文菜单中隐藏此项。
+命令(&C):
+此上下文菜单的命令。\n$exec(应用程序参数) 以此参数执行应用程序。\n$parent(文件名) 返回指定文件或者文件夹的父文件夹。\n$pathpart(文件名) 返回指定文件或者文件夹的父文件夹。\n$namepart(文件名) 返回指定文件或者文件夹的名称。\n%1 = 选择的文件名。\n$$ = $\n$( = (\n$) = )
+结果
+恢复到默认(&R)
+恢复此页的所有设置到默认状态。
+保存设置和数据到 %APPDATA%\\Everything 文件夹
+保存设置和数据到 %APPDATA%\\Everything 文件夹。\n禁用此项来保存数据到 Everything.exe 所在的文件夹。
+索引 
+上一目录...
+%s 个结果
+%s 个结果
+%s 到 %s 在 %s 结果
+< 上一个
+下一个 >
+绑定到接口(&I):
+在指定的，以分号分隔的接口列表中监听新的连接。\n留空表示监听所有接口。
+$s?{$s - }$t
+选择(&T)...
+服务器页面位置(&S):
+设定载入网页文件的文件夹。\n这些文件无需在数据库中。\n(留空表示在应用程序数据的默认位置中 HTTP 服务器的子文件夹.)
+浏览(&B)...
+浏览 HTTP 服务器根目录文件夹。
+默认页面(&D):
+设定默认页面。\n(留空表示显示栏目列表)
+选择(&C)...
+选择默认页面。
+最大大小(&Z):
+恢复到默认(&R)
+恢复此页的所有设置到默认状态。
+选择 HTTP 服务器根目录文件夹
+选择默认页面
+绑定到接口(&I):
+在指定的，以分号分隔的接口列表中监听新的连接。\n留空表示监听所有接口。
+大小最大值(&Z):
+选择(&T)...
+恢复到默认(&R)
+恢复此页的所有设置到默认状态。
+无法打开 ETP 服务器: %s
+无法打开 HTTP 服务器: %s
+无法连接 ETP 服务器: %s
+从 ETP 服务器 断开连接: %s
+ETP 服务器 IP 或主机名
+ETP 服务器端口
+ETP 用户名。\n留空表示匿名
+ETP 密码。
+链接类型(&L):
+选择路径格式。
+C:
+\\\\Server\\C
+\\\\Server\\C$
+ftp://host/C:
+监听失败 %d
+绑定失败 %d
+连接失败 %d
+获取地址信息失败 %d
+连接被服务端关闭
+端口失败 %d
+WSA 启动失败 %d
+未支持的 WSA 数据 %d %d
+接收失败 %d
+发送失败 %d
+无法创建此连接。
+无效的用户名或密码。
+文件列表名
+文件列表名列开关
+复制为 CSV 格式(&C)
+取消当前排序？
+取消当前读取扩展信息？
+置顶(&T)
+包含有窗口置顶的选项。
+从不(&N)
+从不置顶于其他窗口。
+总是(&A)
+总是置顶于其他窗口。
+搜索时(&S)
+搜索时置顶于其他窗口。
+无法打开文件列表: %s
+%s 未找到。
+%s 不是有效的文件列表。
+记忆索引(&B):
+为此书签记忆索引。启用则为此书签指定一个索引。禁用则保持索引不变。
+本地数据库(&L)
+打开此书签时载入本地数据库。
+文件列表(&E):
+打开此书签时打开一个指定的文件列表。
+浏览...
+选择一个文件列表。
+ETP 服务器(&V):
+打开此书签时连接指定的 ETP 服务器。\n例如: username:password@host:port
+链接类型(&Y):
+选择路径格式。
+搜索时清除选择区(&N)
+搜索参数改变时清除结果选择区和焦点。
+启用 ETP/FTP 服务器(&E)
+允许远程用户通过 ETP/FTP 客户端搜索和访问你的文件和文件夹。
+启用 HTTP 服务器(&E)
+允许远程用户通过网页浏览器搜索和访问你的文件和文件夹。
+当前快捷键被用于(&C):
+一个已被指定快捷键的命令的列表。\n增加一个新的快捷键会移除与之冲突的快捷键。
+无法以管理员身份运行
+无法更新 Everything 服务: %d
+运行次数
+最近修改时间
+运行次数列开关
+最近修改时间栏开关
+正在查询...
+在 USN 日志中包含最近修改(&C)
+在 USN 日志中包含此卷所有文件和文件夹的最近修改。\n启用此项会降低程序性能。
+bytes
+运行历史
+启用运行历史(&H)
+启用或禁用运行历史。\n运行历史表示打开结果次数。\n搜索时将会聚焦到最大次数结果。
+保存运行历史到(&F)
+天
+指定删除前运行历史保存的天数。
+清除运行历史(&N)
+删除所有运行历史。
+是否删除所有运行历史？\n\n此删除无法恢复。
+设置运行次数
+运行次数:
+设置此对象已运行的次数。\n设置次数为 0，则移除运行次数。
+设置运行次数...
+设置选定项已运行的次数。
+日期升序排列栏开关
+首页
+(使用上一个值)
+启用
+禁用
+匹配大小写(&C):
+打开一个新的搜索窗口时匹配大小写。
+全字匹配(&W):
+打开一个新的搜索窗口时匹配全字。
+匹配路径(&P):
+打开一个新的搜索窗口时匹配路径。
+匹配变音符(&D):
+打开一个新的搜索窗口时匹配变音符。
+正则匹配(&X):
+打开一个新的搜索窗口时匹配正则表达式。
+搜索(&S):
+设置一个自定义搜索。
+打开一个新的搜索窗口时指定使用的搜索。
+筛选器(&F):
+打开一个新的搜索窗口时指定使用的筛选器。
+排序(&T):
+打开一个新的搜索窗口时指定使用的排序。\n仅名称、运行次数、修改时间的排序能使用上一次的值。
+索引(&I):
+打开一个新的搜索窗口时指定使用的索引。
+文件列表(&L):
+打开一个新的搜索窗口时指定使用的文件列表。
+浏览(&B)...
+浏览一个文件列表。
+ETP 服务器(&E):
+打开一个新的搜索窗口时连接到一个 ETP 服务器。\n例如: username:password@host:port
+链接类型(&K):
+指定链接类型。
+自定义
+本地数据库
+文件列表
+ETP 服务器
+恢复到默认(&R)
+恢复此页的所有设置到默认状态。
+首页
+打开首页。
+使用通配符时匹配完整文件名(&W)
+禁用此项后，通配符将匹配文件名的任意位置。使用 wholefilename: 或者 nowholefilename: 来覆盖此选项。
+最近打开时间
+最近打开时间栏开关
+以管理员身份运行(&N)
+启用以管理员身份运行 Everything。\n此时不需要运行 "Everything" 服务。\n请注意: 启用此功能时，从 "Everything" 里打开的应用程序也将以管理员身份运行。\n请重启 Everything 以使此设置生效。
+切换左右/右左视图
+在左右视图和右左视图间切换结果列表的文字显示方向。
+访问被拒绝: 安装 Everything 服务或者以管理员身份索引此卷。
+"Everything" 需要管理员权限来索引 NTFS 卷。你可以以管理员身份运行或者安装 Everything 服务来完成对 NTFS 卷的索引。
+从以下选择一项:
+以管理员身份运行(&A)
+安装 "Everything" 服务(&S)
+禁止索引 NTFS 卷(&D)
+详情(&D)
+列表显示对象详情。
+中等图标(&M)
+以中等图标显示对象。
+大图标(&L)
+以大图标显示对象。
+超大图标(&X)
+以超大图标显示对象。
+图标加载优先级(&T):
+加载图标进程的优先级。
+向左连续选择
+向右连续选择
+向左逐条复选
+向右逐条复选
+鼠标悬停 (单击模式)
+鼠标悬停 (高亮部分) (单击模式)
+选定排序列鼠标悬停 (单击模式)
+选定排序列鼠标悬停 (高亮部分) (单击模式)
+移除(&R)
+从列表中移除选定脱机 NTFS 卷。
+TB
+PB
+操作符优先级(&O):
+或操作优先级高: A B | C D = A (B | C) D\n与操作优先级高: A B | C D = (A B) | (C D)
+OR > AND
+AND > OR
+鼠标悬停图标
+鼠标悬停图标 (高亮部分)
+单击打开(&O):
+单击或双击打开某对象。
+系统默认
+单击
+双击
+对象标题下划线(&U):
+指定何时下划线对象标题。单击打开需启用。
+系统默认
+总是
+从不
+悬停时
+全行选定(&F)
+扩展选定对象到整行。
+正在索引 %s...
+是否永久删除此文件？\n\n%s
+错误 %d: 无法永久删除: \n%s\n\n是否重试？
+ReFS
+移除(&R)
+从列表中移除选定离线 ReFS 卷。
+本地 ReFS 卷(&L):
+选择卷以编辑其选项。
+仅包含(&O):
+仅包含此卷中分号间隔的文件夹列表中的文件夹。\n留空则包含所有文件夹。\n例如: C:\\Windows;C:\\Program Files
+本地 ReFS 卷设置
+配置 %s
+自动包含新增可移动卷(&R)
+Everything 会重建数据库，以包含新增的可移动卷。
+自动包含新增固定卷(&F)
+Everything 会重建数据库，以包含新增的固定卷。
+启用 USN 日志(&U)
+启用或禁用此卷的 USN 日志功能。\nUSN 日志功能由 ReFS 驱动管理。\n监测此卷需要启用 USN 日志。
+最大大小(&S):
+保存变动日志最多占用的空间，单位 KB。\n1 KB = 1024 bytes。\n建议: 32768 KB 或更多。\n改动此数字不会立即生效。\nUSN 日志将最终增大或减小至指定值。
+变动幅度(&D):
+当日志空间进行变动时，每次在尾部新增，头部移除的变动值，单位 KB。
+包含到数据库(&I)
+包含此卷到 Everything 数据库。
+监测变化(&M)
+监控此卷变化以保持 Everything 索引最新。\n需要启用 USN 日志。
+拒绝访问: 安装 Everything 服务或以管理员身份运行来索引此卷。
+在 USN 日志中包含最近修改(&C)
+在 USN 日志中包含此卷所有文件和文件夹的最近修改。\n启用此项会降低程序启动性能。\n必须先启用索引最近更改。\n需要启用 USN 日志。
+预览边栏(&P)
+显示或隐藏预览窗格。
+预览
+状态栏显示大小(&Z)
+状态栏显示选定文件的总大小。必需启用大小索引。启用此选项会降低搜索性能。
+跳转到最大运行次数项
+跳转到上次运行项
+按名称排序。
+按路径排序。
+按大小排序。
+按扩展名排序。
+按类型排序。
+按修改日期排序。
+按创建日期排序。
+按属性排序。
+按文件列表名排序。
+按运行次数排序。
+按最近修改时间排序。
+按访问时间排序。
+按最近打开时间排序。
+按升序排序。
+按降序排序。
+文件夹更新通知(&P)
+收到目录更新通知后重新扫描文件夹、子文件夹以及文件。\n目录大量变更后会发出目录更新通知。\n启用此选项会降低文件夹索引性能。
+监测变化(&M)
+文件列表修改后重新加载。
+配置 %s
+选定文件列表设置
+管理搜索历史
+搜索:
+筛选搜索历史列表。
+搜索历史列表。
+打开(&O)
+打开选定搜索历史。
+删除(&D)
+删除选定搜索历史。
+删除全部(&A)
+删除所有搜索历史。
+导入(&I)...
+从 CSV 文件导入搜索历史。已有的搜索历史将被更新。
+导出(&E)...
+导出所有搜索历史到 CSV 文件。
+搜索关键词
+搜索次数
+最近搜索日期
+导入搜索历史
+导出搜索历史
+管理搜索历史...
+打开搜索历史管理器。
+索引文件大小(&S)
+索引文件大小信息。启用此选项后，每个文件需要额外 %d 字节的存储空间。
+索引文件夹大小(&Z)
+索引文件夹大小信息。启用此选项会降低性能，且每个文件夹需要额外 %d 字节的存储空间。
+索引创建日期(&D)
+索引文件和文件夹创建日期信息。启用此选项后，每个文件和文件夹需要额外 %d 字节的存储空间。
+索引修改日期(&T)
+索引文件和文件夹修改日期信息。启用此选项后，每个文件和文件夹需要额外 %d 字节的存储空间。
+索引访问日期(&E)
+索引文件和文件夹访问日期信息。启用此选项后，每个文件和文件夹需要额外 %d 字节的存储空间。
+索引属性(&A)
+索引文件和文件夹属性信息。启用此选项后，每个文件和文件夹需要额外 %d 字节的存储空间。
+快速大小排序(&I)
+使用快速大小排序。启用此选项后，每个文件和文件夹需要额外 %d 字节的存储空间。
+快速创建日期排序
+使用快速创建日期排序。启用此选项后，每个文件和文件夹需要额外 %d 字节的存储空间。
+快速修改日期排序(&O)
+使用快速修改日期排序。启用此选项后，每个文件和文件夹需要额外 %d 字节的存储空间。
+快速访问日期排序
+使用快速访问日期排序。启用此选项后，每个文件和文件夹需要额外 %d 字节的存储空间。
+快速属性排序(&U)
+使用快速访问日期排序。启用此选项后，每个文件和文件夹需要额外 %d 字节的存储空间。
+快速路径排序(&P)
+使用快速访问日期排序。启用此选项后，每个文件和文件夹需要额外 %d 字节的存储空间。
+快速扩展名排序(&X)
+使用快速访问日期排序。启用此选项后，每个文件和文件夹需要额外 %d 字节的存储空间。
+重命名
+原文件名表达式(&F):
+匹配原文件名的表达式。\n匹配完整文件名
+新文件名表达式(&F):
+生成新文件名的表达式。\n重命名仅匹配原文件名表达式的文件名。\n变更新文件名表达式将会重新生成新的文件名。
+原文件名(&O):
+原文件名列表。
+新文件名(&N):
+新文件名列表预览。
+错误 %d: 无法重命名:\n%s\n到:\n%s\n\n是否重试?
+<原文件名不匹配原文件名表达式>
+<新文件名与原文件名重复>
+高级搜索(&S)...
+执行更加复杂的搜索，例如搜索文件内容、大小、日期以及类型。
+高级搜索
+匹配大小写
+区分或忽略大小写。
+全字匹配
+匹配任意字或仅全字。
+匹配变音符
+匹配或忽略变音符。
+到
+文件名中包含有...
+必含单词(&A):
+使用空格来分隔关键词。\n使用 * 来匹配零个及以上的字符\n使用 ? 来匹配单个字符。
+必含短语(&E):
+搜索中包含空格。
+任一单词(&O):
+使用空格来分隔关键词。
+不含单词(&N):
+使用空格来分隔关键词。
+文件内容中包含的单词或短语(&I):
+在文件内容中搜索指定的单词或短语。
+文件内容未被索引。请组合其他的筛选器以获得更佳效果。
+文件编码:
+自动检测
+ANSI
+UTF-8
+Unicode
+Unicode big endian
+自动检测将会使用关联的筛选器来读取文件内容。\n若没有关联的筛选器则使用 UTF-8 编码。
+搜索文件夹(&L):
+指定搜索路径。
+浏览(&W)...
+浏览指定路径...
+搜索文件夹
+包含子文件夹
+同时搜索子文件夹。
+修改时间(&D):
+修改时间范围。\n留空表示搜索全部文件。\n仅设置起始时间则搜索此修改时间点及之后的文件。\n仅设置截止时间则搜索此修改时间点及之前的文件。\n设置起始和截止时间则搜索此修改时间段的文件。
+修改时间未被索引。请组合其他的筛选器以获得更佳效果或启用修改时间索引。
+创建时间:
+创建时间范围。\n留空表示搜索全部文件。\n仅设置起始时间则搜索此创建时间点及之后的文件。\n仅设置截止时间则搜索此创建时间点及之前的文件。\n设置起始和截止时间则搜索此创建时间段的文件。
+创建时间未被索引。请组合其他的筛选器以获得更佳效果或启用创建时间索引。
+访问时间:
+访问时间范围。\n留空表示搜索全部文件。\n仅设置起始时间则搜索此访问时间点及之后的文件。\n仅设置截止时间则搜索此访问时间点及之前的文件。\n设置起始和截止时间则搜索此访问时间段的文件。
+访问时间未被索引。请组合其他的筛选器以获得更佳效果或启用访问时间索引。
+最近更改时间:
+最近更改时间范围。\n留空表示搜索全部文件。\n仅设置起始时间则搜索此最近更改时间点及之后的文件。\n仅设置截止时间则搜索此最近更改时间点及之前的文件。\n设置起始和截止时间则搜索此最近更改时间段的文件。
+筛选器(&F):
+用预定义的筛选器搜索。
+类型(&T):
+搜索指定文件类型或限定仅搜索文件夹。
+(全部文件和文件夹)
+所有文件类型
+无扩展名的文件
+文件夹
+空文件夹
+根目录
+扩展名(&X):
+待搜索的扩展名列表。用分号 (;) 间隔扩展名。
+大小(&S):
+文件大小范围。\n留空则搜索全部文件。\n仅设置初始大小则搜索此大小即以上的文件。\n仅设置截止大小则搜索此大小即以下的文件。\n设置初始和截止大小则搜索此大小范围的文件。
+文件大小未被索引。请组合其他的筛选器以获得更佳效果或启用文件大小索引。
+bytes
+KB
+MB
+GB
+选择大小格式。\nKB = 1024 bytes。\nMB = 1024 KB。\nGB = 1024 MB。\n
+属性(&B):
+存档
+压缩
+目录
+加密
+隐藏
+未索引的内容
+重解析点
+一般
+离线
+稀疏文件
+只读
+系统
+临时
+设备
+搜索指定属性的文件。\n全部留空则搜索全部文件。
+属性信息未被索引，当前操作会花费更多的时间，请组合其他的筛选器以获得更佳效果或启用属性信息索引。
+匹配正则表达式(&R):
+基于正则表达式搜索。
+文件名长度(&M):
+文件名字符长度。
+包含路径长度
+使用文件的完整路径长度。
+文件夹深度(&P):
+根目录到指定文件夹的文件夹数目。
+运行次数(&U):
+文件或文件夹打开次数。
+运行日期:
+运行日期范围。\n留空表示搜索全部文件。\n仅设置起始时间则搜索此运行日期点及之后的文件。\n仅设置截止时间则搜索此运行日期点及之前的文件。\n设置起始和截止时间则搜索此运行日期段的文件。
+文件夹中的子文件夹名或文件名包含有(&C):
+搜索包含有指定名称的文件或子文件夹的文件夹。
+包含有指定数目子文件夹或文件的文件夹:
+搜索包含有指定数目子文件夹或文件的文件夹。
+包含有指定数目文件的文件夹:
+搜索包含有指定数目文件的文件夹。
+包含有指定数目子文件夹的文件夹:
+搜索包含有指定数目子文件夹的文件夹。
+重复搜索:
+名称
+修改时间
+创建时间
+访问时间
+大小
+属性
+搜索重复的文件和文件夹。\n此操作会在整个索引而不是当前结果中查找重复的文件和文件夹。\n请配合扩展名或类型以获得更好的结果。
+重复搜索仅可用于被索引且启用快速排序的信息。
+文件列表名包含有(&G):
+搜索索引的文件列表中匹配的文件和文件夹。
+搜索文件列表(&H):
+搜索文本文件中的文件列表或 "Everything" 文件列表。\n文本文件中每行的每个文件或文件夹必需是完整名称。\n文件名的完整路径可以包含有双斜杠 (\\)。
+浏览...
+浏览文件列表...
+浏览文件列表
+增加图标大小
+减小图标大小
+捐赠(&D)
+捐赠以帮助 "Everything" 的后续开发。
+https://www.voidtools.com/donate/
+使用 Everything 搜索...
+复制文件名到剪贴板
+仅复制文件名部分到剪贴板。
+打开选定文件，不关闭 Everything
+自动移除脱机卷(&V)
+从索引中自动移除脱机的卷。
+自动移除脱机卷(&V)
+从索引中自动移除脱机的卷。
+未激活的选定项鼠标悬停 (单击模式)
+未激活的选定项鼠标悬停 (高亮) (单击模式)
+记忆视图设置(&V):
+记住书签的视图状态。启用此项后，打开书签则载入设定的视图状态。禁用则加载当前默认视图状态。
+设置书签打开时的视图状态。
+详情
+图标 (%d x %d)
+中等图标 (%d x %d)
+大图标 (%d x %d)
+超大图标 (%d x %d)
+记忆搜索关键词(&S):
+记住当前书签的搜索关键词。启用此项后，打开书签则指定设定的搜索关键词。禁用则保持搜索关键词不变。
+编辑(&D)...
+修改选定排除文件夹或筛选器。
+打开常用运行
+无法保存设置。\n\n是否保存设置与数据到 %APPDATA%\\Everything？
+启用此项以保存搜索历史到指定天数。\n禁用则永久保存。
+启用此项以保存运行历史到指定天数。\n禁用则永久保存。
+索引最近变化(&G)
+保存变化列表到 Everything 数据库。\n允许按日期搜索和保存最近变化。\n启用此项将会降低 Everything 性能。\n索引最近变化和索引修改日期相似，除了仅索引最近修改的文件。\n
+附加搜索选项:
+在高级搜索结束后包含附加的搜索选项。
+搜索历史结果排序方式(&S):
+点击搜索关键词下拉按钮时，按指定排序方式显示全部搜索关键词。
+搜索日期
+搜索次数
+搜索关键词
+替换
+文件名列表。\n每行代表一个文件。\n行数必需匹配初始文件数。
+替换(&R)...
+文字查找与替换。
+复制到文件夹(&F)...
+复制选定文件到其他位置。
+移动到文件夹(&V)...
+移动选定文件到其他位置。
+复制到
+移动到
+预览
+聚焦预览
+许可证(&L)
+许可证 - Everything
+\r\nEverything\r\n\r\n\tCopyright © 2026 voidtools\r\n\t\r\n\tPermission is hereby granted, free of charge, to any person obtaining a copy of\r\n\tthis software and associated documentation files (the "Software"), to deal in \r\n\tthe Software without restriction, including without limitation the rights to \r\n\tuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\r\n\tof the Software, and to permit persons to whom the Software is furnished to do\r\n\tso, subject to the following conditions:\r\n\t\r\n\tThe above copyright notice and this permission notice shall be included in all\r\n\tcopies or substantial portions of the Software.\r\n\t\r\n\tTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR \r\n\tIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, \r\n\tFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE \r\n\tAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER \r\n\tLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, \r\n\tOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE \r\n\tSOFTWARE.\r\n\r\nPerl-Compatible Regular Expressions\r\n\r\n\tCopyright (c) 1997-2012 University of Cambridge\r\n\t\r\n\tRedistribution and use in source and binary forms, with or without\r\n\tmodification, are permitted provided that the following conditions are met:\r\n\t\r\n\t* Redistributions of source code must retain the above copyright notice,\r\n\t  this list of conditions and the following disclaimer.\r\n\t\r\n\t* Redistributions in binary form must reproduce the above copyright\r\n\t  notice, this list of conditions and the following disclaimer in the\r\n\t  documentation and/or other materials provided with the distribution.\r\n\t\r\n\t* Neither the name of the University of Cambridge nor the names of its\r\n\t  contributors may be used to endorse or promote products derived from\r\n\t  this software without specific prior written permission.\r\n\t\r\n\tTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"\r\n\tAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\r\n\tIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\r\n\tARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\r\n\tLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\r\n\tCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\r\n\tSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\r\n\tINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\r\n\tCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\r\n\tARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\r\n\tPOSSIBILITY OF SUCH DAMAGE.\r\n
+匹配大小写(&C)
+区分或不区分大小写。\n原文件名表达式总是区分大小写。
+正则表达式(&R)
+启用正则表达式。\n如果启用，将会重新生成原文件名表达式。
+启用正则表达式匹配原文件名。\n所有文件名中匹配项将被替换。\n
+匹配原文件名表达式的文件名将依照表达式替换。\n更改新文件名表达式将会生成新的文件名。\n
+%s [正在扫描]
+视图(&V):
+打开新的搜索窗口时指定使用的视图。
+高级(&E)
+包含高级命令。
+高级复制(&F)...
+复制选定文件到其他位置。
+高级移动(&V)...
+移动选定文件到其他位置。
+缓冲大小(&Z):
+保存文件夹，子文件夹及文件变化的缓冲大小。\n如果缓冲不够快，Everything 将无法监控此变化。\n网络硬盘缓冲大小被限制到 64 KB。
+满缓冲完整扫描(&B)
+当短时间内太多变化导致缓冲满时，完整重扫描文件夹、子文件夹及文件变化。
+浏览文件夹
+浏览文件夹...
+(.*?) 匹配和保存任意数量的字符 (懒人模式)
+(.*)  匹配和保存任意数量的字符 (贪婪模式)
+.    任意单字符
+*    零次或更多次
++    一次或更多次
+^    文件名开头
+$    文件名结尾
+\\b   单词边界
+[ ]  范围内任一字符
+[^ ] 不在范围内任一字符
+|    或
+\\    特殊转义字符
+( )  保存子表达式匹配
+帮助...\tF1
+\\0   原表达式中匹配文本
+\\%d   保存匹配的 %d
+帮助...\tF1
+%%%d   匹配任意数量的字符并保存匹配到变量 %d 中
+%%   匹配单一字符 %
+%%%d   用变量 %d 中保存的匹配替换
+$pathpart(x)   x 的路径部分
+$strippath(x)   移除 x 的路径部分
+$striproot(x)   移除 x 的根部分
+$uppercase(x)   转换 x 为大写
+$lowercase(x)   转换 x 为小写
+$titlecase(x)   转换 x 为首字母大写
+%%   单一字符 %
+$$   单一字符 $
+$(   单一字符 (
+$)   单一字符 )
+\0
+\0
+\0
+\0
+打开上次运行
+脱机磁盘
+%S %S
+原完整文件名表达式(&F):
+匹配原路径及文件名的表达式。\n完整路径及文件名已匹配
+新完整文件名表达式(&M):
+新完整路径及文件名表达式。\n不匹配原表达式的完整路径及文件名不受新表达式影响。\n更改表达式将会生成新的完整路径及文件名。
+原完整路径及文件名(&O):
+原完整路径及文件名表。
+新完整路径及文件名(&N):
+新完整路径及文件名预览列表。
+%S %S
+管理列(&M)...
+管理列
+添加(&A)...
+选择新的列类型并添加到列表。
+移除(&V)
+从列表中移除选定列。
+上移(&U)
+向上移动选定列。
+下移(&M)
+向下移动选定列。
+添加列(&C)...
+搜索(&S):
+输入部分属性名以筛选结果。
+名称
+类型
+标准名称
+选择属性
+按 {{NAME}} 排序。
+完整流
+不可擦洗
+前缀匹配(&M)
+仅匹配单词开头。
+前缀匹配
+后缀匹配(&X)
+仅匹配单词末尾。
+后缀匹配
+忽略标点(&G)
+切换匹配或忽略标点符号。
+!标点
+忽略空白符(&O)
+切换匹配或忽略空白符。
+!空格
+正在保存 Everything 数据库到磁盘。
+正在重扫描: {{PATH}}
+正在加载最近变更...
+正在加载运行历史...
+无标点粘贴(&W)
+历史(&O)
+包含浏览搜索历史的命令。
+随机(&R)
+结果列表随机排序。
+打开方式
+宽度
+高度
+尺寸
+宽高比
+位深度
+长度
+音频采样率
+音频通道
+音频位深度
+音频码率
+音频格式
+文件签名
+标题
+艺术家
+专辑
+年份
+注释
+音轨
+流派
+帧率
+视频格式
+视频码率
+评分
+标签
+MD5
+SHA-1
+SHA-256
+CRC-32
+占用空间
+描述
+版本
+产品名称
+产品版本
+公司
+类型
+名称长度
+完整路径长度
+主题
+作者
+拍摄日期
+软件
+获取日期
+版权
+图像 ID
+水平分辨率
+垂直分辨率
+压缩方式
+分辨率单位
+颜色表示
+压缩后每像素位数
+相机厂商
+相机型号
+光圈值
+曝光时间
+ISO 速率
+曝光补偿
+焦距
+最大光圈
+光圈
+测光模式
+主体距离
+闪光灯模式
+闪光能量
+35mm 等效距离
+镜头厂商
+镜头型号
+闪光灯厂商
+闪光灯型号
+相机序列号
+对比度
+亮度
+光源
+曝光程序
+饱和度
+锐度
+白平衡
+光度解释
+数码变焦
+Exif 版本
+纬度
+经度
+海拔
+副标题
+总码率
+导演
+制片人
+编剧
+发行商
+内容提供商
+编码日期
+编码者信息
+作者网址
+推广网址
+脱机可用
+脱机状态
+共享
+所有者
+计算机
+专辑艺术家
+评级原因
+作曲家
+指挥家
+组描述
+基调
+合集于
+初始基调
+每分钟节拍数
+已保护
+收录于
+家长评级
+年代
+人物
+分类
+内容状态
+文档类型
+页数
+字数
+字符数
+行数
+纯文本行数
+段落数
+模板
+缩放比例
+链接已修改
+语言
+最后作者
+修订号
+版本号
+经理
+创建日期
+保存日期
+打印日期
+总编辑时间
+原始文件名
+发行日期
+幻灯片数量
+备注数
+隐藏幻灯片数
+演示文稿格式
+注册商标
+显示名称
+名称 UTF-8 字节长度
+完整路径 UTF-8 字节长度
+子对象数目
+子文件夹数目
+子文件数目
+磁盘实际子项总数
+磁盘实际子文件夹数
+磁盘实际子文件数
+文件夹深度
+总大小
+磁盘占用总大小
+修改日期
+硬链接数目
+待删除
+是否为目录
+备用数据流数目
+备用数据流名称
+备用数据流总大小
+磁盘上备用数据流总大小
+压缩后大小
+压缩格式
+压缩单元位移
+压缩块位移
+压缩簇位移
+压缩率
+重解析标签
+远程协议
+远程协议版本
+远程协议标志
+每扇区逻辑字节数
+原子性所需物理字节数/扇区
+性能所需物理字节数/扇区
+有效原子性所需物理字节数/扇区
+文件存储信息标志
+用于扇区对齐的字节偏移量
+用于分区对齐的字节偏移量
+对齐要求
+卷序列号
+文件 ID
+帧数
+簇大小
+扇区大小
+可用空闲磁盘空间
+空闲磁盘空间
+磁盘总大小
+\0
+最大组件长度
+文件系统标志
+文件系统类型
+方向
+文件结束位置
+短文件名
+完整短路径
+加密状态
+硬链接文件名
+索引类型
+驱动器类型
+二进制类型
+正则表达式匹配 0
+正则表达式匹配 1
+正则表达式匹配 2
+正则表达式匹配 3
+正则表达式匹配 4
+正则表达式匹配 5
+正则表达式匹配 6
+正则表达式匹配 7
+正则表达式匹配 8
+正则表达式匹配 9
+同级项数
+同级文件夹数
+同级文件数
+索引编号
+快捷方式目标
+已过期
+发生寻道惩罚
+制造商注释
+相关声音文件
+快门速度
+同步转码
+区分大小写的目录
+索引日期
+名称频率
+大小频率
+扩展名频率
+正则表达式匹配 1-9
+URL
+完整路径
+父文件 ID
+SHA-512
+SHA-384
+CRC-64
+开头 1 字节
+开头 2 字节
+开头 4 字节
+开头 8 字节
+开头 16 字节
+开头 32 字节
+开头 64 字节
+开头 128 字节
+末尾 1 字节
+末尾 2 字节
+末尾 4 字节
+末尾 8 字节
+末尾 16 字节
+末尾 32 字节
+末尾 64 字节
+末尾 128 字节
+字节序标记
+卷标
+文件列表完整路径
+显示完整路径
+解析名称
+解析完整路径
+主文件名
+Shell 属性
+是否为文件夹
+有效的 UTF-8
+主文件名长度
+扩展名长度
+路径长度
+修改时间
+创建时间
+访问时间
+修改日期
+创建日期
+访问日期
+父文件夹名称
+重解析目标
+后代数量
+子文件夹数量
+子文件数量
+图标
+缩略图
+内容
+-
+统计数据(&S)
+显示索引统计数据。
+统计数据
+粘贴为 OR 换行
+移除列(&R)
+查找(&F)...
+查找下一个文件名。
+查找上一个
+应用(&A)
+查找下一个(&N)
+查找下一个匹配当前搜索条件的文件和文件夹。
+搜索列值
+使用默认显示设置。
+跳转到(&G)...
+跳转到指定结果数目的文件和文件夹。
+高级排序(&S)...
+高级排序，可设置一级、二级、三级排序规则。
+属性
+使用 "Everything" 打开 es: URLs。\n未确定 = 部分安装。
+菜单栏
+显示或隐藏菜单栏。隐藏后可通过右键点击工具栏或状态栏显示。
+复制为 TSV 格式(&T)
+TXT Tab 分隔值
+主题(&H)
+更改窗口主题。
+用户默认(&U)
+使用系统默认主题。
+标准(&S)
+使用标准主题。
+深色主题(&D)
+使用深色主题。
+索引(&I)
+包含处理索引的命令。
+查找筛选器...
+下一个筛选器
+上一个筛选器
+FAT
+网络驱动器
+是否永久删除此文件夹？\n\n{{FILENAME}}
+Everything 属性
+音频
+内容
+文档
+Exif
+文件
+ID3
+索引
+IPTC
+图片
+程序
+搜索
+快捷方式
+视频
+卷
+Vorbis 内容
+XMP
+Windows 属性系统
+设定文件时间(&T)...
+设置选定文件的修改时间、创建时间、访问时间。
+粘贴空格符
+网络索引
+撤销(&U)
+撤销移动(&U)
+撤销复制(&U)
+撤销删除(&U)
+撤销重命名(&U)
+撤销前一个文件操作。
+撤销移动{{OLD_FILENAME}} 到 {{NEW_PATH}}
+撤销复制 {{OLD_FILENAME}} 到 {{NEW_PATH}}
+撤销删除 {{FILENAME}}
+撤销重命名 {{OLD_FILENAME}} 到 {{NEW_FILENAME}}
+重做(&R)
+重做移动(&R)
+重做复制(&R)
+重做删除(&R)
+重做重命名(&R)
+重做前一个文件操作。
+重做移动 {{NEW_FILENAME}} 到 {{OLD_PATH}}
+重做复制 {{NEW_FILENAME}} 到 {{OLD_PATH}}
+重做删除 {{FILENAME}}
+重做重命名 {{NEW_FILENAME}} 到 {{OLD_FILENAME}}
+撤销历史(&O)...
+显示所有撤销历史和撤销多个文件操作。
+版权所有 © {{YEAR}} voidtools
+索引日志(&J)...
+显示所有索引变化。
+启用结果忽略(&O)
+在搜索结果中隐藏忽略的文件和文件夹。
+清除结果忽略(&N)
+随机化
+内容
+关闭面板
+更新索引(&U)
+监测索引变化，实时更新结果。
+暂停更新(&P)
+监测索引变化，取消暂停后更新结果。
+停止更新(&S)
+停止监测索引变化。停止后，将无法监测 FAT 卷、网络驱动及文件夹索引的变化。
+更新索引的属性(&D)
+从磁盘读取属性。
+暂停属性索引(&X)
+停止从磁盘读取属性。
+其他(&O)...
+选择排序属性。
+混合排序(&M)
+文件和文件夹同步排序。
+查找重复 {{NAME}}
+插件
+强调色(&N):
+定义用于高亮对象的强调色。
+B
+源日期已变更
+ANSI 内容
+UTF-8 内容
+UTF-16 内容
+UTF-16BE 内容
+纯文本内容
+界面缩放(&S):
+控制窗口、控件以及字体大小。\n需要重启。
+%
+(使用默认显示(&D))
+忽略
+添加当前选择到结果忽略列表。
+忽略扩展名
+添加选定文件扩展名到结果忽略列表。
+移除结果忽略
+将当前选择到从结果忽略列表中移除。
+元数据
+文件
+索引
+内容
+卷
+管理结果忽略(&M)...
+管理结果忽略列表。
+搜索
+属性系统
+重扫描(&R)
+包含重扫描 FAT 卷、网络驱动及文件夹索引的命令。
+重扫描全部
+重扫描全部 FAT 卷、网络驱动及文件夹索引。
+预览
+开机时自动运行 "Everything"。\n未勾选 = 禁用。\n已勾选 = 启用。\n未确定 = 部分安装。
+当前对象
+当前对象父文件夹
+选择
+选择对象: {{FILENAME}}
+切换选择
+取消选择
+复制列值
+复制 {{PROPERTY}} 取自: {{FILENAME}}
+打开: {{FILENAME}}
+搜索 {{NAME}}。
+浏览: {{FILENAME}}
+搜索 {{NAME}} 取自: {{FILENAME}}
+复制名称: {{FILENAME}}
+复制路径: {{FILENAME}}
+复制完整路径: {{FILENAME}}
+忽略: {{FILENAME}}
+忽略扩展名: {{EXTENSION}}
+剪切: {{FILENAME}}
+复制: {{FILENAME}}
+粘贴到: {{FILENAME}}
+删除: {{FILENAME}}
+重命名: {{FILENAME}}
+显示属性: {{FILENAME}}
+网络驱动器
+高级重命名(&M)...
+批量重命名。
+最近文件列表
+打开最近打开的文件列表。
+移动筛选器栏到左侧(&L)
+移动筛选器栏到右侧(&R)
+导入导出设置(&S)...
+备份、恢复或重置 Everything 设置。
+查找搜索历史...
+查找并恢复上一次搜索。
+查找书签...
+下一个书签
+上一个书签
+聚焦下一列
+聚焦上一列
+ID
+日期
+操作
+名称
+路径
+新名称
+新路径
+大小
+修改日期
+创建日期
+访问日期
+属性
+父文件夹修改日期
+新父文件夹修改日期
+运行历史(&R)...
+在 Everything 中管理文件和文件夹打开历史。
+立即切换到新的搜索标签页(&M)
+当在新标签页打开搜索时，立刻切换到此标签页。
+菜单
+工具栏
+搜索框
+筛选器栏
+标题栏
+结果列表
+状态栏
+预览
+调试(&D)
+包含 Everything 调试命令。
+复制当前列值
+复制 {{PROPERTY}} 到剪贴板。
+显示或隐藏调试终端。
+上一个对象
+下一个对象
+聚焦上一个对象
+聚焦下一个对象
+上一个对象扩展
+下一个对象扩展
+聚焦上一个对象扩展
+聚焦下一个对象扩展
+复制路径 (使用引号)
+复制完整路径 (使用引号)
+发件人
+收件人
+接收日期
+发送日期
+容器文件名
+容器文件数目
+关联 "Everything" 文件列表 (EFU 文件) 到 "Everything"。\n未勾选 = 未安装。\n已勾选 = 已安装。\n未确定 = 部分安装。
+空
+文件夹边栏(&F)
+显示或隐藏文件夹边栏。
+自定义属性 0
+自定义属性 1
+自定义属性 2
+自定义属性 3
+自定义属性 4
+自定义属性 5
+自定义属性 6
+自定义属性 7
+自定义属性 8
+自定义属性 9
+分配大小
+SFV CRC-32
+附带文件 MD5
+附带文件 SHA-1
+附带文件 SHA-256
+SFV 校验通过
+附带文件 MD5 校验通过
+附带文件 SHA-1 校验通过
+附带文件 SHA-256 校验通过
+ANSI 编码备用数据流
+UTF-8 编码备用数据流
+UTF-16LE 编码备用数据流
+UTF-16BE 编码备用数据流
+纯文本格式备用数据流
+十六进制格式备用数据流
+识别类型
+内容类型
+打开方式
+目标机器
+无法在 {{VOLUME}} 创建 USN 日志\n\n错误 {{ERROR}}
+无法删除 {{VOLUME}} 的 USN 日志\n\n错误 {{ERROR}}
+使用 Everything 搜索
+使用 Everything 搜索路径
+文件夹侧边栏
+筛选器侧边栏
+书签侧边栏
+窗口(&W)
+下一面板
+上一面板
+复制完整路径 (使用正斜杠)
+筛选器栏(&E)
+筛选器边栏(&S)
+显示或隐藏筛选器边栏。
+附带文件 SHA-512
+附带文件 SHA-512 校验通过
+(默认)
+父文件夹
+预览
+父路径
+开头 256 字节
+开头 512 字节
+末尾 256 字节
+末尾 512 字节
+面板
+在线
+展开(&A)
+折叠(&A)
+展开或折叠选定文件夹。
+向上滚动
+向上滚动
+向左滚动
+向右滚动
+向上滚动一页
+向上滚动一页
+向左滚动一页
+向右滚动一页
+搜索 {{NAME}}...
+增加运行次数
+减小运行次数
+清除运行次数
+列 0
+列 1
+列 2
+列 3
+列 4
+列 5
+列 6
+列 7
+列 8
+列 9
+使用 Everything 浏览
+在文件夹边栏中浏览选定文件夹。
+使用 Everything 浏览路径
+在 Everything 中浏览: {{FILENAME}}
+application/zip
+audio/flac
+audio/midi
+audio/mpeg
+audio/ogg
+audio/wav
+audio/x-ape
+image/bmp
+image/gif
+image/jpeg
+image/png
+image/tiff
+image/vnd.adobe.photoshop
+image/webp
+image/x-icon
+image/x-pcx
+image/x-tga
+text/plain
+video/avi
+video/x-flv
+video/mp4
+video/x-matroska
+application/x-msdownload
+application/pdf
+临时忽略
+临时忽略选定结果直到窗口关闭。
+临时忽略: {{FILENAME}}
+在 Everything 中搜索: {{FILENAME}}
+使用命令行打开
+临时忽略扩展名
+临时忽略选定对象扩展名直到窗口关闭。
+父文件夹
+包含与父文件夹相关的命令。
+查找重复名称
+查找重复大小
+关闭边栏
+区域 ID
+来源网址
+主机网址
+字符编码
+导入(&I)...
+导入文件名。
+导出(&E)...
+导出当前列表。
+打开(&O)\tEnter
+打开选定目标。
+打开路径\tCtrl+Enter
+打开包含选定目标的文件夹。
+剪切(&T)\tCtrl+X
+剪切选定文件名到剪贴板。
+复制(&C)\tCtrl+C
+复制选定文件名到剪贴板。
+粘贴(&P)\tCtrl+V
+粘贴文件名到文件列表。
+重命名条目(&M)\tF2
+修改选定条目路径。
+工具(&T)
+包含工具命令。
+更新(&U)
+重扫描文件列表中根文件夹。
+计算文件夹大小(&S)
+计算文件列表中文件夹大小。
+移除重复(&D)
+从文件列表中移除重复的文件名。
+标题栏
+根名称
+已用磁盘空间
+卷路径
+application/x-ole-storage
+清除
+删除下一个单词
+设置文件列表槽 0
+设置文件列表槽 1
+设置文件列表槽 2
+设置文件列表槽 3
+设置文件列表槽 4
+设置文件列表槽 5
+设置文件列表槽 6
+设置文件列表槽 7
+设置文件列表槽 8
+设置文件列表槽 9
+为选定对象指定字体家族名。
+为选定对象指定字体大小。
+刷新搜索结果、所有扩展信息、图标及缩略图。
+打开选定书签时设定选定搜索。\n使用 $param: 来引用传递到宏的参数。\n使用 Shift + Enter 以换行。
+正则表达式语法
+搜索语法
+\r\n操作符: \r\n\r\n\tspace\t与 (AND)\r\n\t|\t或 (OR)\r\n\t!\t非 (NOT)\r\n\t< >\t分组\r\n\t" "\t转义运算字符。\r\n\r\n通配符匹配: \r\n\r\n\t*\t匹配任意字符 0 次或多次(除了 \\)。\r\n\t**\t匹配任意字符 0 次或多次。\r\n\t?\t匹配任意字符(除了 \\)。\r\n\t使用通配符时会匹配整个文件名。\r\n\r\n字符实体:\r\n\r\n\t&sp:\t空格 ( )\r\n\t&vert:\t竖线 (|)\r\n\t&excl:\t感叹号 (!)\r\n\tlt:\t小于号 (<)\r\n\tgt:\t大于号 (>)\r\n\tquot:\t双引号 (")\r\n\t#<n>:\t十进制 Unicode 字符 <n>。\r\n\t#x<n>:\t十六进制 Unicode 字符 <n>。\r\n\r\n宏: \r\n\r\n\taudio:\t搜索音频文件。\r\n\tzip:\t搜索压缩文件。\r\n\tdoc:\t搜索文档文件。\r\n\texe:\t搜索可执行文件。\r\n\timage:\t搜索图片文件。\r\n\tvideo:\t搜索视频文件。\r\n\r\n修饰符: \r\n\r\n\tbinary:\t按字节流匹配，\\\\ = \\ \\xff = hex 字节。\r\n\tcase:\t匹配大小写。\r\n\tdiacritics:\t匹配变音符。\r\n\tendwith:\t匹配文件名或属性末尾。\r\n\tfile:\t仅匹配文件。\r\n\tfolder:\t仅匹配文件夹。\r\n\thex:\t转换双十六进制字符为字节。\r\n\thighlight:\t高亮搜索词。\r\n\tignorepunc:\t忽略文件名或属性标点符。\r\n\tignorews:\t忽略文件名或属性中空格符。\r\n\tlen:\t匹配文件名长度或十六进制属性字符。\r\n\tfromdisk:\t搜索磁盘内容及属性。\r\n\ttonumber:\t转换文本为数字以对比。\r\n\tpath:\t匹配完整路径。\r\n\tprefix:\t匹配单词开头。\r\n\tregex:\t启动正则表达式。\r\n\tstartwith:\t匹配文件名或属性开头。\r\n\tsuffix:\t匹配单词末尾。\r\n\ttostring:\t转换属性为显示字符以对比。\r\n\twhole:\t匹配完整文件名或属性。\r\n\tww:\t仅匹配完整单词。\r\n\twildcards:\t自动内容通配符。\r\n\t使用 no 前缀以禁用修饰符。\r\n\t修饰符可在搜索功能中组合使用。\r\n\t使用 ? 前缀以全局启用修饰符。\r\n\r\n通配符: 搜索修饰符语法:\r\n\r\n\t*\t匹配任意字符 0 次或多次。\r\n\t?\t匹配任意字符。\r\n\t#\t匹配任意数字 (0-9)。\r\n\t[ ]\t匹配括号内任一字符。\r\n\t[! ]\t匹配不在括号内任一字符。\r\n\t\\\t转义后续字符。\r\n\r\n函数:\r\n\r\n\talbum:\t搜索媒体专辑元数据。\r\n\tartist:\t搜索媒体艺术家元数据。\r\n\tattrib:\t搜索指定的文件属性的文件和文件夹。\r\n\tbitdepth:\t搜索指定像素深度的媒体文件。\r\n\tchild:\t搜索包含匹配文件名文件的文件夹。\r\n\tchild-count:\t搜索包含有指定数目子文件夹或文件的文件夹。\r\n\tchild-file-count:\t搜索包含有指定数目文件的文件夹。\r\n\tchild-folder-count:\t搜索包含有指定数目子文件的文件夹。\r\n\tcomment:\t搜索媒体注释元数据。\r\n\tcontent:\t搜索文件内容。\r\n\tcount:\t指定搜索结果最大值。\r\n\tdc:\t搜索指定创建日期的文件和文件夹。\r\n\tdepth:\t搜索有指定数目父文件夹的文件和文件夹。\r\n\tdm:\t搜索指定修改日期的文件和文件夹。\r\n\tdupe:\t搜索指定属性重复的文件和文件夹。\r\n\tempty:\t搜索空文件夹。\r\n\text:\t搜索指定扩展名的文件 (扩展名以分号分隔)。\r\n\tfilelist:\t搜索指定列表中同名的文件和文件夹 (列表中名称以分号分隔)。\r\n\tfilelist-filename:\t搜索文件名列表中的文件和文件夹。\r\n\tfrn:\t搜索指定文件索引号的文件和文件夹。\r\n\tgenre:\t搜索指定流派的媒体文件。\r\n\theight:\t搜索指定像素高度的媒体文件。\r\n\tindex-type:\t搜索指定索引类型的文件和文件夹。\r\n\tlength:\t搜索指定时长的媒体文件。\r\n\tname:\t搜索含有相同名称部分的文件和文件夹。\r\n\torientation:\t搜索指定方向的图片 (水平或竖直)。\r\n\tparent:\t搜索指定路径下的文件和文件夹 (不包含子文件夹)。\r\n\tpath-part:\t搜索含有相同路径部分的文件和文件夹。\r\n\troot:\t搜索没有父文件夹的文件和文件夹。\r\n\trun-count:\t搜索指定打开次数的文件和文件夹。\r\n\tsi:\t使用高级查询语法搜索系统索引。\r\n\tsize:\t搜索指定大小的文件 (以字节为单位)。\r\n\tstar-rating:\t搜索指定评分 (1-5) 的媒体文件。\r\n\tstem:\t搜索含有相同名称部分的文件和文件夹。\r\n\ttag:\t搜索媒体标签元数据。\r\n\ttitle:\t搜索媒体标题元数据。\r\n\ttrack:\t搜索媒体音轨元数据。\r\n\ttype:\t搜索指定的文件类型的文件和文件夹。\r\n\twidth:\t搜索指定像素宽度的媒体文件。\r\n\r\n函数语法:\r\n\r\n\tfunction:value\t等于某设定值。\r\n\tfunction:<=value\t小于等于某设定值。\r\n\tfunction:<value\t小于某设定值。\r\n\tfunction:=value\t等于某设定值。\r\n\tfunction:==value\t等于某设定值。\r\n\tfunction:>value\t大于某设定值。\r\n\tfunction:>=value\t大于等于某设定值。\r\n\tfunction:!=value\t不等于某设定值。\r\n\tfunction:!value\t不等于某设定值。\r\n\tfunction:start..end\t在起始值和终止值的范围内。\r\n\tfunction:start-end\t在起始值和终止值的范围内。\r\n\tfunction:<val1 val2>\t匹配 val1 且 val2。\r\n\tfunction:<val1 | val2>\t匹配 val1 或 val2。\r\n\tfunction:val1;val2\t匹配 val1 或 val2。\r\n\r\n大小语法:\r\n\r\n\tsize[kb|mb|gb]\r\n\r\n大小常数:\r\n\r\n\tempty\t空\r\n\ttiny\t0 KB < 大小 <= 10 KB\r\n\tsmall\t10 KB < 大小 <= 100 KB\r\n\tmedium\t100 KB < 大小 <= 1 MB\r\n\tlarge\t1 MB < 大小 <= 16 MB\r\n\thuge\t16 MB < 大小 <= 128 MB\r\n\tgigantic\t大小 > 128 MB\r\n\tunknown\r\n\r\n时长语法:\r\n\r\n\t[[[DD:]HH:]MM:]SS[.sss]\r\n\t[<n><d|day|days>][<n><h|hour|hours>][<n><m|min|mins|minute|minutes>][<n><s|sec|secs|second|seconds>]\r\n\tP[n]Y[n]M[n]DT[n]H[n]M[n]S\r\n\tP[n]W\r\n\tPYYYYMMDDThhmmss\r\n\tP[YYYY]-[MM]-[DD]T[hh]:[mm]:[ss]\r\n\r\n时长常数:\r\n\r\n\tvery-short\t小于 1 分钟。\r\n\tshort\t1 - 5 分钟。\r\n\tmedium\t5 - 30 分钟。\r\n\tlong\t30 - 60 分钟。\r\n\tvery-long\t超过 60 分钟。\r\n\tunknown\r\n\r\n日期语法:\r\n\r\n\tyear\r\n\tmonth/year 或者 year/month 取决于本地设置\r\n\tday/month/year, month/day/year 或者 year/month/day 取决于本地设置\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMMDD[Thh[mm[ss[.sss]]]]]\r\n\tYYMMDD\r\n\tFILETIME (>99999999)\r\n\r\n日期常数:\r\n\r\n\ttoday\r\n\tyesterday\r\n\t<last|current|this|coming|next><year|month|week>\r\n\t<last|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tpast[x]<year[s]|month[s]|week[s]|day[s]|hour[s]|minute[s]|min[s]|second[s]|sec[s]>\r\n\t<prev|previous>[x]<year[s]|month[s]|week[s]>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tmtd|ytd\r\n\tunknown\r\n\r\n属性常数:\r\n\r\n\tA\t存档\r\n\tC\t压缩\r\n\tD\t目录\r\n\tE\t加密\r\n\tH\t隐藏\r\n\tI\t未索引的内容\r\n\tL\t重解析点\r\n\tM\t访问时召回\r\n\tN\t一般\r\n\tO\t脱机\r\n\tP\t稀疏文件\r\n\tR\t只读\r\n\tS\t系统\r\n\tT\t临时\r\n\tU\t仅在线\r\n\tV\t完整流\r\n\tX\t不可擦洗\r\n\r\n文件名组成:\r\n\r\n\t完整路径\tC:\\folder\\file.txt\r\n\t名称\tfile.txt\r\n\t路径\tC:\\folder\r\n\t主文件名\tfile\r\n\t扩展名\ttxt\r\n\r\n示例:\r\n\r\n\tc:\t搜索 C: 盘中的文件和文件夹。\r\n\td:|e:\t搜索 D: 或 E: 盘中的文件和文件夹。\r\n\t!f:\t搜索不在 C: 盘中的文件和文件夹。\r\n\t\\downloads\t搜索 Downloads 文件夹下的文件和文件夹。\r\n\t!\\appdata\t搜索不在 appdata 文件夹下的文件和文件夹。\r\n\tc:\\windows\\\t搜索在 C:\\Windows 文件夹下的文件和文件夹。\r\n\t"c:\\Program Files\\"\t搜索 C:\\Program Files 文件夹下的文件和文件夹。\r\n\tsize:>1gb\t搜索大小大于 1 GB 的文件和文件夹。\r\n\tsize:10mb..50mb\t搜索大小在 10 MB 至 50 MB 之间的文件和文件夹。\r\n\tsize:<1mb\t搜索大小小于 1 MB 的文件和文件夹。\r\n\tdm:today\t搜索修改日期在今天的文件和文件夹。\r\n\tdm:>2022\t搜索修改日期时在2022年后的文件和文件夹。\r\n\tdm:2021-07..2022-06\t搜索修改日期在 2021-07 和 2022-06 之间的文件和文件夹。\r\n\tdm:<2020\t搜索修改日期时在2022年前的文件和文件夹。\r\n\t*.mp3\t搜索 mp3 文件。\r\n\text:jpg;png\t搜索扩展名匹配 jpg 或 png 的文件和文件夹。\r\n\tattrib:h\t搜索具备隐藏属性的文件和文件夹。\r\n\tlength:>1hour\t搜索时长大于 1 小时的媒体文件。\r\n\tlength:10mins..30mins\t搜索时长在 10 至 30 分钟的媒体文件。\r\n\tlength:<1min\t搜索时长小于 1 分钟的媒体文件。\r\n\tcontent:abc\t搜索内容包含有 abc 的文件。\r\n\tcontent:<abc 123>\t搜索内容包含 abc 和 123 的文件。\r\n\tregex:content:^foo\t搜索内容以 foo 开头的文件。\r\n
+命令行选项
+\r\n语法:\r\n\tEverything.exe [文件名] [-选项]\r\n\r\n文件名:\r\n\t搜索指定的文件或文件夹。\r\n\r\n\r\n\r\n搜索选项:\r\n\r\n\t-basename <path>\r\n\t\t搜索指定路径下文件名 (包含扩展名)。\r\n\r\n\t-bookmark <name>\r\n\t\t打开书签。\r\n\r\n\t-case\r\n\t-no-case\r\n\t\t启用或禁用大小写匹配。\r\n\r\n\t-diacritics\r\n\t-no-diacritics\r\n\t\t启用或禁用变音符匹配。\r\n\r\n\t-explore <path-list>\r\n\t\t设置文件夹边栏选区到指定分号 (;) 间隔的路径列表。\r\n\r\n\t-explore-expand\r\n\t\t可与 -explore 或 -explore-path 组合使用。\r\n\t\t在文件夹边栏中展开浏览的对象。\r\n\r\n\t-explore-sub-folders\r\n\t-no-explore-sub-folders\r\n\t\t可与 -explore 或 -explore-path 组合使用。\r\n\t\t启用或禁用搜索子文件夹。\r\n\r\n\t-extension <filename>\r\n\t\t搜索指定扩展名的文件。\r\n\r\n\t-filename <filename>\r\n\t\t搜索文件或文件夹。\r\n\r\n\t-filter <name>\r\n\t\t选择一个搜索筛选器。\r\n\r\n\t-home\r\n\t\t打开主页搜索。\r\n\r\n\t-ignore-punctuation\r\n\t-no-ignore-punctuation\r\n\t\t匹配或忽略文件名标点。\r\n\r\n\t-ignore-white-space\r\n\t-no-ignore-white-space\r\n\t\t匹配或忽略文件名空白符。\r\n\r\n\t-local\r\n\t\t加载本地数据库。\r\n\r\n\t-match-path\r\n\t-no-match-path\r\n\t\t匹配全路径或仅文件名。\r\n\r\n\t-omit-results\r\n\t-no-omit-results\r\n\t\t启用或禁用结果忽略。\r\n\r\n\t-path <path>\r\n\t-p <path>\r\n\t\t搜索路径。\r\n\r\n\t-path-part <filename>\r\n\t\t搜索包含指定名称的部分路径。\r\n\r\n\t-parent <path>\r\n\t\t搜索指定文件夹下的文件和子文件夹。\r\n\r\n\t-prefix\r\n\t-no-prefix\r\n\t\t匹配单词开头。\r\n\r\n\t-regex\r\n\t-no-regex\r\n\t\t启用正则表达式。\r\n\r\n\t-search <text>\r\n\t-s <text>\r\n\t\t设置搜索。\r\n\r\n\t-search* ...\r\n\t-s* ...\r\n\t\t设置当前命令行为搜索。\r\n\t\t当前命令行以纯文本方式处理。\r\n\r\n\t-search-file-list <filename>\r\n\t\t从文件名列表中搜索指定文件名。\r\n\r\n\t-stem <filename>\r\n\t\t从指定文件名搜索词干。\r\n\r\n\t-suffix\r\n\t-no-suffix\r\n\t\t匹配单词末尾。\r\n\r\n\t-temp-omit-results\r\n\t-no-temp-omit-results\r\n\t\t启用或禁用临时结果忽略。\r\n\r\n\t-whole-words\r\n\t-ww\r\n\t-no-whole-words\r\n\t-no-ww\r\n\t\t启用或禁用全词匹配。\r\n\r\n\t-url <[es:]search>\r\n\t\t从 es: URL 中设置搜索。\r\n\r\n\r\n\r\n结果选项:\r\n\r\n\t-columns <property-list>\r\n\t-add-columns <property-list>\r\n\t-remove-columns <property-list>\r\n\t\t按列表设定、添加或者移除指定分栏 (列表中名称以分号分隔)。\r\n\r\n\t-details\r\n\t\t显示结果详情。\r\n\r\n\t-select <filename>\r\n\t\t聚焦并选择指定结果。\r\n\r\n\t-select-bottom-result\r\n\t-select-last-run-result\r\n\t-select-most-run-result\r\n\t-select-top-result\r\n\t\t聚焦并选择指定结果。\r\n\r\n\t-sort <name>\r\n\t\t为指定属性名设定排序。\r\n\r\n\t-sort-ascending\r\n\t-sort-descending\r\n\t\t升序或降序排序。\r\n\r\n\t-secondary-sort <name>\r\n\t\t为指定属性名设定二级排序。\r\n\r\n\t-secondary-sort-ascending\r\n\t-secondary-sort-descending\r\n\t\t设定二级排序。\r\n\r\n\t-tertiary-sort <name>\r\n\t\t为指定属性名设定三级排序。\r\n\r\n\t-tertiary-sort-ascending\r\n\t-tertiary-sort-descending\r\n\t\t设定三级排序。\r\n\r\n\t-thumbnails\r\n\t\t以缩略图视图显示结果。\r\n\r\n\t-thumbnail-size <size>\r\n\t\t指定缩略图像素大小。\r\n\r\n\r\n\r\n窗口选项:\r\n\r\n\t-bookmarks-sidebar\r\n\t-folders-sidebar\r\n\t-preview\r\n\t-filters-sidebar\r\n\t-no-bookmarks-sidebar\r\n\t-no-folders-sidebar\r\n\t-no-preview\r\n\t-no-filters-sidebar\r\n\t\t显示或隐藏指定边栏。\r\n\r\n\t-close\r\n\t\t关闭当前搜索窗口。\r\n\r\n\t-close-all\r\n\t\t关闭全部搜索窗口。\r\n\r\n\t-filters-bar\r\n\t-no-filters-bar\r\n\t\t显示或隐藏筛选器栏。\r\n\r\n\t-filter-bar-right-align\r\n\t-no-filter-bar-right-align\r\n\t\t控制筛选器栏显示位置。\r\n\r\n\t-filters-sidebar\r\n\t-no-filters-sidebar\r\n\t\t显示或隐藏筛选器栏。\r\n\r\n\t-focus-folders-sidebar\r\n\t-focus-result-list\r\n\t-focus-search-edit\r\n\t\t聚焦指定控制项。\r\n\r\n\t-fullscreen\r\n\t-no-fullscreen\r\n\t\t是否全屏显示搜索窗口。\r\n\r\n\t-invert-layout\r\n\t-no-invert-layout\r\n\t\t反转阅读排序。\r\n\r\n\t-maximize\r\n\t-no-maximize\r\n\t\t最大化或恢复搜索窗口。\r\n\r\n\t-menu\r\n\t-fullscreen-menu\r\n\t-no-menu\r\n\t-no-fullscreen-menu\r\n\t\t显示或隐藏菜单。\r\n\r\n\t-minimize\r\n\t-unminimize\r\n\t\t最小化或非最小化搜索窗口。\r\n\r\n\t-minimize-all\r\n\t-unminimize-all\r\n\t\t最小化或非最小化全部搜索窗口。\r\n\r\n\t-new-window\r\n\t-no-new-window\r\n\t\t创建新的搜索窗口或打开存在的搜索窗口。\r\n\r\n\t-new-tab\r\n\t-no-new-tab\r\n\t\t创建新的分栏或打开存在的窗口。\r\n\r\n\t-ontop\r\n\t-no-ontop\r\n\t\t启用或禁用置顶。\r\n\r\n\t-standard-theme\r\n\t-dark-theme\r\n\t\t设定标准或黑暗模式主题。\r\n\r\n\t-status-bar\r\n\t-no-status-bar\r\n\t\t显示或隐藏状态栏。\r\n\r\n\t-toggle-window\r\n\t\t隐藏当前活动搜索窗口或显示搜索窗口。\r\n\r\n\t-x <x>\r\n\t-y <y>\r\n\t-width <width>\r\n\t-height <height>\r\n\t\t设定窗口位置和尺寸。\r\n\r\n\t-zoom <percent>\r\n\t\t设定指定的窗口缩放。\r\n\r\n\r\n\r\n数据库选项:\r\n\r\n\t-add-exclude-folders <folder-path-list>\r\n\t-exclude-folders <folder-path-list>\r\n\t\t添加或选择指定分号 (;) 分隔的文件夹列表以排除。\r\n\r\n\t-add-filelists <filelist-filename-list>\r\n\t-filelists <filelist-filename-list>\r\n\t\t添加或选择指定分号 (;) 分隔的文件列表列表以索引。\r\n\r\n\t-add-folders <folder-path-list>\r\n\t-folders <folder-list>\r\n\t\t添加或选择指定分号 (;) 分隔的文件夹列表以索引。\r\n\r\n\t-add-network-indexes <host-list>\r\n\t-network-indexes <host-list>\r\n\t\t添加或选择指定分号 (;) 分隔的网络驱动器列表以索引。\r\n\r\n\t-add-properties <list>\r\n\t-properties <list>\r\n\t\t添加或选择指定分号 (;) 分隔的属性列表以索引。\r\n\r\n\t-add-volumes <volume-list>\r\n\t-volumes <volume-list>\r\n\t\t添加或选择指定分号 (;) 分隔的卷列表以索引。\r\n\r\n\t-db <filename>\r\n\t\t指定数据库名称。\r\n\r\n\t-load-delay <milliseconds>\r\n\t\t指定加载数据库前延迟时间 (以毫秒为单位)。\r\n\r\n\t-monitor-pause\r\n\t-monitor-resume\r\n\t\t监测索引变更，不更新结果。\r\n\t\t暂停后，Everything 将继续监测卷变更。\r\n\r\n\t-monitor-start\r\n\t-monitor-stop\r\n\t\t开始或停止监测索引变更。\r\n\t\t停止后将丢失部分索引变更。\r\n\r\n\t-no-auto-include\r\n\t\t不自动包含卷。\r\n\r\n\t-no-db\r\n\t\t不保存到数据库或 "Everything" 数据库加载。\r\n\r\n\t-read-only\r\n\t\t以只读模式加载数据库。\r\n\r\n\t-reindex\r\n\t\t强制重建数据库。\r\n\r\n\t-rescan <path>\r\n\t\t重扫描 FAT 卷、网络驱动器或指定路径下文件夹索引。\r\n\r\n\t-rescan-all\r\n\t\t重扫描全部 FAT 卷、网络驱动器或文件夹索引。\r\n\r\n\t-save-db\r\n\t-save-db-now\r\n\t\t保存数据库到磁盘。\r\n\t\t使用 -save-db-now 以立即保存数据库。\r\n\r\n\r\n\r\n文件列表选项:\r\n\r\n\t-create-file-list <filename> <path-list>\r\n\t\t从指定分号 (;) 间隔的路径列表创建文件列表。\r\n\r\n\t-create-file-list-exclude-files <list>\r\n\t\t排除匹配分号 (;) 间隔的通配符筛选器的文件。\r\n\r\n\t-create-file-list-exclude-folders <list>\r\n\t\t排除匹配分号 (;) 间隔的通配符筛选器的文件夹。\r\n\r\n\t-create-file-list-include-only-files <list>\r\n\t\t仅包含匹配分号 (;) 间隔的通配符筛选器的文件。\r\n\r\n\t-create-file-list-include-only-folders <list>\r\n\t\t仅包含匹配分号 (;) 间隔的通配符筛选器的文件夹。\r\n\r\n\t-create-file-list-no-files\r\n\t\t不包含文件。\r\n\r\n\t-create-file-list-no-folders\r\n\t\t不包含文件夹。\r\n\r\n\t-create-file-list-no-subfolders\r\n\t\t不遍历子文件夹。\r\n\r\n\t-edit <filename>\r\n\t\t使用文件列表编辑器打开文件列表。\r\n\r\n\t-filelist <filename>\r\n\t\t打开文件列表。\r\n\r\n\t-filelist-editor\r\n\t\t打开文件列表编辑器。\r\n\r\n\r\n\r\nETP 选项:\r\n\r\n\t-admin-server-share-links\r\n\t\t在 ETP 连接中使用 \\\\Server\\C$ 链接。\r\n\r\n\t-connect <user:pass@host:port>\r\n\t\t连接到 ETP 服务器。\r\n\r\n\t-drive-links\r\n\t\t在 ETP 连接中使用 C: 链接。\r\n\r\n\t-ftp-links\r\n\t\t在 ETP 连接中使用 ftp://host/C: 链接。\r\n\r\n\t-server-share-links\r\n\t\t在 ETP 连接中使用 \\\\Server\\C: 链接。\r\n\r\n\r\n\r\n程序安装选项:\r\n\r\n\t-app-data\r\n\t-no-app-data\r\n\t\t保存数据到 %APPDATA%\\Everything 或 Everything.exe 所在的文件夹。\r\n\r\n\t-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\r\n\t\t为指定卷创建 USN 日志。\r\n\t\t以字节为单位指定最大大小和变动大小值。\r\n\r\n\t-delete-usn-journal <volume>\r\n\t\t删除 USN 日志。\r\n\r\n\t-enable-run-as-admin\r\n\t-disable-run-as-admin\r\n\t\t启用或禁用以管理员身份运行。\r\n\r\n\t-enable-index-as-admin\r\n\t-disable-index-as-admin\r\n\t\t启用或禁用以管理员身份运行索引。 \r\n\r\n\t-enable-update-notification\r\n\t-disable-update-notification\r\n\t\t启用或禁用启动时检查更新。\r\n\r\n\t-install-client-service\r\n\t-uninstall-client-service\r\n\t\t安装或卸载 "Everything" 客户端服务。\r\n\r\n\t-install-config <filename>\r\n\t\t安装指定 ini 文件。\r\n\r\n\t-install-desktop-shortcut\r\n\t-uninstall-desktop-shortcut\r\n\t\t安装或卸载桌面快捷方式。\r\n\r\n\t-install-efu-association\r\n\t-uninstall-efu-association\r\n\t\t安装或卸载 EFU 文件关联。\r\n\r\n\t-install-folder-context-menu\r\n\t-uninstall-folder-context-menu\r\n\t\t安装或卸载资源管理器上下文菜单。\r\n\r\n\t-install-language <language-id>\r\n\t\t选择指定语言。\r\n\r\n\t-install-quick-launch-shortcut\r\n\t-uninstall-quick-launch-shortcut\r\n\t\t安装或卸载快速启动栏快捷方式。\r\n\r\n\t-install-run-on-system-startup\r\n\t-uninstall-run-on-system-startup\r\n\t\t系统启动时自动运行 "Everything"。\r\n\r\n\t-install-service\r\n\t-uninstall-service\r\n\t\t安装或卸载 "Everything" 服务。\r\n\r\n\t-install-service-pipe-name <name>\r\n\t\t指定特定的 "Everything" 服务 pipe 名称。\r\n\r\n\t-install-service-security-descriptor\r\n\t\t指定 pipe 安全描述。\r\n\r\n\t-install-start-menu-shortcuts\r\n\t-uninstall-start-menu-shortcuts\r\n\t\t安装或卸载 "Everything" 开始菜单快捷方式。\r\n\r\n\t-install-url-protocol\r\n\t-uninstall-url-protocol\r\n\t\t安装或卸载 URL 协议关联。\r\n\r\n\t-setup\r\n\t\t运行 Everything 安装向导。\r\n\r\n\t-start-client-service\r\n\t-stop-client-service\r\n\t\t启动或停止 "Everything" 客户端服务。\r\n\r\n\t-start-service\r\n\t-stop-service\r\n\t\t启动或停止 "Everything" 服务。\r\n\r\n\t-unsetup\r\n\t\t运行 Everything 卸载向导。\r\n\r\n\t安装命令立即返回。\r\n\r\n\r\n\r\n通用选项:\r\n\r\n\t-?\r\n\t-help\r\n\t-h\r\n\t\t显示帮助。\r\n\r\n\t-add-config\r\n\t\t加载配置文件。\r\n\t\t需要重启 "Everything" 以应用变更。\r\n\r\n\t-admin\r\n\t\t以管理员身份运行 "Everything"。\r\n\r\n\t-config <filename>\r\n\t\t指定 ini 文件名。\r\n\r\n\t-debug\r\n\t\t打开调试终端。\r\n\r\n\t-debug-log\r\n\t\t记录调试信息到磁盘。\r\n\r\n\t-exit\r\n\t\t退出 "Everything"。\r\n\r\n\t-index-as-admin\r\n\t\t以管理员身份运行额外的索引进程。\r\n\r\n\t-instance <name>\r\n\t\t指定 "Everything" 实例名。\r\n\r\n\t-language <language-id>\r\n\t\t选择指定语言。\r\n\r\n\t-rename <filename1> <...>\r\n\t-copy-to <filename1> <...>\r\n\t-move-to <filename1> <...>\r\n\t\t为指定文件名打开批量重命名工具。\r\n\r\n\t-rename-list <file-list.txt>\r\n\t-copy-to-list <file-list.txt>\r\n\t-move-to-list <file-list.txt>\r\n\t\t从指定文本列表中读取文件名，启动批量重命名工具。\r\n\r\n\t-restart\r\n\t\t重启 Everything。\r\n\r\n\t-restore-previous-session\r\n\t\t恢复上一个会话。\r\n\r\n\t-restore-session <session.json>\r\n\t\t从指定 JSON 文件中恢复会话。\r\n\r\n\t-safemode\r\n\t\t以禁用插件形式启动 "Everything"。\r\n\r\n\t-startup\r\n\t\t后台运行 "Everything"。\r\n\r\n\t-svc\r\n\t\t"Everything" 服务条目。\r\n\r\n\t-verbose\r\n\t-no-verbose\r\n\t\t显示全部调试信息或简要信息。\r\n\r\n\t-wait\r\n\t\t返回前等待 Everything 进程退出。\r\n\t\t与 -exit 组合使用\r\n\r\n命令行中短横 (-) 将被忽略。\r\n
+当前筛选器有效时搜索选定关键词。\n使用 $param: 来引用传递到宏的参数。
+安装或卸载 "Everything" 服务。\n以标准用户身份索引 NTFS 卷需要安装 Everything 服务或者以管理员身份运行索引进程。\n安装 Everything 服务后不需要以管理员身份运行索引进程。\n安装 Everything 服务后不需要以管理员身份运行程序。\n启用 Everything 服务后将允许所有本地用户索引 NTFS卷内全部文件名。\n未勾选 = 未安装。\n已勾选 = 已安装运行。\n未确定 = 已安装未运行。
+上下文菜单命令。\n<pathpart:filename> 返回文件路径。\n<basename:filename> 返回包含扩展名的文件名。\n%1 = 选定文件名。
+匹配原文件名的表达式。\n使用变量时将匹配完整文件名。
+自动检测将使用关联的解析器读取文件内容。。\n没有关联解析器的文件将以纯文本方式处理。
+iFilter 内容
+子项最大深度
+查找栏
+故障排除信息(&T)
+显示 Everything 运行信息。
+新建文件夹(&W)
+返回上级
+子项总大小
+行
+子项出现次数
+重新索引属性
+复制 {{NAME}}
+卷名称
+列 A
+列 B
+列 C
+列 D
+列 E
+列 F
+查找与选择(&S)...
+聚焦上一个选定
+聚焦下一个选定
+$s?{$s - }$t$i?{ ($i)}
+清除查找重复
+高级
+新建标签页(&T)
+新建搜索标签页。
+关闭标签页(&C)
+关闭当前搜索标签页。
+标签页
+允许用户通过浏览器搜索并访问您的文件。
+允许用户通过 ETP/FTP 客户端搜索并访问您的文件
+Everything 服务器
+允许远程用户通过 "Everything" 访问您的索引
+https://www.voidtools.com/everything/plugins/
+后代出现次数
+书签边栏(&A)
+显示或隐藏书签边栏。
+切换排序
+选项
+对象 ID
+出生卷 ID
+出生对象 ID
+域 ID
+添加 "使用 Everything 搜索..." 到文件夹上下文菜单。\n未勾选 = 未安装。\n已勾选 = 已安装。\n未确定 = 部分安装。
+查找并应用选定筛选器。
+查找并打开选定书签。
+最近移除的列
+恢复最近移除的列
+自定义打开 1
+自定义打开 2
+自定义打开 3
+自定义打开 4
+自定义打开 5
+自定义打开 6
+自定义打开 7
+自定义打开 8
+自定义打开 9
+自定义打开 10
+自定义打开 11
+自定义打开 12
+application/vnd.rar
+application/x-7z-compressed
+复制列值
+显示文件夹边栏
+显示书签边栏
+显示筛选器边栏
+显示预览边栏
+临时忽略扩展名: {{EXTENSION}}
+清除选择
+清除临时结果忽略(&C)
+显示筛选器栏
+文件夹数据 CRC-32
+文件夹数据 CRC-64
+文件夹数据 MD5
+文件夹数据 SHA-1
+文件夹数据 SHA-256
+文件夹数据 SHA-512
+文件夹数据和名称 CRC-32
+文件夹数据和名称 CRC-64
+文件夹数据和名称 MD5
+文件夹数据和名称 SHA-1
+文件夹数据和名称 SHA-256
+文件夹数据和名称 SHA-512
+文件夹名称 CRC-32
+文件夹名称 CRC-64
+文件夹名称 MD5
+文件夹名称 SHA-1
+文件夹名称 SHA-256
+文件夹名称 SHA-512
+从磁盘读取的文件夹数据 CRC-32
+从磁盘读取的文件夹数据 CRC-64
+从磁盘读取的文件夹数据 MD5
+从磁盘读取的文件夹数据 SHA-1
+从磁盘读取的文件夹数据 SHA-256
+从磁盘读取的文件夹数据 SHA-512
+从磁盘读取的文件夹数据和名称 CRC-32
+从磁盘读取的文件夹数据和名称 CRC-64
+从磁盘读取的文件夹数据和名称 MD5
+从磁盘读取的文件夹数据和名称 SHA-1
+从磁盘读取的文件夹数据和名称 SHA-256
+从磁盘读取的文件夹数据和名称 SHA-512
+从磁盘读取的文件夹名称 CRC-32
+从磁盘读取的文件夹名称 CRC-64
+从磁盘读取的文件夹名称 MD5
+从磁盘读取的文件夹名称 SHA-1
+从磁盘读取的文件夹名称 SHA-256
+从磁盘读取的文件夹名称 SHA-512
+长文件名
+完整长路径
+数字签名名称
+数字签名时间戳
+子文件夹选择开关
+音频轨道数
+视频轨道数
+字幕轨道数
+网络索引主机
+问题报告(&B)...
+通过浏览器向 voidtools 发送匿名问题报告。
+复制属性
+复制选定属性值到剪贴板。
+原始位置
+删除日期
+下一个标签页
+上一个标签页
+DB Everything 数据库
+复制所有属性为 Tab 间隔格式。
+编辑...
+是否粘贴到 {{COUNT}} 个文件夹？
+状态
+搜索指定位置的文件和文件夹。
+<TEXTJOIN:" - ",TRUE,$s,$a,$d,$f>
+在标签页打开搜索(&O)
+当通过搜索、URL或文件列表启动 Everything 时，创建新的标签页。\n将打开新标签页而不是新搜索窗口。
+M3U Winamp 播放列表
+M3U8 Winamp 播放列表 (UTF-8)
+message/rfc822
+启用临时结果忽略(&T)
+在搜索结果中临时隐藏忽略的文件和文件夹，直到搜索窗口关闭。
+Vorbis 注释
+QuickTime 元数据
+QuickTime 元数据
+重置列
+恢复上一次搜索
+按上一次搜索重新打开相同的搜索窗口和标签页。
+最近关闭的标签页
+包含恢复最近关闭的标签页的命令。
+最近关闭的窗口
+包含恢复最近关闭的窗口的命令。
+恢复最近关闭的标签页
+恢复最近关闭的窗口
+清除最近文件列表
+从最近文件列表历史中移除所有文件名。
+从临时结果忽略列表中移除全部文件和文件夹。
+详细模式(&V)
+显示全部调试结果或基础调试结果。
+开始调试记录(&L)
+记录调试结果到 %TEMP%\\Everything Debug Log.txt
+停止调试记录(&T)
+停止记录调试结果到 %TEMP%\\Everything Debug Log.txt，并在文本编辑器中打开。
+配置(&I)
+在文本编辑中打开 Everything 配置文件。
+取消全选
+新建空文件夹。
+重新打开全部标签页
+重新打开全部最近关闭的标签页。
+重新打开全部窗口
+重新打开全部最近关闭的窗口。
+选择标签页 1
+选择标签页 2
+选择标签页 3
+选择标签页 4
+选择标签页 5
+选择标签页 6
+选择标签页 7
+选择标签页 8
+选择标签页 9
+选择标签页 10
+图片
+重新打开关闭的标签页(&O)
+使用 Everything 搜索 (新建窗口)
+使用 Everything 搜索 (新建标签页)
+使用 Everything 搜索路径 (新建窗口)
+使用 Everything 搜索路径 (新建标签页)
+使用 Everything 浏览 (新建窗口)
+使用 Everything 浏览 (新建标签页)
+使用 Everything 浏览路径 (新建窗口)
+使用 Everything 浏览路径 (新建标签页)
+父级大小
+根目录大小
+JSON JavaScript 对象声明
+HTML 网页
+仅在线
+常驻
+数据访问时召回
+选择聚焦扩展
+聚焦选区扩展开关
+搜索 {{PROPERTY}}
+自动补全单词
+复制标签页(&D)
+(空)
+选择随机结果
+以管理员身份运行索引进程(&X)
+以管理员身份运行额外的 Everything 索引进程以索引和监测 NTFS 卷。\n以管理员身份运行索引进程时不需要 Everything 服务。\n以管理员身份运行索引进程时不需要以管理员身份运行程序。
+无
+最大大小:
+设定日志大小大小。\n过早的对象将从日志中删除。\n1 KB = 1024 bytes。
+启用日志
+启用以记录变更到 Everything 数据库。
+主题(&T):
+选择深色主题或者标准主题。
+对象(&M):
+选择对象以显示其主题设置。\n所有对象继承 (默认) 设置。
+大小标准(&S):
+以二进制或十进制显示大小。\n此选项将影响大小搜索。\nJEDEC: 1 KB = 1024 bytes。\nIEC: 1 KiB = 1024 bytes。\nMetric: 1 kB = 1000 bytes。
+JEDEC
+IEC
+Metric
+MB
+ 
+搜索延迟(&D):
+指定搜索延迟。\n0 = 不延迟。
+毫秒
+前缀匹配(&M):
+打开一个新的搜索窗口时前缀匹配。
+后缀匹配(&H):
+打开一个新的搜索窗口时后缀匹配。
+忽略标点(&G):
+打开一个新的搜索窗口时忽略文件名中标点。
+匹配空白符(&O):
+打开一个新的搜索窗口时忽略文件名中空白符。
+列(&U):
+选择待显示的列以及显示顺序。
+选择列...
+选择...
+高级排序
+初级排序
+次级排序
+(无)
+其他...
+升序
+降序
+设置一级排序。
+设置二级排序。
+设置三级排序。
+升序或降序排列。
+撤销历史
+撤销(&U)
+撤销选定对象。
+搜索(&S):
+操作(&A):
+所有操作
+删除
+重命名
+移动
+复制
+日期
+操作
+名称
+路径
+新名称
+新路径
+打开新路径(&O)
+打开路径(&P)
+复制新的完整路径(&C)
+复制完整路径(&Y)
+删除(&D)
+重命名(&M)
+索引日志
+打开路径(&O)
+打开选定对象所在位置。\n已打开移动的文件、文件夹所在新路径。
+撤销(&U)
+撤销此操作。\n删除文件、文件夹无法撤销。
+删除(&D)
+删除选定对象。\n按住 Shift 键以永久删除。
+导出(&X)...
+导出到 CSV 文件。
+搜索(&S):
+操作(&A):
+所有操作
+文件夹创建
+文件夹删除
+文件夹重命名
+文件夹移动
+文件夹修改
+文件创建
+文件删除
+文件重命名
+文件移动
+文件修改
+导出索引历史
+打开新路径(&O)
+打开路径(&P)
+复制新的完整路径(&C)
+复制完整路径(&Y)
+复制完整路径(&C)
+重命名(&M)
+索引日志
+关于
+启动 "Everything" 服务(&S)
+{{NAME}} (推荐)
+以管理员身份运行索引进程(&X)
+以管理员身份运行额外的 Everything 索引进程。\nEverything 主窗口将保持以标准用户运行。
+安装并启动 Everything 服务。
+以管理员身份运行 Everything。
+禁用自动索引 NTFS 卷。\n请从 Everything 选项中手动索引 NTFS 卷。
+匹配路径
+匹配完整路径或仅匹配名称。
+在系统索引匹配高级查询(&Q):
+使用指定的高级查询语法搜索系统索引。
+查找特定属性的重复文件和文件夹。
+配合其他筛选器以获得最佳性能。
+选择...
+点击以选择新的图标。
+选择...
+点击以选择列。
+匹配大小写(&C):
+匹配变音符(&D):
+全字匹配(&W):
+匹配路径(&P):
+前缀匹配(&A):
+仅匹配单词开头。
+后缀匹配(&H):
+仅匹配单词末尾。
+忽略标点(&G):
+匹配或忽略标点符号。
+忽略空白符(&O):
+匹配或忽略空白符。
+正则表达式(&X):
+图标:
+搜索(&S):
+筛选器(&F):
+列(&U):
+打开选定书签时仅显示选定列。
+排序(&T):
+升序或降序排列。
+视图(&V)&:
+索引(&I):
+选定书签时打开选定索引。
+文件列表(&L):
+ETP 服务器(&E):
+(未改动)
+启用
+禁用
+自定义
+本地数据库
+文件列表
+ETP 服务器
+选择列...
+新建书签
+键盘快捷键当前用于:\n{{NAME}}
+宏当前用于:\n{{NAME}}
+搜索(&S):
+名称
+搜索关键词
+宏
+快捷键
+(分隔符)
+书签
+新建文件夹
+书签
+打开(&O)
+打开所有书签(&A)
+打开所有书签(&O)
+在新标签页打开(&W)
+在新搜索窗口打开(&N)
+追加关键词到搜索(&A)
+剪切(&T)
+复制(&C)
+粘贴(&P)
+重命名(&R)
+新建书签(&B)...
+新建文件夹(&F)...
+新建分隔符(&S)
+折叠(&A)
+展开(&A)
+无法重命名书签文件夹。\n\n当前书签文件夹名已存在。
+按名称排序(&N)
+选择书签
+搜索(&S):
+打开(&O)
+打开全部书签(&L)
+在新标签页打开(&W)
+在新搜索窗口打开(&N)
+新增关键词到搜索(&A)
+复制关键词(&C)
+折叠(&A)
+展开(&A)
+书签 | {{NAME}}
+删除书签
+是否删除选定书签？\n\n{{NAME}}
+{{NAME}} ({{NUMBER}})
+书签
+搜索书签
+展开(&A)
+折叠(&A)
+全部展开
+全部折叠
+打开(&O)
+在新标签页打开(&W)
+在新搜索窗口打开(&N)
+追加关键词到搜索(&A)
+编辑(&E)...
+复制(&C)
+删除(&D)
+清除
+搜索
+列
+编辑(&E)...
+更改选定列。
+重置(&R)
+恢复到默认列设置。
+选择列
+剪切(&T)
+复制(&C)
+粘贴(&P)
+打开文件列表
+导入文件列表
+调试终端
+搜索 {{NAME}}
+复制 {{NAME}}
+新建标签页
+在此标签页中搜索
+在新标签页浏览(&T)
+浏览并追加(&A)
+浏览(&E)
+打开文件列表(&F)
+追加文件名(&A)
+搜索完整文件名(&W)
+在新标签页搜索文件名(&T)
+在新窗口搜索文件名
+搜索文件名(&S)
+取消
+搜索名称(&N)
+搜索全名(&H)
+搜索文本(&S)
+在新标签页搜索文本(&T)
+搜索无标点文本(&P)
+追加文本(&A)
+编辑文件列表 {{NUMBER}}
+添加文件夹(&F)...
+浏览并添加文件夹到文件列表。
+添加文件(&D)...
+浏览并添加文件到文件列表。
+新建(&N)...
+在文件列表中新建文件名。
+编辑(&E)...
+编辑选定文件名。
+移除(&V)
+从文件列表移除选定文件名。
+导入(&I)...
+从 CSV 文件中导入文件名。
+导出(&X)...
+导出全部文件名到 CSV 文件。
+移除全部(&A)
+从文件列表移除全部文件名。
+文件名
+新文件名
+导入文件列表
+导出文件列表
+剪切(&T)
+复制(&C)
+粘贴(&P)
+添加文件夹
+添加文件
+文件名:
+完整路径和文件名或者基础名。\n支持通配符。
+筛选器 | {{NAME}}
+{{NAME}} ({{NUMBER}})
+选择...
+列(&U):
+当前筛选器有效时临时添加选定列。
+排序(&T):
+当前筛选器有效时临时设定选定排序。
+视图(&V):
+当前筛选器有效时临时设定选定视图。
+前缀匹配(&A)
+仅匹配文件名开头。
+后缀匹配(&H)
+仅匹配文件名末尾。
+忽略标点(&G)
+忽略文件名标点符号。
+忽略空白符(&O)
+忽略文件名空白符。
+(未改动)
+添加列...
+名称
+搜索内容
+宏
+快捷键
+筛选器
+剪切(&T)
+复制(&C)
+粘贴(&P)
+重命名(&R)
+选择筛选器
+搜索(&S):
+激活(&A)
+复制以搜索(&C)
+删除筛选器
+是否删除选定筛选器？\n\n{{NAME}}
+筛选器
+激活(&A)
+切换(&T)
+编辑(&E)...
+复制(&C)
+删除(&D)
+关闭查找栏
+上一个
+查找上一个
+下一个
+查找下一个
+高亮全部(&A)
+匹配大小写(&C)
+匹配变音符(&M)
+全字匹配(&W)
+到达结果顶部，继续从底部查找。
+到达结果底部，继续从顶部查找。
+未找到匹配的结果: {{TEXT}}
+快速查找
+在结果中查找
+文件夹
+子文件夹
+Everything
+全部折叠
+全部展开
+显示快速启动栏快捷方式。\n未勾选 = 未安装。\n已勾选 = 已安装。\n未确定 = 部分安装。
+新建文件夹 ({{NUMBER}})
+新建文件夹
+子文件夹
+从剪贴板路径浏览文件夹
+{{LABEL}} ({{PATH}})
+跳转到结果
+跳转到(&O):
+文件和文件夹
+文件夹
+文件
+设定新结果索引。\n可以使用表达式，例如: 1 + 2。\n使用 +/- 以指定偏移，例如: +5。
+结果数目
+文件夹结果数目
+文件结果数目
+{{WHAT}} (1 - {{END}}):
+{{WHAT}} (0):
+搜索 {{NAME}}
+查找重复(&D) (包含首个)
+查找重复 (排除首个(&E))
+查找唯一 (包含首个重复(&F))
+查找唯一(&U) (不重复)
+正则匹配 0
+正则匹配 1
+正则匹配 2
+正则匹配 3
+正则匹配 4
+正则匹配 5
+正则匹配 6
+正则匹配 7
+正则匹配 8
+正则匹配 9
+BPM
+BPP
+复制(&C)
+查找(&F)...
+查找下一个(&N)
+全选(&A)
+故障排除信息
+https://www.voidtools.com/bugreport/
+编辑列表
+添加文件夹(&F)...
+浏览文件夹以添加到列表。
+添加文件(&D)...
+浏览文件以添加到列表。
+添加筛选器(&L)...
+新建筛选器。
+编辑(&E)...
+编辑选定对象。
+移除(&V)
+从列表中移除选定对象。
+导入(&I)...
+从文本文件导入。
+导出(&X)...
+导出到文本文件。
+移除全部(&A)
+从列表中移除全部对象。
+对象
+新建筛选器
+选择文件
+选择文件夹
+添加文件夹
+添加文件
+编辑筛选器
+导入列表
+导出列表
+剪切(&T)
+复制(&C)
+粘贴(&P)
+筛选器:
+输入通配符筛选器。\n** = 匹配任意字符 0 次或多次。\n* = 匹配任意字符 0 次或多次(除了 \\)。\n匹配完整文件名。\n包含路径分隔符 (\\) 以匹配完整路径和文件名。\nregex: = 匹配正则表达式。
+许可证
+新建文件夹(&W)
+搜索 {{NAME}}
+无效字符
+宏名称不能包含分号 (:)
+ - 
+(空)
+管理结果忽略
+文件名
+类型
+添加日期
+添加文件夹(&F)...
+浏览文件夹以添加到结果忽略列表。\n子文件夹和文件也将被忽略。
+添加文件(&D)...
+浏览文件以添加到结果忽略列表。
+添加筛选器(&L)...
+添加自定义筛选器到结果忽略列表。
+编辑(&E)...
+编辑选定结果忽略。
+移除(&V)
+从结果忽略列表中移除选定结果忽略。
+导入(&I)...
+从 CSV 文件导入文件名。
+导出(&X)...
+导出结果忽略到 CSV 文件。
+移除全部(&A)
+从结果忽略列表中移除全部文件、文件夹及筛选器。
+搜索(&S):
+启用(&N)
+禁用(&I)
+打开路径
+剪切(&T)
+复制(&C)
+粘贴(&P)
+导出忽略结果
+导入忽略结果
+结果忽略
+编辑忽略结果筛选器
+添加忽略结果筛选器
+筛选器(&F)
+输入通配符筛选器。\n** = 匹配任意字符 0 次或多次。\n* = 匹配任意字符 0 次或多次(除了 \\)。\n? = 匹配单个字符。\n匹配完整文件名。\n包含路径分隔符 (\\) 以匹配完整路径和文件名。\nregex: = 匹配正则表达式。
+忽略文件和文件夹(&A)
+使用筛选器匹配文件和文件夹。
+忽略文件夹(&O)
+仅使用筛选器匹配文件夹。
+忽略文件(&E)
+仅使用筛选器匹配文件。
+文件夹名
+文件夹筛选器
+文件名
+文件筛选器
+文件和文件夹筛选器
+是否清除全部结果忽略？
+全部文件、文件夹及筛选器将从结果忽略列表中移除。\n\n此操作无法恢复。
+编辑(&E)...
+重新索引(&I)
+立即重扫描(&O)
+高级(&V)
+线程(&T)
+(用户默认(&U))
+多线程(&M)
+独立设备线程(&D)
+单线程(&S)
+移除(&R)
+添加(&A)...
+添加文件夹(&F)...
+添加筛选器(&L)...
+添加自定义(&U)...
+{{NAME}} ({{FILENAME}})
+{{LABEL}} ({{PATH}})
+{{NAME}} (自定义)
+{{NAME}} (离线)
+{{NAME}} ({{DEFAULT}})
+...
+打开列表编辑器。
+手动重启
+是否退出 Everything？
+点击"是"以退出 Everything。\n请重启 Everything 以切换到标准用户运行。
+{{NAME}} (用户默认)
+{{CATEGORY}} | {{COMMAND}}
+{{PARENT}} | {{CATEGORY}} | {{COMMAND}}
+无法写入到数据库位置:\n\n{{PATH}}\n\n请选择其他数据库位置。
+选定命令的快捷键
+{{COMMAND}} ({{USE_IN}})
+自动包含新增固定卷(&F)
+Everything 会重建数据库, 以包含新增的固定卷。
+自动包含新增可移动卷(&R)
+Everything 会重建数据库, 以包含新增的可移动卷。
+自动移除脱机卷(&V)
+从索引中自动移除脱机的卷。
+本地 FAT/FAT32/exFAT 卷(&L):
+移除(&R)
+移除选定脱机 FAT 卷。
+立即重扫描(&O)
+重扫描选定 FAT 卷。
+立即重扫描全部(&N)
+立即重扫描全部 FAT 卷。
+包含到数据库(&I)
+包含此卷到 Everything 数据库。\n如果未选择，Everything 将无法自动索引此卷。
+仅包含(&O):
+仅包含此卷中分号间隔的文件夹列表中的文件夹。\n留空则包含所有文件夹。\n例如: C:\\Windows;C:\\Program Files
+监测变化(&M)
+监测此卷中文件名变化。\n短时间内的多次变更有可能丢失。
+缓冲大小(&Z):
+存储卷变更的缓冲区大小。\n当 Everything 无法快速处理缓冲时，变更将被丢弃。\n1 KB = 1024 bytes。
+满缓冲时重扫描(&B)
+变更缓冲区充满时重扫描整个 FAT 卷。
+重扫描(&C)
+在一天中一个特定的时间点重新扫描此 FAT 卷。
+指定重扫描日期。
+时间(&T)
+指定重扫描时间。
+重扫描周期(&E)
+在一个特定的时间周期重新扫描此 FAT 卷。
+以分钟或者小时来指定重新扫描的周期时间。
+指定重新扫描周期
+不自动扫描(&S)
+从不自动扫描此 FAT 卷, 请单击手动扫描。
+配置 {{NAME}}
+选定本地 FAT 卷设置
+自动包含新增网络驱动器(&Y)
+Everything 会重建数据库, 以包含新的网络驱动器。
+自动移除脱机网络驱动器(&V)
+从索引中自动移除脱机的网络驱动器。
+网络驱动器(&K):
+移除(&R)
+移除选定脱机网络驱动器。
+立即重扫描(&O)
+重扫描选定网络驱动器。
+立即重扫描全部(&N)
+立即重扫描全部网络驱动器。
+包含到数据库(&I)
+包含网络驱动器到 Everything 数据库。
+仅包含(&D):
+仅包含此网络驱动器中分号间隔的文件夹列表中的文件夹。\n留空则包含所有文件夹。\n例如: C:\\Windows;C:\\Program Files
+监测变化(&M)
+监测此网络驱动器变化。\n短时间内的多次变更有可能丢失。
+缓冲大小(&Z):
+存储网络驱动器变更的缓冲区大小。\n当 Everything 无法快速处理缓冲时，变更将被丢弃。\n1 KB = 1024 bytes.
+满缓冲时重扫描(&B)
+变更缓冲区充满时重扫描整个网络驱动器。
+快速重扫描(&F)
+仅重扫描自上次扫描后修改过的文件夹。\n目标服务器必须在 NTFS 卷或兼容的卷。\n需要启用修改日期索引。
+重扫描(&C)
+在一天中一个特定的时间点重新扫描此网络驱动器。
+指定重扫描日期。
+时间(&T)
+指定重扫描时间。
+重扫描周期(&E)
+在一个特定的时间周期重新扫描此网络驱动器。
+以分钟或者小时来指定重新扫描的周期时间。
+指定重新扫描周期
+不自动扫描(&S)
+从不自动扫描此网络驱动器, 请单击手动扫描。
+配置 {{NAME}}
+选定网络驱动器设置
+添加自定义文件夹(&U)...
+添加包含有环境变量的虚拟文件夹或路径。
+包含子文件夹(&I)
+遍历子文件夹。
+快速重扫描(&S)
+仅重扫描自上次扫描后修改过的文件夹。\n不支持 FAT 卷。\n需要启用修改日期索引。
+添加文件夹
+是否添加 NTFS 文件夹？
+此文件夹已索引在 NTFS 卷中。
+正在扫描: {{PATH}}
+添加自定义路径
+编辑添加自定义路径
+路径(&P):
+完整路径，例如:\nD:\\\n\\\\Server\nControl Panel\nftp://server/share\n%TEMP%
+浏览(&B)...
+浏览文件夹。
+远程 Everything 索引(&X):
+添加(&D)...
+添加远程 Everything 索引。
+移除(&R)
+移除选定远程 Everything 索引
+密码(&P):
+设置登录密码。\n密码区分大小写。
+仅包含(&I):
+包含文件夹列表。\n包含的文件夹可映射到其他路径。\n例如，映射 D:\\media 到 \\\\server\\media\n留空则索引全部文件和文件夹.
+添加文件夹(&F)...
+添加选定文件夹到包含列表。\n支持映射文件夹到其他路径。
+编辑(&E)...
+编辑选定文件夹到包含列表。
+移除(&V)
+从包含列表中移除选定文件夹。
+监测变化(&M)
+监测远程 Everything 索引变化。
+配置 {{NAME}}
+选定远程 Everything 索引设置
+{{NAME}} (登录失败)
+{{PATH}} ({{MOUNT}})
+添加远程 Everything 索引
+编辑远程 Everything 索引
+主机(&H):
+Everything 服务器主机和端口。\n语法: host:port\nhost: 主机名或 IP 地址。\nport: 服务器端口 (可选)。\n默认端口 14630
+用户名(&U):
+登录用户名。
+密码(&P):
+登录密码。\n密码区分大小写。
+无法 {{ACTION}} 网络索引
+编辑
+添加
+添加仅包含
+编辑仅包含
+路径(&P):
+包含的服务器上文件夹路径。\n例如: D:\\Media
+挂载为(&M):
+设置路径挂载位置。\n留空则挂载相同路径。\n例如: \\\\Server\\Media
+属性(&P)
+添加(&D)...
+添加属性到索引。
+移除(&R)
+从索引中移除选定属性。
+包含文件夹(&F)
+索引文件夹选定属性。
+包含文件(&L)
+索引文件选定属性。
+仅包含文件夹(&O):
+分号分隔的包含文件夹通配符筛选器列表。\n** = 匹配任意字符 0 次或多次。\n* = 匹配任意字符 0 次或多次(除了 \\)。\n已包含子文件夹。\n包含路径分隔符 (\\) 以匹配完整路径和文件名。否则，仅匹配名称。\n留空则包含全部文件夹。\nregex: 使用正则表达式。\n例如: C:\\Downloads;D:\\My Documents;E:\\
+排除文件夹(&E):
+分号分隔的排除文件夹通配符筛选器列表。\n** = 匹配任意字符 0 次或多次。\n* = 匹配任意字符 0 次或多次(除了 \\)。\n包含路径分隔符 (\\) 以匹配完整路径和文件名。否则，仅匹配名称。\n留空则包含全部文件夹。\nregex: 使用正则表达式。\n例如: C:\\Windows;D:\\Temp;E:\\
+仅包含文件(&I):
+分号分隔的包含文件通配符筛选器列表。\n** = 匹配任意字符 0 次或多次。\n* = 匹配任意字符 0 次或多次(除了 \\)。\n包含路径分隔符 (\\) 以匹配完整路径和文件名。否则，仅匹配名称。\n留空则包含全部文件。\nregex: 使用正则表达式。\n例如: *.jpg;*.png;D:\\**.gif
+排除文件(&X):
+分号分隔的排除文件通配符筛选器列表。\n** = 匹配任意字符 0 次或多次。\n* = 匹配任意字符 0 次或多次(除了 \\)。\n包含路径分隔符 (\\) 以匹配完整路径和文件名。否则，仅匹配名称。\n留空则不排除文件。\nregex: 使用正则表达式。\n例如: *.tmp;*.db;D:\\Images\\**(BAD)*.gif
+排除非索引内容(&N)
+排除具备非索引内容属性的文件和文件夹。
+排除访问时召回(&C)
+排除具备数据访问时召回属性的文件和文件夹。\n启用以防止从云端下载此类内容。
+最大大小(&Z):
+忽略大于指定大小的文件属性。\n0 = 包含全部。\n1 KB = 1024 bytes。\n1 MB = 1024 KB。\n1 GB = 1024 MB。
+快速排序(&S)
+切换属性类型快速排序。\n启用后，属性排序将瞬时持久。
+配置 {{NAME}}
+选定属性设置
+正在索引: {{FILENAME}}
+无法添加属性
+名称和路径属性将被一直索引。
+大小、创建日期、修改日期、访问日期和属性可以在索引栏索引。
+索引文件内容(&F)
+索引指定文件内容。\nEverything 将在内存中保存文件内容。\n为了最佳性能，请使用内容排除筛选器以限制索引文件数目。
+仅包含文件夹(&O):
+分号分隔的包含文件夹通配符筛选器列表。\n** = 匹配任意字符 0 次或多次。\n* = 匹配任意字符 0 次或多次(除了 \\)。\n已包含子文件夹。\n包含路径分隔符 (\\) 以匹配完整路径和文件名。否则，仅匹配名称。\n留空则包含全部文件夹。\nregex: 使用正则表达式。\n例如: C:\\Downloads;D:\\My Documents;E:\\
+排除文件夹(&E):
+分号分隔的排除文件夹通配符筛选器列表。\n** = 匹配任意字符 0 次或多次。\n* = 匹配任意字符 0 次或多次(除了 \\)。\n包含路径分隔符 (\\) 以匹配完整路径和文件名。否则，仅匹配名称。\n留空则包含全部文件夹。\nregex: 使用正则表达式。\n例如: C:\\Windows;D:\\Temp;E:\\
+仅包含文件(&I):
+分号分隔的包含文件通配符筛选器列表。\n** = 匹配任意字符 0 次或多次。\n* = 匹配任意字符 0 次或多次(除了 \\)。\n包含路径分隔符 (\\) 以匹配完整路径和文件名。否则，仅匹配名称。\n留空则包含全部文件。\nregex: 使用正则表达式。\n例如: *.docx;*.pdf;D:\\**.txt
+排除文件(&X):
+分号分隔的排除文件通配符筛选器列表。\n** = 匹配任意字符 0 次或多次。\n* = 匹配任意字符 0 次或多次(除了 \\)。\n包含路径分隔符 (\\) 以匹配完整路径和文件名。否则，仅匹配名称。\n留空则不排除文件。\nregex: 使用正则表达式。\n例如: *.tmp;*.db;D:\\Docs\\**(BAD)*.txt
+排除非索引内容(&N)
+排除具备非索引内容属性的文件和文件夹。
+排除访问时召回(&C)
+排除具备数据访问时召回属性的文件和文件夹。\n启用以防止从云端下载此类内容。
+最大大小(&Z):
+忽略大于指定大小的文件内容。\n0 = 包含全部。\n1 KB = 1024 bytes。\n1 MB = 1024 KB。\n1 GB = 1024 MB。
+文本内容将存储在内存中。
+为了最佳性能，请设置内容排除筛选器。
+启用插件(&E)
+启用或禁用插件。\n需要重启程序。
+插件(&P):
+{{NAME}} ({{FILENAME}})
+移除(&R)
+移除选定插件。\n需要重启程序。
+描述(&D):
+作者(&O):
+版本(&V):
+链接(&L):
+启用插件(&E)
+启用或禁用选定插件。\n需要重启程序。
+查找更多插件(&F)...
+通过浏览器打开 voidtools 插件下载页面。
+配置 {{NAME}}
+选定插件设置
+(启用以显示)
+移除插件
+是否移除选定插件？\n\n{{NAME}}\n\n选定插件将被永久删除。\nEverything 将自动重启以移除插件。
+显示仅修改的设置项(&M)
+显示全部设置项或仅修改的设置项。
+设置项关键词(&S):
+搜索含有关键词的设置项。
+true(&T)
+false(&F)
+编辑(&D)...
+重置(&E)
+重置选定设置项到默认值。
+设置项
+设置值
+恢复默认(&R)
+恢复页面内全部设置到默认状态。
+选择颜色。
+切换(&R)
+复制(&C)
+设置 {{NAME}}
+选定设置项的设置值。
+https://www.voidtools.com/everything/options/advanced/
+添加 NTFS 卷
+编辑 NTFS 卷
+添加 ReFS 卷
+编辑 ReFS 卷
+添加 FAT 卷
+编辑 FAT 卷
+添加网络驱动器
+编辑网络驱动器
+UNC 路径(&U):
+网络共享路径。\n例如: \\\\server\\share
+卷名称(&V):
+卷名称或镜像文件名。\n例如: \\\\?\\Volume{GUID}\n点击选择...并通过驱动字母选择存在的卷名称。
+挂载路径(&M):
+Everything 索引下挂载路径。\n例如: C:
+根目录(&R):
+相对于卷根目录，索引此卷的根目录文件夹。\n留空则索引全部文件和文件夹。\n例如: Program Files\\Everything
+选择(&S)...
+浏览(&B)...
+当前 NTFS 卷已存在。
+当前 ReFS 卷已存在。
+当前 FAT 卷已存在。
+当前网络驱动器已存在。
+选择卷
+卷(&V):
+{{NAME}} ({{PATH}})
+显示高级属性(&A)
+{{VALUE}} kbps
+{{VALUE}} kHz
+{{VALUE}} fps
+{{VALUE}} dpi
+{{VALUE}} m
+{{VALUE}} bcps
+{{VALUE}} step
+f/{{VALUE}}
+1/{{VALUE}} sec
+{{VALUE}} sec
+{{VALUE}} mm
+mm:ss
+hh:mm:ss
+d:hh:mm:ss
+{{WIDTH}} x {{HEIGHT}}
+是
+否
+重命名
+位置(&L):
+新名称(&N):
+输入新的文件名。
+预设(&P)
+加载或保存预设操作。
+匹配变音符(&D)
+匹配或忽略原文件表达式中变音符。
+忽略扩展名(&E)
+忽略文件扩展名。\n切换后将重新生成原文件名表达式。
+插入表达式到原文件表达式。(Ctrl+Space)
+插入表达式到新文件表达式。(Ctrl+Space)
+文件名无效或过长:\n\n{{FILENAME}}\n\n请选择其他文件名。
+{{NAME}}   文件名序号
+{{NAME}}   文件名总数
+{{NAME}}   获取路径
+{{NAME}}   获取基础名
+{{NAME}}   获取相对路径
+{{NAME}}   转换到大写
+{{NAME}}   转换到小写
+{{NAME}}   转换首字母大写
+插入属性...
+添加到预设...
+管理预设...
+文件名无效或过长。
+文件名不能超过 255 个字符。
+文件名不能包含以下字符:\n\t \\ / : * ? " < > |
+管理预设
+名称
+原文件名表达式
+新文件名表达式
+新建(&N)
+创建新的预设。
+编辑(&E)...
+编辑选定预设。
+上移(&V)
+上移选定预设。\n(Alt + 上箭头)
+下移(&M)
+下移选定预设。\n(Alt + 下箭头)
+删除(&D)
+删除选定预设。
+导入(&I)
+从 CSV 文件导入预设。
+导出(&X)
+导出预设到 CSV 文件。
+剪切(&T)
+复制(&C)
+粘贴(&P)
+重命名(&R)
+导入预设
+导出预设
+重命名预设
+编辑预设
+新建预设
+名称(&N):
+预设描述名称。
+原文件名表达式(&F):
+新文件名表达式(&M):
+匹配大小写(&C)
+匹配变音符(&D)
+正则表达式(&R)
+忽略扩展名(&E)
+运行历史
+搜索(&S):
+打开(&O)
+打开选定对象
+打开路径(&P)
+打开选定对象所在路径。
+移除(&R)
+移除选定运行历史
+导入(&I)...
+从 CSV 文件导入运行历史。
+导出(&X)...
+导出运行历史到 CSV 文件。
+移除全部(&A)
+移除全部运行历史
+输入运行历史
+导出运行历史
+运行历史
+名称
+路径
+运行次数
+运行日期
+复制(&C)
+搜索
+编辑文件列表槽...
+编辑文件列表...
+选择包含的文件...
+选择包含的文件列表...
+选择路径列表...
+撤销(&U)
+剪切(&T)
+复制(&C)
+粘贴(&P)
+粘贴并搜索
+删除(&D)
+全选(&A)
+从右到左的阅读顺序(&R)
+搜索操作符
+与\tspace
+或\t|
+非\t!
+分组\t< >
+转义\t" "
+搜索修饰符
+匹配大小写\tcase:
+匹配变音符\tdiacritics:
+全字匹配\tww:
+匹配路径\tpath:
+前缀匹配\tprefix:
+后缀匹配\tsuffix:
+忽略标点\tnopunc:
+忽略空白符\tnows:
+正则表达式\tregex:
+搜索函数
+内容搜索\tcontent:
+搜索位置...
+修改日期早于\tdm:<
+修改日期晚于\tdm:>
+大小小于\tsize:<
+大小大于\tsize:>
+属性搜索...
+搜索历史
+在新标签页打开(&W)
+在新搜索窗口打开(&N)
+复制(&C)
+选择搜索历史
+搜索(&S):
+搜索关键词
+搜索次数
+最近搜索日期
+打开(&O)
+在新标签页打开(&W)
+在新搜索窗口打开(&N)
+复制(&C)
+设置文件时间
+设置创建日期
+自定义(&U):
+不更改(&C)
+修改日期(&D)
+访问日期(&A)
+现在(&N)
+设置修改日期
+自定义(&T):
+不更改(&H)
+创建日期(&R)
+访问日期(&S)
+现在(&O)
+设置访问日期
+自定义(&M):
+不更改(&G)
+创建日期(&E)
+修改日期(&I)
+现在(&W)
+输入符合 ISO 8601 的日期:\nYYYY-MM-DDThh:mm:ss\n最早的时间用于忽略信息。\n例如: {{NOW}}\n使用 $property-name: 以访问当前文件属性值。\n例如: $date-taken:
+无法设置文件时间:\n\n{{FILENAME}}\n\n错误 {{ERROR}}
+当前文件在其他程序打开，文件名无效或过长。
+文件名无效或过长。
+文件未找到。
+路径未找到。
+文件已存在。
+访问被拒绝。
+是否覆盖 "{{FILENAME}}"？
+是否重命名 "{{OLD_FILENAME}}" 到 "{{NEW_FILENAME}}"？
+当前位置下已存在同名文件。
+无法覆盖已存在文件。
+文件未找到、文件名无效或过长。
+删除
+文件名过长。\n\n删除时按住 Shift 以永久删除此文件和文件夹。
+文件名包含点符号 (.)。\n\n删除时按住 Shift 以永久删除此文件和文件夹。
+是否永久删除此 {{COUNT}} 个对象？
+复制
+移动
+是否覆盖已存在文件？
+当前文件已存在:\n\n{{NEW_FILENAME}}\n\n是否替换其为:\n\n{{OLD_FILENAME}}
+无法 {{ACTION}}:\n\n{{OLD_FILENAME}}\n\n到:\n\n{{NEW_FILENAME}}\n\n错误 {{ERROR}}
+无法 {{ACTION}}:\n\n{{OLD_FILENAME}}\n\n到:\n\n{{NEW_FILENAME}}\n\n错误 {{ERROR}}: {{MESSAGE}}
+无法 {{ACTION}}:\n\n{{FILENAME}}\n\n错误 {{ERROR}}: {{MESSAGE}}
+无法 {{ACTION}}:\n\n{{FILENAME}}\n\n错误 {{ERROR}}
+无法 {{ACTION}}\n\n错误 {{ERROR}}: {{MESSAGE}}
+复制
+移动
+重命名
+删除
+永久删除
+文件操作错误: {{ERROR}}
+{{STEM}} ({{NUMBER}}){{EXTENSION}}
+忽略
+结果将被忽略。\n双击以禁用结果忽略。\n按住 Alt 双击以编辑结果忽略。
+临时忽略
+结果将被临时忽略。\n双击以清除临时忽略结果。
+重复
+唯一
+去重
+!去重
+已暂停
+已停止
+{{ACTION}}:
+正在索引属性
+正在索引属性 (已暂停)
+正在索引
+正在搜索内容
+正在搜索属性
+正在搜索属性
+正在排序
+正在读取文件扩展信息
+正在等待 Everything 服务...
+缩放: {{PERCENT}}%
+正在建立对象列表...
+索引已取消。
+取消索引
+暂停属性索引
+恢复属性索引
+取消内容搜索
+取消属性搜索
+取消属性搜索
+取消排序
+取消读取文件扩展信息
+取消重扫描
+{{ACTION}}: {{PERCENT}}%
+{{ACTION}}: {{PERCENT}}%\n{{DETAIL}}
+根目录
+   |   
+{{KEY}}: {{VALUE}}
+{{STATUS}} ({{JUMP_TO_LABEL}}: {{JUMP_TO_TEXT}})
+{{DB_STATUS}} {{STATUS}}
+列表全部标签页
+打开新的标签页
+关闭标签页
+关闭多个标签页(&M)
+关闭左侧标签页(&L)
+关闭右侧标签页(&R)
+关闭其他标签页(&O)
+新标签页
+{{COMMAND}} ({{KEY}})
+编辑表格
+添加对象(&D)...
+创建新对象。
+编辑(&E)...
+编辑选定对象。
+移除(&V)
+移除选定对象。
+导入(&I)...
+从文本文件导入对象。
+导出(&X)...
+导出对象到文本文件。
+移除全部(&A)
+移除全部对象。
+导入表格
+导出表格
+剪切(&T)
+复制(&C)
+粘贴(&P)
+新建对象
+编辑对象
+重试(&R)
+跳过(&S)
+跳过全部(&A)
+是(&Y)
+否(&N)
+等待(&W)
+中止(&T)
+转到上一个搜索
+转到下一个搜索
+下一步(&N)
+返回(&B)
+选择显示语言
+版权声明
+同意(&A)
+安装位置
+安装选项
+安装选项
+安装(&I)
+完成(&F)
+正在安装
+安装完成
+卸载(&I)
+卸载
+正在卸载
+卸载完成
+选择设置操作
+导出设置
+导出(&E)
+导出完成
+导入设置
+导入(&I)
+导入完成
+重置设置
+重置(&R)
+重置完成
+是否确认？\n\n当前设置将被丢弃。
+添加(&A)
+添加插件
+Everything {{VERSION}} 安装向导
+Everything {{VERSION}} 导入导出设置
+无法添加插件\n\n错误 {{ERROR}}
+无法运行添加命令:\n\n{{COMMAND}}\n\n错误 {{ERROR}}
+语言:
+版权声明:
+安装目录(&F):
+浏览(&R)...
+安装需要至少 {{SIZE_IN_MB}} MB 的硬盘空间。
+设置与数据位置
+%&APPDATA%\\Everything
+安装目录(&I)
+请优先确认 Everything 拥有写入安装目录的权限。
+{{NAME}} (推荐)
+NTFS 索引
+安装 Everything 服务(&S)
+以服务形式索引与监测 NTFS 卷，主程序保持以标准用户运行。
+以管理员身份运行索引进程(&X)
+以管理员身份运行额外进程以索引与监测 NTFS 卷。
+以管理员身份运行(&R)
+手动配置(&M)
+可以通过 工具 -> 选项 -> NTFS 来手动配置 NTFS 索引。
+自动索引 NTFS 卷(&N)
+自动索引 FAT 卷(&V)
+开机自启动 "Everything"。
+添加 "使用 Everything 搜索..." 到文件夹上下文菜单。
+创建开始菜单快捷方式。
+创建桌面快捷方式。
+在任务栏创建快速启动栏快捷方式。
+通过 es: URL 打开 "Everything"。
+关联 EFU 文件 (Everything 文件列表) 到 "Everything"。
+正在运行安装脚本(&S):
+已成功安装 Everything。
+打开 Everything(&R)
+Everything 卸载目录(&F):
+正在运行卸载脚本(&S):
+已成功卸载 Everything。
+导出设置(&E)
+导入设置(&I)
+重置设置(&R)
+搜索历史、运行历史、筛选器以及书签不包含在设置中。
+浏览(&R)...
+导出文件(&F):
+Everything 已成功导出设置。
+浏览(&R)...
+导入文件(&F):
+Everything 已成功导入设置。
+重启 Everything(&R)
+Everything 将会重置设置到默认值
+Everything 已重置设置
+名称:
+描述:
+作者:
+版本:
+链接:
+重启 Everything(&R)
+{{NAME}} ({{FILENAME}})
+安装向导
+卸载向导
+无法运行管理员命令。\n\n错误 {{ERROR}}
+无法运行用户命令。\n\n错误 {{ERROR}}
+选择 Everything 安装目录
+导入导出设置
+设置插件
+无法读取:\n\n{{FILENAME}}\n\n错误 {{ERROR}}
+KiB
+MiB
+GiB
+TiB
+PiB
+kB
+MB
+GB
+TB
+PB
+无法连接到网络索引。错误 {{ERROR}}
+无法解析网络索引主机。错误 {{ERROR}}
+无效用户名或密码。
+到达结果顶部，继续从底部开始。
+到达结果底部，继续从顶部开始。
+未找到选定对象。
+选择文件列表
+选择文本文件
+是否重载配置文件？
+{{FILENAME}}\n\n当前 Everything 配置文件在 Everything 外被修改。\n是否重载此修改的配置文件？\n\nEverything 将重启以重载此修改的配置文件。
+是否删除全部最近文件列表历史？\n\n此操作无法恢复。
+{{TITLE}} (其余 1 个标签页)
+{{TITLE}} (其余 {{NUMBER}} 个标签页)
+{{NAME}} ({{CANONICAL_NAME}})
+正在迁移...
+正在加载 .metadata.efu...
+正在加载结果忽略...
+Everything 数据库损坏。点击"确定"以退出。重启 Everything 以重建数据库。错误 {{MESSAGE}}
+正在连接 {{HOST}}...
+正在建立索引列表...
+正在建立文件夹结构...
+是否终止当前 Everything 实例？
+Everything 正在关闭。\n此过程仍需一点时间。
+等待 Everything.exe 关闭时超时。
+无法分配 {{SIZE}} 字节
+子文件夹和文件
+仅导出选区
+{{LABEL}} ({{PATH}})
+{{NAME}} ({{PATH}})
+为 Everything 搜索客户端提供 NTFS 索引和 USN 日志服务。
+{{FILE}}({{LINE}}): {{FUNCTION}}(): 严重错误: {{MESSAGE}}
+{{KEY}} ({{USE_IN}})
+...
+INI 文件
+https://www.voidtools.com/everything/beta-update.ini
+{{TITLE}} [管理员模式]
+{{TITLE}} [只读模式]
+{{TITLE}} [安全模式]
+$s?{$s - }$a?{$a - }$d?{$d - }$f?{$f - }$t$i?{ ($i)}
+启用 Everything 服务器
+启用或禁用 Everything 服务器。
+绑定到接口(&B):
+在指定的, 以分号分隔的接口列表中监听新的连接。\n留空表示监听所有接口。
+端口(&T):
+Everything 服务器端口
+用户账户(&U):
+用户账户列表。\n用户需要登录客户端。
+添加(&D)...
+新建特定访问权限的用户账户。
+移除(&R)
+移除选定用户账户。
+选定用户账户设置
+密码(&P):
+设置选定用户账户密码。
+仅包含(&I):
+包含路径和映射列表。\n留空则包含所有文件夹。
+添加文件夹(&F)...
+创建新的包含路径和映射。
+编辑(&E)...
+编辑选定包含路径。
+移除(&V)
+移除选定包含路径。
+启用索引日志？
+需要启用索引日志以保证客户端日志更新。
+增加索引日志大小到 {{SIZE_IN_MB}} MB？
+建议索引日志大小至少 {{SIZE_IN_MB}} MB。
+是否禁用自动包含新增卷？
+禁用自动包含新增卷以防止客户端非法访问新增卷。
+无法启动 Everything 服务器
+(空)
+{{PATH}} ({{MOUNT}})
+未授权
+授权给: {{NAME}}
+授权有效期: {{DATE}}
+授权失效期: {{DATE}}
+注册...
+输入授权信息。
+变更...
+续期...
+添加用户
+编辑用户
+用户名:
+用户名。\n可以留空。
+添加仅包含列表
+编辑仅包含列表
+路径(&P):
+包含的本地索引路径。\n例如: D:\\Media
+映射到(&M):
+映射本地路径到新的远程路径。\n例如: \\\\Server\\Media\n留空表示不使用映射。
+Everything 服务器站点许可证注册
+组织(&O):
+输入公司、企业或非营利机构名称。
+密钥(&K):
+输入许可证密钥。
+购买站点许可证
+打开 voidtools 网站以购买 Everything 服务器站点许可证。
+显示开始菜单快捷方式。\n未勾选 = 未安装。\n已勾选 = 已安装。\n未确定 = 部分安装。
+显示桌面快捷方式。\n未勾选 = 未安装。\n已勾选 = 已安装。\n未确定 = 部分安装。
+{{NAME}} (未授权)
+自动包含固定的 NTFS 卷。
+自动包含固定的 FAT 卷。
+复制 Everything 1.5a 设置与数据
+当首次从 Everything 1.5a 升级时勾选。

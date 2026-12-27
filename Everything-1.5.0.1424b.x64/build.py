@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""Build Everything 1.5.0.1424b (x64) from the source in this folder.
+
+    python build.py                  Everything.exe and OpenEverything-1.5.0.1424b.x64.zip
+    python build.py --exe-only       only Everything.exe
+    python build.py --tests          also core.exe and modules.exe, used by tests/
+    python build.py --trust-plugins  test build that also loads plug-ins without the voidtools signature
+    python build.py --gen-imports    rebuild imports/ from the system DLLs (needs pefile)
+
+Everything it needs is in this folder; nothing is shared with the other packages.
+Needs a 64-bit GCC, ld, dlltool and windres (WinLibs / MinGW-w64) in PATH. The programs link
+neither libgcc nor the CRT.
+"""
+import argparse
+import os
+import shutil
+import subprocess
+import sys
+import zipfile
+from concurrent.futures import ThreadPoolExecutor
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(ROOT, 'src')
+RESOURCES = os.path.join(ROOT, 'resources')
+IMPORTS = os.path.join(ROOT, 'imports')
+TESTS = os.path.join(ROOT, 'tests')
+PACKAGE = 'OpenEverything-1.5.0.1424b.x64.zip'
+
+CFLAGS = ['-std=gnu11', '-O2', '-fno-ident', '-fno-asynchronous-unwind-tables', '-fno-stack-protector',
+          '-mno-stack-arg-probe', '-fno-builtin', '-fno-tree-loop-distribute-patterns', '-w']
+
+# System DLLs an import may come from, in lookup order.
+DLLS = ('msvcrt kernel32 user32 gdi32 comctl32 shell32 comdlg32 advapi32 ole32 oleaut32 '
+        'ws2_32 version shlwapi uxtheme').split()
+
+ZIP_DATE = (2026, 12, 21, 0, 0, 0)  # fixed, so that two builds of the same source give the same ZIP
+
+
+def run(*cmd, cwd=None):
+    p = subprocess.run(cmd, capture_output=True, text=True, errors='replace', cwd=cwd)
+    if p.returncode:
+        sys.exit('FAILED: ' + ' '.join(cmd[:6]) + ' ...\n' + (p.stderr or p.stdout)[-6000:])
+    return p.stdout
+
+
+def objdir(out, name):
+    d = os.path.join(out, name)
+    shutil.rmtree(d, ignore_errors=True)
+    os.makedirs(d)
+    return d
+
+
+def compile_c(files, obj, extra=()):
+    objs = [os.path.join(obj, os.path.basename(f)[:-2] + '.o') for f in files]
+    with ThreadPoolExecutor(6) as ex:
+        list(ex.map(lambda t: run('gcc', *CFLAGS, *extra, '-I', SRC, '-c', t[0], '-o', t[1]), zip(files, objs)))
+    return objs
+
+
+def import_libs(group, objs, obj, generate):
+    """One small import library per DLL, from the .def lists in imports/<group>."""
+    folder = os.path.join(IMPORTS, group)
+    if generate:
+        write_defs(objs, folder)
+    libs = []
+    for d in sorted(os.listdir(folder)):
+        lib = 'lib%s.a' % d[:-4]
+        # In the object folder and with a short prefix: dlltool puts the whole path in its temporary names.
+        run('dlltool', '-m', 'i386:x86-64', '-t', d[:-4], '-d', os.path.join(folder, d), '-l', lib, cwd=obj)
+        libs.append(os.path.join(obj, lib))
+    return libs
+
+
+def write_defs(objs, folder):
+    import pefile
+    undefined, defined = set(), set()
+    for o in objs:
+        for line in run('nm', '-g', o).splitlines():
+            p = line.split()
+            (undefined if p[-2] == 'U' else defined).add(p[-1])
+    missing = undefined - defined
+    os.makedirs(folder, exist_ok=True)
+    for d in DLLS:
+        pe = pefile.PE(os.path.join(os.environ['SystemRoot'], 'System32', d + '.dll'), fast_load=True)
+        pe.parse_data_directories([0])
+        exported = {e.name.decode() for e in pe.DIRECTORY_ENTRY_EXPORT.symbols if e.name}
+        found = []
+        for u in sorted(missing):
+            b = u[6:] if u.startswith('__imp_') else u
+            if b.split('@')[0] in exported:
+                found.append((u, b))
+        if found:
+            with open(os.path.join(folder, d + '.def'), 'w', newline='\n') as f:
+                f.write('LIBRARY %s.dll\nEXPORTS\n' % d + ''.join(sorted({b + '\n' for _, b in found})))
+            missing -= {u for u, _ in found}
+    missing -= {'___ImageBase', '__image_base__', '___image_base__'}
+    if missing:
+        sys.exit('no import found for: ' + ' '.join(sorted(missing)))
+
+
+def link(exe, objs, libs, subsystem, *opts):
+    run('ld', '-m', 'i386pep', '-e', 'entry', '--subsystem', subsystem, '--image-base', '0x140000000',
+        '--nxcompat', '--dynamicbase', *opts, '-o', exe, *objs, *libs, *libs)
+    return exe
+
+
+def windres(rc, res, *opts):
+    run('windres', '-F', 'pe-x86-64', *opts, '-i', rc, '-o', res)
+    return res
+
+
+def program(out, kind='app', extra=(), generate=False):
+    """kind: app (Everything.exe), core (core.exe) or modules (modules.exe)."""
+    obj = objdir(out, 'obj_' + kind)
+    names = [f for f in sorted(os.listdir(SRC)) if f.endswith('.c')]
+    extra = list(extra)
+    if kind == 'core':
+        names = [f for f in names if f in ('rt.c', 'bz2.c', 'db.c', 'regex.c', 'query.c', 'tab15.c')]
+    if kind == 'modules':
+        names.remove('main.c')
+        extra.append('-DTESTE_SERVICO')
+    files = [os.path.join(SRC, f) for f in names]
+    if kind == 'core':
+        files.append(os.path.join(TESTS, 'core_main.c'))
+    if kind == 'modules':
+        files += [os.path.join(TESTS, 'modules_main.c'), os.path.join(TESTS, 'modules_stub.c')]
+    objs = compile_c(files, obj, extra)
+    libs = import_libs(kind, objs, obj, generate)
+    if kind != 'core':
+        objs = objs + [windres(os.path.join(RESOURCES, 'app.rc'), os.path.join(obj, 'app.res.o'), '-I', RESOURCES)]
+    exe = os.path.join(out, {'app': 'Everything.exe'}.get(kind, kind + '.exe'))
+    # The header fields below repeat the ones of the original executable.
+    link(exe, objs, libs, 'windows' if kind == 'app' else 'console', '--disable-high-entropy-va',
+         '--no-insert-timestamp', '-s', '--major-os-version', '4', '--minor-os-version', '0',
+         '--major-subsystem-version', '5', '--minor-subsystem-version', '2', '--tsaware', '--stack', '4194304')
+    shutil.rmtree(obj, ignore_errors=True)
+    if kind == 'app':
+        shutil.copy(os.path.join(RESOURCES, 'Everything.lng'), out)
+    return exe
+
+
+def portable(out):
+    dest = os.path.join(out, PACKAGE)
+    with zipfile.ZipFile(dest, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        for name in ('Everything.exe', 'Everything.lng'):
+            info = zipfile.ZipInfo(name, ZIP_DATE)
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0x20
+            with open(os.path.join(out, name), 'rb') as f:
+                z.writestr(info, f.read())
+    return dest
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--exe-only', action='store_true', help='skip the package')
+    ap.add_argument('--tests', action='store_true', help='also build core.exe and modules.exe')
+    ap.add_argument('--trust-plugins', action='store_true',
+                    help='test build that also loads plug-ins without the voidtools signature')
+    ap.add_argument('--gen-imports', action='store_true', help='rebuild the import lists (needs pefile)')
+    ap.add_argument('--out', default=os.path.join(ROOT, 'build'), help='output folder (default: build)')
+    a = ap.parse_args()
+    out = os.path.abspath(a.out)
+    os.makedirs(out, exist_ok=True)
+    extra = ['-DPLUGINS_TRUST_ALL'] if a.trust_plugins else []
+    made = [program(out, 'app', extra, a.gen_imports)]
+    if a.tests:
+        made += [program(out, 'core', extra, a.gen_imports), program(out, 'modules', extra, a.gen_imports)]
+    if not a.exe_only:
+        made.append(portable(out))
+    for f in made:
+        print('%10d  %s' % (os.path.getsize(f), os.path.basename(f)))
+
+
+if __name__ == '__main__':
+    main()

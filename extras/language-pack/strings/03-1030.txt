@@ -1,0 +1,3777 @@
+1030	Dansk	0	1639
+Everything
+Version %s
+Copyright © 2026 voidtools
+David Carpenter
+OK
+Om %s
+Er du sikker på, at du vil sortere %d elementer?\nDataindsamling og sortering kan tage flere minutter.
+Bekræft sortering
+Kan ikke oprette USN Journal på bind \\\\.\\%c:
+Opret USN Journal
+Kan ikke slette USN Journal på partitionen \\\\.\\%c:
+Slet USN Journal
+Kan ikke åbne volumen \\\\.\\%c:
+Åbn USN Journal
+Ændringer er blevet foretaget på ETP/FTP-serveren\nVil du genstarte ETP/FTP-serveren?
+Genstart ETP/FTP-server?
+Indlæser database...
+Opdaterer database...
+Forespørger database...
+Kunne ikke indlæse oprettet database: %s
+Databasestien findes ikke
+Databasefilen findes ikke
+Kan ikke åbne databasefilen til læsning
+Kan ikke komprimere databasestrømmen
+Databasen er ikke en gyldig Everything-database
+Ikke-understøttet databaseversion %08x
+Kan ikke læse databasefilen
+Databasen er forældet
+Databasen er korrupt
+Sletter USN Journal...
+Opretter database...
+Forespørger USN Change Journal på %s (%c:)
+Opretter USN-ændringsjournal på %s (%c:)
+Scanner %s (%c:)
+Tildeler mappeindekser...
+Sorterer mappe FRN-indekser...
+Konverterer overordnede FRN'er for mapper til mappemarkører...
+Fjerner forældreløse mapper...
+Finder ekskluderede mapper...
+Genopbygger mappeindekser...
+Sorterer mappenavne...
+Indstiller forskydninger af mappenavn...
+Tildeler filindekser...
+Konverterer fil-FRN'er til mappemarkører...
+Fjerner forældreløse filer...
+Sorterer filnavne...
+Beregner afkodningsstørrelse...
+Gemmer på disk...
+Filliste ikke fundet
+Kunne ikke åbne fillisten
+Kunne ikke dekomprimere fillistekomprimeringsstrøm
+Kunne ikke åbne volumen \\\\.\\%c: til læsning
+Kunne ikke åbne %c:\\ til læsning
+Kunne ikke forespørge eller oprette USN Journal på \\\\.\\%c
+Kunne ikke hente volumenoplysninger på %c:\\
+Databaseplacering %s eksisterer ikke
+Kunne ikke oprette Everything.db.tmp i %s til skrivning
+Kunne ikke skrive til Everything.db.tmp i %s
+Kunne ikke komprimere databasen
+Kunne ikke erstatte Everything.db med Everything.db.tmp i %s
+Gemmer på disk...
+Sorterer...
+Opretter forbindelse til ETP-server...
+Starter Winsock...
+Opret forbindelse til ETP-server
+Kunne ikke oprette forbindelse til %s.\n%s
+Kunne ikke starte Winsock.
+Henter værtsnavn...
+Kunne ikke hente lokalt værtsnavn.
+Opretter socket...
+Kunne ikke oprette socket.
+Søger %s op...
+Kunne ikke søge vært.
+Værten blev ikke fundet.
+Forbindelse nægtet.
+Opretter forbindelse til %s...
+Kunne ikke oprette forbindelse.
+Forbundet til %s venter på svar...
+Forbindelse nulstillet af server.
+Anmoder om computernavn...
+Venter på svar...
+Anmodning om computernavn mislykkedes.
+Sender bruger...
+Ugyldigt brugernavn.
+Sender adgangskode...
+Ugyldig adgangskode.
+Sender forespørgsel...
+Forespørg på ETP-server
+Kunne ikke forespørge ETP-server %s.\n%s
+Opretter tråd...
+Søg efter opdateringer
+Kan ikke søge efter opdateringer: %s
+Kunne ikke oprette tråd.
+Sender versionsanmodning...
+Kunne ikke sende versionsanmodning.
+Kunne ikke modtage version.
+Seneste versionsinformation blev ikke fundet.
+Søg alt
+Søg
+Samlet størrelse
+Ledig plads
+Navn
+Sti
+Størrelse
+Ændret dato
+Uautoriseret
+Fejl
+Ikke fundet
+Ændringer er blevet foretaget på HTTP-serveren\nVil du genstarte HTTP-serveren?
+Genstart HTTP-server?
+Lokal disk
+Flytbar disk
+Tekstfiler
+Alle filer
+kB
+Nyt søgevindue
+Start HTTP-server
+Start ETP/FTP Server
+Opret forbindelse til ETP-server...
+Valgmuligheder...
+Afslut
+Fil
+Rediger
+Søg
+Værktøjer
+Hjælp
+Kopiér her
+Flyt hertil
+Opret genvej her
+Annullér
+1 objekt valgt
+%s objekter er valgt
+1 objekt
+%s objekter
+Hop til
+Nyt søgevindue
+Luk
+Klip
+Kopiér
+Indsæt
+Vælg Alle
+Inverter markering
+&Zoom
+Zoom & ind
+Zoom & ud
+&Nulstil
+Match &Case
+Match &hele ord
+Match &sti
+Aktivér &Regex
+Start &HTTP-server
+Start &ETP/FTP Server
+&Opret forbindelse til ETP-server...
+&Afbryd forbindelsen til ETP-serveren
+&Indstillinger...
+Everything & Hjælp
+Everything &websted
+Søg efter &opdateringer...
+&Om Everything...
+Ændret dato
+Oprettelsesdato
+Sidste tilgangsdato
+Egenskaber
+Kopiér &sti til udklipsholder
+Kopiér &fuldt navn til udklipsholder
+Udforsk stien
+Udforsk
+Åbn sti
+&Åbn
+Er du sikker på, at du vil åbne %d filer?
+Bekræft åbning
+Everything muligheder
+Annullér
+Anvend
+Generelt
+Gennemse
+NTFS
+ETP/FTP-server
+HTTP-server
+Ingen
+%s\n(%s som standard)
+Aktiveret
+Deaktiveret
+Tom
+&Sprog:
+Indstil sproget Everything skal bruge til at vise tekst.\nKræver genstart.
+Brugerstandard
+Søg efter &opdateringer ved opstart
+Giv mig besked, når opdateringer er tilgængelige fra %s.
+Kør i &baggrund
+Kører altid, deaktivering af dette vil afslutte Everything, når ingen vinduer er åbne.
+Start alt på system &start
+Kør automatisk "Everything", når du logger på Windows.\nSørg for, at Kør som administrator er deaktiveret, hvis Everything ikke kører ved systemstart.
+Vis kontekst og menupunkt i mappen Søg alt
+Tilføj "Søg alt..." til mappens kontekstmenuer.
+Startmenugenveje
+Vis genveje til startmenuen.
+D&skrivebordsgenvej
+Vis skrivebordsgenvej.
+&Genvej til hurtig start
+Vis genvej til hurtig start.
+Match &sti, når en søgeterm indeholder en sti-separator
+Søg i hele stier, når en søgeterm indeholder en omvendt skråstreg (\\).
+Opret et &nyt vindue, når du kører Everything
+Opret et nyt vindue eller vis et eksisterende vindue, når du kører Everything.
+Tillad flere &forekomster
+Tillad flere forekomster opretter en ny søgeproces, hver gang du kører Everything.
+&Aflæs database, når den er inaktiv
+Databasen indlæses kun, når nogen "Everything"-vinduer er åbne. Overvågning vil kun finde sted, når databasen er indlæst. Databasen opdateres, når den indlæses og kan tage et par sekunder.
+&Bekræft stor sortering
+Vis en bekræftelsesdialog før du udfører en stor sortering.
+Nyt vindue &Genvejstastmodifikator:
+Hotkey modifikatorkombination, Hotkeymodifikatoren kan være en kombination af følgende værdier.\nWindows-tast\nKontrol\nAlt\nShift
+Nyt vindues genvejstast &tast:
+Hotkey virtuel nøglekode.
+Inaktiv
+Lavest
+Under normal
+Normal
+Over det normale
+Høj
+Tidskritisk
+&Opdater skærm umiddelbart efter rulning
+Opdater skærmen efter rulning. Aktivering af dette kan reducere rulningsydelsen.
+Rul &vis automatisk
+Rul vinduet periodisk, når musen trækkes uden for det synlige område.
+Vis &værktøjstip
+Vis disse værktøjstip.
+Vis række & mouseover
+Fremhæver den række, markøren er over.
+Vis &fremhævede søgetermer
+Fremhæv søgetermer ved at gøre dem fede i resultaterne.
+Vis valgt element i status-&bar
+Vis detaljer for den valgte fil eller mappe i statuslinjen.
+Indlæs &ikonprioritet:
+Trådens prioritet for at indlæse ikoner.
+Maksimal ikoncache & størrelse:
+Maksimal størrelse af systemikonindekser til cache, i kilobytes. 0 = ubegrænset.
+Indlæs udvidet informationsprioritet:
+Trådens prioritet for at indlæse udvidet information.
+Maksimal filinfo cache & størrelse:
+Maksimal størrelse af filoplysninger til cache, i kilobytes. 0 = ubegrænset.
+Database &placering:
+Angiv placeringen af databasefilen.\nLad den være tom for at gemme databasefilen på standardplaceringen for lokale applikationsdata.\n
+Søg efter databaseplaceringen.
+&Lokale NTFS-volumener:
+Vælg en diskenhed for at ændre dens værdier.
+Aktiver &USN Journal
+Aktiver eller deaktiver USN-journalen (Update Sequence Number) på dette bind.
+Maksimal &størrelse:
+Maksimal størrelse af ændringsjournalen i kilobyte.
+Tildeling &delta:
+Størrelse på hukommelsesallokering, der tilføjes til slutningen og fjernes fra begyndelsen af ændringsjournalen i kilobytes.
+&Inkluder i databasen
+Inkluder denne diskenhed i Everything-databasen.
+&Overvåg ændringer
+Overvåg filnavnsændringer på denne diskenhed.
+Indstillinger for valgt lokal NTFS-diskenhed
+Indstillinger for %s
+Vælg en mappe, hvor du vil gemme databasen:
+Lyt på &port:
+Lyt efter nye forbindelser på den angivne port.
+Adgangsk&ode:
+ETP/FTP-serveradgangskode.\nTom = Adgangskode ignoreret.
+&ETP/FTP Server Firewall Host:
+ETP/FTP server firewall-vært.\nHvis dette er indstillet, og ETP/FTP-serveren går i passiv tilstand, vil den bruge host:port til at lytte efter dataforbindelser.\n(tom = aktiv)
+&ETP/FTP Server Firewall Port:
+ETP/FTP-serverfirewallport.\nIgnoreret, hvis ETP/FTP-serverdatavært ikke er indstillet.\n
+Aktiver &logning
+Log alle ETP/FTP-serverforbindelser, anmodninger og svar.
+Log &fil:
+Indstil filnavnet på ETP/FTP-serverens logfil.\nEmpty = Log til Logs\\ETP_Server_Log.txt på standardplaceringen for applikationsdata.
+Start ETP/FTP-server ved opstart
+Start ETP/FTP-server ved opstart af alt.\n
+Vælg ETP/FTP-serverens logfil.
+Maksimal størrelse af ETP-serverens logfil, i kilobytes. (0 = ubegrænset)
+Størrelse på hukommelsesallokering, der er fjernet fra begyndelsen af ETP/FTP-serverloggen, i kilobytes.\n
+Gem ETP/FTP-serverlogfil:
+Lyt på &port:
+Lyt efter nye forbindelser på den angivne port.
+&Brugernavn:
+Brugernavn til grundlæggende adgangsgodkendelse.\nTom = Brugernavn ignoreret.
+Adgangsk&ode:
+Grundlæggende adgangsgodkendelsesadgangskode.\nTom = Adgangskode ignoreret.
+Aktiver &logning
+Log alle HTTP-serveranmodninger og -svar.
+Log &fil:
+Indstil filnavnet på HTTP-serverens logfil.\nEmpty = Log til Logs\\HTTP_Server_Log.txt på standardplaceringen for applikationsdata.
+Start HTTP-server ved opstart
+Start HTTP-server ved opstart af Everything.
+Vælg HTTP-serverens logfil.
+Maksimal størrelse af HTTP-serverlogfilen, i kilobytes. (0 = ubegrænset)
+Størrelse på hukommelsesallokering, der er fjernet fra begyndelsen af HTTP-serverloggen, i kilobytes.
+Vælg HTTP-serverlogfilen
+Sprogændring
+Ændringer af sproget vil blive foretaget næste gang Everything startes.
+Everything version %d.%d.%d.%d er tilgængelig.\n\n%s\n\nVil du åbne downloadsiden nu?
+Version %d.%d.%d.%d er tilgængelig.\n\nVil du downloade den nu?
+Everything er opdateret!
+Indeholder kommandoer til at arbejde med Everything.
+Indeholder kommandoer til redigering af søgeresultater.
+Indeholder søgeskift.
+Indeholder værktøjskommandoer.
+Indeholder hjælpekommandoer.
+Se hjælpeemner.
+Vælger al tekst.
+Vælger alle elementer.
+Inverterer hvilke elementer der er valgt, og hvilke der ikke er.
+Fjerner den markerede tekst og kopierer den til udklipsholderen.
+Kopierer valgt tekst til udklipsholderen. Brug kommandoen Sæt ind for at placere den på en ny placering.
+Åbner et nyt søgevindue.
+Lukker dette vindue.
+Skifter søgningen til at matche store og små bogstaver eller ignorere store og små bogstaver.
+Skifter søgningen til kun at matche hele ord eller tillade, at der findes matches inde i ord.
+Skifter søgningen til at inkludere den fulde sti og filnavn eller kun filnavnet.
+Viser programoplysninger, versionsnummer og copyright.
+Fjerner de valgte elementer og kopierer dem til udklipsholderen.
+Kopierer valgte elementer til udklipsholderen. Brug kommandoen Sæt ind for at placere dem på en ny placering.
+Indsæt de elementer, du har kopieret eller klippet i den valgte placering.
+Opret genveje til de elementer, du har kopieret eller klippet til den valgte placering.
+Afbryder forbindelsen fra en tilsluttet ETP-server.
+Indsæt den tekst, du har kopieret eller klippet i den valgte placering.
+Rediger indstillinger.
+Starter en ETP/FTP-server, der tillader fjernbrugere at søge og få adgang til dine mapper og filer med en ETP/FTP-klient.
+Opretter forbindelse til en ETP-server, så du kan søge og få adgang til værtsmapper og filer.
+Starter en HTTP-server, der tillader fjernbrugere at søge og få adgang til dine mapper og filer med en webbrowser.
+Opretter forbindelse til Everything-webstedet og søger efter programopdateringer.
+Åbn webstedet Everything i din webbrowser.
+Aktivér regulære udtryk.
+Forøg skrifttype og ikonstørrelse.
+Reducer skrifttype og ikonstørrelse.
+Gendan skrifttypen og ikonstørrelsen til standard skrivebordsskrifttype og -ikonstørrelse.
+Åbner downloadsiden for sprogpakken
+&Vært:
+&Port:
+&Brugernavn:
+Adgangsk&ode:
+Brug FTP-links
+Ekskludér
+Stiliste
+Stiliste
+&Tjek medier
+Få adgang til dette diskenhedsmedie
+Vælg en mappe, der skal ekskluderes
+Fjern mappe
+Fjern den valgte sti fra ekskluderingslisten.
+Tilføj mappe
+Tilføj en mappe til ekskluderingslisten.
+Udvidelse
+Type
+&Tillad fildownload
+Tillad HTTP-klienter at downloade filer.
+&Tillad fildownload
+Tillad eksterne ETP/FTP-klienter at downloade filer.
+Finder ekskluderede filer...
+Genopbygger filindekser...
+&Eksportér...
+Klar
+&Brugernavn:
+ETP/FTP-serverbrugernavn.\nTom = Brugernavn ignoreret.
+!Skabt af\nDavid Carpenter\n\n!Bidragydere\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nSacher Collado Benitez (ScB)\nMateus Scherer Cardoso\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nde4dcod3\nDinoTechno\ndis1\nalyzeedus dwadeh\nÅke Engelbrektson\nshai horn\nReza Jelodar\njeiea\nJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nOdyssey\nozzii\nStefano Piccardi\nrexx\nJadran Rudec\nSam\nJulian Seward\nDenis Sjostrom\nHenry Spencer\nStamimail\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\nUniversity of Cambridge\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nDmitry Yerokhin\nCarl Yuan\nPoul Bundgaard\n\n\n\n\nTak for at bruge Everything!
+&Type
+&Værdi
+&Anvend til
+Inkludér
+Inkludér dette element i databasen.\nLad mig vælge hvilke mapper og filer der skal inkluderes.
+&Inkludér
+Inkludér dette element i databasen
+Ekskludér
+Ekskludér dette element fra databasen.\nInkluder alle filer og mapper undtagen de filer og mapper, jeg ekskluderer.
+&Ekskludér
+Ekskludér dette element fra databasen
+&Denne fil
+Filer og mapper
+Anvend på filer og mapper.
+Kun &filer
+Anvend kun på filer. (Standard)
+Kun mapper
+Anvend kun på mapper.
+Denne mappe, &undermapper og filer
+Anvend på denne mappe, undermapper og filer. (Standard)
+Kun denne mappe
+Anvend kun på denne mappe.
+Denne mappe og filerne kun i denne mappe
+Anvend kun på denne mappe og filer i denne mappe.
+Inkludér &skjulte filer og mapper
+Inkludér &skjulte filer og mapper i databasen.
+Inkludér &systemfiler og -mapper
+Inkludér &systemfiler og -mapper i databasen.
+&Aktivér ekskluderingsliste
+Aktivér ekskluderingslisten.
+Liste over regler, der definerer, hvilke filer eller mapper der er inkluderet eller udeladt i databasen.\nDu kan kun inkludere eller ekskludere filer eller mapper, der normalt ville blive vist i databasen.\nRegler anvendes i rækkefølge fra top til bund. n\nFor kun at inkludere de filer og mapper, jeg vælger, skal du indstille den første regel til en inkluderingstype.\n\nFor at inkludere alle filer og mapper undtagen de filer og mapper, jeg vælger, skal du indstille den første regel til en ekskluderingstype.\n n(Tom = Ingen filer eller mapper er udelukket)
+Tilføj mappe
+Inkludér eller ekskludér en mappe
+Tilføj fil
+Inkludér eller ekskludér en fil
+Tilføj filter
+Inkludér eller udelad et jokertegnfilter for filer eller mapper
+Flyt op
+Flyt ned
+Fjern
+Inkluder eller ekskluder mappe
+Inkluder eller ekskluder fil
+Inkluder eller ekskluder filter
+Mappe:
+Fil:
+Filter:
+&Kreditering
+Sekunder
+<i>Everything</i>
+<b>%s</b> resultat for <b>
+<b>%s</b> resultater for <b>
+resultater <b>%s</b> - <b>%s</b> af <b>%s</b> for <b>
+Søg efter en fil
+Søg efter en mappe
+Angiv en mappe.\nJokertegn kan bruges.
+Angiv en fil.\nJokertegn kan bruges.
+Angiv et jokertegn-filter.\n* matcher nul eller flere tegn.\n? matcher ét tegn.\nInkluder en sti-separator for at matche med hele stier
+&Skjul resultater, når søgningen er tom
+Vis kun resultater, når du indtaster en søgning.
+Ekskluder &skjulte filer og mapper
+Ekskluder skjulte filer og mapper fra databasen.\nDet kan være nødvendigt at genopbygge databasen, når en mappe vises.
+Ekskluder &systemfiler og -mapper
+Ekskluder systemfiler og mapper fra databasen.\nDet kan være nødvendigt at genopbygge databasen, når systemattributtet skal fjernes fra en mappe.
+Eksportér resultatliste
+Eksportér den aktuelle resultatliste til en fil.
+Everything hjælp
+Afinstaller Everything
+Kan ikke omdøbe databasen
+Omdøb database
+Åbn
+Åbn indeholdende mappe.
+Åbn i standard filbrowser.
+Åbn indeholdende mappe i standard filbrowser.
+Kopiér fulde sti og filnavn til udklipsholderen.
+Kopiér hele stien til udklipsholderen.
+Indeholder kommandoer til justering af skrifttype og ikonstørrelse.
+MB
+GB
+Fillister
+CASE
+HELE ORD
+STI
+REGEX
+%s af %s objekter er valgt
+1 af 1 objekter valgt
+Tastatur
+&Kommandoer:
+Liste over kommandoer
+Genveje til kommandoen %s
+Liste over tastaturgenveje for den valgte kommando.
+&Tilføj...
+Tilføj en tastaturgenvej til den valgte kommando.
+&Rediger...
+Rediger den valgte tastaturgenvej.
+Fjern&fjern
+Fjern den valgte tastaturgenvej
+&Gendan standarder
+Gendan alle indstillinger på denne side til deres standardtilstand.
+Tilføj tastaturgenvej
+Rediger tastaturgenvej
+&Brug genvej i:
+Angiv det påkrævede fokus.\nGlobal = ethvert fokus i vinduet Alt.
+Global
+Resultatliste
+Søgeredigering
+Redaktør
+Genvej &tast:
+Tryk på en ny tastaturgenvej.
+&Vis
+Indeholder kommandoer til at manipulere visningen.
+&Søgesyntaks
+Vis hjælp til søgesyntaks.
+Enkelt klik &bakke
+Åbn alt fra bakkeikonet med et enkelt klik.
+Vis bakke & ikon
+Vis eller skjul ikonet Everything i proceslinjens meddelelsesområde.
+Dobbelt anførselstegn kopi som sti
+Inkluder et startdobbelt anførselstegn og et efterfølgende dobbelt anførselstegn, når stien kopieres.
+Hurtig &ASCII-søgning
+Brug enkeltbyte-sammenligninger, når du søger efter ASCII-tekst.\nSagstilknytninger fra ikke-ASCII til ASCII vil blive ignoreret.\nDeaktiver dette for at rette uafhængig matchning af i og I med prik.\nAktiver hurtig ASCII-søgning for at forbedre søgeydelsen .
+&Luk vinduet ved udførelse
+Luk vinduet efter at have udført et resultat.
+Størrelse &format:
+Vis størrelser i bytes, kB eller MB afhængigt af størrelsen eller vis altid størrelser i bytes eller kB.
+Automatisk
+Bytes
+kB
+Åbn &sti med dobbeltklik i stikolonnen
+Åbn en sti i stikolonnen ved at dobbeltklikke.
+Kør i en separat tråd
+Vis automatisk søgehistorik-matches
+Sortér efter nyeste til ældste dato/klokkeslæt først
+Sortér efter største til mindste størrelse først
+Husk sidste &søgning
+Husk søgningen mellem Everything-sessioner.
+Inkluder automatisk nye &flytbare diskenheder
+Everything vil genopbygge databasen til at inkludere en ny flytbar diskenhed.
+Inkluder automatisk nye &faste bind
+Everything vil genopbygge databasen til at inkludere en ny fast diskenhed.
+Vis resultatet &tæller med udvalgsantallet
+Inkluder antallet af resultater, når du viser antallet af valgte elementer.
+Vælg søgning ved &museklik
+Vælg al tekst i søgeredigeringen, når den får fokus fra et museklik.
+Fokusér søgning på &aktiver
+Fokusér søgeredigeringen, når søgevinduet er aktiveret.
+&Udvælgelsesrektangel:
+Vis en alfa-blendet markeringsmaske eller en XOR-markeringsmaske.
+Brug systemstandard
+Gennemsigtig maske
+XOR maske
+&Gendan standarder
+Gendan alle indstillinger på denne side til deres standardtilstand.
+Forespørger USN Change Journal på %s (%s)
+Scanner %s (%s)
+Kan ikke oprette USN-journal på %s
+Kan ikke slette USN Journal på %s
+Opret et nyt &vindue fra proceslinjen
+Opret et nyt vindue eller vis et eksisterende vindue, når du åbner Everything fra proceslinjen.
+&Nyt vindue genvejstast:
+Tryk på en ny tastaturgenvej for at oprette et nyt søgevindue.\nTryk på Backspace for at rydde.
+&Vis vinduesgenvejstast:
+Tryk på en ny tastaturgenvej for at vise søgevinduet.\nHvis et søgevindue ikke eksisterer, oprettes et nyt vindue.\nTryk på Backspace for at rydde.
+&Fillister:
+Liste over fillister, der skal inkluderes i Everythings indeks.
+&Tilføj...
+Tilføj en filliste til listen.
+&Fjern
+Fjern den valgte filliste fra listen.
+Filliste & Editor
+Åbn Everythings fillisteeditor for at oprette nye fillister eller ændre eksisterende fillister.
+Vælg Everythings filliste
+CSV-filer
+EFU Everything filliste
+URL &protokol
+Åbn "Everything" fra ES: URL'er.
+&Udvid miljøvariabler
+Udvid miljøvariabler inden for % anførselstegn.
+&Vinduestørrelse
+Indeholder kommandoer til justering af vinduets størrelse.
+&Autotilpasning
+Juster automatisk kolonnebredder og vinduesstørrelse.
+&Lille
+Indstil vinduets størrelse til lille.
+&Mellem
+Indstil størrelsen på vinduet til medium.
+&Stor
+Indstil vinduets størrelse til stort.
+Match & Diakritik
+Skifter søgningen til at matche eller ignorere diakritiske tegn.
+DIACRITICS
+Skrifttyper og farver
+Indekser
+EFU fil &tilknytning
+Tilknyt "Everything"-fillister (EFU-filer) med "Everything"
+Åbn med
+Mapper
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+For mange db oprettelsesfejl
+Kunne ikke oprette %s
+Kunne ikke skrive til %s
+&Kommandolinjeindstillinger
+Vis hjælp til kommandolinjeindstillinger.
+Åbner filliste...
+Kunne ikke åbne fillisten %s
+Normal
+Fremhævet
+Aktuel sortering
+Aktuel sortering (fremhævet)
+Slip mål
+Slip mål (fremhævet)
+Valgt
+Valgt (fremhævet)
+Inaktiv valgt
+Inaktiv valgt (fremhævet)
+Mouseover
+Mouseover (fremhævet)
+Aktuel sortering af museover
+Aktuel sortering med musen (fremhævet)
+Alternativ række
+Alternativ række (fremhævet)
+Aktuel alternativ sorteringsrække
+Aktuel sorteringsalternativ række (fremhævet)
+&Skrifttype:
+Angiv skrifttypefamilienavnet, der skal bruges til resultatlisten.
+&Størrelse:
+Angiv størrelsen på resultatlistens skrifttype.
+(Standard)
+&Elementtilstande:
+Liste over elementtilstande
+Indstillinger for %s elementtilstand
+Forgrund &farve:
+&Baggrundsfarve:
+Skrifttype:
+Eksempel:
+Standard
+Brugerdefineret
+Fed
+AaBbCcXxYyZz
+&Gendan standarder
+Gendan alle indstillinger på denne side til deres standardtilstand.
+Brug standardforgrundsfarven for denne elementtilstand.
+Brug standardbaggrundsfarven for denne elementtilstand.
+Brug standardskrifttypen for denne elementtilstand.
+Brug den angivne forgrundsfarve til denne elementtilstand.
+Brug den angivne baggrundsfarve for denne elementtilstand.
+Brug den angivne skrifttypestil for denne elementtilstand.
+Angiv forgrundsfarven for denne elementtilstand.
+Angiv baggrundsfarven for denne elementtilstand.
+Angiv skrifttypestilen for denne elementtilstand.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+david@voidtools.com
+www.voidtools.com
+https://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+https://support.voidtools.com/everything/Search_syntax
+https://support.voidtools.com/everything/Command_line_options
+https://support.voidtools.com/everything/Search_commands
+Læs udvidede &oplysninger
+Læs filstørrelsen, ændringsdatoen, oprettelsesdatoen og attributterne for det aktuelle valg.
+Læser udvidede oplysninger...
+&Slet
+Sletter de valgte elementer.
+Omdøb
+Omdøber de valgte elementer.
+Egenskaber
+Viser egenskaberne for de valgte elementer.
+&Opdater
+Opdater alle udvidede oplysninger, ikon- og miniaturecache.
+Kan ikke åbne bind %s til læsning...
+Ekskluder f&ældre:
+&Medtag kun filer:
+U&ekskluder filer:
+Tilføj &mappe...
+Søg efter en mappe, der skal tilføjes til listen over ekskluderede mapper.
+Tilføj Fi&lter...
+Indtast et mappe-jokertegnfilter for at tilføje til listen over ekskluderede mapper.
+&Fjern
+Fjern det valgte element fra listen over ekskluderede mapper.
+Søg efter mappe
+Liste over mapper, der skal ekskluderes.\nTom = Ingen mapper ekskluderet.
+semikolonseparerede jokertegnfiltre for hvilke filer der skal inkluderes.\nTom = Inkluder alle filer.
+semikolonseparerede jokertegnfiltre for hvilke filer der skal ekskluderes.\nTom = Ingen filer ekskluderet.
+Tilføj jokertegnsfilter
+Rediger jokertegnfilter
+&Filter:
+Skriv et filter\n* = match nul eller flere tegn\n? = match et tegn\nInkludering af en omvendt skråstreg (\\) i dit filter vil matche hele stier.
+semikolonsepareret liste over mapper på denne diskenhed, der skal inkluderes.\nTom = Inkluder alle mapper.
+&Bogmærker
+Indeholder kommandoer til at arbejde med bogmærker.
+&Føj til bogmærker...
+Føjer den aktuelle søgning til dine bogmærker.
+&Organiser bogmærker...
+Åbner bogmærkeadministratoren.
+Nyt bogmærke
+Rediger bogmærke
+&Navn:
+Husk match &case:
+Match c&ase
+Husk match &hele ord:
+Match med hele ord
+Husk match &sti:
+Match sti&th
+Husk match &diakritiske tegn:
+Match d&iakritik
+Husk &regex:
+Rege&x
+Husk s&ort:
+%s (stigende)
+%s (faldende)
+&Søg:
+&Ny...
+&Rediger...
+&Slet
+Flyt &op
+&Flyt ned
+Organiser bogmærker
+&Importer...
+E&xporter...
+Importer bogmærkefil
+Eksporter bogmærkefil
+&Makro:
+&Tastaturgenvej:
+Navn på dette bogmærke
+Husk indstillingen for overensstemmelse mellem store og små bogstaver for dette bogmærke. Aktiver for at angive indstillingen for overensstemmelse mellem store og små bogstaver for dette bogmærke. Deaktiver for at bruge standardindstillingen for overensstemmelse mellem store og små bogstaver.
+Match eller ignorer store og små bogstaver, når dette bogmærke åbnes.
+Husk indstillingen for matchende hele ord for dette bogmærke. Aktiver for at angive indstillingen for matchende hele ord for dette bogmærke. Deaktiver for at bruge standardindstillingen for matchende hele ord.
+Match eller ignorer hele ord, når dette bogmærke åbnes.
+Husk indstillingen for matchstien for dette bogmærke. Aktiver for at angive matchstiindstillingen for dette bogmærke. Deaktiver for at bruge standardindstillingen for matchstien.
+Match eller ignorer stien, når dette bogmærke åbnes.
+Husk indstillingen for match diakritiske tegn for dette bogmærke. Aktiver for at angive indstillingen for match diakritiske tegn for dette bogmærke. Deaktiver for at bruge standardindstillingen for match diakritiske tegn.
+Match eller ignorer diakritiske tegn, når dette bogmærke åbnes.
+Husk regex-indstillingen for dette bogmærke. Aktiver for at angive regex-indstillingen for dette bogmærke. Deaktiver for at bruge standardregex-indstillingen.
+Aktiver eller deaktiver regulært udtryk, når dette bogmærke åbnes.
+Husk sorteringen for dette bogmærke. Aktiver dette for at sortere resultater efter åbning af bogmærket. Deaktiver for at bruge standardsorteringen.
+Sortér resultater efter denne kolonne, når dette bogmærke åbnes.
+Sæt søgningen til denne værdi, når dette bogmærke åbnes.
+Når du skriver denne sætning i søgeredigeringen efterfulgt af et kolon (:), erstattes sætningen af dette bogmærkes søgning.\nTom = Ingen makro.
+Tryk på en ny tastaturgenvej for dette bogmærke.\nTryk på Backspace for at rydde.
+Liste over bogmærker.\nTryk på F2 eller dobbeltklik for at redigere et eksisterende bogmærke.\nTryk på Slet for at slette et eksisterende bogmærke.
+Opret et nyt bogmærke.
+Rediger det valgte bogmærke.
+Slet det valgte bogmærke.
+Flyt det valgte bogmærke en position op.
+Flyt det valgte bogmærke en position ned.
+Importer bogmærker fra en CSV-fil (Comma Separated Values).
+Eksporter bogmærkerne til en CSV-fil (Comma Separated Values).
+Afslut
+Afslutter alt.
+Slet (permanent)
+Rediger
+Åbn markering og luk alt
+Åbn ny
+Åbn med
+Åbn med standard verbum
+Spil
+Forhåndsvisning
+Udskriv
+Udskriv til
+Kør som
+Fuld skærm
+Konsol
+Filliste & Editor...
+Åbn alt fillisteeditoren for at oprette eller ændre fillister.
+Vare op
+Vare nede
+Page Up
+Side ned
+Start af liste
+Slut på liste
+Forlængelse af liste op
+Forlængelse af liste ned
+Forlænget side op
+Forlænget side ned
+Start af liste forlænges
+Slut af liste forlænges
+Fokuser op
+Fokuser ned
+Fokuser side op
+Fokuser side ned
+Fokuser start af liste
+Fokuser slut af liste
+Fokus op forlænges
+Fokus ned forlænges
+Fokus side op forlænges
+Fokus side ned forlænges
+Fokus start af liste forlænges
+Fokus slut af listen forlænges
+Redigering af fokussøgning
+Fokusresultatliste
+Størrelse på &Alle kolonner til at passe
+Kontekstmenu
+Rul til venstre eller miniaturebillede til venstre
+Rul til højre eller miniaturebillede til højre
+Rul side til venstre eller miniaturefokus til venstre
+Rul side til højre eller miniaturefokus til højre
+Vælg fokus
+Skift fokusvalg
+Slet forrige ord
+Næste Everything vindue
+Forrige Everything vindue
+Sortér efter navn
+Sortér efter sti
+Sortér efter størrelse
+Sortér efter udvidelse
+Sortér efter type
+Sortér efter ændringsdato
+Sortér efter oprettelsesdato
+Sortér efter attributter
+Skift sti-kolonne
+Skift størrelseskolonne
+Skift udvidelseskolonne
+Skift type kolonne
+Skift dato ændret kolonne
+Skift dato oprettet kolonne
+Skift attributkolonne
+Medtag kun &:
+&Gennemse...
+&Gennemtving genopbygning
+Genopbyg databasen
+&Gendan standarder
+Gendan alle indstillinger på denne side til deres standardtilstand.
+&Download...
+UI
+8
+400
+0
+0
+MS Shell Dlg
+Editing File List Editor
+&Fil
+Indeholder kommandoer til at arbejde med fillisten.
+&Rediger
+Indeholder kommandoer til at manipulere fillisten.
+&Hjælp
+Indeholder kommandoer til hjælp.
+&Ny\tCtrl+N
+Opret en ny tom filliste.
+&Åbn...\tCtrl+O
+Åbn en eksisterende filliste.
+&Gem\tCtrl+S
+Gem den aktuelle filliste.
+Gem &som...
+Gem den aktuelle filliste til et bestemt filnavn.
+&Luk\tCtrl+W
+Luk fillisteeditoren.
+&Fjern\tSlet
+Fjern det aktuelle valg.
+Tilføj mappe...
+Tilføj en mappe inklusive undermapper og filer til fillisten.
+Tilføj fil(er)...
+Tilføj flere filer til fillisten.
+Læs udvidede &oplysninger\tCtrl+E
+Læs filstørrelsen, ændringsdatoen, oprettelsesdatoen og attributterne for det aktuelle valg.
+Vælg &Alle\tCtrl+A
+Vælg alle filer og mapper.
+&Hjælpeemner\tF1
+Vis hjælpeemner.
+&Om Everything Fillisteeditor\tCtrl+F1
+Om Everything Fillisteeditor.
+Gemmer...
+Fejl ved lagring af filliste.
+Unavngivet
+Fillisten i %s-filen er ændret.\n\nVil du gemme ændringerne?
+Åbner...
+Fejl ved åbning af filliste.
+Scanner...
+Vælg mappe, der skal tilføjes til fillisten.
+Vælg filer, der skal tilføjes til fillisten.
+Sorterer...
+Læser udvidede oplysninger...
+Filnavn
+Størrelse
+Udvidelse
+Type
+Dato ændret
+Dato oprettet
+Attributter
+&Åbn filliste...
+Åbn en eksisterende filliste.
+Luk filliste
+Luk en åben filliste.
+&Vis søgevindue
+&Gendan standarder
+Gendan alle indstillinger på denne side til deres standardtilstand.
+&Gendan standarder
+Gendan alle indstillinger på denne side til deres standardtilstand.
+Vælg ikke &udvidelse ved omdøbning
+Vælg ikke filnavnet, når du omdøber en fil, ellers er hele filnavnet valgt.
+Sorter &dato faldende først
+Sortér nyeste til ældste datoer først.
+Sorter &størrelse faldende først
+Sorter største til mindste størrelse først.
+Snap til skrivebordskanter på
+Alt-vinduets kanter klikker på skrivebordets kanter, når de flyttes eller tilpasses inden for det angivne område.\nBrug Shift-tasten til midlertidigt at skifte mellem denne indstilling, mens du flytter eller tilpasser søgevinduet.
+pixels
+Antallet af pixels før søgevinduet fastgøres til skrivebordskanten.
+Resultat &listefokus:
+Fastgør: Fokus kan ikke flyttes over det første element, eller lavere end det sidste element.\nGentag: Flytning af fokus over det første element vil ombrydes til det nederste element, flytning af fokus under det sidste element vil ombrydes til det øverste element.\nGentag med søgning: Flytning af fokus over det første element eller under det sidste element vil fokusere søgeredigeringen.
+Fastgør
+Gentag
+Gentag med søgning
+Tillad &bogstavelige operatorer
+Tillad, at OG, ELLER og IKKE bruges som operatorer.
+&Gendan standarder
+Gendan alle indstillinger på denne side til deres standardtilstand.
+&Dobbeltbuffer
+Brug en buffer uden for skærmen, når du gengiver resultatlisten for at undgå flimren.
+&Alternativ rækkefarve
+Vis forskellige baggrundsfarver for hver skiftende række.
+&Tilføj...
+Tilføj en mappe til listen.
+&Fjern
+Fjern den valgte mappe fra listen.
+Scan igen
+Scan den valgte mappe igen nu.
+Scan alle mapper igen
+Scan alle mapper igen nu.
+&Mapper:
+Liste over mapper, der skal inkluderes i Everything-indekset.
+Forsøg på at &overvåge ændringer
+Forsøg at overvåge ændringer foretaget i denne mappe.\nFlere ændringer, der sker inden for en kort tidsramme kan forblive uopdagede.
+Scan igen jævnligt
+Scan denne mappe igen med jævne mellemrum med et bestemt tidsinterval.
+Skemalagt scan
+Scan denne mappe igen på et bestemt tidspunkt på en bestemt dag.
+på
+Angiv tidspunktet på dagen for at genscanne.
+Hver dag
+Hver søndag
+Hver mandag
+Hver tirsdag
+Hver onsdag
+Hver torsdag
+Hver fredag
+Hver lørdag
+Angiv dagen for genscanning.
+Angiv værdien for genscanningsinterval.
+Minutter
+Timer
+Angiv betydningen af tidsværdien for genscanningsintervallet i minutter eller timer.
+Scan aldrig igen
+Scan aldrig denne mappe igen, klik Genscan nu for at scanne igen manuelt.
+Indstillinger for %s
+Indstillinger for valgt mappe
+Vælg mappe
+Everything Filliste
+Eksporterer...
+Indlæser %s...
+Scanner %s...
+Tillad gruppering af runde og parentes
+Tillad venstre parentes '(' og højre parentes ')' for gruppering.
+Tilpasset verbum 1
+Tilpasset verbum 2
+Tilpasset verbum 3
+Tilpasset verbum 4
+Tilpasset verbum 5
+Tilpasset verbum 6
+Tilpasset verbum 7
+Tilpasset verbum 8
+Tilpasset verbum 9
+Tilpasset verbum 10
+Tilpasset verbum 11
+Tilpasset verbum 12
+Opret &genvej
+Opretter genveje til de valgte elementer.
+&Regex-syntaks
+Vis hjælp til regex-syntaks.
+Regex-syntaks - Everything
+\r\nRegex-syntaks:\r\n\r\na|b\tMatcher a eller b\r\ngr(a|e)y\t Matcher gray eller grey\r\n.\tMatcher ethvert enkelt tegn\r\n[abc]\tMatcher et enkelt tegn a, b eller c\r\n[^abc]\tMatcher ethvert enkelt tegn undtagen a, b eller c\r\n[a-z]\tMatcher et enkelt tegn i området a til z\r\n[a-zA-Z]\tMatcher et enkelt tegn i området a til z eller A til Z\r\n^\t Matcher starten af filnavnet\r\n$\t Matcher slutningen af filnavnet\r\n( )\tDefinerer et markeret underudtryk\r\n\\n\t Matcher, hvad det n'te markerede underudtryk matchede, hvor n er et ciffer fra 1 til 9\r\n\\b\tMatch ordgrænser\r\n*\tMatcher det foregående element nul eller flere gange\r\n?\tMatcher det foregående element nul eller en gange\r\n+\tMatcher det foregående element en eller flere gange\r\n*?\tmatcher dovent det foregående element nul eller flere gange\r\n+?\tmatcher dovent det foregående element en eller flere gange\r\n{x}\tMatcher det foregående element x gange\r\n{x,}\tMatcher det foregående element x eller flere gange\r\n{x,y}\tMatcher det foregående element mellem x og y gange\r\n\\\tESC specialtegn\r\n
+Søgesyntaks - Everything
+\r\nOperatører:\r\n\tspace\tAND\r\n\t|\tELLER\r\n\t!\tIKKE\r\n\t< >\tGruppering\r\n\t" "\tSøg efter en nøjagtig sætning.\r\n\r\nJokertegn:\r\n\t*\tMatcher nul eller flere tegn.\r\n\t?\tMatcher ét tegn.\r\n\r\nMakroer:\r\n\tquot:\tBordstaveligt dobbelt anførselstegn (")\r\n\tapos:\t Bogstavelig apostrof (')\r\n\tamp:\tLiteralt og-tegn (&)\r\n\tlt:\tLiteral mindre end (<)\r\n\tgt:\tLiteral større end (>)\r\n\t#<n>:\tLiteralt unicode-tegn <n> i decimal.\r\n\t#x<n>:\tLiteralt unicode-tegn <n> i hexadecimal.\r\n\taudio:\tSøg efter lydfiler.\r\n\tzip:\tSøg efter komprimerede filer.\r\n\tdoc:\tSøg efter dokumentfiler.\r\n\texe:\tSøg efter eksekverbare filer.\r\n\tpic:\tSøg efter billedfiler.\r\n\tvideo:\tSøg efter videofiler.\r\n\r\nModifiers:\r\n\tascii:\tAktiver hurtig ASCII-case sammenligning.\r\n\tcase:\tMatch case.\r\n\tdiacritics:\tMatch diakritiske tegn.\r\n\tfil:\tMatch kun filer.\r\n\tmappe:\tMatch kun mapper.\r\n\tnoascii:\tDeaktiver hurtig ASCII-case sammenligning.\r\n\tnocase:\tSkal ikke matche store og små bogstaver.\r\n\tnodiakritiske tegn:\tSkal ikke matche diakritiske tegn.\r\n\tnofileonly:\tTillad ikke kun filer.\r\n\tnofolderonly:\tTillad ikke kun mapper.\r\n\tnopath:\tSidder ikke med stien.\r\n\tnoregex:\tDeaktiver regex.\r\n\tnowfn:\tSamler ikke hele filnavnet.\r\n\tnowholefilename:\tSamler ikke hele filnavnet.\r\n\tnowholeword:\tSkal ikke kun matche hele ord.\r\n\tnowildcards:\tDeaktiver jokertegn.\r\n\tnoww:\tSkal ikke kun matche hele ord.\r\n\tsti:\tMatch sti og filnavn.\r\n\tregex:\tAktiver regulært udtryk.\r\n\tutf8:\tDeaktiver hurtig ASCII-tilfældesammenligning.\r\n\twfn:\tMatch hele filnavnet.\r\n\twholefilename:\tMatch hele filnavnet.\r\n\twholeword:\tMatch kun hele ord.\r\n\twildcards:\tAktiver jokertegn.\r\n\tww:\tMatch kun hele ord.\r\n\r\nFunktioner:\r\n\talbum:<tekst>\tSøg medie efter albummetadata.\r\n\tansicontent:<tekst>\tSøg efter tekst i ANSI-filindhold.\r\n\tartist:<tekst>\tSøg medie efter kunstnerens metadata.\r\n\tattrib:<attributes>\tSøg efter filer og mapper med de angivne filattributter.\r\n\tattribdupe:\tFind filer og mapper med de samme attributter.\r\n\tattributes:<attributes>\tSøg efter filer og mapper med de angivne filattributter.\r\n\tbitdepth:<bitdepth>\tFind billeder med de angivne bits pr. pixel.\r\n\tchild:<filnavn>\tSøg efter mapper, der indeholder et underordnet med et matchende filnavn.\r\n\tchildcount:<count>\tSøg efter mapper, der indeholder det angivne antal undermapper og filer.\r\n\tchildfilecount:<count>\tSøg efter mapper, der indeholder det angivne antal filer.\r\n\tchildfoldercount:<n>\tSøg efter mapper, der indeholder det angivne antal undermapper.\r\n\tcomment:<tekst>\tSøg medie efter kommentarmetadata.\r\n\tindhold:<tekst>\tSøg efter tekst i filindhold.\r\n\tcount:<max>\tBegræns antallet af resultater til maks.\r\n\tdateaccessed:<dato>\tSøg efter filer og mapper med den angivne dato for adgang.\r\n\tdatecreated:<dato>\tSøg efter filer og mapper med den angivne oprettelsesdato.\r\n\tdatemodified:<dato>\tSøg efter filer og mapper med den angivne ændringsdato.\r\n\tdaterun:<dato>\tSøg efter filer og mapper med den angivne datokørsel.\r\n\tda:<dato>\tSøg efter filer og mapper med den angivne dato for adgang.\r\n\tdadupe:\tFind filer og mapper med samme adgangsdato.\r\n\tdc:<dato>\tSøg efter filer og mapper med den angivne oprettelsesdato.\r\n\tdcdupe:\tFind filer og mapper med samme oprettelsesdato.\r\n\tdimensions:<w>X<h>\tFind billeder med den angivne bredde og højde.\r\n\tdm:<dato>\tSøg efter filer og mapper med den angivne ændringsdato.\r\n\tdmdupe:\tFind filer og mapper med samme ændringsdato.\r\n\tdr:<dato>\tSøg efter filer og mapper med den angivne kørselsdato.\r\n\tdupe:\tSøg efter duplikerede filnavne.\r\n\tempty:\tSøg efter tomme mapper.\r\n\tendwith:<tekst>\tFilnavne (inklusive udvidelse), der slutter med tekst.\r\n\text:<ext1;ext2;...>\tSøg efter filer med en matchende udvidelse i den angivne semikolonseparerede udvidelsesliste.\r\n\tfilelist:<fn1|fn2|...>\tSøg efter en liste over filnavne i den angivne pipe (|) separerede filliste.\r\n\tfilelistfilename:<navn>\tSøg efter filer og mapper, der tilhører fillisten filnavn.\r\n\tfrn:<frn>\tSøg efter filer og mapper med det angivne filreferencenummer.\r\n\tfsi:<indeks>\tSøg efter filer og mapper i det angivne nul-baserede interne filsystemindeks.\r\n\tgenre:<tekst>\tSøg medier efter genre-metadata.\r\n\theight:<height>\tFind billeder med den angivne højde i pixels.\r\n\tinfolder:<sti>\tSøg efter filer og mapper i den angivne sti, undtagen undermapper.\r\n\tlen:<længde>\tSøg efter filer og mapper, der matcher den angivne filnavnlængde.\r\n\tnamepartdupe:\tSøg efter filer og mapper med samme navnedel.\r\n\torientation:<type>\tSøg efter billeder med den angivne orientering (liggende eller stående).\r\n\tparent:<sti>\tSøg efter filer og mapper i den angivne sti, undtagen undermapper.\r\n\tparents:<count>\tSøg efter filer og mapper med det angivne antal overordnede mapper.\r\n\trc:<dato>\tSøg efter filer og mapper med den angivne dato for nyligt ændret.\r\n\trecentchange:<dato>\tSøg efter filer og mapper med den angivne dato for nyligt ændret.\r\n\root:\tSøg efter filer og mapper uden overordnede mapper.\r\n\truncount:<count>\tSøg efter filer og mapper med det angivne antal kørsler.\r\n\tshell:<navn>\tSøg efter et kendt shell-mappenavn, inklusive undermapper og filer.\r\n\tsize:<størrelse>\tSøg efter filer med den angivne størrelse i bytes.\r\n\tsizedupe:\tSøg efter duplikerede størrelser.\r\n\tstartmed:<tekst>\tSøg efter filnavne, der begynder med tekst.\r\n\ttitle:<tekst>\tSøg medie efter titelmetadata.\r\n\tspor:<nummer>\tFind mediefiler med det angivne spornummer.\r\n\ttype:<type>\tSøg efter filer og mapper med den angivne type.\r\n\tutf16content:<tekst>\tSøg efter tekst i UTF-16-filindhold.\r\n\tutf16becontent:<tekst>\tSøg efter tekst i UTF-16 Big Endian-filindhold.\r\n\tutf8content:<tekst>\tSøg efter tekst i UTF-8-filindhold.\r\n\twidth:<width>\tFind billeder med den angivne bredde i pixels.\r\n\r\nFunktionssyntaks:\r\n\tfunktion:værdi\tLige med værdi.\r\n\tfunktion:<=værdi\tMindre end eller lig med værdi.\r\n\tfunktion:<værdi\tMindre end værdi.\r\n\tfunction:=værdi\tSvar med værdi.\r\n\tfunction:>værdi\tStørre end værdi.\r\n\tfunction:>=værdi\tStørre end eller lig med værdi.\r\n\tfunction:start..end\tEr i intervallet af værdier fra start til slut\r\nStørrelsessyntaks:\r\n\tsize[kb|mb|gb]\r\n\r\nStørrelseskonstanter:\r\n\tempty\r\n\ttiny\t0 KB < size <= 10 KB\r\n\tsmall\t10 KB < size <= 100 KB\r\n\tmedium\t100 KB < size <= 1 MB\r\n\tlarge\t1 MB < size <= 16 MB\r\n\thuge\t16 MB < size <= 128 MB\r\n\tgigantic\tsize > 128 MB\r\n\tunknown\r\n\r\nDatosyntaks:\r\n\tyear\r\n\tmonth/year or year/month depending on locale settings\r\n\tday/month/year, month/day/year or year/month/day depending on locale settings\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMM[DD[Thh[mm[ss[.sss]]]]]\r\n\r\nDatokonstanter:\r\n\ttoday\r\n\tyesterday\r\n\ttomorrow\r\n\t<last|past|prev|current|this|coming|next><year|month|week>\r\n\t<last|past|prev|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tunknown\r\n\r\nEgenskabskonstanter:\r\n\tA\tArchive\r\n\tC\tCompressed\r\n\tD\tDirectory\r\n\tE\tEncrypted\r\n\tH\tHidden\r\n\tI\tNot content indexed\r\n\tL\tReparse point\r\n\tN\tNormal\r\n\tO\tOffline\r\n\tP\tSparse file\r\n\tR\tRead only\r\n\tS\tSystem\r\n\tT\tTemporary\r\n\tV\tDevice
+Kommandolinjemuligheder - Everything
+\r\nEverything.exe [filename] [-options]\r\n\r\nfilename\tOpen the specified file list.\r\n\r\n-?\tShow this help.\r\n-admin\tRun "Everything" as Administrator.\r\n-admin-server-share-links\tUse \\\\Server\\C$ links for ETP connections.\r\n-app-data\tStore data in application data.\r\n-bookmark <name>\tOpen a bookmark.\r\n-case\tEnable case matching.\r\n-choose-language\tShow the language selection page.\r\n-choose-volumes\tDo not automatically index volumes.\r\n-close\tClose the current search window.\r\n-config <filename>\tThe filename of the ini file.\r\n-connect <user:pass@host:port>\tConnect to an ETP server.\r\n-console\tShow the debugging console.\r\n-copyto <filename1> <...>\tShow the multi-file renamer with the specified filenames.\r\n-create-file-list <filename> <path>\tCreate a file list of a path.\r\n-create-file-list-exclude-files <list>\texclude the semicolon delimited wildcard filter for files.\r\n-create-file-list-exclude-folders <list>\texclude the semicolon delimited wildcard filter for folders.\r\n-create-file-list-include-only-files <list>\tinclude only the semicolon delimited wildcard filter for files.\r\n-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\r\n-db <filename>\tThe filename of the database.\r\n-debug\tShow the debugging console.\r\n-debug-log\tLog debugging information to disk\r\n-delete-usn-journal <volume>\tDelete a USN Journal.\r\n-details\tShow results in detail view.\r\n-diacritics\tEnable diacritics matching.\r\n-disable-run-as-admin\tDisable run as administrator.\r\n-disable-update-notification\tDisable update notification on startup.\r\n-drive-links\tUse C: links for ETP connections.\r\n-edit <filename>\tOpen a file list with the file list editor.\r\n-enable-run-as-admin\tEnable run as administrator.\r\n-enable-update-notification\tEnable update notification on startup.\r\n-exit\tExit "Everything".\r\n-first-instance\tOnly run if this is the first instance of "Everything".\r\n-filelist <filename>\tOpen a file list.\r\n-filename <filename>\tSearch for a file or folder by filename.\r\n-filter <name>\tSelect a search filter.\r\n-focus-bottom-result\tFocus the bottom result.\r\n-focus-last-run-result\tFocus the last run result.\r\n-focus-most-run-result\tFocus the most run result.\r\n-focus-results\tFocus the result list.\r\n-focus-top-result\tFocus the top result.\r\n-ftp-links\tUse ftp://host/C: links for ETP connections.\r\n-fullscreen\tShow the search window fullscreen.\r\n-h\tShow this help.\r\n-help\tShow this help.\r\n-home\tOpen the home search.\r\n-install <location>\tInstall "Everything" to a new location.\r\n-install-client-service\tInstall the "Everything" client as a service.\r\n-install-config <filename>\tInstall the specified ini file.\r\n-install-desktop-shortcut\tInstall desktop shortcut.\r\n-install-efu-association\tInstall EFU file association.\r\n-install-folder-context-menu\tInstall folder context menus.\r\n-install-quick-launch-shortcut\tInstall Quick Launch shortcut.\r\n-install-run-on-system-startup\tInstall "Everything" from the system startup.\r\n-install-service\tInstall and start the "Everything" service.\r\n-install-service-pipe-name <name>\tUse the specified name for the "Everything" service pipe name.\r\n-install-service-security-descriptor\tSpecify the pipe security descriptor.\r\n-install-start-menu-shortcuts\tInstall "Everything" shortcuts from the Start menu.\r\n-install-url-protocol\tInstall URL Protocol.\r\n-instance <name>\tThe name of the "Everything" instance.\r\n-l\tLoad the local database.\r\n-language <langID>\tSet the language to the specified language ID.\r\n-load-delay <milliseconds>\tThe delay in milliseconds before loading the database.\r\n-local\tLoad the local database.\r\n-matchpath\tEnable full path matching.\r\n-maximized\tMaximize the search window.\r\n-minimized\tMinimize the search window.\r\n-moveto <filename1> <...>\tShow the multi-file renamer with the specified filenames.\r\n-name-part <filename>\tSearch for the name part of a filename.\r\n-newwindow\tCreate a new search window.\r\n-noapp-data\tStore data in executable location.\r\n-nocase\tDisable case matching.\r\n-nodb\tDo not save to or load from the "Everything" database file.\r\n-nodiacritics\tDisable diacritics matching.\r\n-nofullscreen\tShow the search window in a window.\r\n-nomatchpath\tDisable full path matching.\r\n-nomaximized\tUnmaximize the search window.\r\n-nominimized\tUnminimize the search window.\r\n-nonewwindow\tShow an existing search window.\r\n-noontop\tDisable always ontop.\r\n-noregex\tDisable Regex.\r\n-noverbose\tDisplay only basic debug messages.\r\n-nowholeword\tDisable match whole word.\r\n-noww\tDisable match whole word.\r\n-ontop\tEnable always ontop.\r\n-p <path>\tSearch for a path.\r\n-parent <path>\tSearch for files and folders in the specified folder.\r\n-parentpath <path>\tSearch for the parent of a path.\r\n-path <path>\tSearch for a path.\r\n-quit\tExit "Everything".\r\n-read-only\tLoads the database in read-only mode.\r\n-regex\tEnable Regex.\r\n-reindex\tForce database rebuild.\r\n-rename <filename1> <...>\tShow the multi-file renamer with the specified filenames.\r\n-rescan-all\tRescan all folder indexes.\r\n-s <text>\tSet the search.\r\n-search <text>\tSet the search.\r\n-search-file-list <filename>\tSearch the specified text file for a list of file names.\r\n-select <filename>\tFocus and select the specified result.\r\n-server-share-links\tUse \\\\Server\\C: links for ETP connections.\r\n-service-pipe-name <name>\tconnect to the service pipe with the specified name.\r\n-sort <name>\tSet the sort to the specified name.\r\n-sort-ascending\tSort ascending.\r\n-sort-descending\tSort descending.\r\n-start-client-service\tStart the "Everything" client service.\r\n-start-service\tStart the "Everything" service.\r\n-startup\tRun "Everything" in the background.\r\n-stop-client-service\tStop the "Everything" client service.\r\n-stop-service\tStop the "Everything" service.\r\n-svc\tRun "Everything" as a service.\r\n-svc-pipe-name <name>\tHost the pipe server with the specified name.\r\n-svc-security-descriptor <sd>\tHost the pipe server with the security descriptor.\r\n-thumbnail-size <size>\tSpecify the size of thumbnails in pixels.\r\n-thumbnails\tShow results in thumbnail view.\r\n-toggle-window\tHides the current foreground search window or shows the search window.\r\n-uninstall [path]\tUninstall "Everything" from the specified path.\r\n-uninstall-client-service\tUninstall the "Everything" client service.\r\n-uninstall-desktop-shortcut\tUninstall desktop shortcut.\r\n-uninstall-efu-association\tUninstall EFU file association.\r\n-uninstall-folder-context-menu\tUninstall folder context menus.\r\n-uninstall-quick-launch-shortcut\tUninstall Quick Launch shortcut.\r\n-uninstall-run-on-system-startup\tRemove "Everything" from the system startup.\r\n-uninstall-service\tUninstall the "Everything" service.\r\n-uninstall-start-menu-shortcuts\tUninstall "Everything" shortcuts from the Start menu.\r\n-uninstall-url-protocol\tUninstall URL Protocol.\r\n-uninstall-user\tUninstall user files.\r\n-update\tSave the database to disk.\r\n-url <[es:]search>\tSet the search from an ES: URL.\r\n-verbose\tDisplay all debug messages.\r\n-wholeword\tEnable match whole word.\r\n-ww\tEnable match whole word.
+&Skift vinduesgenvejstast:
+Tryk på en ny tastaturgenvej for at skifte søgevinduet.\nHvis et søgevindue ikke eksisterer, oprettes et nyt vindue.\nTryk på Backspace for at rydde.
+&Filtre
+Viser eller skjuler filterlinjen.
+S&sorter efter
+Indeholder kommandoer til sortering af resultatlisten.
+&Stigende
+&Faldende
+Vis &kommandoer indeholdende:
+Søg efter kommandoer, der indeholder denne tekst.
+&Filtre
+Indeholder kommandoer til at arbejde med filtre.
+&Føj til filtre...
+Tilføjer den aktuelle søgning til dine filtre.
+&Organiser filtre...
+Åbner filteradministratoren.
+Nyt filter
+Rediger filter
+&Navn:
+Match &case
+Match &hele ord
+Match &sti
+Match &diakritiske tegn
+&Regex
+&Søg:
+&Ny...
+&Rediger...
+&Slet
+Flyt &op
+&Flyt ned
+Organiser filtre
+&Importer...
+E&eksporter...
+Importer filterfil
+Eksporter filterfil
+&Makro:
+&Tastaturgenvej:
+Navn på dette filter
+Match eller ignorer store og små bogstaver.
+Match eller ignorer hele ord.
+Match eller ignorer sti.
+Match eller ignorer diakritiske tegn.
+Aktiver eller deaktiver regex.
+Søg efter denne tekst, når filteret er aktivt.
+Når du skriver denne sætning i søgeredigeringen efterfulgt af et kolon (:), erstattes sætningen af dette filters søgning.\nTilføj makroen med <navn> for at erstatte alle forekomster af navn: i søgningen med parametrene sendt til makrokaldet.\nTom = Ingen makro.
+Tryk på en ny tastaturgenvej til dette filter.\nTryk på Backspace for at rydde.
+Liste over filtre.\nTryk på F2 eller dobbeltklik for at redigere et eksisterende filter.\nTryk på Slet for at slette et eksisterende filter.
+Opret et nyt filter.
+Rediger det valgte filter.
+Slet det valgte filter.
+Flyt det valgte filter en position op.
+Flyt det valgte filter en position ned.
+Importer filtre fra en CSV-fil (Comma Separated Values).
+Eksporter filtrene til en kommaseparerede værdier (CSV) fil.
+&Nulstil
+Gendan standardfiltre.
+Alt
+Lyd
+Komprimeret
+Dokument
+Eksekverbar
+Mappe
+Billede
+Video
+Husk &filter:
+Husk filterindstillingerne for dette bogmærke. Aktiver for at angive filterindstillingen for dette bogmærke. Deaktiver for at bruge standardfilterindstillingen.
+Angiv det filter, der skal bruges, når dette bogmærke åbnes.
+Status &Bar
+Viser eller skjuler statuslinjen.
+Autofuldfør søgning
+Historie
+&Søg, mens du skriver
+Når den er aktiveret, opdateres søgeresultaterne hver gang søgeparametrene ændres, ellers opdateres søgningen kun, når der trykkes på Enter i søgefeltet.
+&Multi-bruger database filnavn
+Brug databasens filnavn: "Everything.Computer.User.db".
+Vis søgehistorik
+Vis al søgehistorik
+&Gå til
+Indeholder kommandoer til at gennemse søgehistorikken.
+&Tilbage
+Gå til den forrige søgning.
+&Videresend
+Gå til næste søgning.
+Sæt størrelse på resultatliste til at passe
+&Sæt størrelse på kolonne til at passe
+Søgehistorik
+&Aktiver søgehistorik
+Aktiver eller deaktiver søgehistorik.
+&Behold søgehistorik for
+dage
+Behold søgehistorik i det angivne antal dage, før den slettes.
+&Ryd nu
+Slet al søgehistorik på disken og i hukommelsen.
+Er du sikker på, at du ønsker at slette hele søgehistorikken?\n\nDenne handling kan ikke fortrydes.
+&Gendan standarder
+Gendan alle indstillinger på denne side til deres standardtilstand.
+&Vis altid søgeforslag
+Vis en liste over foreslåede søgninger, når du skriver i en søgning.\nSøgeforslag vises altid, hvis søgning, mens du skriver, er deaktiveret.\nDu kan også vise søgeforslag med Autofuldfør søgning (Ctrl+Mellemrum).
+&Komprimer database
+Komprimer databasen, når du gemmer på disk.\nAktiver komprimering for at forbedre indlæsning og lagringsydelse på langsomme harddiske.
+Annuller aktuel forespørgsel?
+Kontekstmenu
+Kan ikke åbne tjenesten Everything: %d
+Kan ikke oprette tjenesten Everything: %d
+Kan ikke åbne Service Control Manager: %d
+Kan ikke starte tjenesten Everything: %d
+Kan ikke stoppe tjenesten Everything: %d
+Kan ikke slette tjenesten Everything: %d
+Erstat &fremad skråstreger med omvendte skråstreger
+Fremadgående skråstreger (/) erstattes med omvendte skråstreg (\\).
+Everything Service
+Installer eller afinstaller tjenesten "Everything".\nEverything-tjenesten er påkrævet for at indeksere NTFS-volumener med en standardbrugerkonto.\nAktivering af tjenesten vil tillade ALLE lokale brugerkonti at indeksere alle filnavne på NTFS-volumener.
+Serviceport:
+Angiv tjenestenetværksporten for lokale værtsforbindelser.
+Indstillinger for %s genvejsmenupunkt
+Åbn (mapper)
+Åbn (filer)
+Kontekstmenu &punkter:
+&Gendan standarder
+Gendan alle indstillinger på denne side til deres standardtilstand.
+&Vis dette element
+Vis dette element i genvejsmenuen.
+Vis dette element, når Shift &-tasten er nede
+Vis dette element i kontekstmenuen, når Shift-tasten holdes nede.
+Vis ikke dette element
+Vis ikke dette element i genvejsmenuen.
+&Kommando:
+Kommandoen for dette kontekstmenupunkt.\n$exec(applikationsparametre) kører applikationen med parametre.\n$openpath(filnavn) åbn mappen med filnavn og vælg filnavn.\n$parent(filnavn) returnerer overordnet mappe for den angivne fil eller mappe.\n$pathpart(filnavn) returnerer den overordnede mappe for den angivne fil eller mappe.\n$namepart(filnavn) returnerer navnedelen af den angivne fil eller mappe.\n%1 = valgt filnavn.\n$$ = $\n$( = (\n$) = )
+Resultater
+&Gendan standarder
+Gendan alle indstillinger på denne side til deres standardtilstand.
+Gem indstillinger og data i %APPDATA%\\Everything
+Gem indstillinger og data i %APPDATA%\\Everything.\nDeaktiver for at gemme indstillinger og data på samme sted som Everything.exe
+Indeks for 
+En mappe op...
+%s resultat
+%s resultater
+%s til %s af %s resultater
+< Forrige
+Næste >
+Bind til &grænseflader:
+Lyt efter nye forbindelser på den angivne semikolonseparerede liste over grænseflader.\nTom = Lyt på alle grænseflader.
+$s?{$s - }$t
+Vælg...
+&Vis sider fra:
+Indstil mappen til at indlæse http-filer fra.\nDisse filer er ikke påkrævet for at være i databasen.\nTom = Serverfiler fra undermappen HTTP-server på standardplaceringen for applikationsdata.
+&Gennemse...
+Søg efter HTTP-serverens rodmappe.
+&Standardside:
+Indstil standardsiden.\nTom = Vis volumenliste.
+Vælg...
+Vælg standardsiden.
+Maksimal størrelse:
+&Gendan standarder
+Gendan alle indstillinger på denne side til deres standardtilstand.
+Vælg HTTP-serverens rodmappe
+Vælg standardsiden
+Bind til &grænseflader:
+Lyt efter nye forbindelser på den angivne semikolonseparerede liste over grænseflader.\nTom = Lyt på alle grænseflader.
+Maksimal størrelse:
+Vælg&t...
+&Gendan standarder
+Gendan alle indstillinger på denne side til deres standardtilstand.
+Kan ikke starte ETP-server: %s
+Kan ikke starte HTTP-server: %s
+Kan ikke oprette forbindelse til ETP-server: %s
+Afbrudt fra ETP-serveren: %s
+IP eller værtsnavn på ETP-serveren
+ETP-serverportnummer
+ETP-brugernavn.\nTom = anonym
+ETP-adgangskoden.
+&Linktype:
+Vælg stiformatering.
+C:
+\\\\Server\\C
+\\\\Server\\C$
+ftp://host/C:
+lytning mislykkedes %d
+binding mislykkedes %d
+forbindelse mislykkedes %d
+getaddrinfo mislykkedes %d
+Forbindelse lukket af server
+socket mislykkedes %d
+WSAStart mislykkedes %d
+Ikke-understøttet WSADATA %d %d
+receive mislykkedes %d
+send mislykkedes %d
+En forbindelse kunne ikke oprettes.
+Ugyldigt brugernavn eller adgangskode.
+Filliste filnavn
+Skift filliste filnavn kolonne
+Kopiér som &CSV
+Annuller aktuel sortering?
+Annuller aktuel læst udvidet information?
+På &Top
+Indeholder kommandoer til at holde dette vindue oven på andre vinduer.
+&Aldrig
+Tillad andre vinduer at overlappe dette vindue.
+&Altid
+Hold altid dette vindue oven på andre vinduer.
+Mens der søges
+Hold dette vindue oven på andre vinduer, mens du søger.
+Kan ikke åbne fillisten: %s
+%s ikke fundet.
+%s er ikke en gyldig filliste.
+Husk indeks:
+Husk indekset for dette bogmærke. Aktiver for at angive indekset for dette bogmærke. Deaktiver for at forlade indekset uændret.
+&Lokal database
+Indlæs den lokale database, når du åbner dette bogmærke.
+Filliste:
+Åbn den angivne filliste, når du åbner dette bogmærke.
+Gennemse...
+Vælg en filliste.
+ETP-server&ver:
+Opret forbindelse til den angivne ETP-server, når du åbner dette bogmærke.brugernavn:adgangskode@vært:port
+Linktype:
+Vælg stiformatering.
+Slet valg ved søgning
+Ryd resultatvalget og fokuser, når søgeparametrene ændres.
+&Aktiver ETP/FTP-server
+Tillad fjernbrugere at søge og få adgang til dine mapper og filer med en ETP/FTP-klient.
+&Aktiver HTTP-server
+Tillad fjernbrugere at søge og få adgang til dine mapper og filer med en webbrowser.
+Genvejstast & bruges i øjeblikket af:
+En liste over kommandoer, der allerede er tildelt til genvejstasten.\nTilføjelse af en ny genvejstast vil fjerne alle eksisterende genvejstaster med samme omfang og tast.
+Kunne ikke køre som administrator
+Kan ikke opdatere Everything-tjenesten: %d
+Kørselsoptælling
+Dato for nylig ændring
+Skift kørselstællingskolonne
+Skift dato for nylig ændret kolonne
+Forespørger...
+Indlæs seneste &ændringer fra USN-journal
+Indlæs alle filer og mapper fra USN-ændringsjournalen til den seneste ændringsdatabase.\nAktivering kan reducere "Everything" opstartsydelse.\nIndekser seneste ændringer skal være aktiveret.
+bytes
+Kør historik
+Aktiver kørsel &historik
+Aktiver eller deaktiver kørselshistorik.\nKørselshistorik husker, hvor mange gange et resultat blev åbnet.\nHvis du trykker på Enter fra søgeredigeringen, fokuseres resultatet med det højeste antal kørsel.
+Behold kørselshistorik &for
+dage
+Behold kørselshistorik i det angivne antal dage, før den slettes.
+Ryd &nu
+Slet al kørehistorik på disken og i hukommelsen.
+Er du sikker på, at du ønsker at slette al kørehistorik?\n\nDenne handling kan ikke fortrydes.
+Indstil antal kørsel
+Kørselsantal:
+Indstil antallet af gange, dette element er blevet kørt.\nSæt til 0 for at fjerne antallet af kørsler.
+Indstil antal kørsler...
+Indstil kørselstælling for de valgte elementer.
+Skift dato for adgang til kolonne
+Hjem
+Brug sidste værdi
+Aktiveret
+Deaktiveret
+Match &case:
+Samstem store og små bogstaver ved åbning af et nyt søgevindue.
+Match &hele ord:
+Match hele ord, når du åbner et nyt søgevindue.
+Match &sti:
+Match sti ved åbning af et nyt søgevindue.
+Match &diakritiske tegn:
+Match diakritiske tegn, når du åbner et nyt søgevindue.
+Match &regex:
+Match regex når du åbner et nyt søgevindue.
+&Søg:
+Indstil en tilpasset søgning.
+Brug denne søgning, når du åbner et nyt søgevindue.
+&Filter:
+Brug dette filter, når du åbner et nyt søgevindue.
+Sor&ter:
+Brug denne sortering, når du åbner et nyt søgevindue.\nKun hurtige sorteringer vil blive brugt til den sidste værdi.
+&Indeks:
+Angiv det indeks, der skal bruges, når et nyt søgevindue åbnes.
+Fil &liste:
+Angiv den filliste, der skal bruges, når et nyt søgevindue åbnes.
+&Gennemse...
+Søg efter en filliste.
+&ETP-server:
+Opret forbindelse til en ETP-server, når et nyt søgevindue åbnes.brugernavn:adgangskode@vært:port
+Lin&k type:
+Angiv linktypen.
+Brugerdefineret
+Lokal database
+Filliste
+ETP-server
+&Gendan standarder
+Gendan alle indstillinger på denne side til deres standardtilstand.
+&Hjem
+Åbn hjemmesøgningen.
+Match hele filnavnet ved brug af jokertegn
+Hvis deaktiveret, kan wildcard-matches forekomme hvor som helst i filnavnet. Brug wholefilename: eller nowholefilename: for at tilsidesætte.
+Datokørsel
+Skift datokørselskolonne
+Kør som administrator
+Sørg for, at alt kører som administrator.\nTjenesten "Everything" er ikke påkrævet, når den kører som administrator.\nAdvarsel: Når den er aktiveret, vil applikationer, der kører fra "Everything" også blive kørt som administrator.\nKræver genstart .
+Skift LTR/RTL retning
+Skift tekstretningslayoutet for Everything.
+Adgang nægtet: Installer tjenesten Everything eller kør som administrator for at indeksere denne diskenhed.
+"Everything" kræver administrative rettigheder for at indeksere NTFS-volumener. Kør som administrator eller installer tjenesten Everything for at indeksere NTFS-volumener.
+Vælg en indstilling:
+Kør som &administrator
+Installer "Everything" &tjenesten
+&Indeksér ikke NTFS-volumener
+&Detaljer
+Viser information om hvert element i vinduet.
+&Mellem miniaturebilleder
+Viser elementer ved hjælp af mellemstore miniaturebilleder.
+&Store miniaturebilleder
+Viser elementer ved hjælp af store miniaturebilleder.
+Ekstra store miniaturebilleder
+Viser elementer ved at bruge ekstra store miniaturebilleder.
+Indlæs miniature prioritet:
+Trådens prioritet for at indlæse miniaturer.
+Venstre forlængelse
+Højre forlænges
+Fokus til venstre forlænges
+Fokus til højre forlænges
+Varm
+Varm (fremhævet)
+Varm udvalgt
+Varm valgt (fremhævet)
+&Fjern
+Fjern den valgte offline NTFS-diskenhed fra listen.
+TB
+PB
+&Operatorpræference:
+Højere ELLER forrang: A B | C D = A (B | C) D\nHøjere OG forrang: A B | C D = (A B) | (C D)
+ELLER > OG
+OG > ELLER
+Miniature Mouseover
+Miniature Mouseover (fremhævet)
+Enkelt klik åbn:
+Åbn et element med enkelt eller dobbeltklik.
+Brug systemindstillinger
+Enkelt klik
+Dobbeltklik
+&Understreg ikontitler:
+Angiv, hvornår ikontitlerne skal understreges. Enkeltklik åben skal være aktiveret.
+Brug systemindstillinger
+Altid
+Aldrig
+Svæv
+&Fuld rækkevalg
+Grænser for valg af element udvider hele rækken.
+Indekserer %s...
+Er du sikker på, at du vil slette denne fil permanent?\n\n%s
+Fejl %d: kunne ikke slettes permanent:\n%s\n\nPrøv igen?
+ReFS
+&Fjern
+Fjern den valgte offline ReFS-diskenhed fra listen.
+&Lokale ReFS-volumener:
+Vælg en diskenhed for at ændre dens værdier.
+Medtag kun &:
+semikolonsepareret liste over mapper på denne diskenhed, der skal inkluderes.\nEmpty = Inkluder alle mapper.
+Indstillinger for valgt lokal ReFS-volumen
+Indstillinger for %s
+Inkluder automatisk nye &flytbare diskenheder
+Everything vil genopbygge databasen til at inkludere en ny flytbar diskenhed.
+Inkluder automatisk nye &faste bind
+Everything vil genopbygge databasen til at inkludere en ny fast diskenhed.
+Aktiver &USN-journal
+Aktiver eller deaktiver USN-journalen (Update Sequence Number) på dette bind.
+Maksimal &størrelse:
+Sæt den maksimale størrelse af ændringsjournalen i kilobytes.
+Tildeling &delta:
+Størrelse på hukommelsesallokering, der tilføjes til slutningen og fjernes fra begyndelsen af ændringsjournalen i kilobytes.
+&Inkluder i databasen
+Inkluder denne diskenhed i Everything-databasen.
+&Overvåg ændringer
+Overvåg filnavnsændringer på denne diskenhed.
+Adgang nægtet: Installer tjenesten Everything eller kør som administrator for at indeksere denne diskenhed.
+Inkluder USN Journal i seneste &ændringer
+Inkluder alle filer og mapper i USN Journal på denne diskenhed i de seneste ændringer.\nAktivering kan reducere "Everything" opstartsydelse.\nIndeksér seneste ændringer skal være aktiveret.
+&Forhåndsvisning
+Viser eller skjuler forhåndsvisningsruden.
+Forhåndsvisning
+Vis størrelse i statuslinjen
+Vis den samlede filvalgsstørrelse i statuslinjen. Størrelsesindeksering skal være aktiveret. Aktivering vil reducere ydeevnen af Everything.
+Fokuser højeste løbetællingsresultat
+Fokus sidste kørsel resultat
+Sortér efter navn.
+Sortér efter sti.
+Sortér efter størrelse.
+Sortér efter udvidelse.
+Sortér efter type.
+Sortér efter ændringsdato.
+Sortér efter oprettet dato.
+Sortér efter attributter.
+Sortér efter filliste filnavn.
+Sortér efter antal kørte.
+Sortér efter dato for nylig ændret.
+Sortér efter adgangsdato.
+Sortér efter datokørsel.
+Sortér efter stigende rækkefølge.
+Sortér efter faldende rækkefølge.
+&Behandl opdatering af katalogmeddelelser
+Scan mappen, undermapperne og filerne igen efter at have modtaget en opdaterings-mappemeddelelse.\nEn besked om opdatering af mappen vil forekomme, efter at der er foretaget for mange ændringer.\nAktivering kan reducere ydeevnen for mappeindeksering.
+&Overvåg ændringer
+Genindlæs fillisten, hvis den er blevet ændret.
+Indstillinger for %s
+Indstillinger for valgt filliste
+Organiser søgehistorik
+Søg:
+Filtrer listen ved søgning.
+En liste over alle tidligere søgninger.
+&Åbn
+Åbn det aktuelle valg.
+&Slet
+Slet det aktuelle valg.
+Slet &Alle
+Slet alle søgninger.
+&Importer...
+Importer søgninger fra en csv-fil. Eksisterende søgninger vil blive opdateret.
+&Eksporter...
+Eksporter alle søgninger til en csv-fil.
+Søg
+Søgeantal
+Sidste søgningsdato
+Importer søgehistorik
+Eksporter søgehistorik
+Vis &al historik
+Åbner søgehistorikadministratoren.
+Indeks fil &størrelse
+Gem og vedligehold størrelsesoplysninger for filer i indekset. Kræver yderligere %d bytes hukommelse for hver fil.
+Indeks mappestørrelse
+Gem og vedligehold størrelsesoplysninger for mapper i indekset. Aktivering kan reducere ydeevnen af Everything. Kræver yderligere %d bytes hukommelse for hver mappe.
+Indeks &dato oprettet
+Gem og vedligehold oplysninger om oprettelsesdato for filer og mapper i indekset. Kræver yderligere %d bytes hukommelse for hver fil og mappe.
+Indeks dato&dato ændret
+Gem og vedligehold datoændret information for filer og mapper i indekset. Kræver yderligere %d bytes hukommelse for hver fil og mappe.
+Indeksdato& adgang til
+Gem og vedligehold adgangsdatooplysninger for filer og mapper i indekset. Kræver yderligere %d bytes hukommelse for hver fil og mappe.
+Indeks &attributter
+Gem og vedligehold attributoplysninger for filer og mapper i indekset. Kræver yderligere %d bytes hukommelse for hver fil og mappe.
+Hurtig sortering
+Tillad øjeblikkelig sortering efter størrelse. Kræver yderligere %d bytes hukommelse for hver fil og mappe.\nSøgeydelsen for Everything reduceres ved sortering efter størrelse.
+Hurtig dato oprettet sortering
+Tillad øjeblikkelig sortering efter oprettet dato. Kræver yderligere %d bytes hukommelse for hver fil og mappe.\nSøgeydelsen for Everything reduceres, når der sorteres efter oprettet dato.
+Hurtig dato ændret s&ort
+Tillad øjeblikkelig sortering efter ændringsdato. Kræver yderligere %d bytes hukommelse for hver fil og mappe.\nSøgeydelsen for Everything reduceres ved sortering efter ændringsdato.
+Hurtig dato tilgået sortering
+Tillad øjeblikkelig sortering efter adgangsdato. Kræver yderligere %d bytes hukommelse for hver fil og mappe\nSøgeydelsen for Everything reduceres, når der sorteres efter adgangsdato.
+Hurtig sortering af attributter
+Tillad øjeblikkelig sortering efter attributter. Kræver yderligere %d bytes hukommelse for hver fil og mappe.\nSøgeydelsen for Everything reduceres ved sortering efter attributter.
+Hurtig &stisortering
+Tillad øjeblikkelig sortering efter sti. Kræver yderligere %d bytes hukommelse for hver fil og mappe.\nSøgeydelsen for Everything reduceres ved sortering efter sti.
+Hurtig e&udvidelsessortering
+Tillad øjeblikkelig sortering efter udvidelse. Kræver yderligere %d bytes hukommelse for hver fil og mappe.\nSøgeydelsen for Everything reduceres ved sortering efter udvidelse.
+Omdøb
+Gammelt format:
+Formatér til at matche gamle filnavne.\nHele filnavnet er matchet
+Nyt format:
+Format til de nye filnavne.\nFilnavne, der ikke matcher det gamle format, påvirkes ikke af det nye format.\nÆndring af det nye format vil generere nye filnavne.
+&Gamle filnavne:
+Liste over de originale filnavne.
+&Nye filnavne:
+Liste over nye filnavne genereret fra det nye format.
+Fejl %d: Kan ikke omdøbe:\n%s\ntil:\n%s\n\nPrøv igen?
+<Gammelt filnavn matcher ikke gammelt format>
+<Duplikeret nyt filnavn>
+&Avanceret søgning...
+Udfør mere komplekse søgninger, såsom søgning i filindhold, størrelser, datoer og typer.
+Avanceret søgning
+Match mellem store og små bogstaver
+Match eller ignorer store og små bogstaver.
+Match hele ord
+Match ord hvor som helst eller match kun hele ord.
+Match diakritiske tegn
+Match eller ignorer accenttegn.
+til
+Filnavne, der indeholder...
+&alle disse ord:
+Brug mellemrum til at adskille ord.\nBrug * for at matche nul eller flere tegn\nBrug ? til at matche et enkelt tegn.
+denne &nøjagtige sætning:
+Mellemrum er inkluderet i søgningen.
+enhver &af disse ord:
+Brug mellemrum til at adskille ord.
+&ingen af disse ord:
+Brug mellemrum til at adskille ord.
+Et ord eller en sætning i filen:
+Søg filindhold efter ordet eller sætningen.
+Filindhold er ikke indekseret. Kombiner med andre filtre for den bedste ydeevne.
+Indholdstype:
+Automatisk registrering
+ANSI
+UTF-8
+UTF-16
+UTF-16 big endian
+Automatisk registrering vil forsøge at læse filindholdet med det tilknyttede IFilter.\nUTF-8 vil blive brugt, hvis der ikke er noget tilknyttet IFilter.
+&Placeret i:
+Begræns resultater til en bestemt sti.
+Gennemse...
+Søg efter en sti...
+Placeret i
+Inkluder undermapper
+Inkluder undermapper på den søgte placering.
+&Dato ændret:
+Start- og slutdatoen for det ændrede datointerval.\nLad begge være umarkerede for at søge i alle filer.\nIndstil kun startdatoen for at søge efter filer ændret på eller efter en bestemt dato.\nIndstil kun slutdatoen for at søge efter filer, der er ændret på eller før en bestemt dato.\nIndstil både start- og slutdatoen for at søge efter en række datoer.
+Dato ændret er ikke indekseret. Kombiner med andre filtre for at få den bedste ydeevne, eller aktivér indeksering af datoændret.
+Oprettelsesdato:
+Start- og slutdatoen for det oprettede datointerval.\nLad begge være umarkerede for at søge i alle filer.\nIndstil kun startdatoen for at søge efter filer oprettet på eller efter en bestemt dato.\nIndstil kun slutdatoen for at søge efter filer oprettet på eller før en bestemt dato.\nIndstil både start- og slutdatoen for at søge efter en række datoer.
+Oprettelsesdatoen er ikke indekseret. Kombiner med andre filtre for den bedste ydeevne, eller aktivér indeksering af oprettet dato.
+Dato sidst tilgået:
+Start- og slutdatoen for intervallet for adgang til datoen.\nLad begge være umarkerede for at søge i alle filer.\nIndstil kun startdatoen for at søge efter filer, der er tilgået på eller efter en bestemt dato.\nIndstil kun slutdatoen for at søge efter filer, der er tilgået på eller før en bestemt dato.\nIndstil både start- og slutdatoen for at søge efter en række datoer.
+Datoen tilgået er ikke indekseret. Kombiner med andre filtre for at få den bedste ydeevne, eller aktiver indeksering af adgangsdato.
+Dato for nylig ændret:
+Start- og slutdatoen for datoen for nyligt ændret interval.\nLad begge være umarkerede for at søge i alle filer.\nIndstil kun startdatoen for at søge efter filer, der er ændret for nylig på eller efter en bestemt dato.\nIndstil kun slutdatoen til søg efter filer, der er ændret for nylig på eller før en bestemt dato.\nIndstil både start- og slutdatoen for at søge efter et datointerval.
+&Filter:
+Søg med et foruddefineret filter.
+&Type:
+Søg efter en filtype, eller begræns søgningen til kun mapper.
+(Alle filer og mapper)
+Alle filtyper
+Filer uden udvidelse
+Mapper
+Tomme mapper
+Rødder
+&Udvidelse:
+Søg efter en liste over udvidelser.\nSærskilte udvidelser (undtagen prikken) med semikolon (;).
+&Størrelse:
+Minimums- og maksimumstørrelsen.\nLad begge være tomme for at søge i alle filer.\nIndstil kun minimumsstørrelsen for at søge efter filer med den nøjagtige størrelse eller større.\nIndstil kun den maksimale størrelse for at søge efter filer med den nøjagtige størrelse eller mindre.\nIndstil både minimums- og maksimumstørrelsen for at søge efter en række størrelser.
+Størrelsen er ikke indekseret. Kombiner med andre filtre for at få den bedste ydeevne, eller aktiver størrelsesindeksering.
+Bytes
+KB
+MB
+GB
+Vælg størrelsesformat.\nKB = 1024 bytes.\nMB = 1024 KB.\nGB = 1024 MB.\n
+Egenskaber:
+Arkiv
+Komprimeret
+Bibliotek
+Krypteret
+Skjult
+Indhold ikke indekseret
+Gentagelsespunkt
+Normal
+Offline
+Lille fil
+Skrivebeskyttet
+System
+Midlertidig
+Enhed
+Tjek de ønskede attributter.\nLad alle attributter være umarkerede for at søge efter alle filer.\n
+Disse oplysninger er ikke indekserede og vil tage noget tid at indsamle, kombiner med andre filtre for den bedste ydeevne eller aktiver indeksering af disse oplysninger.
+Matches this &regular expression:
+Search for a basic regular expression.\n
+Filnavn længde:
+Længden af filnavnet i tegn.
+Inkluder sti
+Brug længden af den fulde sti og filnavn.
+Mappedybde:
+Antallet af mapper dybde fra rodmappen.
+Kørselsoptælling:
+Antallet af gange filen eller mappen er blevet åbnet i "Everything".
+Datokørsel:
+Start- og slutdatoen for datokørselsintervallet.\nLad begge være umarkerede for at søge i alle filer.\nIndstil kun startdatoen for at søge efter filer, der er kørt på eller efter en bestemt dato.\nIndstil kun slutdatoen for at søge efter filer der er kørt på eller før en bestemt dato.\nIndstil både start- og slutdatoen for at søge efter en række datoer.
+Mapper med en &underordnet undermappe eller filnavn, der indeholder:
+Find kun mapper, der indeholder en fil eller undermappe med det angivne filnavn.
+Mapper med så mange undermapper og filer:
+Find mapper med det angivne antal undermapper og filer.
+Mapper med så mange filer:
+Find mapper med det angivne antal filer.
+Mapper med så mange undermapper:
+Find mapper med det angivne antal undermapper.
+Duplikeret:
+Navn
+Dato ændret
+Oprettelsesdato
+Dato for sidste adgang
+Størrelse
+Attributter
+Find duplikerede filer og mapper.\nDette finder duplikerede filer og mapper i hele indekset (ikke de aktuelle resultater).\nFor de bedste resultater, brug én dubletindstilling med en udvidelse eller en typesøgning.
+Duplikerede indstillinger vil kun fungere for information, der er indekseret og har hurtig sortering aktiveret.
+Filliste filnavn, der indeholder:
+Find filer og mapper, der er på en indekseret filliste, hvor filnavnet på fillisten matcher denne søgning.
+Søg efter en liste over filnavne:
+Søg efter en liste over filnavne.\nAdskil filnavne med en lodret streg (|).\nInkluder en omvendt skråstreg (\\) for at matche den fulde sti og filnavn.
+Gennemse...
+Vælg en fil for at udfylde listen over filnavne.\nHver linje i en txt-fil beskriver et filnavn.\nHver række under kolonnen Filnavn i en efu- eller csv-fil beskriver et filnavn.
+Søg efter filliste
+Forøg størrelsen på miniature
+Reducer størrelse på miniature
+&Donér
+Vær med til at understøtte den fremtidige udvikling af "Everything".
+https://www.voidtools.com/donate/
+Søg Everything...
+Kopiér navn til udklipsholder
+Kopiér kun filnavnsdelen til udklipsholderen.
+Åbn markering og luk ikke Everything
+Fjern automatisk offline-diskenheder
+Fjern automatisk inkluderede bind fra indekset, når de går offline.
+Fjern automatisk offline-diskenheder
+Fjern automatisk inkluderede bind fra indekset, når de går offline.
+Varm inaktiv valgt
+Varmt inaktiv valgt (fremhævet)
+Husk &visning:
+Husk visningen for dette bogmærke. Aktiver dette for at indlæse den aktuelle visning, når du åbner bogmærket. Deaktiver for at bruge standardvisningen.
+Indstil visningen, når dette bogmærke åbnes.
+Detaljer
+Miniaturebilleder (%d x %d)
+Miniaturebilleder (%d x %d) (medium)
+Miniaturebilleder (%d x %d) (store)
+Miniaturebilleder (%d x %d) (ekstra store)
+Husk &søgning:
+Husk søgningen efter dette bogmærke. Aktiver for at angive søgningen efter dette bogmærke. Deaktiver for at lade søgningen være uændret, når du åbner dette bogmærke.
+Rediger...
+Rediger den valgte ekskluderede mappe eller filter.
+Åbn mest kørte
+Kan ikke gemme indstillinger.\n\nGem indstillinger og data i %APPDATA%\\Everything?
+Aktiver for at beholde søgehistorik i det angivne antal dage.\nDeaktiver for at beholde søgehistorik for altid.
+Aktiver for at beholde kørselshistorik i det angivne antal dage.\nDeaktiver for at beholde kørselshistorik for altid.
+Indeksér seneste ændringer
+Bevar en liste over ændringer til Everything-databasen.\nTillader søgning og sortering efter Dato for nylig ændret.\nAktivering kan reducere ydeevnen af Everything.\nIndeksering af seneste ændringer ligner datoændret indeksering, bortset fra at kun nyligt ændrede filer indekseres. \n
+Yderligere søgemuligheder:
+Inkluder yderligere søgemuligheder i slutningen af den avancerede søgning.
+&Sorter alle søgehistorikresultater efter:
+Når du klikker på rullemenuen i søgeredigeringen, skal du vise alle søgeresultater efter denne sorteringstype.
+Dato søgt
+Antal søgninger
+Søg
+Erstat
+En liste over filnavne.\nHver linje repræsenterer én fil.\nAntallet af linjer skal svare til det oprindelige antal filer.
+&Erstat...
+Find og erstat tekst.
+Kopier til &mappe...
+Kopiér de valgte filer til en anden placering.
+Flyt& til mappe...
+Flyt de valgte filer til en anden placering.
+Kopiér til
+Flyt til
+Forhåndsvisning
+Fokus forhåndsvisning
+&Licens
+Licens - Everything
+\r\nEverything\r\n\r\n\tCopyright (c) 2021 David Carpenter\r\n\t\r\n\tPermission is hereby granted, free of charge, to any person obtaining a copy of\r\n\tthis software and associated documentation files (the "Software"), to deal in \r\n\tthe Software without restriction, including without limitation the rights to \r\n\tuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\r\n\tof the Software, and to permit persons to whom the Software is furnished to do\r\n\tso, subject to the following conditions:\r\n\t\r\n\tThe above copyright notice and this permission notice shall be included in all\r\n\tcopies or substantial portions of the Software.\r\n\t\r\n\tTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR \r\n\tIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, \r\n\tFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE \r\n\tAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER \r\n\tLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, \r\n\tOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE \r\n\tSOFTWARE.\r\n\r\nPerl-Compatible Regular Expressions\r\n\r\n\tCopyright (c) 1997-2012 University of Cambridge\r\n\t\r\n\tRedistribution and use in source and binary forms, with or without\r\n\tmodification, are permitted provided that the following conditions are met:\r\n\t\r\n\t* Redistributions of source code must retain the above copyright notice,\r\n\t  this list of conditions and the following disclaimer.\r\n\t\r\n\t* Redistributions in binary form must reproduce the above copyright\r\n\t  notice, this list of conditions and the following disclaimer in the\r\n\t  documentation and/or other materials provided with the distribution.\r\n\t\r\n\t* Neither the name of the University of Cambridge nor the names of its\r\n\t  contributors may be used to endorse or promote products derived from\r\n\t  this software without specific prior written permission.\r\n\t\r\n\tTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"\r\n\tAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\r\n\tIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\r\n\tARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\r\n\tLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\r\n\tCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\r\n\tSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\r\n\tINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\r\n\tCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\r\n\tARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\r\n\tPOSSIBILITY OF SUCH DAMAGE.\r\n
+Match &case
+Match store og små bogstaver eller ignorer store og små bogstaver.\nDet genererede gamle format skelner altid mellem store og små bogstaver.
+&Regex
+Aktiver regulære udtryk.\nGammelt format vil blive gendannet, når det skiftes.
+Regulært udtryk, der matcher gamle filnavne.\nAlle match i filnavnet vil blive erstattet.\n
+Filnavne, der matcher udtrykket i det gamle format, erstattes med dette udtryk.\nÆndring til det nye format vil generere nye filnavne.\n
+%s [Genscanner]
+&Vis:
+Brug denne visning, når du åbner et nyt søgevindue.
+Avanceret
+Indeholder avancerede kommandoer.
+Avanceret kopi til &mappe...
+Kopiér de valgte filer til en anden placering.
+Avanceret flyt til mappe...
+Flyt de valgte filer til en anden placering.
+Buffer &størrelse:
+Størrelsen på bufferen til lagring af ændringer foretaget i denne mappe, undermappe og filer.\nÆndringer vil blive savnet, hvis Alt ikke er i stand til at behandle denne buffer hurtigt nok.\nNetværksdrev er begrænset til 64 KB.
+Scan igen på fuld &buffer
+Scan hele mappen, undermapper og filer igen, hvis ændringsbufferen er fuld, fordi der skete for mange ændringer for hurtigt.
+Søg efter mappe
+Søg efter mappe...
+(.*?) Match og gem et vilkårligt antal tegn (doven)
+(.*) Match og gem et vilkårligt antal tegn (grådig)
+. Ethvert enkelt tegn
+* Nul eller flere gange
++ En eller flere gange
+^ Begyndelsen af filnavn
+$ Slut på filnavn
+\\b Ordgrænse
+[ ] Ethvert tegn i sættet
+[^ ] Ethvert tegn, der ikke er i sættet
+| Eller
+\\ Escape specialtegn
+( ) Gem underudtrykkets match
+Hjælp...\tF1
+\\0 Tekst matchet i gammelt format
+\\%d Gemt match %d
+Hjælp...\tF1
+%%%d Match et vilkårligt antal tegn, og gem matchet i variabel %d
+%% Matcher en enkelt bogstavelig %
+%%%d erstat med gemt match i variabel %d
+$pathpart(x) Stidel af x
+$strippath(x) Fjern stidelen af x
+$striproot(x) Fjern roden af x
+$store bogstaver(x) Konverter x til store bogstaver
+$små bogstaver(x) Konverter x til små bogstaver
+$titlecase(x) Konverter x til titlecase
+%% En enkelt bogstavelig %
+$$ En enkelt bogstavelig $
+$( En enkelt bogstavelig (
+$) En enkelt bogstavelig )
+\0
+\0
+\0
+\0
+Åben sidste kørsel
+Offline disk
+%S %S
+Gammelt format:
+Format til at matche gamle fulde stier og filnavne.\nHele de fulde stier og filnavn er matchet
+Nyt format:
+Format til de nye fulde stier og filnavne.\nFulde stier og filnavne, der ikke matcher det gamle format, påvirkes ikke af det nye format.\nÆndring til det nye format vil generere nye fulde stier og filnavne.
+&Gamle fulde stier og filnavne:
+Liste over de originale fulde stier og filnavne.
+&Nye fulde stier og filnavne:
+Liste over nye fulde stier og filnavne genereret fra det nye format.
+%S %S
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0

@@ -1,0 +1,3777 @@
+1066	Tiếng Việt	0	437
+Everything
+Phiên bản %s
+Bản quyền © 2026 voidtools
+\0
+OK
+Về %s
+Bạn có chắc chắn muốn sắp xếp %d mục?\nLấy dữ liệu và sắp xếp có thể mất vài phút.
+Xác nhận sắp xếp
+Không thể tạo USN Journal ở phân vùng này \\\\.\\%c:
+Tạo USN Journal
+Không thể xóa USN Journal ở phân vùng này \\\\.\\%c:
+Xóa USN Journal
+Không thể mở phân vùng \\\\.\\%c:
+Tạo USN Journal
+Thay đổi đã được thực hiện cho máy chủ ETP/FTP\nBạn có muốn khởi động lại máy chủ ETP/FTP?
+Khởi động lại máy chủ ETP/FTP?
+Nạp dữ liệu...
+Cập nhật dữ liệu...
+Truy vấn dữ liệu...
+Nạp dữ liệu đã được tạo: %s thất bại
+Đường dẫn dữ liệu không tồn tại
+Tập tin dữ liệu không tồn tại
+Không thể mở dữ liệu để đọc
+Không thể nén dòng dữ liệu
+Dữ liệu không hợp lệ với dữ liệu của Everything
+Không hỗ trợ dữ liệu phiên bản %08x
+Không thể đọc tập tin dữ liệu
+Dữ liệu đã hết hạn
+Dữ liệu bị hư hỏng
+Đang xóa USN Journal...
+Đang tạo dữ liệu...
+Đang truy vấn thay đổi USN Journal trên %s (%c:)
+Đang tạo thay đổi USN Journal trên %s (%c:)
+Đang quét %s (%c:)
+Đang phân bổ chỉ mục cho thư mục...
+Đang sắp xếp chỉ mục FRN cho thư mục...
+Đang chuyển đổi thư mục cha FRN thành các con trỏ thư mục...
+Đang gỡ bỏ các thư mục mồ côi...
+Đang tìm kiếm các thư mục ngoại lệ...
+Đang xây dựng lại chỉ mục thư mục...
+Đang sắp xếp tên các thư mục...
+Đang thiết lập khoảng chênh tên thư mục...
+Đang phân bổ chỉ mục tập tin...
+Đang chuyển đổi các tập tin FRN thành các con trỏ thư mục...
+Đang gỡ bỏ các tập tin mồ côi...
+Đang sắp xếp tên tập tin...
+Tính toán kích thước giải mã...
+Đang ghi vào đĩa...
+Danh sách tập tin không thấy
+Mở danh sách tập tin thất bại
+Giải nén luồng danh sách tập tin thất bại
+Không thể mở phân vùng \\\\.\\%c: để đọc
+Không thể mở %c:\\ để đọc
+Không thể truy vấn hoặc tạo USN Journal trên \\\\.\\%c
+Không thể lấy thông tin phân vùng %c:\\
+Vị trí dữ liệu %s không tồn tại
+Không thể tạo tập tin Everything.db.tmp tại %s để ghi
+Không thể ghi vào tập tin Everything.db.tmp tại %s
+Nén dữ liệu thất bại
+Không thể thay thế Everything.db bằng Everything.db.tmp tại %s
+Đang ghi vào đĩa...
+Đang sắp xếp...
+Đang kết nối tới máy chủ ETP...
+Đang khởi động Winsock...
+Kết nối máy chủ ETP
+Không thể kết nối tới %s.\n%s
+Không thể khởi động Winsock.
+Đang lấy tên máy...
+Không thể lấy tên máy cục bộ.
+Đang tạo socket...
+Không thể tạo socket.
+Đang tìm kiếm %s...
+Tìm kiếm máy chủ thất bại.
+Không thấy máy chủ.
+Truy cập bị từ chối.
+Đang kết nối tới %s...
+Kết nối thất bại.
+Đã kết nối tới %s; đang chờ đáp ứng...
+Thiết lập lại kết nối bởi máy chủ.
+Đang yêu cầu tên máy tính...
+Đang đợi đáp ứng...
+Không thể yêu cầu tên máy tính.
+Đang gửi người dùng...
+Tên người dùng không hợp lệ.
+Đang gửi mật khẩu...
+Mật khẩu không hợp lệ.
+Đang gửi truy vấn...
+Truy vấn máy chủ ETP
+Không thể truy vấn máy chủ ETP %s.\n%s
+Đang tạo luồng...
+Kiểm tra cập nhật
+Không thể kiểm tra cập nhật.\n%s
+Tạo luồng thất bại.
+Đang gửi yêu cầu phiên bản...
+Không thể gửi yêu cầu phiên bản.
+Không thể nhận phiên bản.
+Thông tin phiên bản mới nhất không có.
+Tìm kiếm Everything
+Tìm
+Tổng dung lượng
+Vùng trống
+Tên
+Đường dẫn
+Kích cỡ
+Ngày thay đổi
+Trái phép
+Lỗi
+Không thấy
+Thay đổi áp dụng cho máy chủ HTTP\nBạn có muốn khởi động lại máy chủ HTTP?
+Khởi động lại máy chủ HTTP?
+Đĩa cụ bộ
+Đĩa tháo lắp
+Các tập tin văn bản
+Tất cả các tập tin
+KB
+&Cửa sổ tìm kiếm mới
+Khởi động máy chủ &HTTP
+Khởi động máy chủ &ETP/FTP
+&Kết nối tới máy chủ ETP...
+&Tùy chọn
+Th&oát
+&Tập tin
+&Chỉnh sửa
+Tìm &kiếm
+Cô&ng cụ
+T&rợ giúp
+&Sao chép vào đây
+&Di chuyển vào đây
+Tạo &lối tắt ở đây
+&Hủy bỏ
+Đã chọn 1 đối tượng
+Đã chọn %s đối tượng
+1 đối tượng
+%s đối tượng
+Nhảy tới
+&Cửa sổ tìm kiếm mới\tCtrl+N
+Đó&ng\tEscape
+&Cắt\tCtrl+X
+&Sao chép\tCtrl+C
+&Dán\tCtrl+V
+Chọn &tất cả\tCtrl+A
+Đảo &ngược vùng chọn
+Cỡ c&hữ
+&Tăng\tCtrl++
+&Giảm\tCtrl+-
+&Bình thường\tCtrl+0
+&Khớp hoa, thường\tCtrl+Q
+K&hớp cả từ\tCtrl+W
+Khớp đường &dẫn\tCtrl+E
+Cho phép &Biểu thức chính quy\tCtrl+R
+Khởi động máy chủ &HTTP
+Khởi động máy chủ &ETP/FTP
+&Kết nối tới máy chủ ETP...
+&Ngắt kết nối từ máy chủ ETP
+&Tùy chọn\tCtrl+P
+&Các chủ đề trợ giúp\tF1
+Everything &Website
+&Kiểm tra cập nhật...
+&Thông tin về Everything
+Ngày sửa đổi
+Thời gian tạo
+Thời gian truy cập lần cuối
+Các thuộc tính
+Sao chép đường &dẫn vào Clipboard
+Sao chép &tên và đường dẫn vào Clipboard
+&Truy xuất đường dẫn
+T&ruy xuất
+&Mở đường dẫn
+&Mở
+Bạn có chắc chắn muốn mở %d tập tin này không?
+Xác nhận mở
+Tùy chọn Everything
+Hủy bỏ
+Áp dụng
+Chung chung
+Xem
+Phân vùng
+ETP/FTP
+HTTP
+Không gì cả
+%s\n(Mặc định là %s)
+Bật
+Tắt
+Rỗng
+Ngôn ngữ:
+Thiết lập ngôn ngữ mà Everything sẽ dùng để hiển thị.
+Hệ thống mặc định
+Kiểm tra &cập nhật lúc khởi động
+Thông báo cho tôi khi bản cập nhật sẵn có từ %s.
+Chạy ở chế độ &nền
+Luôn luôn chạy, nếu vô hiệu hóa nó thì tắt Everything khi không có cửa sổ nào được mở.
+Khởi động Everything khi hệ thống &khởi động
+Khởi động Everything khi Windows khởi động.
+Hiển thị ở &menu ngữ cảnh
+Thêm "Search Everything..." cho menu ngữ cảnh của thư mục.
+Lối tắt ở Menu Khởi động
+Hiện lối tắt khởi động chương trình ở Menu Khởi động.
+Lối tắt ở Desktop
+Hiện lối tắt ở Desktop.
+Lối tắt ở thanh khởi động nhanh
+Hiện lối tắt ở thanh khởi động nhanh.
+Khớp đường &dẫn khi tìm kiếm có chứa dấu đường dẫn
+Bao gồm cả đường dẫn tập tin và thư mục trong tìm kiếm khi tìm có chứa dấu đường dẫn.
+Cho phép nhiều cửa &sổ
+Cho phép mở nhiều cửa sổ tìm kiếm mới mỗi khi bạn chạy Everything.
+Cho phép nhiều &tiến trình chạy đồng thời
+Cho phép tạo ra nhiều tiến trình tìm kiếm khi bạn chạy Everything.
+&Hủy nạp dữ liệu khi không hoạt động
+Dữ liệu chỉ được nạp khi có cửa sổ "Everything" đang mở. Sự theo dõi sẽ chỉ xảy ra khi dữ liệu được nạp. Dữ liệu được cập nhật khi được nạp và có thể mất vài giây.
+&Xác nhận sắp xếp danh sách dài
+Hiện hộp thoại xác nhận trước khi thực hiện sắp xếp danh sách dài.
+&Phím nóng hỗ trợ mở cửa sổ mới:
+Kết hợp phím nóng hỗ trợ, phím nóng hỗ trợ có thể là kết hợp của.\nPhím Windows\nControl\nAlt\nShift
+P&hím nóng mở cửa sổ mới:
+Mã phím nóng.
+Rảnh
+Thấp nhất
+Dưới mức bình thường
+Bình thường
+Trên mức bình thường
+Cao nhất
+Thời gian thực
+Hiện cập nhật s&au khi cuộn ngay lập tức
+Hiện cập nhật sau khi cuộn cửa sổ xem danh sách ngay lập tức. Tắt nó sẽ làm cho cuộn nhanh hơn và thân thiện hơn. Bật nó sẽ làm cho cuộn cửa sổ hiển thị mượt hơn.
+Tự động cuộn khung &nhìn
+Tự động cuộn cửa sổ khi vùng chọn bị kéo ra ngoài khung nhìn. Vô hiệu hóa tùy chọn này thì sẽ chỉ cuộn khi vùng chọn bị kéo ra ngoài và di chuyển con trỏ.
+Hiện &chú thích
+Bật/tắt hiển thị những chú thích này.
+Hiện những &dòng chuột di qua
+Làm nổi bật những dòng mà chuột di qua.
+Hiện nổi bật những điều kiện tìm kiếm
+Làm nổi bật những điều kiện tìm kiếm bằng cách bôi đậm chúng trong kết quả.
+Hiện mục được chọn ở thanh trạng thái
+Hiện tên đầy đủ của thư mục hoặc tập tin ở thanh trạng thái.
+Ưu tiên nạp &biểu tượng:
+Luồng ưu tiên nạp biểu tượng.
+&Kích cỡ bộ đệm cho biểu tượng tối đa:
+Kích cỡ tối đa của bộ đệm thông tin  tập tin, tính bằng kilobytes. 0 = không giới hạn.
+Ưu tiên đọc thông tin tập tin:
+Luồng ưu tiên đọc thông tin tập tin.
+Kích cỡ tối đa của bộ đệm thông tin &tập tin:
+Kích cỡ tối đa của  bộ đệm chỉ mục biểu tượng hệ thống, tính bằng kilobytes. 0 = không giới hạn.
+&Vị trí dữ liệu:
+Thiết lập vị trí của tập tin dữ liệu. Đây là nơi mà dữ liệu của Everything được lưu và nạp.\n(Rỗng = Thư mục chương trình)
+Duyệt tới vị trí dữ liệu.
+&Phân vùng NTFS cục bộ:
+Chọn phân vùng để sửa đổi giá trị của nó.
+Bật biên bản ghi chép &USN
+Bật/tắt biên bản ghi chép NTFS USN.
+&Kích cỡ tối đa:
+Kích cỡ đích tối đa mà NTFS phân bổ cho thay đổi biên bản, tính bằng kilobytes. Thay đổi biên bản có thể lớn hơn giá trị này, nhưng sau đó nó bị xén ở điểm điểm tra NTFS kế tiếp để nhỏ hơn giá trị này.
+Cấp phát &delta:
+Kích cỡ cấp phát bộ nhớ mà được thêm vào cuối và gỡ bỏ từ đầu của biên bản thay đổi, tính bằng kilobytes. Biên bản thay đổi có thể tăng thêm lớn hơn tổng của các giá trị của Kích cỡ tối đa và Cấp phát delta trước khi bị xén.
+&Bao gồm trong dữ liệu
+Bao gồm phân vùng này trong dữ liệu của Everything.
+&Theo dõi thay đổi
+Theo dõi thay đổi tên tập tin ở phân vùng này.
+Tùy chọn cho phân vùng được chọn:
+Tùy chọn cho phân vùng %s:
+Chọn thư mục nơi mà bạn muốn lưu trữ dữ liệu:
+&Cổng máy chủ ETP/FTP:
+Cổng máy chủ ETP/FTP.
+&Mật khẩu máy chủ ETP/FTP Server:
+Mật khẩu máy chủ ETP/FTP.\n(rỗng = không có mật khẩu)
+&Địa chỉ tường lửa máy chủ ETP/FTP:
+Địa chỉ tường lửa máy chủ ETP/FTP.\nNếu điều này được thiết lập và máy chủ ETP/FTP ở chế độ thụ động, nó sẽ sử dụng máy chủ:cổng để lắng nghe kết nối dữ liệu.\n(rỗng = chủ động)
+Cổng tường lửa máy chủ &ETP/FTP:
+Cổng tường lửa máy chủ ETP/FTP.\nLờ đi nếu máy chủ ETP/FTP không được thiết lập.\n
+Bật &ghi chép máy chủ ETP/FTP
+Ghi chép tất cả các kết nối tới máy chủ ETP/FTP.\n
+&Tập tin ghi chép ETP/FTP:
+Thiết lập tên tập tin ghi chép của máy chủ ETP/FTP.\n(Rỗng = Thư mục chương trình\\Log\\ETP_Server_Log.txt)
+&Khởi động máy chủ ETP/FTP lúc khởi động
+Khởi động máy chủ ETP/FTP mỗi khi Everything khởi động.\n
+Chọn tập tin ghi chép cho máy chủ ETP/FTP.
+Kích cỡ tối đa của tập tin ghi chép cho máy chủ ETP/FTP, tính bằng kilobytes. Tập tin ghi chép có thể phình ra lớn hơn giá trị này, nhưng nó sẽ bị xén tại lần ghi chép kế tiếp cho máy chủ ETP/FTP để nhỏ hơn giá trị này.\n(0 = không giới hạn)
+Kích cỡ bộ nhớ phân bổ mà được gỡ bỏ khỏi điểm bắt đầu của tập tin ghi chép cho máy chủ ETP/FTP, tính bằng kilobytes.\n
+Lưu tập tin ghi chép cho máy chủ ETP/FTP:
+Cổng máy chủ &HTTP:
+Cổng máy chủ HTTP.
+&Tài khoản máy chủ HTTP:
+Tài khoản máy chủ HTTP.\n(Rỗng = không cần tài khoản)\n
+&Mật khẩu máy chủ HTTP:
+Mật khẩu máy chủ HTTP.\n(Rỗng = không cần mật khẩu)\n
+Bật ghi chép ở máy chủ HTTP
+Ghi chép tất cả các kết nối tới máy chủ HTTP.
+Tập tin &ghi chép ở máy chủ HTTP:
+Thiết lập tên tập tin ghi chép cho máy chủ HTTP.\n(Rỗng = Thư mục chương trình\\Logs\\HTTP_Server_Log.txt)
+Khởi động máy chủ HTTP lúc khởi động
+Khởi động máy chủ HTTP lúc Everything khởi động.
+Chọn tập tin ghi chép cho máy chủ HTTP.
+Cỡ tối đa của tập tin ghi chép cho máy chủ HTTP, tính bằng kilobytes. Tập tin ghi chép có thể tăng lên hơn giá trị này, nhưng nó sẽ bị xén tại lần ghi chép kế tiếp cho máy chủ HTTP để nhỏ hơn giá trị này. (0 = không giới hạn)
+Cỡ của bộ nhớ phân bổ mà được gỡ bỏ khỏi điểm bắt đầu của tập tin ghi chép cho máy chủ HTTP, tính bằng kilobytes.
+Lưu tập tin ghi chép của máy chủ HTTP:
+Thay đổi ngôn ngữ
+Thay đổi ngôn ngữ sẽ có hiệu lực tại lần khởi động kế tiếp của Everything.
+Phiên bản %d.%d.%d.%d đã có.\n\n%s\n\nBạn có muốn tải nó về bây giờ không?
+Phiên bản %d.%d.%d.%d đã có.\n\nBạn có muốn tải nó về bây giờ không?
+Everything hiện có là mới nhất!
+Bao gồm các lệnh cho làm việc với Everything.
+Bao gồm các lệnh cho biên tập kết quả tìm kiếm.
+Bao gồm các bật/tắt tìm kiếm.
+Bao gồm các công cụ điều khiển.
+Bao gồm các công cụ trợ giúp.
+Xem các chủ đề trợ giúp.
+Chọn tất cả chữ.
+Chọn tất cả các mục.
+Đảo ngược những mục đã chọn, và những mục không chọn.
+Gỡ bỏ đoạn văn bản đã chọn và sao nó vào Clipboard.
+Sao đoạn văn bản đã chọn vào Clipboard. Để đặt nó vào vị trí mới, sử dụng lệnh Dán.
+Mở cửa sổ tìm kiếm mới.
+Đóng cửa sổ này.
+Bật/tắt để khớp chữ hoa, thường hoặc không khớp. (Mặc định là tắt)
+Bật/tắt để chỉ khớp toàn bộ từ hoặc cho phép khớp với những từ xuất hiện bên trong chuỗi tìm kiếm. (Mặc định là tắt)
+Bật/tắt để tìm cả đường dẫn đầy đủ và tên tập tin hay chỉ mình tên tập tin Toggles the search to include the full path and file name or just the file name. (Disabled by default)
+Hiện thông tin chương trình, phiên bản, và bản quyền.
+Gỡ bỏ các mục đã chọn và sao chúng vào Clipboard.
+Sao các mục đã chọn vào Clipboard. Để đặt chúng vào vị trí mới, dùng lệnh Dán.
+Chèn các mục bạn đã sao hay cắt vào vùng chọn.
+Tạo lối tắt cho các mục mà bạn đã sao hay cắt vào vùng chọn.
+Ngắt kết nối khỏi máy chủ ETP.
+Chèn văn bản mà bạn đã sao hay cắt vào vùng chọn.
+Thay đổi tùy chọn.
+Khởi động máy chủ ETP/FTP, cho phép người dùng từ xa tìm kiếm và truy xuất và thư mục và tập tin của bạn thông qua máy khách ETP/FTP.
+Kết nối tới máy chủ ETP, cho phép bạn tìm kiếm và truy xuất thư mục và tập tin chủ.
+Khởi động máy chủ HTTP, cho phép người dùng từ xa tìm kiếm và truy xuất thư mục và tập tin của bạn thông qua trình duyệt web.
+Kết nối tới trang chủ Everything và kiểm tra cập nhật
+Mở trang chủ Everything bằng trình duyệt của bạn.
+Bật tìm kiếm theo biểu thức chính quy (Mặc định là tắt)
+Tăng cỡ phông.
+Giảm cỡ phông.
+Phục hồi cỡ phông về cỡ phông màn hình mặc định.
+Mở trang tải về để tải gói ngôn ngữ
+Chủ
+Cổng
+Tài khoản
+Mật khẩu
+Dùng kết nối FTP
+Ngoại lệ
+\0
+\0
+Kiểm tra thiết bị
+Truy cập phân vùng này
+\0
+\0
+\0
+Ngoại lệ
+Khám phá thư mục ngoại lệ.
+Đuôi
+Loại
+Cho phép tải về từ máy chủ HTTP
+Cho phép máy khách tải các tập tin về qua HTTP.\nNếu vô hiệu tùy chọn này thì chỉ tìm kiếm được tập tin.
+Cho phép tải tập tin về qua FTP
+Cho phép máy khách tải các tập tin về qua FTP.\nNếu vô hiệu tùy chọn này thì chỉ tìm kiếm được tập tin.
+Các tập tin ngoại lệ khi tìm kiếm...
+Xây dựng lại bảng chỉ mục...
+&Xuất...
+Gõ vào ô tìm kiếm
+Máy chủ ETP/FTP & Tài khoản:
+Tài khoản máy chủ ETP/FTP.\n(Rỗng = mọi tên)
+!Lập trình\nDavid Carpenter\n\n!Kiểm tra\nCynikal\nOdyssey\nSam\nTekLord\nTom\n\n!Dịch\n!Tiếng Trung (PRC)|xbeta\n!Tiếng Trung (Đài Loan)|xbeta & rexx\n!Tiếng Pháp|Jikoo\n!Tiếng Đức|Thomas Knoop\n!Tiếng Ý|Stefano Piccardi\n!Tiếng Nhật|miyano\n!Tiếng Nga|Dmitry Yerokhin\n!Tiếng Xéc-bi Cyrillic|ozzii\n!Tiếng Xéc-bi Latin|ozzii\n!Tiếng Tây Ban Nha|ScB\n!Tiếng Thổ Nhĩ Kỳ|Koray KIRCAOGLU\n!Tiếng Việt|Lê Sỹ Đạt\n\n\n\n\n\nCám ơn đã sử dụng Everything!
+&Kiểu
+&Giá trị
+Áp &dụng cho
+Bao gồm
+Bao gồm cả mục này trong dữ liệu.\nĐể tôi chọn sẽ bao gồm những tập tin và thư mục nào.
+&Bao gồm
+Bao gồm cả mục này trong dữ liệu
+Ngoại lệ
+Không bao gồm mục này trong dữ liệu.\nBao gồm tất cả tập tin và thư mục ngoại trừ các tập tin và thư mục ngoại lệ.
+&Ngoại lệ
+Không bao gồm mục này trong dữ liệu
+&Tập tin này
+&Các tập tin và thư mục
+Áp dụng cho các tập tin và thư mục
+Chỉ &riêng tập tin
+Chỉ áp dụng cho các tập tin. (Mặc định)
+Chỉ riêng thư &mục
+Chỉ áp dụng cho các thư mục
+Thư mục này, các tập tin và thư mục c&on
+Áp dụng cho thư mục này, các tập tin và thư mục con. (Mặc định)
+Chỉ thư &mục này thôi
+Chỉ áp dụng cho thư mục này
+Chỉ thư mục &này và các tập tin bên trong
+Chỉ áp dụng cho thư mục này và các tập tin bên trong.
+\0
+\0
+\0
+\0
+&Các tập tin và thư mục ngoại lệ:
+Bật danh sách ngoại lệ.
+Danh sách các luật định nghĩa cho các tập tin và thư mục đã bao gồm và không bao gồm trong dữ liệu.\nBạn chỉ có thể bao gồm hoặc không bao gồm các tập tin và thư mục xuất hiện bình thường trong cơ sở dữ liệu.\nCác luật được áp dụng theo thứ tự từ trên xuống dưới.\n\nĐể chỉ bao gồm các tập tin và thư mục đã chọn, đặt luật đầu tiên là kiểu bao gồm.\n\nĐể bao gồm tất cả các tập tin và thư mục ngoại trừ các tập tin và thư mục đã chọn, đặt luật đầu tiên là kiểu ngoại lệ.\n\n(Rỗng = Không có tập tin và thư mục ngoại lệ)
+Thêm thư &mục
+Bao gồm hoặc không bao gồm thư mục
+Thêm &tập tin
+Bao gồm hoặc không bao gồm tập tin
+Thêm &bộ lọc
+Bao gồm hoặc không bao gồm ký tự đại diện lọc cho các tập tin và thư mục
+Đư&a lên
+&Hạ xuống
+&Gỡ bỏ
+Bao gồm hoặc Không bao gồm Thư mục
+Bao gồm hoặc Không bao gồm Tập tin
+Bao gồm hoặc Không bao gồm Bộ lọc
+Thư &mục:
+&Tập tin:
+&Bộ lọc:
+&Thực hiện
+Giây
+<i>Everything</i>
+<b>%s</b> kết quả cho <b>
+<b>%s</b> các kết quả cho <b>
+các kết quả <b>%s</b> - <b>%s</b> của <b>%s</b> cho <b>
+Duyệt một tập tin
+Duyệt một thư mục
+Chỉ định một thư mục.Có thể dùng ký tự đại diện
+Chỉ định một tập tin.Có thể dùng ký tự đại diện
+Chỉ định ký tự đại diện trên bộ lọc.\n* ứng với không hoặc nhiều ký tự.? ứng với một ký tự.\nBao gồm cả ký hiệu đường dẫn để khớp với toàn bộ đường dẫn
+Ẩn kết quả khi tìm kiếm rỗng
+Chỉ hiện các kết quả khi tôi gõ vào ô tìm kiếm.
+&Không bao gồm các tập tin và thư mục ẩn
+Không bao gồm các tập tin và thư mục ẩn trong dữ liệu
+Không bao gồm các tập tin và thư mục &hệ thống
+Không bao gồm các tập tin và thư mục hệ thống trong dữ liệu
+Xuất danh sách kết quả ra tập tin:
+Xuất danh sách kết quả ra tập tin văn bản.
+Trợ giúp Everything
+Gỡ cài đặt Everything
+Không thể đổi tên cơ sở dữ liệu
+Đổi tên cơ sở dữ liệu
+Mở
+Mở thư mục chứa.
+Mở trong trình duyệt mặc định.
+Mở thư mục chứa trong trình duyệt mặc định.
+Sao chép đường dẫn đầy đủ và tên tập tin vào clipboard.
+Sao chép đường dẫn đầy đủ vào clipboard.
+Chứa các lệnh cho điều chỉnh cỡ phông
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0

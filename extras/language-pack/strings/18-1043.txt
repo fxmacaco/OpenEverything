@@ -1,0 +1,3777 @@
+1043	Nederlands	0	1639
+Everything
+Versie %s
+Copyright © 2026 voidtools
+David Carpenter
+Ok
+Over %s
+Weet u zeker dat u %d items wilt sorteren?\nVerzamelen van gegevens en sorteren kan enkele minuten duren.
+Bevestig sorteren
+Kan geen 'USN Journal' maken op schijf \\\\.\\%c:
+Maak een USN Journal
+Kan geen 'USN Journal' verwijderen op partitie \\\\.\\%c:
+Verwijder USN Journal
+Kan volume \\\\.\\%c: niet openen.
+Open USN Journal
+Er hebben zich wijzigingen voorgedaan op de ETP/FTP server\nWilt u de ETP/FTP server herstarten?
+Herstart de ETP/FTP server?
+Laden van database...
+Bijwerken van database...
+Doorzoek database...
+Kan de gemaakte database: %s niet laden
+Het database pad bestaat niet
+Het database bestand bestaat niet
+Kan de database niet openen om te lezen
+Kan de database niet comprimeren
+De database is geen geldige Everything database
+Niet-ondersteunde database versie %08x
+Kan het database bestand niet lezen
+Database moet worden bijgewerkt
+Database is beschadigd
+Verwijderen van USN Journal...
+Maken van database...
+Doorzoeken 'USN Change Journal' op %s (%c:)
+Maken van 'USN Change Journal' op %s (%c:)
+Scannen van %s (%c:)
+Toewijzen van map indexen...
+Sorteren van map FRN indexen...
+Converteren map bron FRNs naar map verwijzingen...
+Verwijderen van 'wees'mappen...
+Zoeken uitgesloten mappen...
+Opnieuw opbouwen map uitgesloten indexen...
+Sorteren mapnamen...
+Instellen mapnaam offsets...
+Toewijzen bestand indexen...
+Converteren van bestand FRNs naar map verwijzingen...
+Verwijderen van 'wees'bestanden...
+Sorteren bestandsnamen...
+Berekenen decodeer grootte...
+Opslaan naar schijf...
+Bestandslijst niet gevonden
+Bestandslijst openen mislukt
+Decomprimeren van bestandslijst compressie stroom mislukt
+Openen van volume \\\\.\\%c: om te lezen mislukt
+Openen van %c:\\ om te lezen mislukt
+Doorzoeken of aanmaken van USN Journal op \\\\.\\%c mislukt
+Verkrijgen van volume informatie op %c:\\ mislukt
+Database locatie %s bestaat niet
+Maken van Everything.db.tmp in %s om te schrijven mislukt
+Schrijven naar Everything.db.tmp in %s mislukt
+Comprimeren van database mislukt
+Vervangen van Everything.db met Everything.db.tmp in %s mislukt
+Bezig met opslaan naar schijf...
+Bezig met sorteren...
+Verbinding maken met ETP Server...
+Starten van Winsock...
+Verbinding maken met ETP Server
+Verbinding maken met %s.\n%s mislukt
+Opstarten Winsock mislukt.
+Ophalen hostnaam...
+Ophalen van lokale hostnaam mislukt.
+Maken van socket...
+Maken van socket mislukt.
+Opzoeken %s...
+Opzoeken host mislukt.
+Host niet gevonden.
+Verbinding geweigerd.
+Verbinden met %s...
+Verbinding maken mislukt.
+Verbonden met %s wachtend op antwoord...
+Verbinding hersteld door de server.
+Verzoek om computernaam...
+Wachtend op antwoord...
+Verzoek om computernaam misluikt.
+Verzenden gebruiker...
+Ongeldige gebruikersnaam.
+Verzenden wachtwoord...
+Ongeldig wachtwoord.
+Verzenden zoekopdracht...
+Doorzoek ETP server
+Doorzoeken ETP server %s.\n%s mislukt
+Starten discussie...
+Controleer op updates
+Kan niet op updates controleren: %s
+Discussie starten mislukt.
+Verzenden versie verzoek...
+Verzenden versie verzoek mislukt.
+Ontvangen van versie mislukt.
+Laatste versie informatie niet gevonden.
+Zoek Everything
+Zoeken
+Totale grootte
+Vrije ruimte
+Naam
+Pad
+Grootte
+Datum gewijzigd
+Ongeautoriseerd
+Fout
+Niet gevonden
+Er hebben zich wijzigingen voorgedaan op de HTTP server\nWilt u de HTTP server herstarten?
+Herstart de  HTTP server?
+Lokale schijf
+Verwisselbare schijf
+Tekst bestanden
+Alle bestanden
+KB
+&Nieuw zoekvenster
+Start &HTTP server
+Start &ETP/FTP server
+&Verbinden met ETP Server...
+&Opties...
+Af&sluiten
+&Bestand
+&Bewerken
+&Zoeken
+&Hulpmiddelen
+&Help
+&Kopieer hier
+&Verplaats naar hier
+Maak hier een &snelkoppeling
+Annuleren
+1 object geselecteerd
+%s objecten geselecteerd
+1 object
+%s objecten
+Ga naar
+&Nieuw zoekvenster
+&Sluiten
+Knippen
+&Kopiëren
+&Plakken
+Selecteer &alles
+Keer selectie om
+&Zoom
+&Zoom &in
+&Zoom &uit
+&Herstellen
+Hoofdlettergevoelig
+&Woord moet overeenkomen
+&Pad moet overeenkomen
+&Regex activeren
+Start &HTTP Server
+Start &ETP/FTP Server
+&Verbinden met ETP Server...
+&Verbinding verbreken met ETP Server
+&Opties...
+Everything &Help
+Everything &website
+Controleer op &updates...
+&Over Everything...
+Datum gewijzigd
+Datum gemaakt
+Datum laatst benaderd
+Attributen
+Kopieer &pad naar klembord
+Kopieer &volledige naam naar klembord
+Pad verkennen
+Verkennen
+Pad openen
+&Openen
+Weet u zeker dat u deze bestanden %d wilt openen?
+Bevestig openen
+Everything opties
+Annuleren
+Toepassen
+Algemeen
+Weergave
+NTFS
+ETP/FTP Server
+HTTP Server
+Geen
+%s\n(%s standaard)
+Geactiveerd
+Gedeactiveerd
+Leeg
+&Taal:
+Stel de taal in die Everything moet gebruiken om tekst weer te geven.\nHerstart noodzakelijk.
+Gebruikers standaard
+Controleer op &updates bij opstarten
+Geef me een melding wanneer er een update beschikbaar is van %s.
+Start in de achtergrond
+Altijd actief, wanneer dit wordt uitgeschakeld zal Everything afsluiten als er geen vensters geopend zijn.
+Start Everything bij op&starten computer
+Start "Everything" automatisch wanneer u zich aanmeldt bij Windows.\nVergewis u ervan dat 'Als administrator uitvoeren' is uitgeschakeld als Everything niet tijdens het opstarten wordt gestart.
+Voeg context&menu 'Zoek Everything' toe aan verkenner
+Voeg contextmenu "Zoek Everything..." toe aan de verkenner.
+S&tartmenu snelkoppelingen
+Toon startmenu snelkoppelingen.
+Bur&eaublad snelkoppeling
+Toon bureaublad snelkoppeling.
+Toon snelkoppeling in snel starten
+Toon snelkoppeling in snel starten.
+Zoek in volledig &pad bij zoekterm met backslash (\\).
+Zoek in volledige paden wanneer een zoekterm een backslash (\\) bevat.
+Start een &nieuw venster wanneer Everything is gestart
+Start een nieuwe venster of toon een bestaand venster wanneer Everything is gestart.
+Sta opstarten van meer exemplaren van Everyth&ing toe
+Het toestaan van het opstarten van meer exemplaren van Everything start een nieuw zoekproces.
+Database sluiten bij inactiviteit
+De database wordt alleen geladen als er een "Everything" venster is geopend. Bijhouden wijzigingen zal alleen plaatsvinden wanneer de database is geladen. De database wordt bijgewerkt tijdens het laden, dat kan enige seconden duren.
+&Bevestig uitgebreide sortering
+Toon een bevestigingsscherm voordat een uitgebreide sortering wordt gestart.
+Nieuw venster &sneltoets bewerker:
+Sneltoets bewerker combinatie, de sneltoets bewerker kan een combinatie van de volgende waarden bevatten.\nWindows toets\nControl\nAlt\nShift
+Nieuwe sneltoets toets:
+Sneltoets virtuele-toets code.
+Nietsdoend
+Laagste
+Beneden normaal
+Normaal
+Boven normaal
+Hoog
+Tijdkritisch
+Weergave bijwerken onmiddellijk na scrollen
+Weergave bijwerken na scrollen. Activeren van deze optie kan scrollen vertragen.
+Automatisch scrollen weerga&ve
+Af en toe automatisch door het venster scrollen als de muis buiten het zichtbare gebied is geplaatst.
+Toon de &tooltips
+Geef deze tooltips weer.
+Markeer de rij wanneer de muis er overheen gaat
+Laat de rij markeren wanneer u er met de muis overheen gaat.
+Toon &gemarkeerde zoekresultaten
+Markeer de zoektermen door ze vet te maken in de zoekresultaten.
+Toon gelecteerde item in status&balk
+Toon de details van geselecteerde bestand of map in de statusbalk.
+Prioriteit om &icoon te laden:
+De prioriteit om iconen te laden.
+Maximale cachegrootte iconen:
+Maximum grootte van de cache voor systeem icoon indexen, in kilobytes. 0 = onbeperkt.
+Prioriteit voor laden uitgebreide in&formatie:
+De prioriteit om uitgebreide informatie te laden.
+Maximale grootte van de cache voor bestand&sinformatie:
+MMaximale grootte van de cache voor bestandsinformatie:, in kilobytes. 0 = onbeperkt.
+Database&locatie:
+Geef de locatie van het database bestand op.\nLaat leeg om het databasebestand op de standaardlocatie op te slaan.\n
+Blader naar een databaselocatie.
+&Lokale NTFS volumes:
+Selecteer een volume om de waarden aan te passen.
+Activeer &USN Journal
+Activeer of deactiveer de 'Update Sequence Number (USN) Journal' op dit volume.
+Maximumgrootte:
+Geef de maximumgrootte voor het 'change journal' op in kilobytes.
+&Delta toewijzing:
+Grootte van de geheugentoewijzing dat is toegevoegd aan het einde en verwijderd van het begin van het 'change journal' in kilobytes.
+&Neem op in database
+Neem dit volume op in de Everything database.
+Bijhouden wijzigingen
+Bestandsnaam wijzigingen bijhouden op dit volume.
+Instellingen voor het geselecteerde lokale NTFS volume
+Instellingen voor %s
+Selecteer een map waar u de database wilt opslaan:
+Luister op &poort:
+Luister naar nieuwe connecties op de opgegeven poort.
+Wacht&woord:
+ETP/FTP server wachtwoord.\nLeeg = Wachtwoord genegeerd.
+&ETP/FTP server firewall host:
+ETP/FTP server firewall host.\nAls dit is ingesteld en de ETP/FTP server gebruikt de passieve modus, dan gebruikt het de volgende host:poort om te luisteren naar data connecties.\n(leeg = actief)
+&ETP/FTP server firewall poort:
+ETP/FTP server firewall poort.\nGenegeerd als ETP/FTP server data host niet is opgegeven.\n
+Activeer &loggen
+Log alle ETP/FTP server connecties, verzoeken en reacties.
+Logbestand:
+Geef de naam van het ETP/FTP server logbestand op.\nLeeg = Log naar Logs\\ETP_Server_Log.txt op de standaardlocatie voor programmadata.
+Start ETP/FTP server bij opstarten
+Start ETP/FTP server bij opstarten van Everything.\n
+Selecteer het ETP/FTP server logbestand.
+Maximumgrootte van het ETP server logbestand, in kilobytes. (0 = onbeperkt)
+Grootte van de geheugentoewijzing dat is verwijderd van het begin van het ETP/FTP server logbestand, in kilobytes.\n
+Sla ETP/FTP server logbestand op:
+Luister op &poort:
+Luister naar nieuwe connecties op de opgegeven poort.
+Gebr&uikersnaam:
+Basistoegang authenticatie gebruikersnaam.Leeg = Gebruikersnaam genegeerd.
+Wacht&woord:
+Basistoegang authenticatie wachtwoord.\nLeeg = Wachtwoord genegeerd.
+Activeer &loggen
+Log alle HTTP server verzoeken en reacties.
+Logbestand:
+Geef de bestandsnaam van het HTTP server logbestand op.\nLeeg = Log naar Logs\\HTTP_Server_Log.txt op de standaardlocatie voor programmadata.
+Start HTTP server bij opstarten
+Start HTTP server bij opstarten Everything.
+Selecteer het HTTP server logbestand.
+Maximumgrootte van het HTTP server logbestand, in kilobytes. (0 = onbeperkt)
+Grootte van de geheugentoewijzing dat is verwijderd van het begin van het HTTP server logbestand, in kilobytes.
+Selecteer het HTTP Server logbestand
+Taal wijzigen
+Wijzigingen aan de taal zullen worden toegepast bij de volgende start van Everything.
+Everything versie %d.%d.%d.%d is beschikbaar.\n\n%s\n\nWilt u de downloadpagina nu openen?
+Versie %d.%d.%d.%d is beschikbaar.\n\nWilt u deze nu downloaden?
+Everything is up to date!
+Bevat opdrachten voor het werken met Everything.
+Bevat opdrachten voor het bewerken van de zoekresultaten.
+Bevat wisselopties zoekmodus.
+Bevat opdrachten voor hulpmiddelen.
+Bevat help opdrachten.
+Bekijk de help onderwerpen.
+Selecteert alle tekst.
+Selecteert alle items.
+Keert de selectie om.
+Verwijdert de geselecteerde tekst en kopieert deze naar het klembord.
+Kopieert de geselecteerde tekst naar het klembord. Gebruik de optie Plakken om het ergens anders te gebruiken.
+Opent een nieuw zoekvenster.
+Sluit dit venster.
+Wisselt tussen hoofdlettergevoelig of niet.
+Wisselt of het volledige woord moet overeenkomen of slechts een deel van het woord.
+Wisselt of het volledige pad en bestandsnaam moeten overeenkomen of slechts de bestandsnaam.
+Toont programmainformatie, versienummer, en copyright.
+Verwijdert de geselecteerde items en kopieert ze naar het klembord.
+Kopieert de geselecteerde items naar het klembord. Gebruik de optie Plakken om het ergens anders te gebruiken.
+Invoegen van de gekopieerde items of knip naar de geselecteerde locatie.
+Maak snelkoppelingen naar de items die u heeft gekopieerd of knip naar de geselecteerde locatie.
+Verbreekt de verbinding met de ETP server.
+Invoegen van de gekopieerde tekst of knip naar de geselecteerde locatie.
+Bewerk opties.
+Start een ETP/FTP server om externe gebruikers toegang te geven tot uw mappen en bestanden om deze te doorzoeken met een ETP/FTP client.
+Maakt verbinding met een ETP server, om externe gebruikers toegang te geven tot uw mappen en bestanden om deze te doorzoeken.
+Start een HTTP server om externe gebruikers toegang te geven tot uw mappen en bestanden om deze te doorzoeken met een web browser.
+Maakt verbinding met de Everything website en controleert op updates.
+Open de Everything website in uw web browser.
+Activeer regular expressions.
+Vergroot lettertype en iconen.
+Verklein lettertype en iconen.
+Herstel grootte van lettertype en iconen tot de standaard bureaubladgrootte.
+Opent de download pagina voor een taalpakket
+&Host:
+&Poort:
+&Gebruikersnaam:
+wacht&woord:
+Gebruik FTP links
+Uitsluiting
+Pad lijst
+Pad lijst
+&Controleer media
+Controleer media door het te benaderen
+Selecteer een map om aan de uitsluitingslijst toe te voegen
+Verwijder map
+Verwijder het pad van de uitsluitingslijst.
+Voeg map toe
+Selecteer een map om aan de uitsluitingslijst toe te voegen.
+Extensie
+Type
+&Sta bestand downloaden toe
+Sta HTTP clients toe om bestanden te downloaden.
+&Sta bestand downloaden toe
+Sta externe ETP/FTP clients toe om bestanden te downloaden.
+Zoek uitgezonderde bestanden...
+Opnieuw opbouwen bestandsindexen...
+&Exporteren...
+Gereed
+&Gebruikersnaam:
+ETP/FTP server gebruikersnaam.\nLeeg = Gebruikersnaam genegeerd.
+!Created by\nDavid Carpenter\n\n!Contributors\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nSacher Collado Benitez (ScB)\nMateus Scherer Cardoso\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nde4dcod3\ndis1\nalyzeedus dwadeh\nÅke Engelbrektson\nshai horn\nReza Jelodar\njeieaJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nOdyssey\nozzii\nStefano Piccardi\nrexx\nSam\nJulian Seward\nDenis Sjostrom\nHenry Spencer\nStamimail\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\nUniversity of Cambridge\n01 Vlatce\nWanderMax\nSepp Winkler\nxbeta\nDmitry Yerokhin\nCarl Yuan\nJeroen Westera\n\n\n\n\nBedankt voor het gebruiken van Everything!
+&Type
+&Waarde
+&Toepassen op
+Toevoegen
+Voeg dit item toe aan de database.\nLaat me kiezen welke bestanden en mappen worden toegevoegd.
+&Toevoegen
+Voeg dit item toe aan de database
+Uitsluiten
+Sluit dit bestand uit om toe te voegen aan de database.\nVoeg alle bestanden en mappen toe behalve degene die ik op de uitsluitingslijst plaats.
+&Uitsluiten
+Voeg dit item niet toe aan de database
+Di&t bestand
+Be&standen en mappen
+Pas toe op bestanden en mappen.
+Alleen &op bestanden
+Pas alleen toe op bestanden. (Standaard)
+Alleen op mappen
+Pas alleen toe op mappen.
+Deze map, &submappen en bestanden
+Pas toe op deze map, submappen en bestanden. (Standaard)
+Alleen &op deze map
+Pas alleen op deze map toe.
+Deze map en alleen bestanden in deze map
+Pas toe op deze map en alleen de bestanden in deze map.
+Verborgen bestanden en mappen toevoegen
+Voeg de verborgen bestanden en mappen toe aan de database.
+Systeembestanden en mappen toevoegen
+Voeg de systeembestanden en mappen toe aan de database.
+Activ&eer de uitsluitingslijst
+Activeer de uitsluitingslijst.
+Lijst met regels welke bepalen of bestanden en mappen wel of niet worden opgenomen in de database.\nU kunt alleen bestanden of mappen accepteren of uitsluiten die normaal in de database zouden verschijnen.\nRegels worden uitgevoerd in volgorde van boven naar beneden. \n\nOm alleen de bestanden en mappen die ik kies op te nemen, maak van de eerste regel een Toevoegen type.\n\nOm alle bestanden en mappen toe te voegen behalve degene die ik heb gekozen, maak van de eerste regel een Uitsluitings type.\n\n(Leeg = Er worden geen bestanden of mappen uitgesloten)
+Voeg map toe
+Map toevoegen of uitsluiten
+Voeg bestand toe
+Bestand toevoegen of uitsluiten
+Voeg filte&r toe
+Jokerteken filter toevoegen of uitsluiten voor bestanden en mappen
+Omhoog verplaatsen
+Omlaag verplaatsen
+Verwijderen
+Map toevoegen of uitsluiten
+Bestand toevoegen of uitsluiten
+Filter toevoegen of uitsluiten
+Map:
+Bestand:
+Filte&r:
+&Credits
+Seconden
+<i>Everything</i>
+<b>%s</b> resultaat met <b>
+<b>%s</b> resultaten met <b>
+resultaten <b>%s</b> - <b>%s</b> van <b>%s</b> met <b>
+Blader naar een bestand
+Blader naar een map
+Geef een map op.\nJokertekens mogen worden gebruikt.
+Geef een bestand op.\nJokertekens mogen worden gebruikt.
+Geef een jokerteken filter op.\n* Overeenkomst met nul of meer tekens.\n? Overeenkomst met één teken.\nVoeg een backslash toe om het volledige pad te laten overeenkomen
+Verberg de resultaten als de zoekopdracht leeg is
+Toon alleen resultaten als er een zoekopdracht is ingegeven.
+Sluit de verborgen bestanden en mappen uit
+Sluit de verborgen bestanden en mappen uit om aan de database toe te voegen.\nOpnieuw opbouwen van de database kan noodzakelijk zijn bij het ongedaan maken van een verborgen map.
+Sluit de &systeembestanden en mappen uit
+Sluit de &systeembestanden en mappen uit om aan de database toe te voegen.\nOpnieuw opbouwen van de database kan noodzakelijk zijn bij het verwijderen van systeemattributen van een map.
+Exporteer resultatenlijst
+Exporteer de huidige resultatenlijst naar een bestand.
+Everything Help
+Everything verwijderen
+Kan database niet hernoemen
+Hernoem database
+Open
+Open bevattende map.
+Open in de standaard verkenner.
+Open de bevattende map met de standaard verkenner.
+Kopieer het volledige pad en de bestandsnaam naar het klembord.
+Kopieer het volledige pad naar het klembord.
+Bevat opdrachten om lettertype en icoongrootte aan ta passen.
+MB
+GB
+Bestandslijsten
+HOOFD of KLEINE LETTER
+GEHELE WOORD
+PAD
+REGEX
+%s van %s objecten geselecteerd
+1 van 1 object geselecteerd
+Toetsenbord
+Opdrachten:
+Lijst met opdrachten
+Sneltoets voor %s opdracht
+Lijst met sneltoetsen voor de geselecteerde opdracht.
+Voeg toe...
+Voeg een sneltoets toe voor de geselecteerde opdracht.
+B&ewerk...
+Bewerk de geselecteerde sneltoets.
+&Verwijder
+Verwijder de geselecteerde sneltoets
+He&rstel standaard
+Herstel alle instellingen op deze pagina tot de standaardwaarden.
+Voeg een sneltoets toe
+Bewerk sneltoets
+Gebr&uik sneltoets in:
+Kies de gewenste focus.\nGlobaal = elke focus in het Everything venster.
+Globaal
+Resultatenlijst
+Zoekbewerkingen
+Bewerker
+Sneltoets:
+Kies je toetsen voor een nieuwe sneltoets.
+&Weergave
+Bevat opdrachten om weergave aan te passen.
+&Zoek syntaxis
+Toon zoek syntaxis help.
+Enkele klik systeemvak
+Open Everything vanuit het syteemvak door een enkele klik op het icoon.
+Toon systeemvak &icoon
+Toon of verberg het systeemvak icoon van Everything.
+Dubbele aanhalingstekens bij kopiëren pad
+Voeg dubbele aanhalingstekens toe aan begin en eind bij kopiëren van een pad.
+Snelle &ASCII zoekopdracht
+Gebruik enkele byte vergelijking bij het zoeken naar ASCII tekst.\nTekenindeling van non-ASCII naar ASCII zal worden genegeerd.\nDeactiveer dit om vergelijking tussen I en i met punt op te lossen.\nActiveer Snelle ASCII zoekopdracht om de zoeksnelheid te vergroten.
+Sluit venster bij uitvoeren
+Sluit het venster na het uitvoeren van een resultaat.
+Grootte &formaat:
+Geef grootte in Bytes, KB of MB weer afhankelijk van de grootte of toon de grootte altijd Bytes of KB.
+Auto
+Bytes
+KB
+Open &pad met dubbelklik in kolom Pad
+Open een pad uit de kolom Pad door er op te dubbelklikken.
+Voer uit in een apart proces
+Toon zoekgeschiedenis overeenkomsten automatisch
+Sorteer van nieuwste naar oudste, datum/tijd eerst
+Sorteer van grootste naar kleinste, kleinste eerst
+Onthoud laat&ste zoekopdracht
+Onthoud de zoekopdracht tussen verschillende Everything sessies.
+Voeg automatisch nieuwe verwisselba&re volumes toe
+Everything zal de database opnieuw opbouwen om het verwisselbare volume toe te voegen.
+Voeg automatisch nieuwe vaste volumes toe
+Everything zal de database opnieuw opbouwen om het vaste volume toe te voegen.
+Toon aantal resultaten van aantal geselecteerde items
+Toon het aantal resultaten bij het weergeven van het aantal geselecteerde items.
+Selecteer zoekopdracht bij &muisklik
+Selecteer alle tekst in de zoekopdracht wanneer het venster de focus krijgt door een muisklik.
+Focus zoekopdracht bij &activeren
+Focus de zoekopdracht wanneer het zoekvenster is geactiveerd.
+&Selectie rechthoek:
+Toon een alpha blended selectiemasker of een XOR selectiemasker.
+Gebruik systeem standaard
+Translucent masker
+XOR masker
+He&rstel standaard
+Herstel alle instellingen op deze pagina tot de standaardwaarden.
+Doorzoek USN Change Journal op %s (%s)
+Scannen van %s (%s)
+Kan geen USN Journal maken op %s
+Kan het USN Journal niet verwijderen van %s
+Start een nieuw zoekvenster vanuit het systeemvak
+Start een nieuw zoekvenster of toon een bestaand zoekvenster wanneer Everything vanuit het systeemvak wordt geopend.
+S&neltoets nieuw venster:
+Geef een nieuwe sneltoets op om een nieuw zoekvenster te starten.\nDruk op Backspace om te legen.
+Toon nieuwe sneltoets:
+Geef een nieuwe sneltoets op om een zoekvenster te tonen.\nAls een zoekvenster niet bestaat wordt een nieuw zoekvenster gestart.\nDruk op Backspace om te legen.
+Bestands&lijsten:
+Lijst met bestandslijsten die in de Everything index moeten worden opgenomen.
+Voeg toe...
+Voeg een bestandslijst toe aan de lijst.
+Verwijde&r
+Verwijder de geselecteerde bestandslijst uit de lijst.
+Bestandslijst b&ewerker
+Open de Everything bestandslijst bewerker om nieuwe lijst te maken of een bestaande lijst te bewerken.
+Selecteer een Everything bestandslijst
+CSV bestanden
+EFU Everything bestandslijst
+URL &protocol
+Open "Everything" van ES: URLs.
+Omg&evingsvariabelen uitbreiden
+Omgevingsvariabelen binnen % aanhalingstekens.
+&Venstergrootte
+Bevat opdrachten om de venstergrootte aan te passen.
+&Automatisch passend
+Automatisch aanpassen van kolombreedte en venstergrootte.
+&Klein
+Maakt venstergrootte 'Klein'.
+&Middelgroot
+Maakt venstergrootte 'Middelgroot'.
+&Groot
+Maakt venstergrootte 'Groot'.
+&Diacritische tekens moeten overeenkomen
+Wisselt tussen diacritische tekens laten overeenkomen of niet.
+DIACRITISCH
+Lettertypen en kleuren
+Indexen
+EFU bestandskoppeling
+Koppel "Everything" bestandslijsten (EFU bestanden) aan "Everything"
+Openen met
+Mappen
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+Teveel db fouten bij aanmaken
+Aanmaken %s mislukt
+Schrijven naar %s mislukt
+&Opdrachtregel opties
+Toon help bij opdrachtregel opties.
+Openen bestandslijst...
+Open van bestandslijst %s mislukt
+Normaal
+Gemarkeerd
+Huidige sortering
+Huidige sortering (Gemarkeerd)
+Doel weglaten
+Doel weglaten (Gemarkeerd)
+Geselecteerd
+Geselecteerd (Gemarkeerd)
+Inactieve geselecteerd
+Inactieve geselecteerd (Gemarkeerd)
+Mouseover
+Mouseover (Gemarkeerd)
+Huidige sortering Mouseover
+Huidige sortering Mouseover (Gemarkeerd)
+Afwisselende rij
+Afwisselende rij (Gemarkeerd)
+Huidige sortering afwisselende rij
+Huidige sortering afwisselende rij (Gemarkeerd)
+Lettertype:
+Geef het lettertype voor de resultatenlijst op.
+Grootte:
+Geef de grootte van het lettertype voor de resultatenlijst op.
+(Standaard)
+&Item status:
+Lijst met item statussen
+Instellingen voor item %s
+Voorgrondkleur:
+Achtergrondkleur:
+Lettertype stijl:
+Voorbeeld:
+Standaard
+Aangepast
+Vet
+AaBbCcXxYyZz
+He&rstel standaard
+Herstel alle instellingen op deze pagina tot de standaardwaarden.
+Gebruik de standaard voorgrondkleur voor de status van dit item.
+Gebruik de standaard achtergrondkleur voor de status van dit item.
+Gebruik de standaard lettertype stijl voor de status van dit item.
+Gebruik de aangepaste voorgrondkleur voor de status van dit item.
+Gebruik de aangepaste achtergrondkleur voor de status van dit item.
+Gebruik de aangepaste lettertype stijl voor de status van dit item.
+Aangepaste voorgrondkleur voor de status van dit item.
+Aangepaste achtergrondkleur voor de status van dit item.
+Aangepaste lettertype stijl voor de status van dit item.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+david@voidtools.com
+www.voidtools.com
+http://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+http://support.voidtools.com/everything/Search_syntax
+http://support.voidtools.com/everything/Command_line_options
+http://support.voidtools.com/everything/Search_commands
+Lees de uitgebreide &informatie
+Lees de bestandsgrootte, datum gewijzigd, datum gemaakt en attributen voor de huidige selectie.
+Bezig met lezen van de uitgebreide informatie...
+Verwij&der
+Verwijdert de geselecteerde items.
+Hernoe&m
+Hernoemt de geselecteerde items.
+Eigenschappen
+Toont de eigenschappen van de geselecteerde items.
+&Vernieuwen
+Vernieuw alle uitgebreide informatie, icoon en miniatuurafbeelding cache.
+Kan volume %s niet openen om te lezen...
+Mappen uitsluiten:
+Alleen bestanden toevoegen:
+Bestanden uitsluiten:
+Voeg een map toe...
+Blader naar een map om deze op te nemen in de map uitsluitingslijst.
+Voeg een fi&lter toe...
+Geef een map jokerteken filter op om deze op te nemen in de map uitsluitingslijst.
+Verwijde&r
+Verwijder het geselecteerde item uit de map uitsluitingslijst.
+Blader naar een map
+Lijst met mappen die worden uitgesloten.\nLeeg = Geen mappen uitgesloten.
+Bestanden die hier worden genoemd en zijn gescheiden door een puntkomma worden uitgesloten.\nLeeg = Alle bestanden toevoegen.
+Bestanden die hier worden genoemd en zijn gescheiden door een puntkomma worden uitgesloten.\nLeeg = Geen bestanden uitgesloten.
+Voeg een jokerteken filter toe
+Bewerk jokerteken filter
+&Filter:
+Geef een filter op\n* = laat nul of meer tekens overeenkomen\n? = laat één teken overeenkomen\nAls u een backslash (\\) in het filter opgeeft zullen volledige paden overeenkomen.
+Door puntkomma gescheiden lijst met mappen om toe te voegen (op dit volume).\nEmpty = Alle mappen toevoegen.
+&Favorieten
+Bevat opdrachten om met favorieten te werken.
+&Voeg toe aan favorieten...
+Voegt de huidige zoekopdracht toe aan je favorieten.
+&Beheer favorieten...
+Opent de favorieten beheerder.
+Nieuwe favoriet
+Bewerk favoriet
+&Naam:
+Onthoud hoofdlettergevoelig:
+Hoofdlettergevoelig
+Onthoud laat gehele &woord overeenkomen:
+Laat gehele woord overeenkomen
+Onthoud laat &pad overeenkomen:
+Laat pa&d overeenkomen
+Onthoud laat &diacritische tekens overeenkomen:
+Laat d&iacritische tekens overeenkomen
+Onthoud &regex:
+Rege&x
+Onthoud s&orteren:
+%s (Oplopend)
+%s (Aflopend)
+Zoeken:
+&Nieuw...
+B&ewerken...
+Verwij&der
+Omhoog verplaatsen
+Omlaag verplaatsen
+Favorieten beheren
+&Importeren...
+E&xporteren...
+Importeer bestand favorieten
+Exporteer bestand favorieten
+&Macro:
+Sneltoetsen:
+Naam van deze favoriet
+Onthoud hoofdlettergevoeligheid voor deze favoriet. Activeer om hoofdlettergevoeligheid voor deze favoriet op te geven. Deactiveer om de standaardinstelling voor hoofdlettergevoeligheid te gebruiken.
+Activeer of deactiveer de hoofdlettergevoeligheid bij het openen van deze favoriet.
+Onthoud overeenkomen gehele woord voor deze favoriet. Activeer om overeenkomen gehele woord voor deze favoriet op te geven. Deactiveer om de standaardinstelling voor het gehele woord te gebruiken..
+Activeer of deactiveer overeenkomen gehele woord bij het openen van deze favoriet.
+Onthoud laat pad overeenkomen voor deze favoriet. Activeer om overeenkomen pad voor deze favoriet op te geven. Deactiveer om de standaardinstelling voor het pad te gebruiken.
+Activeer of deactiveer laat pad overeenkomen bij het openen van deze favoriet.
+Onthoud overeenkomen diacristische tekens voor deze favoriet. Activeer om overeenkomen diacristische tekens voor deze favoriet op te geven. Deactiveer om de standaardinstelling voor diacritische tekens te gebruiken..
+Activeer of deactiveer laat diacristische tekens overeenkomen bij het openen van deze favoriet.
+Onthoud regex voor deze favoriet. Activeer om regex voor deze favoriet op te geven. Deactiveer om de standaardinstelling voor regex te gebruiken..
+Activeer of deactiveer regex bij het openen van deze favoriet.
+Onthoud sortering voor deze favoriet. Activeer om sortering voor deze favoriet op te geven. Deactiveer om de standaardinstelling voor sorteren te gebruiken.
+Sorteer de resulten volgens deze kolom wanneer deze favoriet wordt geopend.
+Stel de zoekopdracht op deze waarde in wanneer deze favoriet wordt geopend.
+Bij het typen van deze frase gevolgd door een dubbele punt (:) wordt de frase vervangen door de zoekopdracht van deze favoriet.\nLeeg = Geen macro.
+Geef een nieuwe sneltoetskoppeling op voor deze favoriet.\nDruk op Backspace om te legen.
+Lijst met fsavorieten.\nDruk op F2 of dubbelklik om een bestaande favoriet te bewerken.\nDruk op Delete om een bestaande favoriet te verwijderen.
+Maak een nieuwe favoriet.
+Bewerk de geselecteerde favoriet.
+Verwijder de geselecteerde favoriet.
+Verplaats de geselecteerde favoriet één positie omhoog.
+Verplaats de geselecteerde favoriet één positie omlaag.
+Importeer favorieten vanuit een CSV-bestand (Comma Separated Values).
+Exporteer de favorieten naar CSV-bestand (Comma Separated Values).
+Afsluiten
+Afsluiten van Everything.
+Verwijder (Definitief)
+Bewerken
+Open selectie en sluit Everything
+Open nieuw
+Openen met 
+Open met standaard woord
+Afspelen
+Voorvertoning
+Afdrukken
+Afdrukken naar
+Uitvoeren als
+Volledig scherm
+Console
+Bestandslijst b&ewerker...
+Open de Everything bestandlijst bewerker om lijsten te maken of te bewerken.
+Item omhoog
+Item omlaag
+Pagina omhoog
+Pagina omlaag
+Begin van de lijst
+Einde van de lijst
+Item omhoog - uitgebreid
+Item omlaag - uitgebreid
+Pagina omhoog - uitgebreid
+Pagina omlaag - uitgebreid
+Begin van de lijst - uitgebreid
+Einde van de lijst - uitgebreid
+Focus omhoog
+Focus omlaag
+Focus pagina omhoog
+Focus pagina omlaag
+Focus begin van de lijst
+Focus einde van de lijst
+Focus omhoog - uitgebreid
+Focus omlaag - uitgebreid
+Focus pagina omhoog - uitgebreid
+Focus pagina omlaag - uitgebreid
+Focus begin van de lijst - uitgebreid
+Focus einde van de lijst - uitgebreid
+Focus bewerk zoeken
+Focus resultatenlijst
+Maak &alle kolommen passend
+Contextmenu
+Scroll links of miniatuurafbeelding links
+Scroll rechts of miniatuurafbeelding rechts
+Scroll pagina links of miniatuurafbeelding focus links
+Scroll pagina rechts of miniatuurafbeelding focus rechts
+Selecteer focus
+Wissel focus selectie
+Verwijder vorige woord
+Volgende Everything venster
+Vorige Everything venster
+Sorteer op Naam
+Sorteer op Pad
+Sorteer op Grootte
+Sorteer op Extensie
+Sorteer op Type
+Sorteer op Datum gewijzigd
+Sorteer op Datum gemaakt
+Sorteer op Attributen
+Wissel kolom pad
+Wissel kolom grootte
+Wissel kolom extensie
+Wissel kolom type
+Wissel kolom datum gewijzigd
+Wissel kolom datum gemaakt
+Wissel kolom attributen
+Voeg alleen t&oe:
+&Bladeren...
+&Forceer opnieuw opbouwen
+Opnieuw opbouwen van de database
+He&rstel standaard
+Herstel alle instellingen op deze pagina tot de standaardwaarden.
+&Download...
+UI
+8
+400
+0
+0
+MS Shell Dlg
+Everything bestandslijst bewerker
+Bestand
+Bevat de opdrachten om met bestandslijsten te werken.
+B&ewerken
+Bevat de opdrachten om de bestandslijsten te bewerken.
+&Help
+Bevat de opdrachten voor help.
+&Nieuw\tCtrl+N
+Maak een nieuwe lege bestandslijst.
+&Open...\tCtrl+O
+Open bestaande bestandslijst.
+Op&slaan\tCtrl+S
+Sla de huidige bestandslijst op.
+Opslaan &als...
+Sla de huidige bestandslijst op met een nieuwe naam.
+Sluiten\tCtrl+W
+Sluit de bestandslijst bewerken af.
+Verwijde&r\tDelete
+Verwijder de huidige selectie.
+Voeg een map toe...
+Voeg een map inclusief submappen en bestanden toe aan de bestandslijst.
+Voeg bestand(en) toe...
+Voeg meer bestanden toe aan de bestandslijst.
+Lees de uitgebreide &informatie\tCtrl+E
+Lees de bestandsgrootte, datum gewijzigd, datum gemaakt en attributen voor de huidige selectie.
+Selecteer &alles\tCtrl+A
+Selecteer alle bestanden en mappen.
+&Help onderwerpen\tF1
+Toon de help onderwerpen.
+Over Everything bestandslijst bewerker\tCtrl+F1
+Over Everything bestandslijst bewerker.
+Bezig met opslaan...
+Fout bij het opslaan van de bestandslijst.
+Naamloos
+De bestandslijst in %s is gewijzigd.\n\nWilt u deze wijzigingen opslaan?
+Bezig met openen...
+Fout bij openen van bestandslijst.
+Bezig met scannen...
+Selecteer een map om toe te voegen ana de bestandslijst.
+Selecteer bestanden om toe te voegen aan de bestandslijst.
+Bezig met sorteren...
+Bezig met lezen van de uitgebreide informatie...
+Bestandsnaam
+Grootte
+Extensie
+Type
+Datum gewijzigd
+Datum gemaakt
+Attributen
+&Open bestandslijst...
+Open een bestaande bestandslijst.
+Sluit bestandslijst
+Sluit een geopende bestandslijst.
+&Toon zoekvenster
+He&rstel standaard
+Herstel alle instellingen op deze pagina tot de standaardwaarden.
+He&rstel standaard
+Herstel alle instellingen op deze pagina tot de standaardwaarden.
+Selecteer de &extensie niet bij hernoemen
+Selecteer de extensie niet bij hernoemen van bestanden, anders wordt de gehele bestandsnaam geselecteerd.
+Sorteer op &datum aflopend
+Sorteer van nieuwste naar oudste datum.
+Sorteer op grootte aflopend
+Sorteer van grootste naar kleinste.
+Klik vast aan bureaublad rand binnen
+De Everything vensterranden zullen vastklikken aan de bureaublad rand als het venster wordt verschoven of gewijzigd binnen de opgegeven marge.\nGebruik de shift toets om tijdelijk te wisselen tussen deze optie tijdens het verschuiven of wijzigen van de grootte van het zoekvenster.
+pixels
+Het aantal pixels voordat het zoekvenster vastklikt aan bureaublad rand.
+Resultaten&lijst focus:
+Vast: De focus kan niet worden verschoven tot boven het eerste item of lager dan het laatste item.\nHerhaal: Verplaatsen van focus tot boven het eerste item zal de focus verschuiven naar laatste item, verplaatsen van focus tot onder het laatste item zal focus verschuiven naar eerste item.\nHerhaal met zoeken: Verplaatsen van focus tot boven het eerste item of onder het laatste item zal de focus verschuiven naar zoeken bewerken.
+Vast
+Herhaal
+Herhaal met zoeken
+Sta &letterlijke operatoren toe
+Sta EN, OF en NIET toe om te gebruiken als operatoren.
+He&rstel standaard
+Herstel alle instellingen op deze pagina tot de standaardwaarden.
+&Dubbele buffer
+Gebruik een extra buffer wanneer de resultaten lijst wordt opgesteld om flikkerne te voorkomen.
+Wissel rij kleur &af
+Gebruik verschillende achtergrondkleuren voor elke wisselende rij.
+Voeg toe...
+Voeg een map toe aan de lijst.
+Ve&rwijder
+Verwijder de geselecteerde map uit de lijst.
+Nu &opnieuw scannen
+Scan de geselecteerde map nu opnieuw.
+Nu alles op&nieuw scannen
+Alle mappen nu opnieuw scannen.
+Mappen:
+Lijst met mappen die aan de Everything index moeten worden toegevoegd.
+Probeer de wijzigingen bij te houden
+Probeer de wijzigingen in deze map bij te houden.\nAls er veel wijzigingen in korte tijd plaastvinden dan kunnen deze worden gemist.
+Opnieuw scann&en na
+Deze map opnieuw scannen na een opgegeven tijdsperiode.
+Opnieuw s&cannen
+Deze map opnieuw scannen op een vaste tijd op bepaalde dag.
+op
+Geef de tijd van de dag voor opnieuw scannen.
+Elke dag
+Elke zondag
+Elke maandag
+Elke dinsdag
+Elke woensdag
+Elke donderdag
+Elke vrijdag
+Elke zaterdag
+Geef de dag op om opnieuw te scannen.
+Geef op na hoeveel tijd er opnieuw moet worden gescand.
+Minuten
+Uren
+Geef tijdsinterval voor opnieuw scannen op in minuten of uren.
+Nooit opnieuw scannen
+deze map nooit opnieuw scannen, klik op Opnieuw scannnen om handmatig te starten.
+Instellingen voor %s
+Instellingen voor de geselecteerde map
+Selecteer map
+Everything bestandslijst
+Bezig met exporteren...
+Bezig met laden van %s...
+Bezig met scannen van %s...
+Sta groeperen met haakjes toe
+Sta linker haakje '(' en rechter haakje ')' toe voor groeperen.
+Aangepast woord 1
+Aangepast woord 2
+Aangepast woord 3
+Aangepast woord 4
+Aangepast woord 5
+Aangepast woord 6
+Aangepast woord 7
+Aangepast woord 8
+Aangepast woord 9
+Aangepast woord 10
+Aangepast woord 11
+Aangepast woord 12
+Maak &sneltoets
+Maakt een sneltoets voor de geslecteerde items.
+&Regex syntaxis
+Toon regex syntaxis help.
+Regex syntaxis - Everything
+\r\nRegex syntaxis:\r\n\r\na|b\tOvereenkomst met a of b\r\ngr(a|o)s\tOvereenkomst met gras of gros\r\n.\tOvereenkomst met elk willekeurig teken\r\n[abc]\tOvereenkomst met enkel teken a, b of c\r\n[^abc]\tOvereenkomst met elk enkel teken behalve a, b of c\r\n[a-z]\tOvereenkomst met een enkel teken in het bereik van a tot z\r\n[a-zA-Z]\tOvereenkomst met een enkel teken in het bereik van a tot z of van A tot Z\r\n^\tOvereenkomst met het begin van de bestandsnaam\r\n$\tOvereenkomst met het eind van de bestandsnaam\r\n( )\tDefinieert een gemarkeerde subexpressie\r\n\\n\tKomt overeen met wat door de 'nth' gemarkeerde subexpressie overeenkomt, waar de 'n' een cijfer is van 1 tot 9\r\n\\b\tLaat woord grenzen overeenkomen\r\n*\tKomt nul of meer keren overeen met het voorafgaande element\r\n?\tKomt nul of één keer overeen met het voorafgaande element\r\n+\tKomt één of meer keren overeen met het voorafgaande element\r\n*?\tHerhaal minimaal aantal keren om nul of meer keren te laten overeenkomen met het voorafgaande element\r\n+?\tHerhaal minimaal aantal keren om één of meer keren te laten overeenkomen met het voorafgaande element\r\n{x}\tKomt x keer overeen met het voorafgaande element\r\n{x,}\tKomt x keer of meer keren overeen met het voorafgaande element\r\n{x,y}\tKomt tussen x en y keer overeen met het voorafgaande element\r\n\\\tEscape speciaal teken\r\n
+Zoek syntaxis - Everything
+\r\nOperatoren:\r\n\tspatie\tEN\r\n\t|\tOF\r\n\t!\tNIET\r\n\t< >\tGroeperen\r\n\t" "\tZoek naar exacte tekst.\r\n\r\nWildcards:\r\n\t*\tOvereenkomst met nul of meer tekens.\r\n\t?\tOvereenkomst met één teken.\r\n\r\nMacro's:\r\n\tquot:\tLetter dubbel aanhalingsteken (")\r\n\tapos:\tLetter apostrof (')\r\n\tamp:\tLetter ampersand (&)\r\n\tlt:\tLetter kleiner dan (<)\r\n\tgt:\tLetter groter dan (>)\r\n\t#<n>:\tLetter unicode teken <n> in een decimaal.\r\n\t#x<n>:\tLetter unicode teken <n> in een hexadecimaal.\r\n\taudio:\tZoeken naar audio bestanden.\r\n\tzip:\tZoeken naar gecomprimeerde bestanden.\r\n\tdoc:\tZoeken naar document bestanden.\r\n\texe:\tZoeken naar uitvoerbare bestanden.\r\n\tpic:\tZoeken naar afbeelding bestanden.\r\n\tvideo:\tZoeken naar video bestanden.\r\n\r\nAanpassingen:\r\n\tascii:\tActiveer snelle ASCII teken overeenkomsten.\r\n\tcase:\tHoofdlettergevoelig.\r\n\tdiacritics:\tOvereenkomst met diacritische tekens.\r\n\tfile:\tOvereenkomst met alleen bestanden.\r\n\tfolder:\tOvereenkomst met alleen mappen.\r\n\tnoascii:\tDeactiveer snelle ASCII teken overeenkomsten.\r\n\tnocase:\tGeen hoofdlettergevoeligheid.\r\n\tnodiacritics:\tGeen overeenkomst met diacritische tekens.\r\n\tnofileonly:\tGeen overeenkomst met alleen bestanden.\r\n\tnofolderonly:\tGeen overeenkomst met alleen mappen.\r\n\tnopath:\tGeen overeenkomst met pad.\r\n\tnoregex:\tDeactiveer regex.\r\n\tnowfn:\tGeen overeenkomst gehele bestandsnaam.\r\n\tnowholefilename:\tGeen overeenkomst gehele bestandsnaam.\r\n\tnowholeword:\tGeen overeenkomst met alleen gehele woorden.\r\n\tnowildcards:\tGeen jokertekens toestaan.\r\n\tnoww:\tGeen overeenkomst met alleen gehele woorden.\r\n\tpath:\tOvereenkomst met pad en bestandsnaam.\r\n\tregex:\tToestaan regex.\r\n\tutf8:\tDeactiveer snelle ASCII hoofd of kleine letter overeenkomsten.\r\n\twfn:\tOvereenkomst met gehele bestandsnaam.\r\n\twholefilename:\tOvereenkomst met gehele bestandsnaam.\r\n\twholeword:\tOvereenkomst met alleen hele woorden.\r\n\twildcards:\tToestaan jokertekens.\r\n\tww:\tOvereenkomst met alleen hele woorden.\r\n\r\nFuncties:\r\n\talbum:<text>\tDoorzoek media op album meta data.\r\n\tansicontent:<text>\tDoorzoek ANSI bestandsinhoud op tekst.\r\n\tartist:<text>\tDoorzoek media op artiest meta data.\r\n\tattrib:<attributes>\tZoek naar bestanden en mappen met de opgegeven bestandsattributen.\r\n\tattribdupe:\tVind bestanden en mappen met dezelfde attributen.\r\n\tattributes:<attributes>\tZoek naar bestanden en mappen met de opgegeven bestandsattributen.\r\n\tbitdepth:<bitdepth>\tZoek afbeeldingen met de opgegeven hoeveelheid bits per pixel.\r\n\tchild:<filename>\tZoek naar mappen die een 'kind' bevatten met een overeenkomende bestandsnaam.\r\n\tchildcount:<count>\tZoek naar mappen die de opgegeven hoeveelheid submappen en bestanden bevatten.\r\n\tchildfilecount:<count>\tZoek naar mappen die de opgegeven hoeveelheid bestanden bevat.\r\n\tchildfoldercount:<n>\tZoek naar mappen die de opgegeven hoeveelheid submappen bevat.\r\n\tcomment:<text>\tDoorzoek media voor opmerkingen meta data.\r\n\tcontent:<text>\tDoorzoek bestandsinhoud op tekst.\r\n\tcount:<max>\tLimiteer het aantal resultaten tot max.\r\n\tdateaccessed:<date>\tZoek naar bestanden en mappen met de opgegeven 'Datum benaderd'.\r\n\tdatecreated:<date>\tZoek naar bestanden en mappen met de opgegeven 'Datum gemaakt'.\r\n\tdatemodified:<date>\tZoek naar bestanden en mappen met de opgegeven 'Datum gewijzigd'.\r\n\tdaterun:<date>\tZoek naar bestanden en mappen met de opgegeven 'Datum uitgevoerd'.\r\n\tda:<date>\tZoek naar bestanden en mappen met de opgegeven 'Datum benaderd'.\r\n\tdadupe:\tVind bestanden en mappen met dezelfde 'Datum benaderd'.\r\n\tdc:<date>\tZoek naar bestanden en mappen met de opgegeven 'Datum gemaakt'.\r\n\tdcdupe:\tZoek naar bestanden en mappen met dezelfde 'Datum gemaakt'.\r\n\tdimensions:<w>X<h>\tVind afbeeldingen met de opgegeven breedte en hoogte.\r\n\tdm:<date>\tZoek naar bestanden en mappen met de opgegeven 'Datum gewijzigd'.\r\n\tdmdupe:\tVind bestanden en mappen met dezelfde 'Datum gewijzigd'.\r\n\tdr:<date>\tZoek naar bestanden en mappen met de opgegeven 'Datum uitgevoerd'.\r\n\tdupe:\tZoek naar duplicaten (bestanden).\r\n\tempty:\tZoek naar lege mappen.\r\n\tendwith:<text>\tBestanden (inclusief extensie) eindigend met de tekst.\r\n\text:<ext1;ext2;...>\tZoek naar bestanden met een overeenkomende extensie in de door een punt-komma gescheiden extensielijst.\r\n\tfilelist:<fn1|fn2|...>\tZoek naar een lijst met bestandsnamen in de opgegeven 'pipe', in een door een verticale streep (|) gescheiden bestandslijst.\r\n\tfilelistfilename:<name>\tZoek naar bestanden en mappen behorende aan de bestandslijst bestandnaam.\r\n\tfrn:<frn>\tZoek naar bestanden en mappen met het opgegeven 'File Reference Number' (FRN).\r\n\tfsi:<index>\tZoek naar bestanden en mappen in de opgegeven op nul gebaseerde interne bestandssysteemindex.\r\n\tgenre:<text>\tDoorzoek media op genre meta data.\r\n\theight:<height>\tVind afbeeldingen met de opgegeven hoogte in pixels.\r\n\tinfolder:<path>\tZoek naar bestanden en mappen in het opgegeven pad, submappen uitgesloten.\r\n\tlen:<length>\tZoek naar bestanden en mappen die overeenkomen met de opgegeven bestandsnaamlengte.\r\n\tnamepartdupe:\tZoek naar bestanden en mappen met hetzelfde deel van de naam.\r\n\torientation:<type>\tZoek naar afbeeldingen met de opgegeven oriëntatie (liggend of staand).\r\n\tparent:<path>\tZoek naar bestanden en mappen in het opgegeven pad, submappen uitgesloten.\r\n\tparents:<count>\tZoek naar bestanden en mappen met de opgegeven hoeveelheid 'ouder'mappen.\r\n\trc:<date>\tZoek naar bestanden en mappen met de opgegeven 'Datum recent gewijzigd'.\r\n\trecentchange:<date>\tZoek naar bestanden en mappen met de opgegeven 'Datum recent gewijzigd'.\r\n\troot:\tZoek naar bestanden en mappen die geen 'ouder'mappen hebben.\r\n\truncount:<count>\tZoek naar bestanden en mappen met het opgegeven 'Aantal keren uitgevoerd'.\r\n\tshell:<name>\tZoek naar een bekende 'shell folder' naam, inclusief submappen en bestanden.\r\n\tsize:<size>\tZoek naar bestanden met de opgegeven grootte in bytes.\r\n\tsizedupe:\tZoek naar identieke groottes.\r\n\tstartwith:<text>\tZoek naar bestandsnamen die starten met de tekst.\r\n\ttitle:<text>\tDoorzoek media op titel meta data.\r\n\ttrack:<number>\tVind media bestanden met het opgegeven tracknummer.\r\n\ttype:<type>\tZoek naar bestanden en mappen met het opgegeven type.\r\n\tutf16content:<text>\tDoorzoek UTF-16 bestandsinhoud op tekst.\r\n\tutf16becontent:<text>\tDoorzoek UTF-16 Big Endian bestandsinhoud op teksts.\r\n\tutf8content:<text>\tDoorzoek UTF-8 bestandsinhoud op tekst.\r\n\twidth:<width>\tZoek afbeeldingen met de opgegeven breedte in pixels.\r\n\r\nFunctie syntaxis:\r\n\tfunction:waarde\tGelijk aan waarde.\r\n\tfunction:<=waarde\tKleiner of gelijk aan waarde.\r\n\tfunction:<waarde\tKleiner dan waarde.\r\n\tfunction:=waarde\tGelijk aan waarde.\r\n\tfunction:>waarde\tGroter dan waarde.\r\n\tfunction:>=waarde\tGroter of gelijk aan waarde.\r\n\tfunction:start..einde\tValt binnen het bereik van waarden tussen start en einde.\r\n\tfunction:start-einde\tValt binnen het bereik van waarden tussen start en einde.\r\n\r\nGrootte syntaxis:\r\n\tgrootte[kb|mb|gb]\r\n\r\nGrootte constanten:\r\n\tempty\r\n\tmini\t0 KB < size <= 10 KB\r\n\tklein\t10 KB < size <= 100 KB\r\n\tmiddel\t100 KB < size <= 1 MB\r\n\tgroot\t1 MB < size <= 16 MB\r\n\tenorm\t16 MB < size <= 128 MB\r\n\tgigantisch\tsize > 128 MB\r\n\tonbekend\r\n\r\nDatum syntaxis:\r\n\tjaar\r\n\tmaand/jaar of jaar/maand afhankelijk van de lokale instellingen\r\n\tdag/maand/jaar, maand/dag/jaar of jaar/maand/dag afhankelijk van de lokale instellingen\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMM[DD[Thh[mm[ss[.sss]]]]]\r\n\r\nDatum constanten:\r\n\tvandaag\r\n\tgisteren\r\n\tmorgen\r\n\t<laatst|verleden|vorige|huidige|deze|komende|volgende><jaar|maand|week>\r\n\t<laatst|verleden|vorig|komende|volgende><x><jaren|maanden|weken|dagen|uren|minuten|mins|seconden|secs>\r\n\tjanuari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december\r\n\tjan|feb|maa|apr|mei|jun|jul|aug|sep|okt|nov|dec\r\n\tzondag|maandag|disndag|woensdag|donderdag|vrijdag|zaterdag\r\n\tzon|maa|din|woe|don|vri|zat\r\n\tonbekend\r\n\r\nAttributen constanten:\r\n\tA\tArchief\r\n\tC\tGecomprimeerd\r\n\tD\tDirectory\r\n\tE\tVersleuteld\r\n\tH\tVerborgen\r\n\tI\tNiet inhoud geïndexeerd\r\n\tL\tUitvoeren speciale functie\r\n\tN\tNormaal\r\n\tO\tOffline\r\n\tP\tGering bestand\r\n\tR\tAlleen lezen\r\n\tS\tSysteem\r\n\tT\tTijdelijk\r\n\tV\tApparaat
+Opdrachtregel opties - Everything
+\r\nEverything.exe [filename] [-options]\r\n\r\nfilename\tOpen de opgegeven bestandslijst.\r\n\r\n-?\ttoon deze help.\r\n-admin\t"Everything" als administrator uitvoeren.\r\n-admin-server-share-links\tGebruik de \\\\Server\\C$ links voor ETP connectie.\r\n-app-data\tBewaar de data in application data.\r\n-bookmark <name>\tOpen een favoriet.\r\n-case\tActivee hoofdlettergevoeligheid.\r\n-choose-language\tToon de taalselectie pagina.\r\n-choose-volumes\tVolumes niet automatisch indexeren.\r\n-close\tSluit het huidige zoekvenster.\r\n-config <filename>\tDe bestandsnaam van het ini bestand.\r\n-connect <user:pass@host:port>\tVerbind met een ETP server.\r\n-console\tToon de debugging console.\r\n-copyto <filename1> <...>\tToon meervoudig hernoemen met de opgegeven bestandsnamen.\r\n-create-file-list <filename> <path>\tMaak een bestandslijst met padnaam.\r\n-create-file-list-exclude-files <list>\texclude the semi-colon delimited wildcard filter for files.\r\n-create-file-list-exclude-folders <list>\texclude the semi-colon delimited wildcard filter for folders.\r\n-create-file-list-include-only-files <list>\tinclude only the semi-colon delimited wildcard filter for files.\r\n-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\r\n-db <filename>\tDe bestandsnaam van de database.\r\n-debug\tToon de debugging console.\r\n-debug-log\tLog debugging informatie naar schijf\r\n-delete-usn-journal <volume>\tVerwijder een USN Journal.\r\n-details\tToon resultaten in detailweergave.\r\n-diacritics\tLaat diacritische tekens overeenkomen.\r\n-disable-run-as-admin\tDeactiveer Als administrator uitvoeren.\r\n-disable-update-notification\tGeef geen updatemelding bij opstarten.\r\n-drive-links\tGebruik C: links voor ETP connecties.\r\n-edit <filename>\tOpen een bestandslijst met de bestandslijst bewerker.\r\n-enable-run-as-admin\tActiveer Als administrator uitvoeren.\r\n-enable-update-notification\tGeef updatemelding bij opstarten.\r\n-exit\tSluit "Everything".\r\n-first-instance\tAlleen starten als dit het eerste proces van "Everything" is.\r\n-filelist <filename>\tOpen een bestandslijst.\r\n-filename <filename>\tZoek naar een bestand of map op bestandsnaam.\r\n-filter <name>\tSelecteer een zoekfilter.\r\n-focus-bottom-result\tFocus het onderste resultaat.\r\n-focus-last-run-result\tFocus het laatst gebruikte resultaat.\r\n-focus-most-run-result\tFocus het meest gebruikte resultaat.\r\n-focus-results\tFocus de resultaatlijst.\r\n-focus-top-result\tFocus het bovenste resultaat.\r\n-ftp-links\tGebruik ftp://host/C: links voor FTP connecties.\r\n-fullscreen\tToon zoekvenster in volledig scherm.\r\n-h\tToon deze help.\r\n-help\tToon deze help.\r\n-home\tOpen het basis zoekvenster.\r\n-install <location>\tInstalleer "Everything" op een nieuwe locatie.\r\n-install-client-service\tInstalleer de "Everything" client als een service.\r\n-install-config <filename>\tInstalleer het opgegeven ini bestand.\r\n-install-desktop-shortcut\tInstalleer bureaublad snelkoppeling.\r\n-install-efu-association\tInstalleer EFU bestandsassociatie.\r\n-install-folder-context-menu\tInstalleer map contextmenus.\r\n-install-quick-launch-shortcut\tInstalleer Snel starten snelkoppeling.\r\n-install-run-on-system-startup\tInstalleer "Everything" bij systeemstart.\r\n-install-service\tInstalleer en start de "Everything" service.\r\n-install-service-pipe-name <name>\tGebruik de opgegeven naam voor de "Everything" service 'pipe name'.\r\n-install-service-security-descriptor\tGeef de 'pipe'van de beveiligingsbeschrijver op.\r\n-install-start-menu-shortcuts\tInstalleer "Everything" snelkoppeling voor het Start menu.\r\n-install-url-protocol\tInstalleer URL Protocol.\r\n-instance <name>\tDe naam van het "Everything" proces.\r\n-l\tLaad de lokale database.\r\n-language <langID>\tStel de taal in op de geselecteerde taal ID.\r\n-load-delay <milliseconds>\tDe vertraging in milliseconden voordat de database geladen wordt.\r\n-local\tLaad de lokale database.\r\n-matchpath\tActiveer 'Laat volledig pad overeenkomen'.\r\n-maximized\tMaximaliseer het zoekvenster.\r\n-minimized\tMinimaliseer het zoekvenster.\r\n-moveto <filename1> <...>\tToon meervoudig hernoemen met de opgegeven bestandsnamen.\r\n-name-part <filename>\tZoek naar het naamdeel van de bestandsnaam.\r\n-newwindow\tStart een nieuw zoekvenster.\r\n-noapp-data\tSla de database op in de locatie van het uitvoerbare bestand.\r\n-nocase\tDeactiveer hoofdlettergevoeligheid.\r\n-nodb\tNiet opslaan of laden van het "Everything" database bestand.\r\n-nodiacritics\tDeactiveer 'Laat diacritische tekens overeenkomen'.\r\n-nofullscreen\tToon het zoekvenster in een venster.\r\n-nomatchpath\tDeactiveer 'Laat volledig pad overeenkomen'.\r\n-nomaximized\tZoekvenster niet maximaliseren.\r\n-nominimized\tZoekvenster niet minimaliseren.\r\n-nonewwindow\tToon een bestaand zoekvenster.\r\n-noontop\tToon altijd bovenop.\r\n-noregex\tDeactiveer Regex.\r\n-noverbose\tToon alleen de standaard debug meldingen.\r\n-nowholeword\tDeactiveer 'Laat heel woord overeenkomen'.\r\n-noww\tDeactiveer 'Laat heel woord overeenkomen'.\r\n-ontop\tActiveer 'Toon altijd bovenop'.\r\n-p <path>\tZoek naar een pad.\r\n-parent <path>\tZoek naar bestanden en mappen in de opgegeven map.\r\n-parentpath <path>\tZoek naar de bron van een pad.\r\n-path <path>\tZoek naar een pad.\r\n-quit\tSluit "Everything".\r\n-read-only\tLaad de database in alleen-lezen modus.\r\n-regex\tActiveer Regex.\r\n-reindex\tForceer opnieuw opbouwen database.\r\n-rename <filename1> <...>\tToon meervoudig hernoemen met de opgegeven bestandsnamen.\r\n-s <text>\tStel zoekopdracht in.\r\n-search <text>\tStel zoekopdracht in.\r\n-search-file-list <filename>\tZoek naar opgegeven tekst voor een lijst met bestandsnamen.\r\n-select <filename>\tFocus en selecteer het opgegeven resultaat.\r\n-server-share-links\tGebruik \\\\Server\\C: links voor ETP connecties.\r\n-service-pipe-name <name>\tVerbind met de 'service pipe' met de opgegeven naam.\r\n-sort <name>\tStel de sortering in op de opgegeven naam.\r\n-sort-ascending\tSorteer oplopend.\r\n-sort-descending\tSorteer aflopend.\r\n-start-client-service\tStart de "Everything" client service.\r\n-start-service\tStart de "Everything" service.\r\n-startup\tVoer "Everything" op de achtergrond uit.\r\n-stop-client-service\tStop de "Everything" client service.\r\n-stop-service\tStop de "Everything" service.\r\n-svc\tVoer "Everything" uit als een service.\r\n-svc-pipe-name <name>\tHost de 'pipe server' met de opgegeven naam.\r\n-svc-security-descriptor <sd>\tHost de 'pipe server' met de beveiligingsbeschrijver.\r\n-thumbnail-size <size>\tGeef de grootte van miniatuurafbeeldingen op in pixels.\r\n-thumbnails\tToon de resultaten in miniatuurafbeeldingen weergave.\r\n-toggle-window\tVerbert het huidige voorgrond zoekvenster of toont het zoekvenster.\r\n-uninstall [path]\tDeïnstalleer "Everything" van het opgegeven pad.\r\n-uninstall-client-service\tDeïnstalleer de "Everything" client service.\r\n-uninstall-desktop-shortcut\tDeïnstalleer de bureaublad snelkoppeling.\r\n-uninstall-efu-association\tDeïnstalleer de EFU bestandsassociatie.\r\n-uninstall-folder-context-menu\tDeïnstalleer de map contextmenus.\r\n-uninstall-quick-launch-shortcut\tDeïnstalleer de Snel starten snelkoppeling.\r\n-uninstall-run-on-system-startup\tVerwijder "Everything" uit de systeemstart.\r\n-uninstall-service\tDeïnstalleer de "Everything" service.\r\n-uninstall-start-menu-shortcuts\tDeïnstalleer "Everything" snelkoppelingen uit het Start menu.\r\n-uninstall-url-protocol\tDeïnstalleer het URL Protocol.\r\n-uninstall-user\tDeïnstalleer gebruikersbestanden.\r\n-update\tSla de database op schijf op.\r\n-url <[es:]search>\tStel het zoeken in vanaf een ES: URL.\r\n-verbose\tToon alle debug meldingen.\r\n-wholeword\tActiveer 'Laat gehele woord overeenkomen'.\r\n-ww\tActiveer 'Laat gehele woord overeenkomen'.
+&Wissel venster sneltoets:
+Geef een nieuwe sneltoets op om een zoekvenster te tonen.\nAls een zoekvenster niet bestaat wordt een nieuw zoekvenster gestart.\nDruk op Backspace om te legen.
+&Filters
+Toont of verbergt de filter werkbalk.
+S&orteer op
+Bevat de opdrachten om de weergavelijst te sorteren.
+&Oplopend
+&Aflopend
+Toon opdra&chten die bevatten:
+Zoek naar opdrachten die de volgende tekst bevatten.
+&Filters
+Bevat opdrachten voor het werken met filters.
+&Voeg toe aan filters...
+Voegt de huidige zoekopties toe aan uw filter.
+&Beheer filters...
+Opent het beheermenu voor de filters.
+Nieuw filter
+Bewerk filter
+&Naam:
+Hoofdlettergevoelig
+&Woord moet overeenkomen
+&Pad moet overeenkomen
+&Diacritische tekens moeten overeenkomen
+&Regex
+Zoeken:
+&Nieuw...
+B&ewerken...
+Verwij&deren
+Omhoog verplaatsen
+Omlaag verplaatsen
+Beheer filters
+&Importeren...
+E&xporteren...
+Importeer filtersbestand
+Exporteer filtersbestand
+&Macro:
+Snel&toets:
+Naam van dit filter
+Accepteer of negeer 'Hoofdlettergevoelig'.
+Accepteer of negeer 'Woord moet overeenkomen'.
+Accepteer of negeer 'Pad moet overeenkomen'.
+Accepteer of negeer 'Diacritische tekens moeten overeenkomen'.
+Activeer of deactiveer regex.
+Zoeken naar deze tekst als het filter actief is.
+Bij het typen van deze frase in het zoekvenster gevolgd door een dubbele punt (:) wordt de frase vervangen door de zoekopdracht van dit filter.\nVoeg de macro met <name> toe om alle uitingen van 'name:' in het zoekscherm te vervangen met de pararameters naar de macro oproep.\nLeeg = Geen macro.
+Druk op een nieuwe sneltoets voor dit filter.\nDruk op Backspace om te legen.
+Lijst van filters.\nDruk op F2 of dubbelklik om een bestaand filter te bewerken.\nDruk op Delete om een bestaand filter te verwijderen.
+Maak een nieuw filter.
+Bewerk het geselecteerde filter.
+Verwijder het geselecteerde filter.
+Verplaats het geselecteerde filter een positie naar boven.
+Verplaats het geselecteerde filter een positie naar beneden.
+Importeer filters vanuit een Comma Separated Values (CSV) bestand.
+Exporteer de filters naar een Comma Separated Values (CSV) bestand.
+&Herstellen
+Herstel de standaard filters.
+Alles
+Audio
+Gecomprimeerd
+Document
+Uitvoerbare bestanden
+Map
+Afbeelding
+Video
+Onthoud &filter:
+Onthoud de filterinstelling voor deze favoriet. Activeer om de filterinstelling voor deze favorite te specificeren. De-activeer om de standaard filterinstelling te gebruiken.
+Geef het filter op om te gebruiken bij het openen van deze favoriet.
+Status&balk
+Toont of verbegt de statusbalk.
+Automatisch aanvullen van zoekopdracht
+Geschiedenis
+Zoek al&s u typt
+Als dit is geactiveerd worden de resultaten bijgewerkt terwijl u typt, anders wordt het alleen bijgewerkt als u op Enter drukt in het zoekvak.
+&Meervoudige-gebruikers database bestandsnaam
+Gebruik de database bestandsnaam: "Everything.Computer.Gerbuiker.db".
+Toon de zoekgeschiedenis
+Toon alle zoekgeschiedenis
+&Ga naar
+Bevat opdrachten om te bladeren in de zoekgeschiedenis.
+Terug
+Ga naar de vorige zoekopdracht.
+Vooruit
+Ga naar de volgende zoekopdracht.
+Maak resultaatlijst passend
+Pas kolom aan om passend te maken
+Zoekgeschiedenis
+Activeer Zo&ekgeschiedenis
+Activeer of deactiveer zoekgeschiedenis.
+Bewaar de zoekgeschiedenis tot
+dagen
+Bewaar de zoekgeschiedenis tot het aantal opgegeven dagen voordat het wordt verwijderd.
+Nu legen
+Verwijder alle zoekgeschiedenis op de schijf en in het geheugen.
+Weet u zeker dat alle zoekgeschiedenis wilt verwijderen?\n\nDit kan niet ongedaan gemaakt worden.
+He&rstel standaard
+Herstel alle instellingen op deze pagina tot de standaardwaarden.
+Toon &altijd zoeksuggesties
+Toon een lijst met zoeksuggesties tijdens het typen.\nZoeksuggesties worden altijd getoond als 'Zoek als u typt' is gedactiveerd.\nU kunt ook zoeksuggesties tonen met 'Auto aanvullen zoeken' (Ctrl+Space).
+&Comprimeer database
+Comprimeer de database bij het opslaan naar schijf.\nActiveer compressie om het laden en opslaan te versnellen op trage harde schijven.
+Annuleer huidige zoekopdracht?
+Contextmenu
+Kan de Everything service niet openen: %d
+kan de Everything service niet maken: %d
+Kan de services manager niet openen: %d
+Kan de Everything service niet starten: %d
+Kan de Everything service niet stoppen: %d
+Kan de Everything service niet verwijderen: %d
+Vervang &forward slashes (/) met  backslashes  (\\)
+Forward slashes (/) zijn vervangen door backslashes (\\).
+Everything ser&vice
+Installeer of verwijder the "Everything" service.\nDe Everything service is nodig om NTFS volumes te kunnen indexeren met een standaard gebruikersaccount.\nActiveren van de service zal IEDER lokaal account het recht geven om ALLE bestanden op NTFS volumes te indexeren.
+Service p&oort:
+Geef de service netwerkpoort op voor localhost connecties.
+Instellingen voor %s contextmenu item
+Open (Mappen)
+Open (Bestanden)
+Contextmenu &items:
+He&rstel standaard
+Herstel alle instellingen op deze pagina tot de standaardwaarden.
+Toon dit item
+Toon dit item in het contextmenu.
+Toon dit item als de Shift-toets is ingedru&kt
+Toon dit item in het contextmenu als de Shift-toets is ingedrukt.
+Verberg dit item
+Verberg dit item in het contextmenu.
+&Opdracht:
+De opdracht voor dit contextmenu item.\n$exec(programma parameters) start programma met parameters.\n$openpath(bestandsnaam) open de map die de bestandsnaam bevat en selecteer de bestandsnaam.\n$parent(bestandsnaam) geeft de map weer van het opgegeven bestand of de opgegeven map.\n$pathpart(bestandsnaam) geeft de map weer van het opgegeven bestand of de opgegeven map.\n$namepart(bestandsnaam) geeft het naamdeel weer van het opgegeven bestand of de opgegeven map.\n%1 = geselecteerde bestandsnaam.\n$$ = $\n$( = (\n$) = )
+Resultaten
+He&rstel standaard
+Herstel alle instellingen op deze pagina tot de standaardwaarden.
+Sla de instellingen en data op in %APPDATA%\\Everything
+Sla de instellingen en data op in %APPDATA%\\Everything.\nDeactiveer om de instellingen en data op te slaan op dezelfde locatie als Everything.exe
+Index van 
+Een map omhoog...
+%s resultaat
+%s resultaten
+%s tot %s van %s resultaten
+< Vorige
+Volgende >
+Koppel aan &interfaces:
+Luister naar nieuwe connecties op de door een puntkomma gescheiden lijst van interfaces.\nLeeg = Luister op alle interfaces.
+$s?{$s - }$t
+Selec&teer...
+&Toon pagina's van:
+Stel de map in vanwaar de http bestanden geladen moeten worden.\nDeze bestanden zijn niet noodzakelijk voor de database.\nLeeg = Server bestanden van de submap HTTP Server op de standaardlocatie voor programmadata.
+&Bladeren...
+Blader naar de root map van de HTTP server.
+Stan&daard pagina:
+Stel de standaard pagina in.\nLeeg = Toon de volume lijst.
+Sele&cteer...
+Selecteer de standaard pagina.
+Maximum grootte:
+He&rstel standaard
+Herstel alle instellingen op deze pagina tot de standaardwaarden.
+Selecteer de HTTP server root map
+Selecteer de standaard pagina
+Koppel aan &interfaces:
+Luister naar nieuwe connecties op de door een puntkomma gescheiden lijst van interfaces.\nLeeg = Luister op alle interfaces.
+Maximum grootte:
+Selec&teer...
+He&rstel standaard
+Herstel alle instellingen op deze pagina tot de standaardwaarden.
+Kan de volgende ETP server niet starten: %s
+Kan de volgende HTTP server niet starten: %s
+Kan geen verbinding maken met de volgende  ETP server: %s
+Verbinding verbroken met ETP server: %s
+IP of hostnaam van de ETP server
+ETP server poort nummer
+De ETP gebruikersnaam.\nLeeg = anoniem
+Het ETP wachtwoord.
+&Link type:
+Selecteer de pad opmaak.
+C:
+\\\\Server\\C
+\\\\Server\\C$
+ftp://host/C:
+luisteren mislukt %d
+koppelen mislukt %d
+verbinden mislukt %d
+getaddrinfo mislukt %d
+Verbinding door de server verbroken
+socket mislukt %d
+WSAStartup mislukt %d
+Niet-ondersteunde WSADATA %d %d
+ontvangen mislukt %d
+zenden mislukt %d
+Er kon geen verbinding worden gemaakt.
+Ongeldig(e) gebruikersnaam of wachtwoord.
+Bestandslijst bestandsnaam
+Wissel kolom 'Bestandslijst bestandsnaam'
+Kopieer als &CSV
+Annuleer huidige sortering?
+Annuleer lezen van huidige uitgebreide informatie?
+Al&tijd bovenaan
+Bevat de opdrachten om dit venster altijd boven de andere vensters te houden.
+&Nooit
+Sta andere venster toe om dit venster te verbergen.
+&Altijd
+Dit venster staat altijd boven de andere vensters.
+Tijden&s het zoeken
+Houd dit venster boven de andere vensters tijdens het zoeken.
+Kan bestandslijst: %s niet openen
+%s niet gevonden.
+%s is geen geldige bestandslijst.
+Onthoud indexering:
+Onthoud de indexering voor deze favoriet. Activeer om de indexering voor deze favoriet op te geven. Deactiveer om de indexering ongemoeid te laten.
+&Lokale database
+Laad de lokale database bij het open van deze favoriet.
+B&estandlijst:
+Open de opgegeven bestandslijst bij het openen van deze favoriet.
+Blader...
+Selecteer een bestandslijst.
+ETP Ser&ver:
+Maak verbinding met de opgegeven ETP server bij het openen van deze favoriet.\ngebruikersnaam:wachtwoord@host:poort
+Link type:
+Selecter het pad formaat.
+Wis selectie bij zoeken
+Wis de selectie van resultaten en focus als de zoekopdracht wijzigt.
+Activ&eer ETP/FTP server
+Sta externe gebruikers toe om bestanden en mapppen te zoeken met een ETP/FTP client.
+Activ&eer HTTP server
+Sta externe gebruikers toe om bestanden en mapppen te zoeken met een web browser.
+Sneltoets op dit moment in gebruik door:
+Een lijst met opdrachten die al aan een sneltoets zijn toegewezen.\nToevoegen van een nieuwe sneltoets met dezelfde combinatie als een bestaande zal de bestaande verwijderen.
+'Als administrator uitvoeren' mislukt
+Kan de Everything service: %d niet bijwerken
+Aantal keren uitgevoerd
+Datum recent gewijzigd
+Wissel kolom 'Aantal keren uitgevoerd'
+Wissel kolom 'Datum recent gewijzigd'
+Doorzoeken...
+Laad de re&cente wijzigingen van het USN journal
+Laad alle bestanden en mappen van het 'USN change journal' in de recente wijzigingen.\nActiveren kan het opstarten van "Everything" negatief beïnvloeden.\nIndexeer recente wijzigingen moet zijn geactiveerd.
+bytes
+Startgeschiedenis
+Activeer startgesc&hiedenis
+Activeer of deactiveer startgeschiedenis.\nStartgeschiedenis houdt bij hoe vaak een resultaat is geopend.\nDoor op Enter te drukken in het zoekvak zal er worden gefocused op het resultaat met het hoogste aantal keren.
+Bewaar de startgeschiedenis tot
+dagen
+Bewaar de startgeschiedenis tot het aantal opgegeven dagen voordat het wordt verwijderd.
+&Nu legen
+Verwijder alle startgeschiedenis op de schijf en in het geheugen.
+Weet u zeker dat u alle startgeschiedenis wilt verwijderen?\n\nDit kan niet ongedaan gemaakt worden.
+Stel 'Aantal keren gestart' in
+Aantal keren gestart:
+Stel voor dit item het 'Aantal keren gestart' in.\nGeef 0 op om het 'Aantal keren gestart' te wissen.
+Aantal keren gestart...
+Stel 'Aantal keren gestart' in voor de geselecteerde items.
+Wissel kolom 'Datum benaderd'
+Basis
+Gebruik laatste waarde
+Geactiveerd
+Gedeactiveerd
+Hoofdlettergevoelig:
+Hoofdlettergevoelig bij openen van een nieuw zoekvenster.
+Gehele &woord:
+Laat gehele woord overeenkomen bij openen van een nieuw zoekvenster.
+&Pad:
+Laat gehele pad overeenkomen bij openen van een nieuw zoekvenster.
+&Diacritische tekens:
+Laat diacritische tekens overeenkomen bij openen van een nieuw zoekvenster.
+&Regex:
+Laat regex overeenkomen bij openen van een nieuw zoekvenster.
+&Zoeken:
+Stel een aangepaste zoekopdracht in.
+Gebruik deze zoekopdracht bij openen van een nieuw zoekvenster.
+&Filter:
+Gebruik dit filter bij openen van een nieuw zoekvenster.
+Sor&teren:
+Gebruik deze zoekopdracht bij openen van een nieuw zoekvenster.\nAlleen snelle sorteringen zullen worden gebruikt voor de laatste waarden.
+&Index:
+Geef de index op bij openen van een nieuw zoekvenster.
+Bestands&lijst:
+Geef de bestandslijst op bij openen van een nieuw zoekvenster.
+&Blader...
+Blader naar een bestandslijst.
+&ETP server:
+Verbind met een ETP server bij openen van een nieuw zoekvenster.\ngebruikersnaam:wachtwoord@host:poort
+Lin&k type:
+Geef het link type op.
+Aangepast
+Lokale database
+Bestandslijst
+ETP server
+He&rstel standaard
+Herstel alle instellingen op deze pagina tot de standaardwaarden.
+&Basis
+Open het basis zoekscherm.
+Laat gehele bestandsnaam overeenkomen bij jokertekens
+Als gedeactiveerd, jokertekens kunnen voor overeenkomsten op willekeurige plaatsen in de bestandsnaam zorgen. Gebruik wholefilename: of nowholefilename: om te overschrijven.
+Datum uitgevoerd
+Wissel kolom 'Datum uitgevoerd'
+Als admi&nistrator uitvoeren
+Vergewis u ervan dat Everything wordt uitgevoerd met administrator rechten.\nDe "Everything" service is niet nodig als programma wordt uitgevoerd met administator rechten.\nWaarschuwing: Wanneer dit actief is zullen programma's die via "Everything" worden gestart ook met administrator rechten starten.\nHerstart is vereist.
+Wissel LTR/RTL richting tekstweergave
+Wissel de richting van tekstweergave in Everything.
+Toegang geweigerd: Installeer de Everything service of kies voor 'Uitvoeren als administrator' om dit volume te indexeren.
+"Everything" heeft administrator rechten nodig om NTFS volumes te indexeren. Gebruik 'Als administrator uitvoeren' of installeer de Everything service om NTFS volumes te indexeren.
+Kies een optie:
+Als &administrator uitvoeren
+Installeer de "Everything" &service
+In&dexeer NTFS volumes niet
+&Details
+Toont informatie over elk item in het venster.
+&Middelgrote miniaturen
+Toont items met middelgrote miniaturen.
+Grote miniaturen
+Toont items met grote miniaturen.
+E&xtra grote miniaturen
+Toont items met extra grote miniaturen.
+Laad minia&tuur prioriteit:
+De prioriteit van het proces om miniaturen te laden.
+Links uitbreiden
+Rechts uitbreiden
+Focus links uitbreiden
+Focus rechts uitbreiden
+Heet
+Heet (Gemarkeerd)
+Heet geselecteerd
+Heet geselecteerd (Gemarkeerd)
+Verwijde&r
+Verwijder het geselecteerde offline NTFS volume uit de lijst.
+TB
+PB
+&Operator voorrang:
+Hoger OF voorrang: A B | C D = A (B | C) D\nHoger EN voorrang: A B | C D = (A B) | (C D)
+OF > EN
+EN > OF
+Miniatuur mouseover
+Miniatuur mouseover (Gemarkeerd)
+&Openen met enkele klik:
+Open een item met een enkele of dubbele klik.
+Gebruik de systeeminstellingen
+Enkele klik
+Dubbele klik
+Onderstreep icoon titels:
+Geef op wanneer icoon titels moeten worden onderstreept. Met enkele klik openen moet geactiveerd zijn.
+Gebruik de systeeminstellingen
+Altijd
+Nooit
+Bij zweven over
+Selecteer volledige rij
+Item selectie zorgt voor selectie van de hele rij.
+Bezig met indexeren van %s...
+Weet u zeker dat u dit bestand definitief wilt verwijderen?\n\n%s
+Fout %d: bij het definitief verwijderen van:\n%s\n\nOpnieuw proberen?
+ReFS
+Verwijde&r
+Verwijder het geselecteerde offline ReFS volume uit de lijst.
+&Lokale ReFS volumes:
+Selecteer een volume om de waarden aan te passen.
+Allen toevoegen:
+Door puntkomma gescheiden lijst met mappen om toe te voegen (op dit volume).\nLeeg = Alle mappen toevoegen.
+Instellingen voor het geselecteerde lokale ReFS volume
+Instellingen voor %s
+Automatisch toevoegen van nieuwe ve&rwisselbare volumes
+Everything zal de database opnieuw opbouwen om het nieuwe verwisselbare volume te kunnen toevoegen.
+Automatisch toevoegen van nieuwe vast volumes
+Everything zal de database opnieuw opbouwen om het nieuwe vaste volume te kunnen toevoegen.
+Activeer &USN Journal
+Activeer of deactiveer de 'Update Sequence Number (USN) Journal' op dit volume.
+Maximum grootte:
+Maximum grootte van het 'USN change journal' in kilobytes.
+&Delta toewijzing:
+Grootte van de geheugentoewijzing dat is toegevoegd aan het einde en verwijderd van het begin van het 'change journal' in kilobytes.
+Toevoegan aan database
+Voeg dit volume toe aan de Everything database.
+Wijzigingen bijhouden
+Bestandsnaam wijzigingen bijhouden op dit volume.
+Toegang geweigerd: Installeer de Everything service of kies 'Als administrator uitvoeren' om dit volume te kunnen indexeren.
+USN Journal toevoegen met recente wijzigingen
+Voeg alle bestanden en mappen op dit volume toe in het 'USN Journal' in recente wijzigingen.\nActiveren kan het opstarten van "Everything" negatief beïnvloeden.\nIndexeer recente wijzigingen moet zijn geactiveerd.
+Voorvertoning
+Toont of verbergt het voorvertoningsscherm.
+Voorvertoning
+Toon grootte in statusbalk
+Toon de grootte van alle geselecteerde bestanden in de statusbalk. Grootte indexering moet geactiveerd zijn. Activeren zal de prestaties van Everything negatief beïnvloeden.
+Focus resultaat 'Hoogst aantal keren uitgevoerd'
+Focus resultaat 'Laatst uitgevoerd'
+Sorteer op naam.
+Sorteer op pad.
+Sorteerr op grootte.
+Sorteer op extensie.
+Sorteer op type.
+Sorteer op datum gewijzigd.
+Sorteer op datum gemaakt.
+Sorteer op attributen.
+Sorteer op bestandslijst bestandsnaam.
+Sorteer op aantal keren uitgevoerd.
+Sorteer op datum recent gewijzigd.
+Sorteer op datum benaderd.
+Sorteer op datum uitgevoerd.
+Sorteer oplopend.
+Sorteer aflopend.
+Bijwerken directory melding
+Opnieuw scannen van de map, submappen en bestanden na het ontvangen van een bijwerken directory melding.\nEen bijwerken directory melding wordt gegeven als er teveel wijzigingen zijn geweest.\nActiveren kan de snelheid van map indexering negatief beïnvloeden.
+Wijzigingen bijhouden
+Herlaad de bestandslijst als deze is gewijzigd.
+Instellingen voor %s
+Instellingen voor de geselecteerde bestandslijst.
+Beheer zoekgeschiedenis
+Zoeken:
+Filter de lijst op zoekopdrachten.
+Een lijst met alle eerder zoekopdrachten.
+&Open
+Open de huidige selectie.
+Verwij&deren
+Verwijder de huidige selectie.
+Verwijder &alles
+Verwijder alle zoekopdrachten.
+&Importeer...
+Importeer zoekopdrachten vanuit een csv-bestand. Bestaande zoekopdrachten zullen worden bijgewerkt.
+&Exporteer...
+Exporteer alle zoekopdrachten naar een csv-bestand.
+Zoek
+Zoek teller
+Laatste zoekdatum
+Importeer zoekgeschiedenis
+Exporteer zoekgeschiedenis
+Toon &alle geschiedenis
+Opent de zoekgeschiedenis beheerder.
+Indexeer bestand&sgrootte
+Bewaar en behoud de informatie over de bestandsgrootte in de index. Vereist een extra hoeveelheid geheugen van d% bytes voor elk bestand.
+Indexeer mapgrootte
+Bewaar en behoud de informatie over de mapgrootte in de index. Activeren kan de prestaties van Everything negatief beïnvloeden. Vereist een extra hoeveelheid geheugen van d% bytes voor elke map.
+Indexeer &datum gemaakt
+Bewaar en behoud de informatie over de datum gemaakt in de index. Vereist een extra hoeveelheid geheugen van d% bytes voor elk bestand en map.
+Indexeer da&tum gewijzigd
+Bewaar en behoud de informatie over de datum gewijzigd in de index. Vereist een extra hoeveelheid geheugen van d% bytes voor elk bestand en map.
+Indexeer datum benad&erd
+Bewaar en behoud de informatie over de datum benaderd in de index. Vereist een extra hoeveelheid geheugen van d% bytes voor elk bestand en map.
+Indexeer &attributen
+Bewaar en behoud de informatie over de attributen in de index. Vereist een extra hoeveelheid geheugen van d% bytes voor elk bestand en map.
+Snelle sorter&ing grootte
+Sta direct sorteren op grootte toe. Vereist een extra hoeveelheid geheugen van d% bytes voor elk bestand en map.\nDe zoekprestatie van Everything wordt negatief beïnvloed bij sorteren op grootte.
+Snelle sortering datum gemaakt
+Sta direct sorteren op datum gemaakt toe. Vereist een extra hoeveelheid geheugen van d% bytes voor elk bestand en map.\nDe zoekprestatie van Everything wordt negatief beïnvloed bij sorteren op datum gemaakt.
+Snelle s&ortering datum gewijzigd
+Sta direct sorteren op datum gewijzigd toe. Vereist een extra hoeveelheid geheugen van d% bytes voor elk bestand en map.\nDe zoekprestatie van Everything wordt negatief beïnvloed bij sorteren op datum gewijzigd.
+Snelle sortering datum benaderd
+Sta direct sorteren op datum benaderd toe. Vereist een extra hoeveelheid geheugen van d% bytes voor elk bestand en map.\nDe zoekprestatie van Everything wordt negatief beïnvloed bij sorteren op datum benaderd.
+Snelle sortering attrib&uten
+Sta direct sorteren op attributen toe. Vereist een extra hoeveelheid geheugen van d% bytes voor elk bestand en map.\nDe zoekprestatie van Everything wordt negatief beïnvloed bij sorteren op attributen.
+Snelle sortering &pad
+Sta direct sorteren op pad toe. Vereist een extra hoeveelheid geheugen van d% bytes voor elk bestand en map.\nDe zoekprestatie van Everything wordt negatief beïnvloed bij sorteren op pad.
+Snelle sortering e&xtensie
+Sta direct sorteren op extensie toe. Vereist een extra hoeveelheid geheugen van d% bytes voor elk bestand en map.\nDe zoekprestatie van Everything wordt negatief beïnvloed bij sorteren op extensie.
+Hernoem
+Oude &opmaak:
+Maak op om te laten overeenkomen met oude bestandsnamen.\nDe gehele bestandsnaam komt overeen
+Nieuwe op&maak:
+Opmaak voor de nieuwe bestandsnamen.\nBestandsnamen die niet overeenkomen met de oude opmaak worden niet beïnvloed door de nieuwe opmaak.\nWijzigen van de nieuwe opmaak zal nieuwe bestandsnamen genereren.
+&Oude bestandsnamen:
+Lijst met de originele bestandsnamen.
+&Nieuwe bestandsnamen:
+Lijst met nieuwe bestandsnamen gemaakt volgens de nieuwe opmaak.
+Fout %d: Hernoemen van :\n%s\nnaar:\n%s mislukt\n\nOpnieuw proberen?
+<Ooude bestandsnaam komt niet overeen met de oude opmaak>
+<Dupliceerde nieuwe bestandsnaam>
+Uitgebreid zoeken...
+Voer meer complexe zoekopdrachten uit, zoals zoeken naar bestandsinhoud, groottes, datums en types.
+Uitgebreid zoeken
+Hoofdlettergevoelig
+Schakel hoofdlettergevoelig in of uit.
+Laat gehele woorden overeenkomen
+Laat woorden waar dan ook overeenkomen of Laat alleen gehele woorden overeenkomen.
+Laat diacritische tekens overeenkomen
+Schakel overeenkomen diacritische tekens in of uit.
+naar
+Bestandsnamen bevatten...
+&al deze woorden:
+Gebruik spaties om woorden te scheiden.\nGebruik * om nul of meer tekens te laten overeenkomen\nGebruik ? om een enkel teken telaten overeenkomen.
+deze &exact frase:
+Spaties zijn opgenomen in de zoekopdracht.
+één van deze woorden:
+Gebruik spaties om woorden te scheiden.
+gee&n van deze woorden:
+Gebruik spaties om woorden te scheiden.
+een woord of frase &in het bestand:
+Zoek in de bestandsinhoud naar woord of frase.
+Bestandsinhoud is niet geïndexeeerd. Combineer met andere filters voor de beste prestatie.
+Inhoudstype:
+Automatisch herkennen
+ANSI
+UTF-8
+UTF-16
+UTF-16 big endian
+Automatisch herkennen zal proberen de bestandsinhoud te lezen met het geassocieerde IFilter.\nUTF-8 zal worden gebruikkt als er geen geassocieerd IFilter is.
+&Gevonden in:
+Beperk de resultaten voor een specifiek pad.
+Blader...
+Blader naar een pad...
+Gevonden in
+Submappen toevoegen
+Neem ook submappen op in de doorzochte locatie.
+&Datum aangepast:
+De begin en einddatum voor het bereik van 'Datum aangepast'.\nLaat beide inactief om alle bestanden te doorzoeken.\nStel alleen de begindatum in om te zoeken naar bestanden die zijn gewijzigd op of na de opgegeven datum.\nStel alleen de einddatum in om te zoeken naar bestanden die zijn gewijzigd op of voor de opgegeven datum.\nStel zowel begin als einddatum in om te zoeken binnen een bereik van data.
+Datum aangepast wordt niet geïndexeerd. Combineer met andere filters voor de beste prestatie of activeer indexering datum aangepast.
+Datum gemaakt:
+De begin en einddatum voor het bereik van 'Datum gemaakt'.\nLaat beide inactief om alle bestanden te doorzoeken.\nStel alleen de begindatum in om te zoeken naar bestanden die zijn gemaakt op of na de opgegeven datum.\nStel alleen de einddatum in om te zoeken naar bestanden die zijn gemaakt op of voor de opgegeven datum.\nStel zowel begin als einddatum in om te zoeken binnen een bereik van data.
+Datum gemaakt wordt niet geïndexeerd. Combineer met andere filters voor de beste prestatie of activeer indexering datum gemaakt.
+Datum laatst benaderd:
+De begin en einddatum voor het bereik van 'Datum laatst benaderd'.\nLaat beide inactief om alle bestanden te doorzoeken.\nStel alleen de begindatum in om te zoeken naar bestanden die zijn benaderd op of na de opgegeven datum.\nStel alleen de einddatum in om te zoeken naar bestanden die zijn benaderd op of voor de opgegeven datum.\nStel zowel begin als einddatum in om te zoeken binnen een bereik van data.
+Datum benaderd wordt niet geïndexeerd. Combineer met andere filters voor de beste prestatie of activeer indexering datum benaderd.
+Datum recent gewijzigd:
+De begin en einddatum voor het bereik van 'Datum recent gewijzigd'.\nLaat beide inactief om alle bestanden te doorzoeken.\nStel alleen de begindatum in om te zoeken naar bestanden die zijn gewijzigd op of na de opgegeven datum.\nStel alleen de einddatum in om te zoeken naar bestanden die zijn gewijzigd op of voor de opgegeven datum.\nStel zowel begin als einddatum in om te zoeken binnen een bereik van data.
+&Filter:
+Zoeken met een vooraf ingesteld filter.
+&Type:
+Zoeken naar een type bestand of beperk de zoekopdracht tot alleen mappen.
+(Alle bestanden en mappen)
+Alle bestandstypen
+Bestanden zonder extensie
+Mappen
+Lege mappen
+Roots
+E&xtensie:
+Zoek naar een lijst met extensies.\nScheid extensies (de punt uitsluitend) met een puntkomma (;).
+Grootte:
+De begin en eind grootte.\nLaat beide leeg om alle bestanden te doorzoeken.\nStel alleen de begingrootte in om te zoeken naar bestanden metdeze grootte of groter.\nStel alleen de eindgrootte in om te zoeken naar bestanden met deze grootte of kleiner.\nStel zowel begin als eindgrootte in om te zoeken binnen een bereik van groottes. Combineer met andere filters voor de beste prestatie of activeer indexering grootte.
+Grootte wordt niet geïndexeerd. Combineer met andere filters voor de beste prestatie of activeer indexering grootte.
+Bytes
+KB
+MB
+GB
+Selecteer het formaat voor grootte.\nKB = 1024 bytes.\nMB = 1024 KB.\nGB = 1024 MB.\n
+Attri&buten:
+Archief
+Gecomprimeerd
+Directory
+Versleuteld
+Verborgen
+Niet inhoud geïndexeerd
+Uitvoeren speciale functie
+Normaal
+Offline
+Gering bestand
+Alleen lezen
+Systeem
+Tijdelijk
+Apparaaat
+Controleer de gewenste attributen.\nLaat alle attributen leeg om naar alle bestanden te zoeken.\n
+Deze informatie is niet geïndexeerd dus het lang duren om dit te verzamelen, combineer met andere filters voor de beste prestatie of activeer indexering attributen.
+Komt overeen met deze &reguliere expressie:
+Zoek naar een standaard reguliere expressie.\n
+Bestandsnaa&m lengte:
+De lengte van de bestandsnaam in tekens.
+Inclusief pad
+Gebruik de lengte van het volledige pad en bestandsnaam.
+Mapdie&pte:
+Het aantal mappen diep vanaf de root map.
+Aantal keren geopend:
+Het aantal keren dat het bestand of de map in "Everything" is geopend.
+Datum gestart:
+De begin en einddatum voor het bereik van 'Datum gestart'.\nLaat beide inactief om alle bestanden te doorzoeken.\nStel alleen de begindatum in om te zoeken naar bestanden die zijn geopend op of na de opgegeven datum.\nStel alleen de einddatum in om te zoeken naar bestanden die zijn geopend op of voor de opgegeven datum.\nStel zowel begin als einddatum in om te zoeken binnen een bereik van data.
+Mappen met een submap of bestand die de volgende naam bevatten:
+Zoek mappen die een submap of bestand bevatten met de volgende bestandsnaam.
+Mappen met de opgegeven hoeveelheid submappen en bestanden:
+Zoek mappen met de opgegeven hoeveelheid submappen en bestanden.
+Mappen met de opgegeven hoeveelheid bestanden:
+Zoek mappen met de opgegeven hoeveelheid bestanden.
+Mappen met de opgegeven hoeveelheid submappen:
+Zoek mappen met de opgegeven hoeveelheid submappen.
+Gedupliceerd:
+Naam
+Datum gewijzigd
+Datum gemaakt
+Datum laatst benaderd
+Grootte
+Attributen
+Zoek gedupliceerde bestanden en mappen.\nDit vindt gedupliceerde bestanden en mappen in de complete index (niet de huidige resultaten).\nGebruik voor het beste resultaat één dupliceer optie met een extensie of zoektype.
+Gedupliceerde opties werkt alleen voor informatie die is geïndexeeerd en waarbij snel sorteren is geactiveerd.
+Bestandslijst bestandsnaam bevat:
+Vind bestanden en mappen die in een geïndexeeerde bestandslijst staan en waarbij de naam van de bestandslijst overeenkomt met deze zoekopdracht.
+Zoek naar een lijst met bestandsnamen:
+Zoek naar een lijst met bestandsnamen.\nScheid verschillende bestandsnamen door verticale streep (|).\nNeem een backslash (\\) op om het volledige pad en bestandsnaam te laten overeenkomen.
+Blader...
+Selecteer een bestand om deze te voorzien van een lijst met bestandsnamen.\nElke regel in het tekstbestand beschrijft een bestandsnaam.\nElke rij onder de bestandsnaam kolom in een efu of csv bestand van Everything beschrijft een bestandsnaam.
+Blader naar een bestandslijst
+Vergroot miniatuurgrootte
+Verklein miniatuurgrootte
+&Doneer
+Steun ons door te doneren voor de ontwikkeling van "Everything".
+https://www.voidtools.com/donate/
+Zoek Everything...
+Kopieer naam naar klembord
+Kopieer het alleen naamdeel van het bestand naar het klembord.
+Open de selectie en sluit Everything niet.
+Automatisch verwijderen van offline &volumes
+Automatisch verwijderen uit de index van volumes die offline gaan.
+Automatisch verwijderen van offline &volumes
+Automatisch verwijderen uit de index van volumes die offline gaan.
+Heet inactief geselecteerd
+Heet inactief geselecteerd (Gemarkeerd)
+Onthoud weerga&ve:
+Onthoud de weergave voor deze favoriet. Activeer dit om deze weergave te gebruiken bij het openen van deze favoriet. Deactiveer dit om de standaardweergave te gebruiken.
+Stel de weergave in waarmee deze favoriet moet worden geopend.
+Details
+Miniaturen (%d x %d)
+Miniaturen (%d x %d) (Middel)
+Miniaturen (%d x %d) (Groot)
+Miniaturen (%d x %d) (Extra groot)
+Onthoud de zoekopdracht:
+Onthoud de zoekopdracht voor deze favoriet. Activeer om de zoekopdracht voor deze favoriet op te geven. Deactiveer om de zoekopdracht ongewijzigd te laten bij het openen van deze favoriet.
+Bewerk...
+Bewerk de geselecteerde lijst uitgesloten map of filter.
+Open vaakst uitgevoerd
+Kan instellingen niet opslaan.\n\nSla instellingen en data op in %APPDATA%\\Everything?
+Activeer om de zoekgeschiedenis voor het aantal opgegeven dagen te bewaren.\nDeactiveer om de zoekgeschiedenis voor altijd te bewaren.
+Activeer om de zoekgeschiedenis voor het aantal opgegeven dagen te bewaren.\nDeactiveer om de zoekgeschiedenis voor altijd te bewaren.
+Indexeer recente wijzi&gingen
+Bewaar een lijst met wijzigingen in de Everything database.\nDit staat toe dat er gezocht kan worden op 'Datum recent gewijzigd'.\nActiveren kan de presaties van Everything negatief beïnvloeden.\nDe index van recente wijzigingen is vergelijkbaar met 'Datum aangepast' index behalve dat nu alleen de recent gewijzigde bestanden worden geïndexeeerd.\n
+Extra zoekopties:
+Voeg extra zoekopties toe aan het einde van een geavanceerde zoekopdracht toe.
+&Sorteer alle zoekgeschiedenis resultaten op:
+Toon na het klikken op de dropdown knop van de zoekbewerking alle zoekresultaten gesorteerd volgens dit type.
+Datum gezocht
+Aantal keren gezocht
+Zoekopdracht
+Vervangen
+Een lijst met bestandsnamen.\nElke regel geeft een bestand weer.\nHet aantal regels moet overeenkomen met het aantal bestanden.
+&Vervangen...
+Zoek en vervang tekst.
+Kopieer naar map...
+Kopieer de geselecteerde bestanden naar een andere locatie.
+Verplaats naar map...
+Verplaats de geselecteerde bestanden naar een andere locatie.
+Kopieer naar
+Verplaats naar
+Voorvertoning
+Focus voorvertoning
+&Licentie
+Licentie - Everything
+\r\nEverything\r\n\r\n\tCopyright (c) 2005-2017 David Carpenter\r\n\t\r\n\tPermission is hereby granted, free of charge, to any person obtaining a copy of\r\n\tthis software and associated documentation files (the "Software"), to deal in \r\n\tthe Software without restriction, including without limitation the rights to \r\n\tuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\r\n\tof the Software, and to permit persons to whom the Software is furnished to do\r\n\tso, subject to the following conditions:\r\n\t\r\n\tThe above copyright notice and this permission notice shall be included in all\r\n\tcopies or substantial portions of the Software.\r\n\t\r\n\tTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR \r\n\tIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, \r\n\tFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE \r\n\tAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER \r\n\tLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, \r\n\tOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE \r\n\tSOFTWARE.\r\n\r\nPerl-Compatible Regular Expressions\r\n\r\n\tCopyright (c) 1997-2012 University of Cambridge\r\n\t\r\n\tRedistribution and use in source and binary forms, with or without\r\n\tmodification, are permitted provided that the following conditions are met:\r\n\t\r\n\t* Redistributions of source code must retain the above copyright notice,\r\n\t  this list of conditions and the following disclaimer.\r\n\t\r\n\t* Redistributions in binary form must reproduce the above copyright\r\n\t  notice, this list of conditions and the following disclaimer in the\r\n\t  documentation and/or other materials provided with the distribution.\r\n\t\r\n\t* Neither the name of the University of Cambridge nor the names of its\r\n\t  contributors may be used to endorse or promote products derived from\r\n\t  this software without specific prior written permission.\r\n\t\r\n\tTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"\r\n\tAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\r\n\tIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\r\n\tARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\r\n\tLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\r\n\tCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\r\n\tSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\r\n\tINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\r\n\tCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\r\n\tARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\r\n\tPOSSIBILITY OF SUCH DAMAGE.\r\n
+Hoofdlettergevoelig
+Hoofdlettergevoelig of niet.\nDe gegenereerde oude opmaak is altijd hoofdlettergevoelig.
+&Regex
+Activeer reguliere expressies.\nOude opmaak zal opnieuw worden gegenereerd bij wisselen.
+Reguliere expressie om oude bestandsnamen te laten overeenkomen.\nAlle overeenkomsten in de bestandsnaam zullen worden vervangen.\n
+Bestandsnamen die overeenkomen met de expressie volgens de oude opmaak zullen met deze expressie worden vervangen.\nWijzigen van de nieuwe opmaak zal nieuwe bestandsnamen genereren.\n
+%s [opnieuw aan het scannen]
+Weerga&ve:
+UGebruik deze weergave wanneer een nieuw zoekvenster wordt geopend.
+Geavanc&eerd
+Bevat de geavanceerde opdrachten.
+Geavanceerd kopiëren naar map...
+Kopieer de geselecteerde bestanden naar een andere locatie.
+Geavanceerd verplaatsen naar &map...
+Verplaats de geselecteerde bestanden naar een andere locatie.
+Buffergrootte:
+De grootte van de buffer om wijzigingen in deze map, submap en bestanden op te slaan.\nWijzigingen zullen worden gemist wanneer Everything niet in staat is om deze buffer snel genoeg te benaderen.\nNetwerkschijven zijn beperkt tot 64 KB.
+Opnieuw scannen bij volle &buffer
+Opnieuw scannen van hele map, submap en bestanden als de buffer voor wijzigingen vol is vanwege teveel wijzigingen in te korte tijd.
+Blader naar map
+Blader naar map...
+(.*?) Laten overeenkomen en opslaan van elk aantal tekens (lazy)
+(.*)  Laten overeenkomen en opslaan van elk aantal tekens (greedy)
+.    Elk enkle teken
+*    Nul of meer keren
++    Één of meer keren
+^    Begin van de bestandsnaam
+$    Eind van de bestandsnaam
+\\b   Woordgrens
+[ ]  Elk willekeurig teken in de set
+[^ ] Elk willekeurig teken dat niet in de set voorkomt
+|    Of
+\\    Escape speciale tekensaracter
+( )  Sla overeenkomende subexpressie op
+Help...\tF1
+\\0   Oveeenkomende tekst volgens oude opmaak
+\\%d   Opgeslagen overeenkomst %d
+Help...\tF1
+%%%d   Willekeurig aantal overeenkomende tekens opslaan in variabele %d
+%%   Overeenkomende enkele letter %
+%%%d   vervang met opgeslagen overeenkomst vanuit variabele %d
+$pathpart(x)   Deelpad van x
+$strippath(x)   Verwijder deelpad van x
+$striproot(x)   Verwijder de root van x
+$uppercase(x)   Converteer x naar hoofdletters
+$lowercase(x)   Converteer x naar kleine letters
+$titlecase(x)   Converteer x naar beginhoofdletters
+%%   Een enkele letter %
+$$   Een enkele letter $
+$(   Een enkele letter  (
+$)   Een enkele letter  )
+\0
+\0
+\0
+\0
+Open laatst gebruikt
+Offline schijf
+%S %S
+Oude opmaak:
+Instellen om te laten overeenkomen met de oude opmaak voor paden en bestandsnamen.\nVolledige paden en bestandsnamen komen overeen.
+Nieuwe opmaak:
+Nieuwe opmaak voor volledige paden en bestandsnamen.\nVolledige paden en bestandsnamen die niet overeenkomen met de oude opmaak worden niet gewijzigd door de nieuwe opmaak.\nWijziging van de nieuwe opmaak zal er voor zorgen dat er nieuwe volledige paden en bestandsnamen worden gegenereerd.
+&Oude volledige paden en bestandsnamen:
+Lijst van de originele volledige paden en bestandsnamen.
+&Nieuwe volledige paden en bestandsnamen:
+Lijst met nieuwe volledige paden en bestandsnamen gegenereerd met de nieuwe opmaak.
+%S %S
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0

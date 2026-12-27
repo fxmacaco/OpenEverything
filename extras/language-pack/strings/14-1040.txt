@@ -1,0 +1,3777 @@
+1040	Italiano	0	1639
+Everything
+Versione %s
+Copyright © 2026 voidtools
+David Carpenter
+OK
+Informazioni su %s
+Confermi riordinamento di %d elementi?\nFarlo potrebbe richiedere alcuni minuti.
+Conferma riordinamento
+Impossibile creare il Diario USN del volume \\\\.\\%c:
+Crea Diario USN
+Impossibile eliminare il Diario USN della partizione \\\\.\\%c:
+Elimina il Diario USN
+Impossibile aprire il volume \\\\.\\%c:
+Apri Diario USN
+Il server ETP/FTP è stato modificato\nVuoi riavviarlo?
+Riavviare il server ETP/FTP?
+Caricamento della base dati...
+Aggiornamento della base dati...
+Interrogazione della base dati...
+Errore di caricamento della base dati creata: %s
+Percorso della base dati non trovato
+File della base dati non trovato
+Impossibile aprire la base dati in lettura
+Impossibile comprimere lo stream della base dati
+Formato della base dati non valido per Everything
+Versione della base dati non supportata %08x
+Impossibile leggere il file della base dati
+La base dati non è aggiornata
+Base dati non valida
+Eliminazione del Diario USN...
+Creazione della base dati...
+In corso interrogazione del Diario USN su %s (%c:)
+In corso creazione del Diario USN su %s (%c:)
+Lettura formato %s (%c:)
+Allocazione indici della cartella...
+Riordinamento indici FRN della cartella...
+Conversione degli FRN della cartella superiore in puntatori a cartelle...
+Eliminazione cartelle orfane...
+Ricerca cartelle escluse...
+Ricostruzione indici delle cartelle...
+Riordinamento dei nomi delle cartelle...
+Impostazione dell'offset dei nomi delle cartelle...
+Allocazione indici dei file...
+Conversione numeri di riferimento di file (FRN) in puntatori a cartelle...
+Eliminazione file orfani...
+Riordinamento dei nomi dei file...
+Calcolo dimensione di decodifica...
+Salvataggio su disco...
+Elenco dei file non trovato
+Impossibile aprire l'elenco dei file
+Errore di decompressione dello stream compresso dell'elenco dei file
+Impossibile aprire il volume \\\\.\\%c: in lettura
+Impossibile aprire %c:\\ in scrittura
+Impossibile interrogare o creare il Diario USN su \\\\.\\%c
+Impossibile leggere le informazioni del volume su %c:\\
+Non esiste la cartella %s della base dati
+Impossibile aprire in scrittura Everything.db.tmp in %s
+Impossibile scrivere su Everything.db.tmp in %s
+Errore di decompressione della base dati
+Impossibile sostituire Everything.db con Everything.db.tmp in %s
+Salvataggio su disco...
+Riordinamento...
+In corso collegamento al server ETP...
+Inizializzazione Winsock...
+Collegamento al server ETP
+Impossibile collegarsi a %s.\n%s
+Errore d'inizializzazione di Winsock.
+Lettura del nome dell'host...
+Errore di lettura del nome dell'host locale.
+Creazione socket...
+Errore di creazione del socket.
+Ricerca di %s...
+Impossibile trovare l'host.
+Host non trovato.
+Collegamento rifiutato.
+In corso collegamento a %s...
+Errore di collegamento.
+Collegato a %s; in attesa di risposta...
+Il server ha interrotto il collegamento.
+Richiesta del nome del computer...
+In attesa di risposta...
+La richiesta del nome del computer non è riuscita.
+Invio nome utente...
+Nome utente non valido
+Invio password...
+Password non valida.
+Invio interrogazione...
+Interrogazione server ETP
+Interrogazione del server ETP %s non riuscita.\n%s
+Creazione thread...
+Controllo aggiornamenti
+Controllo aggiornamenti non riuscito: %s
+Impossibile creare il thread.
+Invio richiesta della versione...
+Impossibile inviare la richiesta della versione.
+Dati della versione non ricevuti.
+Impossibile trovare i dati della versione più recente.
+Ricerca con Everything
+Ricerca
+Spazio totale
+Spazio libero
+Nome
+Percorso
+Dimensione
+Ultima modifica
+Non autorizzato
+Errore
+Non trovato
+Il server HTTP è stato modificato\nVuoi riavviarlo?
+Riavviare il server HTTP?
+Disco locale
+Disco estraibile
+File di testo
+Tutti i file
+KB
+&Nuova finestra di ricerca
+Avvia il server &HTTP
+Avvia il server ETP/&FTP
+&Collegati ad un server ETP...
+&Preferenze
+&Esci
+&File
+&Modifica
+Ri&cerca
+S&trumenti
+&Aiuto
+Copia &qui
+S&posta qui
+Crea co&llegamento qui
+Annulla
+1 oggetto selezionato
+%s oggetti selezionati
+1 oggetto
+%s oggetti
+Vai a
+&Nuova finestra di ricerca
+&Chiudi
+&Taglia
+&Copia
+&Incolla
+Seleziona t&utto
+In&verti selezione
+&Dimensione caratteri
+&Aumenta
+&Diminuisci
+&Normale
+Considera &maiuscole/minuscole
+Considera parole &complete
+Considera &percorso
+Attiva espressioni &regolari
+Avvia il server &HTTP
+Avvia il server &ETP/FTP
+&Collegati a un server ETP...
+&Scollegati da un server ETP
+&Preferenze...
+&Indice argomenti
+&Sito di Everything
+&Verifica aggiornamenti...
+&Informazioni su Everything...
+Ultima modifica
+Creato il
+Data di accesso
+Attributi
+Copia il &percorso negli Appunti
+Copia il percorso &completo negli Appunti
+&Esplora percorso
+&Esplora
+&Apri percorso
+&Apri
+Confermi apertura di %d file?
+Conferma apertura
+Preferenze
+Annulla
+Applica
+Generale
+Aspetto
+NTFS
+Server ETP/FTP
+Server HTTP
+Nessuno
+%s\n(valore predefinito: %s)
+attivato
+disattivato
+vuoto
+&Lingua:
+Sceglie la lingua dei messaggi del programma.\nNecessita il riavvio.
+Valore predefinito dall'utente
+&Verifica aggiornamenti all'avvio
+Avverte quando sono disponibili aggiornamenti da %s.
+Chiudi finestra ma &resta in esecuzione
+Disattiva questa opzione per terminare Everything quando non ci sono più finestre aperte.
+&Avvia Everything con Windows
+Avvia automaticamente Everything quando ci si collega a Windows.\nSe Everything non parte all'avvio di Windows, accertarsi che l'avvio come Amministratore sia stato disattivato.
+&Aggiungi voce nel menù contestuale delle cartelle
+Aggiunge "Cerca con Everything..." al menù contestuale (tasto destro) delle cartelle.
+Collegamenti nel menù &Start di Windows
+Crea collegamenti nel menù Start di Windows.
+Collegamento sul &Desktop
+Crea collegamento sul Desktop.
+Collegamenti nella &barra d'Avvio veloce
+Crea collegamenti nella barra d'Avvio veloce delle applicazioni.
+Ricerca nel &percorso se il termine contiene \\
+Ricerca nel percorso del file/cartella quando il termine di ricerca contiene il carattere \\.
+&Finestre multiple
+Crea una nuova finestra, o mostra quella esistente, ogni volta che si esegue Everything.
+&Istanze multiple
+Crea un nuovo processo ogni volta che si esegue Everything.
+Ri&lascia la base dati se inattivo
+Carica la base dati solo quando ci sono finestre di Everything aperte. Il controllo delle modifiche a file/cartelle avviene solo a base dati caricata. La base dati viene aggiornata dopo qualche secondo quando viene caricata.
+Conferma l&unghi riordinamenti
+Viene richiesta conferma prima di effettuare il riordinamento di grandi quantità di dati.
+M&odificatori nuova finestra:
+Imposta i tasti modificatori del tasto che apre una nuova finestra. Essi possono essere: Ctrl, Alt, Maiuscole (senza blocco), Simbolo di Windows.
+Tasto &nuova finestra:
+Imposta il codice virtuale del tasto rapido per aprire una nuova finestra. Esso andrà premuto insieme ai modificatori impostati.
+Inattiva
+Minima
+Sotto normale
+Normale
+Sopra normale
+Alta
+Critica (tempo)
+&Aggiorna subito l'elenco
+L'elenco viene immediatamente aggiornato quando lo si fa scorrere. Disattivando questa opzione l'elenco scorre in modo più rapido. Attivandola l'elenco scorre con maggiore continuità.
+&Scorrimento automatico
+Fa scorrere periodicamente l'elenco quando il cursore del mouse viene trascinato fuori dall'area visibile.
+&Mostra messaggi a comparsa
+Attiva/disattiva la visualizzazione di messaggi come questo.
+Evidenzia &linea sotto al mouse
+Evidenzia la linea sopra alla quale si sposta la freccetta del mouse.
+Evidenzia &termini di ricerca
+Evidenzia in grassetto nell'elenco dei risultati la corrispondenza con i termini ricercati.
+Mostra elemento nella &barra di stato
+Mostra nella barra di stato i dettagli della cartella o del file selezionati.
+Priorità &icone:
+Priorità delle operazioni di visualizzazione delle icone.\nPer consuetudine, questi valori sono espressi con il loro termine tecnico inglese.
+&Cache icone:
+Dimensione massima della cache degli indici delle icone di sistema, in kilobyte. 0 = illimitata.
+Priorità &proprietà estese:
+Priorità delle operazioni di lettura delle proprietà estese.\nPer consuetudine, questi valori sono espressi con il loro termine tecnico inglese.
+Cac&he proprietà file
+Dimensione massima della cache delle proprietà dei file, in kilobyte. 0 = illimitata.
+&Percorso della base dati:
+Imposta il percorso del file della base dati.\nLasciare vuoto per memorizzare la base dati nella posizione predefinita per le applicazioni locali.
+Trova la cartella che contiene la base dati.
+&Volumi NTFS locali:
+Seleziona un volume per modificarne i valori.
+Traccia il Diario &USN
+Attiva/disattiva il Diario USN (Update Sequence Number) di questo volume.
+Dimen&sione:
+Dimensione massima che NTFS alloca per il Diario USN, in kilobyte.
+&Delta di allocazione:
+Dimensione della memoria che viene aggiunta all'inizio e tolta alla fine del Diario USN, in kilobyte.
+&Includi nella base dati
+Includi questo volume nella base dati di Everything.
+Controlla &modifiche
+Controlla continuamente come cambiano i nomi di file/cartelle del volume.
+Impostazioni del volume selezionato:
+Impostazioni di %s:
+Seleziona la cartella della base dati:
+Attendi connessioni alla &porta:
+Attendi nuove connessioni alla porta specificata.
+Pass&word:
+Password del server ETP/FTP.\nVuota = ignora password.
+&Host del firewall del server ETP/FTP:
+Indirizzo del firewall del server ETP/FTP.\nInserendo un valore, il server ETP/FTP si dispone in modo passivo usando l'indirizzo host:port per ricevere le connessioni dati.\n(vuoto = modo attivo)
+Porta firewall server &ETP/FTP:
+P&orta del firewall del server ETP/FTP.\nIgnorata se non è stato specificato un valore dell'host del firewall del server ETP/FTP.\n
+Attiva file di &registro
+Traccia collegamenti, richieste e risposte del server ETP/FTP.
+&File di registro:
+Imposta il nome del file di registro del server ETP/FTP.\nVuoto = file Logs\\ETP_Server_Log.txt nella cartella predefinita per i dati della applicazioni.
+&Avvia il server ETP/FTP
+Avvia il server ETP/FTP quando parte Everything.
+Specifica il file di registro del server ETP/FTP.
+Dimensione massima del file di registro del server ETP in kilobyte. (0 = illimitato).
+Dimensione della memoria che viene tolta dall'inizio del file di registro ETP/FTP, in kilobyte.
+Salva il file di registro del server ETP/FTP:
+Attendi connessioni alla &porta:
+Attendi nuove connessioni alla porta specificata.
+Nome &utente:
+Nome utente per Autenticazione d'accesso base.\nVuoto = ignora nome utente.
+Pass&word:
+Password per Autenticazione d'accesso base.\nVuoto = ignora password.
+Attiva file di &registro.
+Traccia collegamenti, richieste e risposte del server HTTP.
+&File di registro:
+Imposta il nome del file di registro del server HTTP.\nVuoto = file Logs\\HTTP_Server_Log.txt nella cartella predefinita dei dati delle applicazioni.
+&Avvia il server HTTP
+Avvia il server HTTP quando parte Everything.
+Specifica il file di registro del server HTTP.
+Dimensione massima del file di registro del server HTTP in kilobyte (0 = illimitato).
+Dimensione della memoria che viene tolta dall'inizio del file di registro HTTP, in kilobyte.
+Scegli il file di registro del server HTTP
+Cambia lingua
+La lingua verrà cambiata al prossimo avvio di Everything.
+Versione %d.%d.%d.%d disponibile.\n\n%s\n\nVuoi aprire la pagina adesso?
+Versione %d.%d.%d.%d disponibile.\n\nVuoi scaricarla adesso?
+Everything è aggiornato!
+Comandi per utilizzare Everything.
+Comandi per modificare i risultati delle ricerche.
+Comandi relativi alle opzioni di ricerca.
+Comandi relativi agli strumenti aggiuntivi.
+Comandi per ottenere aiuto e informazioni.
+Mostra l'indice della Guida Utente.
+Seleziona tutto il testo.
+Seleziona tutti gli elementi.
+Inverte lo stato di selezione degli elementi.
+Sposta il testo selezionato nel blocco degli appunti.
+Copia il testo selezionato nel blocco degli appunti. Per inserirlo in una nuova posizione usa il comando Incolla.
+Apre una nuova finestra di ricerca.
+Chiude questa finestra.
+Ricerca tenendo conto della differenza tra maiuscole e minuscole (valore predefinito: disattivato).
+Ricerca solo parole complete anziché anche parti di parole (valore predefinito: disattivato).
+Ricerca tra i nomi ed anche tra i percorsi dei file (valore predefinito: disattivato).
+Mostra le informazioni sul programma, la versione e il copyright.
+Sposta gli elementi selezionati nel blocco degli appunti.
+Copia gli elementi selezionati nel blocco degli appunti. Per inserirli in una nuova posizione usa il comando Incolla.
+Inserisce nella posizione selezionata gli elementi che hai tagliato o copiato nel blocco degli appunti.
+Crea nella posizione selezionata dei nuovi collegamenti agli elementi che erano stati copiati o tagliati.
+Si scollega da un server ETP connesso.
+Inserisce nella posizione selezionata il testo che hai tagliato o copiato nel blocco degli appunti.
+Modifica preferenze.
+Avvia il server ETP/FTP. Gli utenti remoti possono così cercare e leggere file e cartelle locali con un software FTP.
+Si collega ad un server ETP, per fare ricerche ed accedere ai file e alle cartelle di un computer remoto.
+Avvia il server HTTP. Gli utenti remoti possono così cercare e leggere file e cartelle locali dal loro browser.
+Si collega al sito di Everything per controllare se ci sono nuovi aggiornamenti.
+Naviga al sito di Everything dal browser predefinito.
+Tratta il termine di ricerca come un'espressione regolare (valore predefinito: disattivato).
+Ingrandisci il testo e le icone.
+Rimpicciolisci il testo e le icone.
+Riporta la dimensione del testo e delle icone ai valori predefiniti per il Desktop.
+Apre la pagina Internet del pacchetto lingue aggiuntive.
+&Host
+&Porta
+Nome &utente
+Pass&word
+Usa collegamenti FTP
+Escludi
+Elenco percorsi
+Elenco percorsi
+&Accedi
+Accede ai contenuti del volume.
+Seleziona una cartella da escludere
+Togli cartella
+Toglie il percorso selezionato dall'elenco d'esclusione.
+Aggiungi cartella
+Aggiunge il percorso della cartella selezionata dall'elenco d'esclusione.
+Estensione
+Tipo
+&Attiva scaricamento file
+Permette ai clienti HTTP remoti di scaricare i file.
+&Attiva scaricamento file
+Permette ai clienti ETP/FTP remoti di scaricare i file.
+Ricerca file da escludere...
+Aggiornamento indici file...
+&Esporta...
+Inserisci la ricerca
+&Utente:
+Nome dell'utente del server ETP/FTP.\nVuoto = nome utente ignorato.
+!Creato da\nDavid Carpenter\n\n!Hanno contribuito\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nSacher Collado Benitez (ScB)\nMateus Scherer Cardoso\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nde4dcod3\ndis1\nalyzeedus dwadeh\nÅke Engelbrektson\nshai horn\nReza Jelodar\njeieaJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nOdyssey\nozzii\nStefano Piccardi\nrexx\nSam\nJulian Seward\nDenis Sjostrom\nHenry Spencer\nStamimail\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\nUniversity of Cambridge\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nDmitry Yerokhin\nCarl Yuan\n\n\n\n\n\nGrazie agli utenti di Everything!
+&Tipo
+&Valore
+&Applica a
+Includi
+Include l'elemento nella base dati.\nPuoi scegliere quali file e cartelle includere.
+&Includi
+Include l'elemento nella base dati
+Escludi
+Esclude l'elemento dalla base dati.\nSaranno inclusi tutti i file e le cartelle tranne quelli indicati.
+&Escludi
+Esclude l'elemento dalla base dati
+&Questo file
+File &e cartelle
+Applica a file e cartelle.
+Solo &file
+Applica solo ai file (predefinito).
+Solo &cartelle
+Applica solo alle cartelle.
+Questa cartella, &sottocartelle e file
+Applica a questa cartella, le sue sottocartelle e tutti i file (predefinito).
+Solo questa c&artella
+Applica solo a questa cartella.
+Solo questa cartella e i suoi &file
+Applica solo a questa cartella ed ai file che essa contiene.
+Includi file e cartelle &nascosti
+Include nella base dati file e cartelle nascosti.
+Includi file e cartelle di &sistema
+Include nella base dati file e cartelle di sistema.
+&Escludi file e cartelle:
+Attiva l'elenco d'esclusione.
+Attiva l'elenco d'esclusione: regole che definiscono quali file o cartelle sono incluse o escluse nella base dati.\nSi possono includere o escludere solo quei file e cartelle che potrebbero normalmente apparire nella base dati.\nLe regole sono applicate in ordine dall'alto al basso.\n\nPer includere solo file/cartelle scelti, la prima regola deve includere.\n\nPer includere ogni file/cartella tranne quelli scelti, la prima regola deve escludere.\n\n(Vuoto = non escludere nessun file/cartella)
+&Cartella
+Includi o escludi una cartella
+Fi&le
+Includi o escludi un file
+Filt&ro
+Aggiunge filtro a metacaratteri per includere o escludere file o cartelle
+Sposta s&u
+sposta &giù
+Eli&mina
+Include o esclude una cartella
+Include o esclude un file
+Include o esclude con un filtro
+&Cartella:
+Fi&le:
+Filt&ro:
+&Grazie
+secondi
+<i>Everything</i>
+<b>%s</b> risultato per <b>
+<b>%s</b> risultati per <b>
+risultati <b>%s</b> - <b>%s</b> di <b>%s</b> per <b>
+Apri file
+Apri cartella
+Specifica una cartella.\nPuoi usare metacaratteri.
+Specifica un file.\nPuoi usare metacaratteri.
+Specifica i metacaratteri del filtro.\n* cerca zero o più caratteri qualunque.\n? cerca un carattere qualunque.\nInserisci un carattere \\ per cercare nei percorsi.
+&Nascondi risultati se non c'è stata ricerca
+Mostra l'elenco dei risultati solo si inserisce una ricerca.
+Escludi file e cartelle &nascosti
+Esclude dalla base dati i file e le cartelle nascosti.\nRivelare una cartella nascosta potrà necessitare di ricostruire i contenuti della base dati.
+Escludi file e cartelle di &sistema
+Esclude dalla base dati i file e le cartelle di sistema.\nTogliere l'attributo 'sistema' di una cartella potrà necessitare di ricostruire i contenuti della base dati.
+Esporta elenco risultati
+Esporta l'elenco dei risultati in un file di testo.
+Guida di Everything
+Disinstalla Everything
+Impossibile rinominare la base dati
+Rinomina la base dati
+Apre l'oggetto
+Apre la cartella che lo contiene, con il programma che hai definito.
+Apre l'oggetto con Esplora Risorse.
+Esplora la cartella che lo contiene.
+Copia percorso e nome del file nel blocco degli appunti.
+Copia il percorso nel blocco degli appunti.
+Comandi per dimensionare il testo e le icone.
+MB
+GB
+Elenco file
+MAIUSC
+PAROLE
+PERCORSI
+ESPR.REG.
+selezionati %s oggetti tra %s
+selezionato l'unico oggetto
+Tastiera
+&Comandi:
+Elenco comandi
+Combinazioni tasti del comando %s
+Elenco delle combinazioni di tasti che eseguono il comando selezionato.
+&Aggiungi...
+Aggiungi una combinazione di tasti che esegue il comando selezionato.
+&Modifica...
+Modifica la combinazione di tasti selezionata.
+&Elimina
+Elimina la combinazione di tasti selezionata.
+Valori &predefiniti
+Imposta tutti i campi di questa pagina ai valori predefiniti.
+Aggiungi combinazione tasti
+Modifica combinazione tasti
+&Usa combinazione per:
+Specifica dove si richiede l'attivazione.\nGlobale = qualsiasi campo attivato nella finestra di Everything.
+globale
+Elenco risultati
+Modifica ricerca
+Editor
+Combinazione &tasti:
+Premi nuova combinazione tasti.
+&Vista
+Comandi che definiscono che cosa visualizzare.
+Sintassi &ricerche
+Mostra la guida della sintassi delle ricerche.
+Clic &singolo
+Apre Everything con un singolo clic sull'icona dell'area di notifica.
+Mostra &icona
+Mostra/nasconde l'icona di Everything nell'area di notifica di Windows.
+Copia percorso con &doppi apici
+Aggiungi doppi apici prima e dopo un percorso copiato.
+Ricerca &ASCII rapida
+Utilizza un solo byte di confronto nelle ricerche di testo codificato ASCII.\nLe corrispondenze di maiuscole/minuscole tra non-ASCII e ASCII sono ignorate.\nDisattivalo per trovare, per esempio, i e I utilizzando il simbolo del punto.\nAttiva "Ricerca ASCII rapida" per migliorare le prestazioni di ricerca.
+&Chiudi finestra quando esegui
+Chiude la finestra quando si esegue un elemento selezionato nell'elenco dei risultati.
+&Formato dimensioni:
+Visualizza dimensioni in byte, KB o MB a seconda del valore oppure visualizza sempre in byte o KB.
+Auto
+Byte
+KB
+Apri &percorso con doppio clic
+Apre il percorso dell'elemento selezionato nell'elenco dei risultati quando si effettua un doppio clic sulla colonna "Percorso".
+Esegui con thread separato
+Visualizza automaticamente le corrispondenze con lo storico ricerche
+Ordina dal più nuovo al più vecchio
+Ordina dal più grande al più piccolo
+Ricorda ultima &ricerca
+Ricorda la ricerca da una sessione di Everything all'altra.
+Includi automaticamente nuovi volumi &rimovibili
+Ricostruisce automaticamente la base dati ogni volta che si aggiunge un nuovo volume rimovibile.
+Includi automaticamente nuovi volumi &fissi
+Ricostruisce automaticamente la base dati ogni volta che si aggiunge un nuovo volume fisso.
+Visualizza &conta risultati con conta selezioni
+Include il numero di risultati visualizzando il numero di elementi selezionati.
+&Seleziona ricerca quando clic
+Seleziona tutto il testo nel controllo di ricerca quando viene attivato per effetto di un clic.
+Attiva ricerca quando f&inestra
+Attiva il controllo di ricerca quando viene attivata la finestra.
+R&ettangolo di selezione:
+Visualizza maschera di selezione traslucida oppure di tipo XOR.
+Usa valore predefinito di sistema
+Maschera traslucida
+Maschera XOR
+Valori &predefiniti
+Imposta tutti i campi di questa pagina ai valori predefiniti.
+Ricerca di %s (%s) nel registro modifiche USN
+scansione %s (%s)
+Impossibile creare registro USN per %s
+Impossibile eliminare registro USN per %s
+Crea nuova &finestra dall'area notifiche
+Crea una nuova finestra o visualizza quella esistente quando si apre Everything dall'area notifiche di Windows.
+Tasto &nuova finestra:
+Premi la nuova combinazione di tasti da assegnare alla creazione di una nuova finestra di ricerca.\nUsa il tasto "Cancella" sulla tastiera per eliminare.
+&Visualizza tasto finestra:
+Premi la nuova combinazione di tasti da assegnare alla visualizzazione della finestra di ricerca.\nSe non esiste nessuna finestra di ricerca ne sarà creata una nuova.\nUsa il tasto "Cancella" sulla tastiera per eliminare.
+Elenchi &file:
+Elenco degli elenchi file da includere nell'indice di Everything.
+&Aggiungi...
+Aggiungi un elenco file all'elenco.
+&Elimina
+Elimina l'elemento selezionato dall'elenco.
+E&ditor elenchi file
+Apre l'editor degli elenchi file per creare nuovi elenchi o modificarne di esistenti.
+Seleziona Elenco file di Everything
+File CSV
+File di Elenco file di Everything EFU
+&Protocollo URL
+Apre "Everything" da: URL.
+&Espandi variabili d'ambiente
+Espande le variabili d'ambiente comprese tra caratteri %.
+Dimensioni &finestra
+Comandi utili a variare le dimensioni della finestra.
+Dimensione &automatica
+Varia automaticamente la larghezza delle colonne e la dimensione della finestra.
+&Piccola
+Imposta dimensione finestra piccola.
+&Media
+Imposta dimensione finestra media.
+&Grande
+Imposta dimensione finestra grande.
+Attiva &diacritici
+Considera/ignora i simboli diacritici, per esempio le lettere accentate, nelle ricerche.
+DIACRITICI
+Caratteri e colori
+Indici
+Associa file EFU
+Associa ad "Everything" i file di Elenchi file di "Everything" (EFU)
+Apri con
+Cartelle
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+Troppi errori di creazione del db
+Impossibile creare %s
+Impossibile scrivere in %s
+Opzioni della linea di &comando
+Mostra la guida delle opzioni della linea di comando.
+Apertura elenco file...
+Impossibile aprire elenco file %s
+Normale
+Evidenziato
+Ordinamento in uso
+Ordinamento in uso (evidenziato)
+Area di rilascio
+Area di rilascio (evidenziata)
+Selezionato
+Selezionato (evidenziato)
+Selezionato non attivo
+Selezionato non attivo (evidenziato)
+Passaggio mouse
+Passaggio mouse (evidenziato)
+Ordinamento in uso con passaggio mouse
+Ordinamento in uso con passaggio mouse (evidenziato)
+Linea alternata
+Linea alternata (evidenziata)
+Ordinamento in uso per linea alternata
+Ordinamento in uso per linea alternata (evidenziata)
+&Carattere:
+Imposta la famiglia di caratteri dell'elenco risultati.
+&Dimensione:
+Imposta la dimensione dei caratteri dell'elenco risultati.
+(valore predefinito)
+Stat&i:
+Elenco degli stati degli elementi
+Impostazioni stati dell'elemento %s
+&Colore testo:
+Colore &sfondo:
+Sti&le carattere:
+Esempio:
+Predefinito
+Personalizzato
+Grassetto
+AaBbCcXxYyZz
+Valori &predefiniti
+Imposta tutti i campi di questa pagina ai valori predefiniti.
+Usa il colore testo predefinito per lo stato di questo elemento.
+Usa il colore sfondo predefinito per lo stato di questo elemento.
+Usa lo stile carattere predefinito per lo stato di questo elemento.
+Usa il colore testo predefinito per lo stato di questo elemento.
+Usa il colore sfondo predefinito per lo stato di questo elemento.
+Usa lo stile carattere predefinito per lo stato di questo elemento.
+Imposta il colore testo per lo stato di questo elemento.
+Imposta il colore sfondo per lo stato di questo elemento.
+Imposta lo stile carattere per lo stato di questo elemento.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+david@voidtools.com
+www.voidtools.com
+http://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+http://support.voidtools.com/everything/Search_syntax
+http://support.voidtools.com/everything/Command_line_options
+http://support.voidtools.com/everything/Search_commands
+Leggi &informazioni estese
+Legge dimensioni, date (modifica/creazione/creazione) e attributi degli elementi selezionati.
+Letture dimensioni estese...
+&Elimina
+Elimina gli elementi selezionati.
+Rino&mina
+Rinomina gli elementi selezionati.
+P&roprietà
+Visualizza le proprietà degli elementi selezionati.
+&Rileggi
+Rilegge tutte le informazioni estese, le icone e la memoria delle anteprime.
+Impossibile aprire il volume %s in lettura...
+Escludi &cartelle:
+&Includi solo file:
+&Escludi file:
+Aggiungi &Cartella...
+Indica la cartella da aggiungere all'elenco delle cartelle escluse.
+Aggiungi Fi&ltro...
+Inserisci un filtro a metacaratteri per la cartella che vuoi aggiungere all'elenco delle cartelle escluse.
+&Elimina
+Elimina l'elemento selezionato dall'elenco delle cartelle escluse.
+Seleziona cartella
+Elenco cartelle escluse.\nVuoto = nessuna cartella esclusa.
+Separa i filtri a metacaratteri con punti e virgola indicando quali file includere.\nVuoto = includi tutti i file.
+Separa i filtri a metacaratteri con punti e virgola indicando quali file escludere.\nVuoto = nessun file escluso.
+Aggiungi filtro
+Modifica filtro
+&Filtro:
+Inserisci un filtro.\n* cerca zero o più caratteri qualunque.\n? cerca un carattere qualunque.\nInserisci un carattere \\ per cercare nei percorsi.
+Separa i filtri a metacaratteri con punti e virgola indicando quali cartelle di questo volume includere.\nVuoto = includi tutte le cartelle.
+&Segnalibri
+Comandi relativi alle operazioni sui segnalibri.
+&Aggiungi segnalibri...
+Aggiunge la ricerca corrente ai segnalibri.
+&Organizza segnalibri...
+Apre l'organizzatore dei segnalibri.
+Nuovo segnalibro
+Modifica segnalibro
+&Nome:
+Ricorda stato &maiuscole/minuscole:
+M&aiscole/minuscole
+Ricorda stato pa&role complete:
+Parole &complete
+Ricorda stato p&ercorso:
+&Percorso
+Ricorda stato &diacritici:
+&Diacritici
+Ricorda stato espressione reg&olare:
+Espressione re&golare
+Ricorda stato ri&ordinamento:
+%s (ascendente)
+%s (discendente)
+&Ricerca:
+&Nuovo...
+&Modifica...
+&Elimina
+Sposta s&u
+Sposta &giù
+Organizza segnalibri
+&Importa...
+E&sporta...
+Importa file di segnalibri
+Esporta file di segnalibri
+&Macro:
+Combinazione &tasti:
+Nome di questo segnalibro
+Ricorda lo stato di ricerca per maiuscole/minuscole di questo segnalibro. Attivando questa opzione si sceglie di rispettare le maiuscole/minuscole nelle ricerche. Disattivandola si sceglie di usare lo stato predefinito per maiuscole/minuscole.
+Considera o ignora ricerca per maiuscole/minuscole quando si apre questo segnalibro.
+Ricorda lo stato di ricerca di parole complete di questo segnalibro. Attivando questa opzione si sceglie di restringere la ricerca alle parole complete. Disattivandola si sceglie di usare lo stato predefinito per la ricerca di parole complete.
+Considera o ignora ricerca per parole complete quando si apre questo segnalibro.
+Ricorda lo stato di ricerca per percorso di questo segnalibro. Attivando questa opzione si sceglie di ricercare nei percorsi di file/cartelle. Disattivandola si sceglie di usare lo stato predefinito della ricerca per percorsi.
+Considera o ignora lo stato di ricerca per percorsi quando si apre questo segnalibro.
+Ricorda lo stato di ricerca dei simboli diacritici di questo segnalibro. Attivando questa opzione si sceglie di considerare i simboli diacritici (p.e. gli accenti) nelle ricerche. Disattivandola si sceglie di usare lo stato predefinito della ricerca di simboli diacritici.
+Considera o ignora lo stato di ricerca dei simboli diacritici quando si apre questo segnalibro.
+Ricorda lo stato di ricerca per espressioni regolari di questo segnalibro. Attivando questa opzione si sceglie di ricercare con le espressioni regolari. Disattivandola si sceglie di usare lo stato predefinito della ricerca con espressioni regolari.
+Considera o ignora lo stato di ricerca delle espressioni regolari quando si apre questo segnalibro.
+Ricorda lo stato di riordinamento di questo segnalibro. Attivando questa opzione si sceglie di riordinare i risultati della ricerca secondo lo stato memorizzato. Disattivandola si sceglie di usare il riordinamento predefinito.
+Ordina i risultati secondo il criterio di questa colonna quando si apre questo segnalibro.
+Imposta la ricerca di questo valore quando si apre questo segnalibro.
+Quando inserirai, nel campo ricerca della finestra principale, quella parola seguita da due punti (:) essa sarà sostituita dalla ricerca assegnata al segnalibro. \nVuoto = nessuna sostituzione.
+Premi una nuova combinazione di tasti per questo segnalibro.\nUsa il tasto "Cancella" sulla tastiera per eliminare.
+Elenco dei segnalibri.\nUsa il tasto "F2" sulla tastiera o un doppio clic per modificare un segnalibro.\nUsa il tasto "Cancella" per eliminare un segnalibro.
+Crea un nuovo segnalibro.
+Modifica il segnalibro selezionato.
+Elimina il segnalibro selezionato.
+Sposta di una posizione in su il segnalibro selezionato.
+Sposta di una posizione in giù il segnalibro selezionato.
+Importa i segnalibri da un file CSV (valori separati da virgole).
+Esporta i segnalibri in un file CSV (valori separati da virgole).
+E&sci
+Termina Everything.
+Elimina (per sempre)
+Modifica
+Apri la selezione e chiudi Everything
+Apri nuovo
+Apri con
+Apri con l'azione predefinita
+Esegui
+Anteprima
+Stampa
+Stampa con
+Esegui come
+Schermo intero
+Console
+E&ditor elenchi file...
+Apre l'editor degli elenchi di file per creare o modificare un elenco.
+Elemento su
+Elemento giù
+Pagina su
+Pagina giù
+Inizio elenco
+Fine elenco
+Elemento su esteso
+Elemento giù esteso
+Pagina su esteso
+Pagina giù esteso
+Inizio elenco esteso
+Fine elenco esteso
+Attiva su
+Attiva giù
+Attiva pagina su
+Attiva pagina giù
+Attiva inizio elenco
+Attiva fine elenco
+Attiva su esteso
+Attiva giù esteso
+Attiva pagina su esteso
+Attiva pagina giù esteso
+Attiva inizio elenco esteso
+Attiva fine elenco esteso
+Attiva controllo ricerca
+Attiva elenco risultati
+Ridimension&a tutte le colonne
+Menù contestuale
+Scorri a sinistra o icona sinistra
+Scorri a destra o icona destra
+Scorri una pagina a sinistra o evidenzia icona sinistra
+Scorri una pagina a destra o evidenzia icona destra
+Selezione attivazione
+Commuta selezione attivazione
+Elimina parola precedente
+Finestra di Everything successiva
+Finestra di Everything precedente
+Riordina per nome
+Riordina per percorso
+Riordina per dimensione
+Riordina per estensione
+Riordina per tipo
+Riordina per data di modifica
+Riordina per data di creazione
+Riordina per attributi
+Commuta colonna percorso
+Commuta colonna dimensione
+Commuta colonna estensione
+Commuta colonna tipo
+Commuta colonna data di modifica
+Commuta colonna data di creazione
+Commuta colonna attributi
+Includi s&olo:
+&Cartella...
+&Forza ricostruzione
+Ricostruisce la base dati
+Valori &predefiniti
+Imposta tutti i campi di questa pagina ai valori predefiniti.
+&Scarica...
+Interfaccia
+8
+400
+0
+0
+MS Shell Dlg
+Editor degli elenchi di file di Everything
+&File
+Comandi per operare sugli elenchi di file.
+&Modifica
+Comandi per modificare gli elenchi di file.
+&Aiuto
+Comandi per ottenere aiuto e informazioni.
+&Nuovo\tCtrl+N
+Crea un nuovo elenco file vuoto.
+&Apri...\tCtrl+O
+Apre un elenco esistente.
+&Salva\tCtrl+S
+Salva l'elenco corrente.
+Sa&lva come...
+Salva l'elenco corrente con un nome specificato.
+&Chiudi\tCtrl+W
+Chiude l'editor degli elenchi.
+&Elimina\tCanc
+Elimina la selezione.
+Aggiungi ca&rtella...
+Aggiunge una cartella con i suoi file e sottocartelle all'elenco.
+Aggiungi f&ile...
+Aggiunge più file all'elenco.
+Leggi informazioni &estese\tCtrl+E
+Rilegge la dimensione, le date (modifica/creazione) e gli attributi dei file selezionati.
+Seleziona &tutti\tCtrl+A
+Seleziona tutti i file e le cartelle nell'elenco.
+&Guida\tF1
+Mostra gli argomenti della guida.
+&Informazioni sull'editor di elenchi file di Everything\tCtrl+F1
+Informazioni sull'editor di elenchi file di Everything.
+Salvataggio...
+Errore di salvataggio dell'elenco.
+Senza titolo
+L'elenco nel file %s è cambiato.\n\nVuoi salvare le modifiche?
+Apertura...
+Errore di apertura dell'elenco.
+Scansione...
+Seleziona la cartella da aggiungere all'elenco.
+Seleziona i file da aggiungere all'elenco.
+Riordinamento...
+Lettura informazioni estese...
+Nome
+Dimensione
+Estensione
+Tipo
+Data modifica
+Data creazione
+Attributi
+&Apri elenco...
+Apre un elenco esistente.
+Chiudi elenco
+Chiude un elenco aperto.
+Mo&stra finestra ricerche
+Valori &predefiniti
+Imposta tutti i campi di questa pagina ai valori predefiniti.
+Valori &predefiniti
+Imposta tutti i campi di questa pagina ai valori predefiniti.
+Rinomina tranne &estensione
+Non seleziona l'estensione del nome del file quando lo si rinomina. Disattivando questa opzione sarà selezionato il nome completo del file, estensione compresa.
+Riordina per &data discendente
+Riordina dalla data più recente a quella meno recente.
+Riordina per dimen&sione discendente
+Riordina dalla dimensione più grande alla più piccola.
+Aderisci al &bordo schermo a
+La finestra di Everything aderisce ai bordi dello schermo spostandola o ridimensionandola.\nUsa il tasto maiuscole (shift) sulla tastiera per commutare temporaneamente questa opzione quando sposti o ridimensioni la finestra di ricerca.
+pixel
+Numero di pixel entro i quali la finestra di ricerca viene fatta aderire al bordo dello schermo.
+Attivazione e&lenco risultati:
+Vincola: non lascia attivare elementi sopra al primo elemento o sotto all'ultimo elemento dell'elenco.\nRipeti: attivazione di tipo circolare, cioè spostando il cursore oltre il primo elemento si passa ad attivare l'ultimo; spostando il cursore oltre l'ultimo elemento si passa ad attivare il primo.\nRipeti con ricerca: spostando il cursore oltre il primo o l'ultimo elemento si passa ad attivare il campo di ricerca.
+Vincola
+Ripeti
+Ripeti con ricerca
+Operatori &letterali
+Attiva operatori AND OR e NOT.
+Valori &predefiniti
+Imposta tutti i campi di questa pagina ai valori predefiniti.
+&Doppio buffer
+Utilizza doppio buffer extra schermo per visualizzare i risultati (riduce sfarfallamento).
+Colore linea &alternata
+Visualizza le linee alternate con colori di sfondo diversi.
+&Aggiungi...
+Aggiungi cartella all'elenco.
+&Elimina
+Elimina la cartella selezionata dall'elenco.
+&Rileggi adesso
+Rileggi la cartella selezionata adesso.
+Rileggi &tutto adesso
+Rileggi tutte le cartelle adesso.
+&Cartelle:
+Elenco delle cartelle da includere nell'indice di Everything.
+Cont&rolla modifiche
+Prova a controllare quando si modificano i contenuti della cartella.\nQuesta funzione potrebbe non riuscire a rilevare modifiche plurime se avvengono tutte insieme in pochissimo tempo.
+Rileggi &ogni
+Aggiorna questa cartella con la periodicità specificata.
+R&ileggi
+Rileggi questa cartella alla data e ora specificate.
+a
+Inserisci l'ora della rilettura.
+Ogni giorno
+La domenica
+Il lunedì
+Il martedì
+Il mercoledì
+Il giovedì
+Il venerdì
+Il sabato
+Inserisci il giorno della rilettura.
+Specifica l'intervallo di tempo tra le riletture.
+Minuti
+Ore
+Inserisci il significato dell'intervallo temporale in minuti e ore.
+Non rileggere &mai
+Non rileggere mai questa cartella; clicca "Rileggi adesso" per eseguire la rilettura manuale.
+Impostazioni di %s
+Impostazioni della cartella selezionata
+Seleziona cartella
+Elenco di file di Everything
+Esportazione...
+Caricamento %s...
+Scansione %s...
+Consenti ra&ggruppamento con parentesi tonde
+Consente l'uso di parentesi sinistra '(' e destra ')' per significare il raggruppamento.
+Azione personalizzata 1
+Azione personalizzata 2
+Azione personalizzata 3
+Azione personalizzata 4
+Azione personalizzata 5
+Azione personalizzata 6
+Azione personalizzata 7
+Azione personalizzata 8
+Azione personalizzata 9
+Azione personalizzata 10
+Azione personalizzata 11
+Azione personalizzata 12
+Crea combinazione ta&sti
+Crea combinazioni tasti per gli elementi selezionati.
+Sintassi espressioni &regolari
+Mostra la guida della sintassi delle espressioni regolari.
+Sintassi espressioni regolari - Everything
+Sintassi delle espressioni regolari:\r\n\r\na|b\ttrova a o b\r\ngrig(i|e)\tTrova grigi e grigie\r\n.\tTrova un carattere singolo\r\n[abc]\tTrova il carattere singolo a b o c\r\n[^abc]\tTrova qualsiasi carattere singole tranne a b o c\r\n[a-z]\tTrova un carattere singolo nell'intervallo da a-z\r\n[a-zA-Z]\tTrova un carattere singolo nell'intervallo a-z o A-Z\r\n^\tFissa l'inizio del nome del file\r\n$\tFissa la fine del nome del file\r\n( )\tRacchiude una sottoespressione\r\n\\n\tTrova il testo trovato dalla n-esima sottoespressione, ove n è un numero da 1 a 9\r\n\\b\tTrova l'estremità di una parola\r\n*\tTrova l'elemento precedente se ripetuto zero o più volte\r\n?\tTrova l'elemento precedente se ripetuto zero o una volta\r\n+\tTrova l'elemento precedente se ripetuto una o più volte\r\n*?\tVariante 'non greedy' di *\r\n+?\tVariante 'non greedy' di +\r\n{x}\tTrova l'elemento precedente se ripetuto x volte\r\n{x,}\tTrova l'elemento precedente se ripetuto x o più volte\r\n{x,y}\tTrova l'elemento precedente se ripetuto da x a y volte\r\n\\\tToglie il significato speciale al carattere che segue\r\n
+Sintassi ricerche - Everything
+\r\nOperatori:\r\n\tspazio\tAND\r\n\t|\tOR\r\n\t!\tNOT\r\n\t< >\tRaggruppamento\r\n\t" "\tRicerca frase esatta.\r\n\r\nMetacaratteri:\r\n\t*\tTrova zero più caratteri.\r\n\t?\tTrova un carattere.\r\n\r\nMacro:\r\n\tquot:\tDoppio apice (")\r\n\tapos:\tApostrofo (')\r\n\tamp:\tE commerciale (&)\r\n\tlt:\tMinore (<)\r\n\tgt:\tMaggiore (>)\r\n\t#<n>:\tCodice di carattere Unicode decimale <n>.\r\n\t#x<n>:\tCodice di carattere Unicode esadecimale <n>.\r\n\taudio:\tRicerca file audio.\r\n\tzip:\tRicerca file compressi.\r\n\tdoc:\tRicerca file documenti.\r\n\texe:\tRicerca file eseguibili.\r\n\tpic:\tRicerca file di immagini.\r\n\r\nModificatori:\r\n\tascii:\tAttiva confronti ASCII rapidi.\r\n\tcase:\tConsidera maiuscole/minuscole.\r\n\tdiacritics:\tConsidera simboli diacritici.\r\n\tfile:\tTrova solo i file.\r\n\tfolder:\tTrova solo le cartelle.\r\n\tnoascii:\tDisattiva confronti ASCII rapidi.\r\n\tnocase:\tNon considerare maiuscole/minuscole.\r\n\tnodiacritics:\tNon considerare simboli diacritici.\r\n\tnofileonly:\tNon consentire solo file.\r\n\tnofolderonly:\tNon consentire solo cartelle.\r\n\tnopath:\tNon considerare percorso.\r\n\tnoregex:\tDisattiva espressioni regolari.\r\n\tnowfn:\tNon trovare nomi di file completi.\r\n\tnowholefilename:\tNon trovare nomi di file completi.\r\n\tnowholeword:\tNon trovare solo parole complete.\r\n\tnowildcards:\tDisattiva metacaratteri.\r\n\tnoww:\tNon trovare solo parole complete.\r\n\tpath:\tConsidera percorso e nome file.\r\n\tregex:\tAttiva espressioni regolari.\r\n\tutf8:\tDisattiva confronti ASCII rapidi.\r\n\twfn:\tTrova nome file completo.\r\n\twholefilename:\tTrova nome file completo.\r\n\twholeword:\tTrova solo parole complete.\r\n\twildcards:\tAttiva metacaratteri.\r\n\tww:\tTrova solo parole complete.\r\n\r\nFunzioni:\r\n\talbum:<testo>\tRicerca metadati di album nei file multimediali.\r\n\tansicontent:<testo>\tRicerca contenuti di testo nei file aventi codifica ANSI.\r\n\tartist:<testo>\tRicerca metadati degli artisti nei file multimediali.\r\n\tattrib:<attributi>\tRicerca file e cartelle aventi gli attributi specificati.\r\n\tattribdupe:\tRicerca file e cartelle aventi gli stessi attributi.\r\n\tattributes:<attributi>\tRicerca file e cartelle aventi gli attributi specificati.\r\n\tbitdepth:<numerodibit>\tTrova immagini aventi numerodibit bit per pixel.\r\n\tchild:<nome>\tRicerca le cartelle che contengono un elemento con il nome specificato.\r\n\tchildcount:<numero>\tRicerca cartelle che contengono il numero specificato di sottocartelle e di file.\r\n\tchildfilecount:<numero>\tRicerca cartelle che contengono il numero specificato di file.\r\n\tchildfoldercount:<numero>\tRicerca cartelle che contengono il numero specificato di sottocartelle.\r\n\tcomment:<testo>\tRicerca metadati di commento nei file multimediali.\r\n\tcontent:<testo>\tRicerca contenuti di testo nei file.\r\n\tcount:<max>\tLimita il numero dei risultati a max.\r\n\tdateaccessed:<data>\tRicerca file e cartelle aventi la data di accesso specificata.\r\n\tdatecreated:<data>\tRicerca file e cartelle aventi la data di creazione specificata.\r\n\tdatemodified:<data>\tRicerca file e cartelle aventi la data di modifica specificata.\r\n\tdaterun:<data>\tRicerca file e cartelle aventi la data di esecuzione specificata.\r\n\tda:<data>\tRicerca file e cartelle aventi la data di accesso specificata.\r\n\tdadupe:\tRicerca file e cartelle aventi la stessa data d'accesso.\r\n\tdc:<data>\tRicerca file e cartelle aventi la data di creazione specificata.\r\n\tdcdupe:\tRicerca file e cartelle aventi la stessa data di creazione.\r\n\tdimensions:<larghezza>X<altezza>\tRicerca le immagini aventi le dimensioni specificate.\r\n\tdm:<data>\tRicerca file e cartelle aventi la data di modifica specificata.\r\n\tdmdupe:\tRicerca file e cartelle aventi la stessa data di modifica.\r\n\tdr:<data>\tRicerca file e cartelle aventi la data di esecuzione specificata.\r\n\tdupe:\tRicerca nomi di file duplicati.\r\n\tempty:\tRicerca cartelle vuote.\r\n\tendwith:<testo>\tRicerca i nomi di file che terminano con <testo> (inclusa l'estensione).\r\n\text:<elenco>\tRicerca file con estensioni specificate (elenco di estensioni separate da punti e virgola).\r\n\tfilelist:<fn1|fn2|...>\tRicerca un elenco di nomi di file (il simbolo '|' separa gli elementi dell'elenco).\r\n\tfilelistfilename:<nome>\tRicerca file e cartelle appartenenti al file d'elenco denominato <nome>.\r\n\tfrn:<numero>\tRicerca file e cartelle aventi il File Reference Number <numero>.\r\n\tfsi:<indice>\tRicerca file e cartelle nell'indice interno specificato (l'indice del primo elemento è 0).\r\n\tgenre:<genere>\tRicerca metadati di genere tra i file multimediali.\r\n\theight:<altezza>\tRicerca immagini aventi l'altezza in pixel specificata.\r\n\tinfolder:<percorso>\tRicerca file e cartelle nel percorso specificato escludendo le sottocartelle.\r\n\tlen:<lunghezza>\tRicerca file e cartelle il cui nome è lungo il numero di caratteri specificato.\r\n\tnamepartdupe:\tRicerca file e cartelle aventi lo stesso nome (esclusa l'estensione).\r\n\torientation:<tipo>\tRicerca immagini aventi l'orientamento 'landscape' o 'portrait' (orizzontale o verticale).\r\n\tparent:<percorso>\tRicerca file e cartelle nel percorso specificato escludendo le sottocartelle.\r\n\tparents:<conta>\tRicerca file e cartelle che hanno il numero specificato di cartelle sopra di loro.\r\n\trc:<data>\tRicerca file e cartelle con data di modifica recente specificata.\r\n\trecentchange:<data>\tRicerca file e cartelle con data di modifica recente specificata.\r\n\troot:\tRicerca file e cartelle non contenuti un altre cartelle.\r\n\truncount:<conta>\tRicerca file e cartelle con la conta eseguiti specificata.\r\n\tshell:<nome>\tRicerca della cartella di sistema denominata <nome> includendo sottocartelle e file.\r\n\tsize:<dimensione>\tRicerca file e cartelle con la dimensione specificata in byte.\r\n\tsizedupe:\tRicerca elementi aventi le stesse dimensioni.\r\n\tstartwith:<testo>\tRicerca nomi di file che iniziano per <testo>.\r\n\ttitle:<titolo>\tRicerca metadati di titolo tra i file multimediali.\r\n\ttrack:<numero>\tRicerca file multimediali aventi il <numero> di traccia specificato.\r\n\ttype:<tipo>\tRicerca file e cartelle del tipo specificato.\r\n\tutf16content:<testo>\tRicerca file codificati UTF-16 contenenti il <testo> specificato.\r\n\tutf16becontent:<testo>\tRicerca file codificati UTF-16 Big Endian contenenti il <testo> specificato.\r\n\tutf8content:<text>\tRicerca file codificati UTF-8 contenenti il <testo> specificato.\r\n\twidth:<larghezza>\tRicerca immagini aventi la larghezza in pixel specificata.\r\n\r\nSintassi funzioni:\r\n\tfunction:valore\tUguale a valore.\r\n\tfunction:<=valore\tMinore di o uguale a valore.\r\n\tfunction:<valore\tMinore di valore.\r\n\tfunction:=valore\tUguale a valore.\r\n\tfunction:>valore\tMaggiore di valore.\r\n\tfunction:>=valore\tMaggiore di o uguale a valore.\r\n\tfunction:inizio..fine\tCompreso nell'intervallo di valori da inizio a fine.\r\n\tfunction:inizio-fine\tCompreso nell'intervallo di valori da inizio a fine.\r\n\r\nSintassi dimensioni:\r\n\tdimensione[kb|mb|gb]\r\n\r\nSintassi costanti:\r\n\tempty\r\n\ttiny\t0 KB < dimensione <= 10 KB\r\n\tsmall\t10 KB < dimensione <= 100 KB\r\n\tmedium\t100 KB < dimensione <= 1 MB\r\n\tlarge\t1 MB < dimensione <= 16 MB\r\n\thuge\t16 MB < dimensione <= 128 MB\r\n\tgigantic\tdimensione > 128 MB\r\n\tunknown\r\n\r\nSintassi date:\r\n\tanno\r\n\tmese/anno o anno/mese a seconda dell'impostazione di sistema\r\n\tgiorno/mese/anno o mese/giorno/anno o anno/mese/giorno a seconda dell'impostazione di sistema\r\n\tAAAA[-MM[-GG[Thh[:mm[:ss[.sss]]]]]]\r\n\tAAAAMM[GG[Thh[mm[ss[.sss]]]]]\r\n\r\nCostanti date:\r\n\ttoday\r\n\tyesterday\r\n\ttomorrow\r\n\t<last|past|prev|current|this|coming|next><year|month|week>\r\n\t<last|past|prev|coming|next><x><years|months|weeks|hours|minutes|mins|seconds|secs>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tunknown\r\n\r\nCostanti attributi:\r\n\tA\tArchive\r\n\tC\tCompressed\r\n\tD\tDirectory\r\n\tE\tEncrypted\r\n\tH\tHidden\r\n\tI\tNot content indexed\r\n\tL\tReparse point\r\n\tN\tNormal\r\n\tO\tOffline\r\n\tP\tSparse file\r\n\tR\tRead only\r\n\tS\tSystem\r\n\tT\tTemporary\r\n\tV\tDevice
+Opzioni della linea di comando - Everything
+\r\nEverything.exe [nomefile] [opzioni]\r\n\r\nnomefile\tApri l'elenco file specificato.\r\n\r\n-?\tVisualizza questa guida.\r\n-admin\tEsegui Everything come Amministratore di sistema.\r\n-admin-server-share-links\tUsa collegamenti \\\\Server\\C$ per le connessioni ETP.\r\n-app-data\tMemorizza dati nella cartella Dati Applicazioni.\r\n-bookmark <nome>\tApri segnalibro.\r\n-case\tAttiva rispetto maiuscole/minuscole nelle ricerche.\r\n-choose-language\tVisualizza la pagina di selezione delle lingue.\r\n-choose-volumes\tNon creare automaticamente gli indici dei volumi.\r\n-close\tChiudi la finestra di ricerca attiva.\r\n-config <nomefile>\tNome del file d'inizializzazione.\r\n-connect <utente:pass@host:porta>\tCollegati al server ETP.\r\n-console\tVisualizza la console di debug.\r\n-copyto <nomefile1> <...>\tApri il dialogo 'Rinomina file' per i nomi specificati.\r\n-create-file-list <nomefile> <percorso>\tCrea un elenco file di un percorso.\r\n-create-file-list-exclude-files <lista>\tesclude i file nella lista di filtri a metacaratteri separata da punti e virgola.\r\n-create-file-list-exclude-folders <lista>\tesclude le cartelle nella lista di filtri a metacaratteri separata da punti e virgola.\r\n-create-file-list-include-only-files <lista>\tinclude solo i file nella lista di filtri a metacaratteri separata da punti e virgola.\r\n-create-usn-journal <volume> <dimensione-massima-in-byte> <delta-di-allocazione-in-byte>\r\n-db <nomefile>\tNome del file della base dati.\r\n-debug\tVisualizza la console di debug.\r\n-debug-log\tTrascrivi su disco le informazioni di debug.\r\n-delete-usn-journal <volume>\tElimina il diario USN.\r\n-details\tMostra i risultati nella vista dettagli.\r\n-diacritics\tAttiva rispetto dei simboli diacritici nelle ricerche.\r\n-disable-run-as-admin\tDisattiva esegui come Amministratore di sistema.\r\n-disable-update-notification\tDisattiva avviso aggiornamenti all'avvio.\r\n-drive-links\tUsa C: per le connessioni ETP.\r\n-edit <nomefile>\tApri un elenco file con l'editor di file d'elenco.\r\n-enable-run-as-admin\tAttiva esecuzione come Amministratore di sistema.\r\n-enable-update-notification\tAttiva avviso aggiornamenti all'avvio.\r\n-exit\tTermina "Everything".\r\n-first-instance\tEsegui solo se questa è la prima istanza di "Everything".\r\n-filelist <nomefile>\tApri un elenco file.\r\n-filename <nomefile>\tRicerca file o cartella per nome.\r\n-filter <nome>\tSeleziona filtro di ricerca.\r\n-focus-bottom-result\tAttiva il risultato in fondo.\r\n-focus-last-run-result\tAttiva l'ultimo risultato eseguito.\r\n-focus-most-run-result\tAttiva il risultato più eseguito.\r\n-focus-results\tAttiva la lista dei risultati.\r\n-focus-top-result\tAttiva il risultato in cima.\r\n-ftp-links\tUsa ftp://host/C: per le connessioni ETP.\r\n-fullscreen\tVisualizza la finestra di ricerca a schermo intero.\r\n-h\tVisualizza questa guida.\r\n-help\tVisualizza questa guida.\r\n-home\tApri ricerca principale.\r\n-install <percorso>\tInstalla Everything in una nuova cartella.\r\n-install-client-service\tInstalla il client "Everything" come servizio.\r\n-install-desktop-shortcut\tInstalla collegamenti sul Desktop.\r\n-install-efu-association\tInstalla associazione ai file di tipo EFU.\r\n-install-folder-context-menu\tInstalla menù contestuali per le cartelle.\r\n-install-quick-launch-shortcut\tInstalla collegamenti nella barra di Avvio veloce.\r\n-install-run-on-system-startup\tInstalla "Everything" nella cartella di Avvio di Windows.\r\n-install-service\tInstalla e avvia il servizio "Everything".\r\n-install-service-port <porta>\tInstalla il servizio Everything sulla porta specificata.\r\n-install-start-menu-shortcuts\tInstalla collegamenti a "Everything" nel menù Start di Windows.\r\n-install-url-protocol\tInstalla protocollo URL.\r\n-install-start-menu-shortcuts\tInstalla le scorciatoie di "Everything" nel menù Start.\r\n-install-url-protocol\tInstalla il protocollo URL.\r\n-instance <nome>\tNome dell'istanza di Everything.\r\n-l\tCarica base dati locale.\r\n-language <ID lingua>\tImposta la lingua del programma specificata.\r\n-load-delay <millisecondi>\tAttesa in millisecondi prima di caricare la base dati.\r\n-local\tCarica base dati locale.\r\n-matchpath\tAttiva ricerca nel percorso.\r\n-maximized\tMassimizza la finestra di ricerca.\r\n-minimized\tMinimizza la finestra di ricerca.\r\n-moveto <nomefile1> <...>\tApri il dialogo 'Rinomina file' per i nomi specificati.\r\n-name-part <filename>\tRicerca elementi aventi lo stesso nome (esclusa l'estenzione).\r\n-newwindow\tCrea nuova finestra di ricerca.\r\n-noapp-data\tMemorizza data nella cartella del programma.\r\n-nocase\tDisattiva rispetto maiuscole/minuscole nelle ricerche.\r\n-nodb\tNon salvare o caricare il file della base dati di "Everything".\r\n-nodiacritics\tDisattiva rispetto dei simboli diacritici nelle ricerche.\r\n-nofullscreen\tVisualizza Everything in una finestra.\r\n-nomatchpath\tDisattiva ricerca nel percorso.\r\n-nomaximized\tNormalizza dimensione della finestra di ricerca (da massima).\r\n-nominimized\tNormalizza dimensione della finestra di ricerca (da minima).\r\n-nonewwindow\tVisualizza una finestra di ricerca già esistente.\r\n-noontop\tDisattiva visualizzazione finestra sopra tutte le altre finestre.\r\n-noregex\tDisattiva espressioni regolari.\r\n-noverbose\tVisualizza solo i messaggi di debug principali.\r\n-nowholeword\tDisattiva rispetto parole complete nelle ricerche.\r\n-noww\tDisattiva rispetto parole complete nelle ricerche.\r\n-ontop\tAttiva visualizzazione finestra sopra tutte le altre finestre.\r\n-p <percorso>\tRicerca un percorso.\r\n-parent <percorso>\tRicerca file e cartelle nel percorso specificato.\r\n-parentpath <percorso>\tRicerca la cartella che contiene un dato percorso.\r\n-path <percorso>\tRicerca un percorso.\r\n-quit\tTermina "Everything".\r\n-read-only\tCarica la base dati in modalità di sola lettura.\r\n-regex\tAttiva espressioni regolari.\r\n-reindex\tRicostruisci la base dati.\r\n-rename <nomefile1> <...>\tApri il dialogo 'Rinomina file' per i nomi specificati.\r\n-s <text>\tImposta la ricerca.\r\n-search <text>\tImposta la ricerca.\r\n-search-file-list <nomefile>\tRicerca nella lista di file contenuta nel file specificato.\r\n-select <nomefile>\tAttiva e seleziona il risultato specificato.\r\n-server-share-links\tUsa collegamenti \\\\Server\\C: per le connessioni ETP.\r\n-service-pipe-name <nome>\tCollegati al servizio Everything sulla pipe di nome specificato.\r\n-sort <nome>\tImposta il riordinamento al nome specificato.\r\n-sort-ascending\tRiordinamento ascendente.\r\n-sort-descending\tRiordinamento discendente.\r\n-start-client-service\tAvvia il servizio client "Everything".\r\n-start-service\tAvvia il servizio Everything.\r\n-startup\tEsegui Everything in background.\r\n-stop-client-service\tFerma il servizio client "Everything".\r\n-stop-service\tFerma il servizio Everything.\r\n-svc\tEsegui Everything come servizio.\r\n-svc-pipe-name <nome>\tEsegui il servizio Everything sulla pipe di nome specificato.\r\n-svc-security-descriptor <sd>\tAvvia il pipe server con descrittore di sicurezza <sd>.\r\n-thumbnail-size <dimensione>\tSpecifica la dimensione in pixel delle anteprime.\r\n-thumbnails\tMostra i risultati nella vista iconica.\r\n-toggle-window\tNascondi la finestra di ricerca attiva o mostra la finestra di ricerca.\r\n-uninstall <percorso>\tDisinstalla Everything dal percorso specificato.\r\n-uninstall-client-service\tDisinstalla il servizio client "Everything".\r\n-uninstall-desktop-shortcut\tDisinstalla scorciatoia ѕul Desktop.\r\n-uninstall-efu-association\tDisinstalla associazione ai file di tipo EFU.\r\n-uninstall-folder-context-menu\tDisinstalla menù contestuale per le cartelle.\r\n-uninstall-quick-launch-shortcut\tDisinstalla collegamenti alla barra di Avvio veloce.\r\n-uninstall-run-on-system-startup\tTogli "Everything" dalla cartella di Avvio di sistema.\r\n-uninstall-service\tDisinstalla il servizio "Everything".\r\n-uninstall-start-menu-shortcuts\tDisinstalla i collegamenti a "Everything" dal menù Start di Windows.\r\n-uninstall-url-protocol\tDisinstalla protocollo URL.\r\n-uninstall-user\tDisinstalla i file dell'utente.\r\n-update\tSalva la base dati sul disco.\r\n-url <[es:]ricerca>\tImposta la ricerca da una URL ES:.\r\n-verbose\tVisualizza tutti i messaggi di debug.\r\n-wholeword\tAttiva rispetto parole complete nelle ricerche.\r\n-ww\tAttiva rispetto parole complete nelle ricerche.
+&Tasto rapido per commutare la finestra:
+Premi una nuova combinazione di tasti per commutare la finestra di ricerca.\nSe non esiste alcuna finestra ne sarà creata una nuova.\nUsa il tasto "Cancella" sulla tastiera per eliminare.
+&Filtri
+Mostra/nasconde la barra dei filtri.
+Ri&ordina per
+Comandi per operare sul riordinamento dell'elenco dei risultati.
+&Ascendente
+&Discendente
+Mostra i &comandi che contengono:
+Ricerca quali comandi contengono questo testo.
+&Filtri
+Comandi che operano sui filtri.
+&Aggiungi ai filtri...
+Aggiunge la ricerca corrente ai filtri.
+&Organizza filtri...
+Apre la finestra di gestione filtri.
+Nuovo filtro
+Modifica filtro
+&Nome:
+&Maiuscole/minuscole
+Parole &complete
+&Percorso
+&Diacritici
+Espressioni &regolari
+&File:
+&Nuovo...
+&Modifica...
+&Elimina
+Sposta s&u
+Sposta &giù
+Organizza filtri
+&Importa...
+E&sporta...
+Importa file di filtri
+Esporta file di filtri
+&Macro:
+Combinazione &tasti:
+Nome del filtro
+Considera maiuscole/minuscole.
+Considera parole complete.
+Ricerca nei percorsi.
+Rispetta o ignora simboli diacritici.
+Attiva o disattiva la ricerca con le espressioni regolari.
+Ricerca questo testo quando il filtro è attivo.
+Inserendo una frase seguita da due punti (:) essa viene sostituita dalla ricerca di questo filtro.\nAggiungi la macro di nome <nome> per sostituire tutte le occorrenze di nome nella ricerca con i parametri passati alla macro.\nVuoto = nessuna macro.
+Premi una nuova combinazione di tasti per questo filtro.\nUsa il tasto "Cancella" sulla tastiera per eliminare.
+Elenco dei filtri.\nUsa il tasto "F2" sulla tastiera o un doppio clic per modificare un filtro.\nUsa il tasto "Cancella" per eliminare un filtro.
+Crea un nuovo filtro.
+Modifica il filtro selezionato.
+Elimina il filtro selezionato.
+Sposta di una posizione in su il filtro selezionato.
+Sposta di una posizione in giù il filtro selezionato.
+Importa i filtri da un file CSV (valori separati da virgole).
+Esporta i filtri in un file CSV (valori separati da virgole).
+&Ripristina
+Ripristina i filtri predefiniti.
+Tutto
+Audio
+Archivio compresso
+Documento
+Eseguibile
+Cartella
+Immagine
+Video
+Ricorda &filtro:
+Ricorda l'impostazione del filtro di questo segnalibro. Attivando questa opzione si specifica l'impostazione del filtro di questo segnalibro. Disattivandola si utilizza il filtro predefinito
+Specifica il filtro di questo segnalibro.
+&Barra di stato
+Mostra/nasconde la barra di stato.
+Autocompletamento ricerca
+Storico
+&Ricerca incrementale mentre scrivi
+Attivando questa opzione i risultati di ricerca sono aggiornati ogni volta che i parametri di ricerca vengono modificati. Disattivandola i risultati di ricerca sono aggiornati solo dopo aver premuto il tasto di invio.
+Nome file per &multiutenza
+Usa lo schema "Everything.Computer.Utente.db" come nome del file della base dati.
+Mostra storico ricerche
+Mostra tutte lo storico delle ricerche
+&Vai a
+Comandi per riutilizzare le ricerche precedenti.
+&Precedente
+Vai alla ricerca precedente.
+&Successivo
+Vai alla ricerca successiva.
+Ridimensiona l'elenco dei risultati
+Ridimen&siona questa colonna
+Storico ricerche
+&Attiva storico ricerche
+Attiva/disattiva lo storico delle ricerche.
+&Conserva lo storico per
+giorni
+Conserva lo storico delle ricerche per il numero di giorni specificato poi eliminalo.
+&Cancella adesso
+Cancella tutto lo storico delle ricerche in memoria e sul disco.
+Confermi cancellazione dello storico delle ricerche?\n\nQuesta azione è irrevocabile.
+Valori &predefiniti
+Imposta tutti i campi di questa pagina ai valori predefiniti.
+Mostr&a sempre i suggerimenti di ricerca
+Mostra i suggerimenti mentre si inserisce una ricerca.\nI suggerimenti sono visualizzati sempre se "Ricerca incrementale mentre scrivi" è disattivata.\nI suggerimenti si possono anche visualizzare attivando l'autocompletamento delle ricerche (Ctrl+Spazio).
+&Comprimi base dati
+Comprime la base dati salvata sul disco.\nAttiva la compressione per migliorare i tempi di scrittura/lettura su dischi lenti.
+Annulla ricerca corrente?
+Menù contestuale
+Impossibile aprire il servizio Everything: %d
+Impossibile creare il servizio Everything: %d
+Impossibile aprire il Service Control Manager: %d
+Impossibile avviare il servizio Everything: %d
+Impossibile fermare il servizio Everything: %d
+Impossibile eliminare il servizio Everything: %d
+&Sostituisci / con \\ 
+Sostituisce le barre in avanti (/) con barre all'indietro (\\).
+Ser&vizio Everything
+Installa o disinstalla il servizio "Everything".\nQuesto servizio è necessario per creare l'indice dei volumi NTFS quando Everything viene eseguito da un account utente standard.\nAttivando il servizio permette a TUTTI gli utenti locali di creare indici di tutti i file nei volumi NTFS.
+P&orta del servizio:
+Imposta la porta di rete del servizio dedicato alle connessioni locali.
+Impostazioni dell'elemento "%s" del menù contestuale
+Apri (cartelle)
+Apri (file)
+Element&i del menù contestuale:
+Valori &predefiniti
+Imposta tutti i campi di questa pagina ai valori predefiniti.
+&Visualizza elemento
+Visualizza questo elemento nel menù contestuale.
+Visualizza elemento premendo tasto maiuscole
+Visualizza questo elemento nel menù contestuale quando il tasto maiuscole (shift) è premuto.
+Non m&ostrare questo elemento
+Non mostrare questo elemento nel menù contestuale.
+&Comando:
+Il comando corrispondente a questo elemento del menù.\n$exec(parametri applicativi) esegue l'applicazione con parametri.\n$openpath(nomefile) apre la cartella che contiene nomefile e seleziona nomefile\n$parent(nomefile) produce la cartella che contiene il file/cartella nomefile.\n$pathpart(nomefile) produce il percorso della cartella che contiene il file/cartella nomefile.\n$namepart(nomefile) produce il nome della cartella che contiene nomefile.\n%1 = nomefile selezionato.\n$$ = $n$( = (n$) = )
+Risultati
+Valori &predefiniti
+Imposta tutti i campi di questa pagina ai valori predefiniti.
+Memorizza impostazioni e dati in %APPDATA%\\Everything
+Memorizza impostazioni e dati in %APPDATA%\\Everything.\nDisattivarlo per memorizzare dati e impostazioni nella cartella che contiene Everything.exe
+Indice di 
+Su una directory...
+%s risultato
+%s risultati
+da %s a %s di %s risultati
+< Precedente
+Successivo >
+&Interfacce di rete:
+Accetta nuove connessioni sulle interfacce elencate (separa gli elementi col punto e virgola).\nVuoto = accetta su tutte le interfacce.
+$s?{$s - }$t
+Sele&ziona...
+&Servi pagine da:
+Imposta la cartella dalla quale caricare i file HTTP.\nNon è necessario inserire questi file nella base dati.\nVuoto = serve i file della sottocartella "HTTP Server" localizzata nella posizione predefinita dei dati dell'applicazione.
+&Cartella...
+Trova la cartella radice del server HTTP.
+Pagina &predefinita:
+Imposta la pagina predefinita.\nVuoto = mostra elenco dei volumi.
+Sele&ziona...
+Seleziona la pagina predefinita.
+&Dimensione massima:
+Valori &predefiniti
+Imposta tutti i campi di questa pagina ai valori predefiniti.
+Seleziona la cartella del server HTTP
+Seleziona la pagina predefinita
+&Interfacce di rete:
+Accetta nuove connessioni sulle interfacce elencate (separa gli elementi col punto e virgola).\nVuoto = accetta su tutte le interfacce.
+&Dimensione massima:
+Sele&ziona...
+Valori &predefiniti
+Imposta tutti i campi di questa pagina ai valori predefiniti.
+Impossibile avviare il server ETP: %s
+Impossibile avviare il server HTTP: %s
+Impossibile collegarsi al server ETP: %s
+Impossibile scollegarsi dal server ETP: %s
+indirizzo IP o nome dell'host del server ETP
+numero della porta del server ETP
+Nome utente ETP.\nVuoto = anonimo
+Password ETP.
+Tipo del co&llegamento:
+Scegli il formato dei percorsi.
+C:
+\\\\Server\\C
+\\\\Server\\C$
+ftp://host/C:
+errore di listen %d
+errore di bind %d
+errore di connect %d
+errore di getaddrinfo %d
+Il server ha chiuso la connessione
+errore di socket %d
+errore di WSAStartup %d
+WSADATA %d %d non supportato
+errore di recv %d
+errore di send %d
+Connessione non riuscita.
+Nome utente o password non validi.
+Nome del file di Elenco file
+Commuta colonna del nome del file di Elenco file
+Copia come &CSV
+Annulla riordinamento in atto?
+Annulla lettura di informazioni estese in atto?
+In &cima
+Comandi per tenere questa finestra sopra a tutte le altre.
+&Mai
+Concede alle altre finestre di sovrapporsi a questa.
+&Sempre
+Mantiene questa finestra sempre sopra alle altre.
+Durante la &ricerca
+Mantiene questa finestra sopra alle altre mentre si effettua la ricerca.
+Impossibile aprire l'elenco dei file: %s
+%s non trovato.
+%s non è un elenco valido.
+Ricor&da indice:
+Ricorda l'indice di questo segnalibro. Attivando questa opzione si può impostare l'indice del segnalibro. Disattivandola l'indice resta invariato.
+Base dati &locale
+Carica la base dati locale quando apre il segnalibro.
+&Elenco file:
+Apre l'elenco specificato quando apre il segnalibro.
+File...
+Seleziona elenco file.
+Ser&ver ETP:
+Collega il server ETP specificato quando si apre il segnalibro.\nnomeutente:password@host:porta
+Tipo di collegamento:
+Seleziona il formato del percorso.
+C&ancella selezione se c'è ricerca
+Cancella la selezione e l'attivazione dei risultati quando si inseriscono nuovi parametri di ricerca.
+&Attiva server ETP/FTP
+Concede agli utenti remoti di ricercare e accedere i file e le cartelle locali mediante un software ETP/FTP.
+&Attiva server HTTP
+Concede agli utenti remoti di ricercare e accedere i file e le cartelle locali mediante un browser internet
+Tasto rapido &attualmente utilizzato da:
+Elenco dei comandi attualmente assegnati alla combinazione di tasti.\nAggiungendo una nuova combinazione si eliminano tutte le altre combinazioni attinenti allo stesso tasto e contesto.
+Impossibile eseguire come Amministratore di sistema
+Impossibile collegarsi al servizio Everything: %d
+Conta eseguiti
+Data di registrazione
+Commuta colonna conta eseguiti
+Commuta colonna data di registrazione
+Richiesta...
+&Carica le modifiche recenti dal Diario USN
+Include nelle modifiche recenti tutti i file e le cartelle nel Diario USN di questo volume.\nL'attivazione di questa opzione potrebbe rallentare l'avvio di "Everything".\nL'indicizzazione delle modifiche recenti deve essere attivata.
+byte
+Storico eseguiti
+&Attiva storico eseguiti
+Attiva/disattiva lo storico degli eseguiti.\nQuesto storico conta quante volte un dato risultato è stato aperto.\nPremendo Invio nel campo d'inserimento ricerca si evidenzia il risultato che ha avuto il massimo delle aperture.
+&Conserva storico eseguiti per
+giorni
+Conserva lo storico eseguito per il numero specificato di giorni poi cancellalo.
+&Cancella adesso
+Cancella storico eseguiti in memoria e sul disco.
+Confermi cancellazione dello storico eseguiti?\n\nQuesta azione è irrevocabile.
+Imposta conta eseguiti
+Conta eseguiti:
+Imposta quante volte questo elemento è stato eseguito.\nImpostalo a 0 per cancellare la conta.
+Imposta conta eseguiti...
+Imposta quante volte questo elemento è stato eseguito.
+Commuta colonna data di accesso
+Principale
+Utilizza valore più recente
+Attivato
+Disattivato
+Considera &maiuscole/minuscole:
+Differenzia maiuscole da minuscole; si applica alle nuove finestre di ricerca.
+Considera parole &complete:
+Ricerca parole complete; si applica alle nuove finestre di ricerca.
+Considera &percorso:
+Ricerca nei percorsi di file e cartelle; si applica alle nuove finestre di ricerca.
+Considera &diacritici:
+Considera i simboli diacritici, per esempio le lettere accentate; si applica alle nuove finestre di ricerca.
+Usa &espressioni regolari:
+Usa le espressioni regolari; si applica alle nuove finestre di ricerca.
+&Ricerca:
+Imposta ricerca personalizzata.
+Usa la ricerca specificata; si applica alle nuove finestre di ricerca.
+&Filtro:
+Usa il filtro specificato; si applica alle nuove finestre di ricerca.
+Riordinamen&to:
+Usa il riordinamento specificato; si applica alle nuove finestre di ricerca.\nPer il risultato più recente saranno utilizzati solo ordinamenti rapidi.
+&Indice:
+Imposta l'indice specificato; si applica alle nuove finestre di ricerca.
+E&lenco file:
+Imposta l'elenco file specificato; si applica alle nuove finestre di ricerca.
+&File...
+Trova elenco file.
+Server &ETP:
+Si collega al server ETP specificato; si applica alle nuove finestre di ricerca.\nnomeutente:password@host:porta
+Tipo co&llegamento:
+Imposta il tipo di collegamento.
+Personalizza
+Base dati locale
+Elenco file
+Server ETP
+Valori &predefiniti
+Imposta tutti i campi di questa pagina ai valori predefiniti.
+&Principale
+Apre la ricerca principale.
+Considera &tutto il nome file se ci sono metacaratteri
+Con questa opzione disattivata i metacaratteri trovano corrispondenze ovunque all'interno del nome del file. Usa "wholefilename:" o "nowholefilename:" per modificare.
+Data di esecuzione
+Commuta colonna data di esecuzione
+Esegui come Ammi&nistratore
+Esegue Everything come Amministratore di sistema.\nIn tal caso non è necessario avviare il servizio "Everything".\nAttenzione: attivando questa opzione le applicazioni che "Everything" esegue sono anche eseguite come Amministratore di sistema.\nRichiede riavvio.
+Commuta senso &RTL/LTR
+Commuta la disposizione di scrittura del testo in Everything: RTL = "da destra a sinistra", LTR = "da sinistra a destra".
+Accesso non permesso: installa il servizio "Everything" o esegui il programma come Amministratore per creare l'indice di questo volume.
+"Everything" necessita dei privilegi di Amministratore per poter creare un indice dei volumi NTFS. Installa il servizio "Everything" o esegui il programma come Amministratore per creare gli indici dei volumi NTFS.
+Scegli un'opzione:
+Esegui come &Amministratore
+Installa il &servizio "Everything"
+&Non creare indici dei volumi NTFS
+&Dettagli
+Visualizza informazioni su ogni elemento nella finestra.
+Icone &medie
+Visualizza gli elementi con anteprime medie.
+Icone &grandi
+Visualizza gli elementi con anteprime grandi.
+Icone e&xtra
+Mostra i risultati con anteprime molto grandi.
+Priori&tà caricamento icone:
+La priorità del thread di caricamento delle anteprime.
+Estendi a sinistra
+Estendi a destra
+Attiva estensione a sinistra
+Attiva estensione a destra
+Reattivo
+Reattivo (evidenziato)
+Reattivo selezionato
+Reattivo selezionato (evidenziato)
+&Cancella
+Cancella dall'elenco il volume NTFS non in linea.
+TB
+PB
+Precedenza &operatori:
+Precedenza OR maggiore: A B | C D = A (B | C) D\nPrecedenza AND maggiore: A B | C D = (A B) | (C D)
+OR > AND
+AND > OR
+Passaggio mouse sopra anteprima
+Passaggio mouse sopra anteprima (evidenziato)
+Apri con clic sing&olo:
+Apri l'elemento con un clic singolo oppure doppio.
+Scelta di sistema
+Clic singolo
+Clic doppio
+Sotto&linea titolo icona:
+Specifica quando sottolineare il titolo dell'icona. Richiesta attivazione di Clic singolo.
+Scelta di sistema
+Sempre
+Mai
+Passando sopra
+Seleziona &riga intera
+Estende la selezione di un elemento all'intera riga.
+Indicizzazione di %s...
+Confermi eliminazione permanente del file?\n\n%s
+Errore %d: eliminazione permanente impossibile:\n%s\n\nRiprovare?
+ReFS
+&Cancella
+Cancella dall'elenco il volume ReFS non in linea.
+&Volumi ReFS locali:
+Seleziona un volume per modificarne i valori.
+Includi s&olo:
+Elenco separato da punti e virgola delle cartelle da includere da questo volume.\nVuoto = includi tutte le cartelle.
+Valori per il volume ReFS locale selezionato
+Valori per %s
+Includi automaticamente nuovi volumi &rimovibili
+Everything ricostruirà la base dati per includere un nuovo volume rimovibile.
+Includi automaticamente nuovi volumi &fissi
+Everything ricostruirà la base dati per includere un nuovo volume fisso.
+Attiva Diario &USN
+Attiva o disattiva Il Diario USN (Update Sequence Number) di questo volume.
+Dimen&sione massima:
+Dimensione massima concessa al diario in kilobyte.
+&Delta di allocazione:
+Dimensione della memoria che viene aggiunta all'inizio e tolta alla fine del Diario USN, in kilobyte.
+&Includi nella base dati
+Includi questo volume nella base dati di Everything.
+Controlla &modifiche
+Controlla continuamente come cambiano i nomi di file/cartelle del volume.
+Accesso non permesso: installa il servizio "Everything" o esegui il programma come Amministratore per creare l'indice di questo volume.
+&Carica le modifiche recenti dal Diario USN
+Include nelle modifiche recenti tutti i file e le cartelle nel Diario USN di questo volume.\nL'attivazione di questa opzione potrebbe rallentare l'avvio di "Everything".\nL'indicizzazione delle modifiche recenti deve essere attivata.
+&Anteprima
+Mostra/nasconde il pannello di anteprima.
+Anteprima
+Mostra &dimensione nella barra di stato
+Mostra nella barra di stato la dimensione totale dei file selezionati. Richiesta attivazione dell'indicizzazione delle dimensioni di file e cartelle. Le prestazioni di Everything si riducono attivando questa opzione.
+Attiva il risultato col maggior numero d'esecuzioni
+Attiva l'ultimo risultato eseguito
+Ordina per nome.
+Ordina per percorso.
+Ordina per dimensione.
+Ordina per estensione nome.
+Ordina per tipo.
+Ordina per data di modifica.
+Ordina per data di creazione.
+Ordina per attributi.
+Ordina per nome del file d'elenco.
+Ordina per numero d'esecuzioni.
+Ordina per data di ultima registrazione nella base dati.
+Ordina per data d'accesso.
+Ordina per data d'esecuzione.
+Ordina per valori crescenti.
+Ordina per valori decrescenti.
+&Elabora notifiche di aggiornamento directory
+Ricevuta la notifica di aggiornamento dіrectory, rilegge la cartella, le sottocartelle e i file.\nLa notifica di aggiornamento viene inviata dopo il superamento di un certo numero di modifiche.\nAbilitando questa opzione, le prestazioni d'indicizzazione della cartella potrebbero ridursi.
+Cont&rolla modifiche
+Rilegge l'elenco dei file quando esso viene modificato.
+Valori di %s
+Valori per l'elenco di file selezionato
+Organizza storico ricerche
+Ricerca:
+Filtra l'elenco per ricerche.
+Elenco di tutte le ricerche precedenti.
+&Apri
+Apri la selezione attiva.
+&Elimina
+Elimina la selezione attiva.
+Elimina &tutte
+Elimina tutte le ricerche.
+&Importa...
+Importa le ricerche da un file CSV. Le ricerche esistenti saranno aggiornate.
+&Esporta...
+Esporta tutte le ricerche in un file CSV.
+Ricerca
+Contatore ricerche
+Data ultima ricerca
+Importa storico ricerche
+Esporta storico ricerche
+&Mostra storico
+Apre il gestore dello storico ricerche.
+Indicizza dimensione &file
+Memorizza nell'indice le informazioni di dimensione dei file. Consuma %d byte di memoria in più per ogni file.
+Indicizza &dimensione cartelle                
+Memorizza nell'indice le informazioni di dimensione delle cartelle. Attivando questa opzione le prestazioni di Everything potrebbero ridursi. Consuma %d byte di memoria in più per ogni cartella.
+Indicizza data &creazione
+Memorizza nell'indice la data di creazione dei file e delle cartelle. Consuma %d byte di memoria in più per ogni file o cartella.
+Indicizza data &modifica
+Memorizza nell'indice la data di modifica dei file e delle cartelle. Consuma %d byte di memoria in più per ogni file o cartella.
+Indicizza data &accesso
+Memorizza nell'indice la data d'accesso dei file e delle cartelle. Consuma %d byte di memoria in più per ogni file o cartella.
+Indicizza a&ttributi
+Memorizza nell'indice gli attributi dei file e delle cartelle. Consuma %d byte di memoria in più per ogni file o cartella.
+Ordinamento rapido per &dimensione
+Attiva ordinamento istantaneo per dimensione. Consuma %d byte di memoria in più per ogni file o cartella.\nLe prestazioni di Everything si riducono attivando questa opzione.
+Ordinamento rapido per data &creazione
+Attiva ordinamento istantaneo per data di creazione. Consuma %d byte di memoria in più per ogni file o cartella.\nLe prestazioni di Everything si riducono attivando questa opzione.
+Ordinamento rapido per data &modifica
+Attiva ordinamento istantaneo per data di modifica. Consuma %d byte di memoria in più per ogni file o cartella.\nLe prestazioni di Everything si riducono attivando questa opzione.
+Ordinamento rapido per data &accesso
+Attiva ordinamento istantaneo per data d'accesso. Consuma %d byte di memoria in più per ogni file o cartella.\nLe prestazioni di Everything si riducono attivando questa opzione.
+Ordinamento rapido per a&ttributi
+Attiva ordinamento istantaneo per attributi. Consuma %d byte di memoria in più per ogni file o cartella.\nLe prestazioni di Everything si riducono attivando questa opzione.
+Ordinamento rapido per &percorso
+Attiva ordinamento istantaneo per percorso. Consuma %d byte di memoria in più per ogni file o cartella.\nLe prestazioni di Everything si riducono attivando questa opzione.
+Ordinamento rapido per &estensione
+Attiva ordinamento istantaneo per estensione del nome. Consuma %d byte di memoria in più per ogni file o cartella.\nLe prestazioni di Everything si riducono attivando questa opzione.
+Rinomina
+Maschera &vecchi:
+Maschera caratteri corrispondente ai nomi originali.\nLa corrispondenza è verificata sull'intero nome del file.
+Maschera &nuovi:
+Maschera caratteri corrispondente ai nuovi nomi.\nI nomi di file che non corrispondono alla Maschera vecchia non saranno cambiati dalla Maschera nuova.\nCambiare la Maschera nuovi per generare nuovi nomi di file.
+&Vecchi nomi:
+Elenco dei nomi di file originali.
+&Nuovi nomi:
+Elenco dei nuovi nomi generati con la Maschera nuovi.
+Errore %d: impossibile rinominare :\n%s\nin:\n%s\n\nRiprovare?
+<Il nome originale non corrisponde a Maschera vecchi>
+<Il nuovo nome è un duplicato>
+Ricerca &avanzata...
+Esegui ricerche più complesse, per esempio, ricerche di contenuti, di dimensioni, date e tipi di file.
+Ricerca avanzata
+Considera maiuscole/minuscole
+Differenzia tra maiuscole e minuscole.
+Considera parole complete
+Ricerca i caratteri ovunque o solo come parole complete.
+Considera diacritici
+Considera gli accenti.
+a
+Nomi di file contenenti...
+&Tutte queste parole:
+Separa le parole con gli spazi.\nUsa * per trovare zero o più caratteri\nUsa ? per trovare un carattere qualsiasi.
+&Esattamente questa frase:
+Gli spazi sono inclusi nella ricerca.
+&una qualsiasi di queste parole:
+Usa degli spazi per separare le parole.
+&nessuna di queste parole:
+Usa gli spazi per separare le parole.
+Parola o frase nel &file:
+Trova la parola/frase nei contenuti dei file.
+Il contenuto del file non è indicizzato. Combina altri filtri per migliorare le prestazioni.
+Tipo di contenuto:
+Scegli automaticamente
+ANSI
+UTF-8
+UTF-16
+UTF-16 Big Endian
+La scelta automatica prova a leggere i contenuti del file utilizzando il filtro IFilter ad esso associato.\nIn mancanza di un'associazione legge i contenuti con codifica UTF-8.
+&Posizione:
+Limita i risultati ad un percorso specifico.
+&Percorso...
+Seleziona il percorso...
+Posizione
+Includi sottocartelle
+Include le sottocartelle della posizione di ricerca.
+Data di &modifica:
+Date di modifica iniziale e finale.\nOmetti entrambe per esaminare tutti i file.\nSpecifica solo la data iniziale per esaminare i file modificati a partire da quella data.\nSpecifica solo la data finale per esaminare i file modificati fino a quella data.\nSpecifica entrambe le date per esaminare un intervallo di giorni.
+La data di modifica non è indicizzata. Combina altri filtri per migliorare le prestazioni oppure attiva l'indicizzazione della data di modifica.
+Data di creazione:
+Date di creazione iniziale e finale.\nOmetti entrambe per esaminare tutti i file.\nSpecifica solo la data iniziale per esaminare i file creati a partire da quella data.\nSpecifica solo la data finale per esaminare i file creati fino a quella data.\nSpecifica entrambe le date per esaminare un intervallo di giorni.
+La data di creazione non è indicizzata. Combina altri filtri per migliorare le prestazioni oppure attiva l'indicizzazione della data di creazione.
+Date di accesso:
+Date di accesso iniziale e finale.\nOmetti entrambe per esaminare tutti i file.\nSpecifica solo la data iniziale per esaminare l'accesso ai file a partire da quella data.\nSpecifica solo la data finale per esaminare l'accesso ai file fino a quella data.\nSpecifica entrambe le date per esaminare un intervallo di giorni.
+La data di accesso non è indicizzata. Combina altri filtri per migliorare le prestazioni oppure attiva l'indicizzazione della data di accesso.
+Data di registrazione:
+Date di registrazione iniziale e finale.\nOmetti entrambe per esaminare tutti i file.\nSpecifica solo la data iniziale per esaminare i file la cui registrazione è stata modificata a partire da quella data.\nSpecifica solo la data finale per esaminare i file la cui registrazione è stata modificata fino a quella data.\nSpecifica entrambe le date per esaminare un intervallo di giorni.
+&Filtro:
+Ricerca con un filtro predefinito.
+&Tipo:
+Ricerca un tipo di file oppure limita la ricerca solo alle sottocartelle.
+(tutti i file e le sottocartelle)
+Tutti i tipi
+File senza estensione di nome
+Cartelle
+Cartelle vuote
+Radici
+&Estensione:
+Ricerca una lista d'estensioni.\nSepara le estensioni con punto e virgola (;) senza includere il punto (.).
+&Dimensioni:
+Dimensioni minima e massima.\nOmetti entrambe per esaminare tutti i file.\nSpecifica solo la dimensione minima per esaminare i file aventi almeno quella dimensione.\nSpecifica solo la dimensione massima per esaminare i file aventi al più quella dimensione.\nSpecifica entrambe per esaminare un intervallo di dimensioni.
+La dimensione non è indicizzata. Combina altri filtri per migliorare le prestazioni oppure attiva l'indicizzazione della dimensione.
+Byte
+KB
+MB
+GB
+Scegli il formato delle dimensioni.\nKB = 1024 byte.\nMB = 1024 KB.\nGB = 1024 MB.\n
+Attri&buti:
+Archivio
+Compresso
+Directory
+Criptato
+Nascosto
+Ricerca per contenuti non permessa (Not content indexed)
+Punto di Reparse
+Normale
+Non in linea
+File sparso
+Sola lettura
+Sistema
+Temporaneo
+Dispositivo
+Attiva tutti gli attributi desiderati.\nOmetti tutti gli attributi per esaminare tutti i file.\n
+Gli attributi non sono indicizzati perciò ci vorrà un po' di tempo per leggerli. Combina altri filtri per migliorare le prestazioni oppure attiva l'indicizzazione degli attributi.
+Trova questa espressione &regolare:
+Ricerca un'espressione regolare base.\n
+Lunghezza no&me file:
+Lunghezza del nome del file in caratteri.
+Includi percorso
+Lunghezza del percorso completo compreso il nome.
+&Profondità cartella:
+Numero di cartelle che precedono nel percorso a partire dalla radice.
+Contatore esec&uzioni:
+Quante volte il file o la cartella sono stati aperti all'interno di "Everything".
+Data d'esecuzione:
+Date di esecuzione iniziale e finale.\nOmetti entrambe per esaminare tutti i file.\nSpecifica solo la data iniziale per esaminare i file eseguiti a partire da quella data.\nSpecifica solo la data finale per esaminare i file eseguiti fino a quella data.\nSpecifica entrambe le date per esaminare un intervallo di giorni.
+Cartelle con sottocartella o file denominati:
+Trova solo le cartelle che contengono un file o una sottocartella aventi il nome specificato.
+Cartelle con questo numero di sottocartelle e file:
+Trova le cartelle che contengono il numero specificato di sottocartelle e file.
+Cartelle con questo numero di file:
+Trova le cartelle che contengono il numero specificato di file.
+Cartelle con questo numero di sottocartelle:
+Trova le cartelle che contengono il numero specificato di sottocartelle.
+Duplicati:
+Nome
+Data modifica
+Data creazione
+Data ultimo accesso
+Dimensione
+Attributi
+Trova file e cartelle duplicati.\nRicerca tutti i duplicati nell'intero indice (non solo nell'elenco dei risultati).\nPer ottenere i migliori risultati usare una sola opzione di duplicazione in combinazione con un'estensione nome o un'opzione di tipo di file.
+Le opzioni di duplicazione funzionano solo sulle informazioni che sono state indicizzate e per le quali è stato attivato l'ordinamento rapido.
+Nome di file d'e&lenco file contenente:
+Trova file e cartelle elencati nel file d'indice avente il nome specificato.
+&Elenco di nomi di file:
+Trova i nomi di file elencati.\nSeparare i nomi con il carattere di barra verticale (|).\nIncludere nei nomi la barra inversa (\\) per considerare nella ricerca anche l'intero percorso al file.
+Esplora...
+Scegli un file contenente un elenco di nomi di file.\nOgni linea del file di testo descrive un nome di file.\nOgni riga nella colonna 'Filename' di un file EFU o CSV descrive un nome di file.
+Scegli un elenco di file
+Aumenta dimensione anteprime
+Diminuisci dimensione anteprime
+&Donare
+Contribuisci ai futuri sviluppi di "Everything".
+https://www.voidtools.com/donate/
+Cerca con Everything...
+Copia componente nome
+Copia la sola componente nome, escludendo l'estensione, nel blocco degli appunti.
+Apri selezione senza chiudere Everything
+&Dimentica automaticamente volumi non in linea.
+Cancella automaticamente i volumi inclusi nell'indice quando non sono più in linea.
+&Dimentica automaticamente volumi non in linea.
+Cancella automaticamente i volumi inclusi nell'indice quando non sono più in linea.
+Reattivo selezionato non attivo
+Reattivo selezionato non attivo (evidenziato)
+Ricorda &vista:
+Memorizza la vista in questo segnalibro. Attiva questa opzione per usare la vista attiva in questo momento quando sarà aperto il segnalibro. Disattiva l'opzione per usare la vista predefinita.
+Configura la vista da usare all'apertura del segnalibro.
+Dettagli
+Anteprime (%d x %d)
+Anteprime (%d x %d) (medie)
+Anteprime (%d x %d) (grandi)
+Anteprime (%d x %d) (molto grandi)
+Ricorda &ricerca:
+Memorizza la ricerca in questo segnalibro. Attiva questa opzione per specificare la ricerca da effettuare con questo segnalibro. Disattiva l'opzione per non modificare la ricerca all'apertura del segnalibro.
+&Modifica...
+Modifica la cartella esclusa o il filtro d'esclusione selezionati.
+Apri il più eseguito
+Impossibile salvare le preferenze.\n\nMemorizzare preferenze e dati in %APPDATA%\\Everything?
+Attiva l'opzione per memorizzare lo storico ricerche per il numero di giorni specificato.\nDisattivala per memorizzare lo storico per sempre.
+Attiva l'opzione per memorizzare lo storico esecuzioni per il numero di giorni specificato.\nDisattivala per memorizzare lo storico per sempre.
+Indicizza modifiche di &registrazione recenti
+Mantiene un elenco delle modifiche recenti della base dati di Everything.\nPermette di fare ricerche ed ordinamenti per data di registrazione.\nLe prestazioni di Everything potrebbero ridursi attivando questa opzione.\nL'indicizzazione delle date di registrazione è simile a quella delle date di modifica dei file, ma si limita solo alle registrazioni modificate recentemente.
+Opzioni di ricerca aggiuntive:
+Include opzioni aggiuntive al termine della ricerca avanzata.
+&Ordina storico risultati di ricerca per:
+Cliccando il tasto dell'elenco a tendina ordina i risultati secondo l'ordine prescelto.
+Data della ricerca
+Numero di ricerche
+Ricerca
+Sostituisci
+Elenco di nomi di file.\nOgni linea rappresenta un file.\nIl numero di linee deve corrispondere al numero iniziale di file.
+&Sostituisci...
+Trova e sostituisci testo.
+Copia nella &cartella...
+Copia in un'altra posizione i file selezionati.
+&Sposta nella cartella...
+Sposta in un'altra posizione i file selezionati.
+Copia in
+Sposta in
+Anteprima
+Anteprima attivata
+&Licenza
+Licenza - Everything
+\r\nEverything\r\n\r\n\tCopyright (c) 2005-2017 David Carpenter\r\n\t\r\n\tPermission is hereby granted, free of charge, to any person obtaining a copy of\r\n\tthis software and associated documentation files (the "Software"), to deal in \r\n\tthe Software without restriction, including without limitation the rights to \r\n\tuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\r\n\tof the Software, and to permit persons to whom the Software is furnished to do\r\n\tso, subject to the following conditions:\r\n\t\r\n\tThe above copyright notice and this permission notice shall be included in all\r\n\tcopies or substantial portions of the Software.\r\n\t\r\n\tTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR \r\n\tIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, \r\n\tFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE \r\n\tAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER \r\n\tLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, \r\n\tOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE \r\n\tSOFTWARE.\r\n\r\nPerl-Compatible Regular Expressions\r\n\r\n\tCopyright (c) 1997-2012 University of Cambridge\r\n\t\r\n\tRedistribution and use in source and binary forms, with or without\r\n\tmodification, are permitted provided that the following conditions are met:\r\n\t\r\n\t* Redistributions of source code must retain the above copyright notice,\r\n\t  this list of conditions and the following disclaimer.\r\n\t\r\n\t* Redistributions in binary form must reproduce the above copyright\r\n\t  notice, this list of conditions and the following disclaimer in the\r\n\t  documentation and/or other materials provided with the distribution.\r\n\t\r\n\t* Neither the name of the University of Cambridge nor the names of its\r\n\t  contributors may be used to endorse or promote products derived from\r\n\t  this software without specific prior written permission.\r\n\t\r\n\tTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"\r\n\tAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\r\n\tIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\r\n\tARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\r\n\tLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\r\n\tCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\r\n\tSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\r\n\tINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\r\n\tCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\r\n\tARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\r\n\tPOSSIBILITY OF SUCH DAMAGE.\r\n
+Considera &maiuscole/minuscole
+Differenzia tra maiuscole e minuscole.\nLa maschera precedente, che viene generata, le differenzia sempre.
+Espressioni re&golari
+Attiva le espressioni regolari.\nLa maschera precedente viene rigenerata commutando l'opzione.
+Espressione regolare per trovare il nome file della maschera vecchi.\nSaranno sostituite tutte le corrispondenze contenute nel nome.\n
+L'espressione sostituisce tutte le corrispondenze che trova nei nomi di file della maschera vecchi.\nModificando la maschera nuovi saranno generati nuovi nomi di file.\n
+%s [Rilettura]
+Vista &principale:
+Usare questa vista per aprire una nuova finestra di ricerca.
+Avan&zati
+Contiene i comandi avanzati.
+&Copia avanzata in cartella...
+Copia i file selezionati in un'altra posizione.
+&Spostamento avanzato in cartella...
+Sposta i file selezionati in un'altra posizione.
+Dimensione memoria &buffer:
+Dimensione del buffer che memorizza le modifiche fatte a cartella, sottocartelle e file.\nLe modifiche si perderanno se Everything non riesce ad elaborare il buffer a velocità sufficiente.\nI dischi di rete sono limitati a 64 KB.
+Rileggi se buffer &pieno
+Rileggi la cartella, le sottocartelle e i file se il buffer si riempie perché ci sono stati cambiamenti troppo rapidi.
+Esplora cartelle
+Esplora cartelle...
+(.*?) Trova e memorizza un numero qualsiasi di caratteri (non greedy)
+(.*)  Trova e memorizza un numero qualsiasi di caratteri (greedy)
+.    Un carattere singolo
+*    Zero o più volte
++    Una o più volte
+^    Inizio del nome file
+$    Fine del nome file
+\\b   Estremo di una parola
+[ ]  Un carattere dell'insieme
+[^ ] Un carattere fuori dall'insieme
+|    O
+\\    Tratta il carattere speciale che segue in modo normale
+( )  Memorizza la sottoespressione trovata
+Guida...\tF1
+\\0   Il testo trovato
+\\%d   L'espressione memorizzata numero %d
+Guida...\tF1
+%%%d   Trova un numero qualsiasi di caratteri e lo memorizza nella variabile %d
+%%   Trova il carattere letterale %
+%%%d   Sostituisce con l'espressione salvata nella variabile %d
+$pathpart(x)   Percorso di x
+$strippath(x)   Toglie il percorso di x
+$striproot(x)   Toglie la radice di x
+$uppercase(x)   Trasforma x in maiuscole
+$lowercase(x)   Trasforma x in minuscole
+$titlecase(x)   Trasforma x in TitleCase
+%%   Un singolo % letterale
+$$   Un singolo $ letterale
+$(   Una singola ( letterale
+$)   Una singola ) letterale
+\0
+\0
+\0
+\0
+Apri ultima esecuzione
+Disco non in linea
+%S %S
+&Maschera vecchi:
+Maschera corrispondente al percorso completo e ai nomi dei file vecchi.\nSaranno cercate corrispondenze di percorso completo compreso il nome.
+Maschera &nuovi:
+Maschera corrispondente al percorso completo e ai nomi dei file nuovi.\nI percorsi completi compresi i nomi che non corrispondono alla maschera vecchi non saranno modificati dalla maschera nuovi.\nModificando la maschera nuovi saranno generati nuovi percorsi e nomi di file.
+Percorsi completi e nomi di file &vecchi:
+Elenco dei percorsi e nomi originali.
+Percorsi completi e nomi di file &nuovi:
+Elenco dei percorsi e nomi rigenerati dalla maschera nuovi.
+%S %S
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0

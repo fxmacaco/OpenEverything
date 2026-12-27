@@ -1,0 +1,3777 @@
+1037	עברית	1	1639
+Everything
+גרסה:\t\t ‭%s
+זכויות יוצרים:\t Copyright © 2026 voidtools
+\0
+אישור
+אודות ‪%s
+אתה בטוח שאתה רוצה לסדר %d פריטים?\nקבלת הנתונים וסידור  מחדש שלהם עלול לקחת מספר דקות.
+אימות סידור
+לא הצלחנו ליצור קובץ USN Journal בכונן \\\\.\\%c:
+צור קובץ USN Journal
+לא הצלחנו למחוק קובץ USN Journal במחיצה \\\\.\\%c:
+מחק קובץ USN Journal
+לא הצלחנו לפתוח את כונן \\\\.\\%c:
+פתח קובץ USN Journal
+נעשו שינויים בשרת ETP/FTP\nהאם תרצה לבצע הפעלה מחדש של שרת ETP/FTP?
+הפעל מחדש את שרת ETP/FTP?
+טוען מסד נתונים...
+מעדכן מסד נתונים...
+שאילתת מסד נתונים...
+תקלה בטעינת מסד נתונים שנוצר: %s
+נתיב מסד הנתונים לא נמצא
+קובץ מסד הנתונים לא נמצא
+לא הצלחנו לפתוח את קובץ מסד הנתונים לקריאה
+לא ניתן לדחוס את מסד הנתונים
+מסד הנתונים אינו קובץ מסד נתונים חוקי של Everything database
+מסד נתונים לא נתמך בגרסה %08x
+לא ניתן לקרוא אתקובץ מסד הנתונים
+מסד הנתונים מעודכן
+מסד הנתונים מקולקל
+מוחק קובץ USN Journal...
+יוצר מסד נתונים...
+שאילתת USN שינתה Journal ב %s (%c:)
+יצירת USN שינתה Journal ב %s (%c:)
+מחפש %s (%c:)
+מגדיר תיקיות באינדקס...
+מסדר תיקיות באינדקס...
+ממיר תיקיות הורה למצביעי תיקיות...
+מסיר קבצים יתומים...
+מציאת תיקיות לא מוכללות...
+בונה מחדש את אינדקס תיקיות...
+סידור לפי שמות התיקיה...
+מגדיר שמות תיקיות מנוטרלות...
+מגדיר קבצים באינדקס...
+ממיר קבצי הורה למצביעי תיקיות...
+מסיר קבצים יתומים...
+סידור לפי שמות הקבצים...
+מחשב מחדש גודל נפח...
+שומר בדיסק...
+רשימת קבצים לא נמצאה
+Failed to open filelist %s
+אירעה תקלה בחילוץ מדחיסה של רשימת הקבצים
+אירעה תקלה בפתיחת כונן \\\\.\\%c: עבור קריאה
+אירעה תקלה בפתיחת  %c:\\ עבור קריאה
+אירעה תקלה בשאילתה או ביצירת קובץ USN Journal בכונן \\\\.\\%c
+אירעה תקלה בקריאת מידע כונן %c:\\
+מיקום מסד הנתונים %s לא קיים
+נאירעה תקלה ביצירת הקובץ Everything.db.tmp ב %s עבור כתיבה
+נאירעה תקלה בכתיבת הקובץ Everything.db.tmp ב %s
+נאירעה תקלה בדחיסת מסד הנתונים
+נאירעה תקלה בהחלפת הקובץ Everything.db בקובץ Everything.db.tmp ב %s
+שומר בדיסק..
+מסדר...
+מתחבר לשרת ETP...
+מפעיל Winsock...
+התחבר לשרת ETP
+אירעה תקלה בהתחברות אל %s.\n%s
+אירעה תקלה בהפעלת Winsock.
+מבקש שם שרת...
+נאירעה תקלה בקבלת שם שרת.
+יוצר ערוץ...
+אירעה תקלה ביצירת ערוץ.
+בדיקת מארח %s...
+אירעה תקלה בבדיקת מארח.
+שרת לא נמצא.
+חיבור נדחה.
+מתחבר אל %s...
+אירעה תקלה בחיבור.
+החיבור אל %s ממתין לתגובה...
+התקשורת אופסה על ידי השרת.
+מבקש שם מחשב...
+ממתין לתגובה...
+בקשה עבור שם המחשב נאירעה תקלהה.
+שולח שםמשתמש...
+שם משתמש שגוי.
+שולח סיסמא...
+סיסמא שגויה.
+שולח שאילתה...
+שאילתה לשרת ETP
+נאירעה תקלהה שאילתה לשרת ETP %s.\n%s
+יותר קשר...
+בודק עדכונים
+נאירעה תקלה בבדיקת עדכונים.\n%s
+אירעה תקלה ביצירת קשר.
+שולח בקשת מידע על גרסה...
+נאירעה תקלה בבקשת מידע גרסה.
+נאירעה תקלה בבדיקת הגרסה.
+מידע גרסה אחרונה לא נמצא.
+Search Everything
+חיפוש
+גודל כולל
+שטח פנוי
+שם
+מיקום
+גודל
+תאריך שינוי
+לא מורשים
+שגיאה
+לא נמצא
+בוצעו שינויים בשרת ה HTTP\nתרצה לבצע הפעלה מחדש לשרת ה HTTP כעת?
+להפעיל מחדש שרת HTTP?
+כונן מקומי
+דיסק נשלף
+קבצי טקסט
+כל הקבצים
+KB
+&חלון חיפוש חדש
+הפעל שרת &HTTP
+הפעל שרת &ETP/FTP
+&התחבר לשרת ETP...
+&אפשרויות
+יציאה
+&קובץ
+&עריכה
+&חיפוש
+&כלים
+&עזרה
+&העתק לכאן
+&הזז לכאן
+צור קיצור דרך כאן
+ביטול
+1 פריטים נבחרו
+%s פריטים נבחרו
+1 פריטים
+%s פריטים
+דלג אל
+&חלון חיפוש חדש\tCtrl+N
+&סגור\tEscape
+גזור\tCtrl+X
+&העתק\tCtrl+C
+&הדבק\tCtrl+V
+בחר הכל\tCtrl+A
+&הפוך בחירה
+&גודל טקסט
+&הגדל\tCtrl++
+&הקטן\tCtrl+-
+&רגיל\tCtrl+0
+התאם רישיות\tCtrl+Q
+התאם מילים שלמות בלבד\tCtrl+W
+התאם נתיב\tCtrl+E
+הפעל &Regex\tCtrl+R
+הפעל שרת &HTTP
+הפעל שרת &ETP/FTP
+&התחבר אל שרת ETP...
+&התנתק משרת ETP
+&אפשרויות\tCtrl+P
+&נושאי עזרה\tF1
+אתר הבית של Everything
+בדוק אם קיימים עדכונים
+&אודות Everything
+תאריך שינוי
+תאריך יצירה
+זמן גישה אחרון
+תכונות
+העתק מיקום ללוח
+העתק נתיב ללוח
+&סייר במיקום
+&סייר
+&פתח מיקום
+&פתח
+אתה בטוח שאתה רוצה לפתוח %d קבצים?
+אימות פתיחה
+אפשרויות
+ביטול
+החל
+ראשי
+תצוגה
+NTFS
+ETP/FTP
+HTTP
+ללא
+%s\n(%s כברירת מחדל)
+פעיל
+לא פעיל
+ריק
+שפה:
+קבע את שפת הממשק של Everything.
+User Default
+בדוק עדכונים בהפעלה
+הודע לי כאשר יש עדכון זמין ב %s.
+הפעל ברקע
+תמיד עובד, כבה אופציה זו על מנת לצאת מ Everything כאשר אף חלון שלה לא פתוח.
+הפעל את Everything עם הפעלת המחשב
+הפעל את תוכנת Everything מיד בעת הפעלת המחשב.
+הוסף "Search Everything...‎" לתפריט הקשר
+הוסף את "Search Everything...‎" לתפריט הקשר של תיקיה.
+קיצור דרך בתפריט התחלה
+הצג קיצור דרך בתפריט התחל.
+קיצור דרך בשולחן העבודה
+הצג קיצור דרך בשולחן עבודה.
+קיצור דרך בסרגל הפעלה מהירה
+הצג קיצור דרך בסרגל ההפעלה מהירה.
+התאמת הנתיב כאשר החיפוש מכיל מפריד נתיב
+כלול נתיב קובץ ותיקיה בחיפוש כאשר החיפוש מכיל מפרידי נתיב.
+אפשר חלונות מרובים
+אפשר לפתוח מספר חלונות חיפוש במקביל.
+אפשר מופעים מרובים
+אפשר מופעים מרובים מקבילים של חיפוש.
+&בטל טעינת מסד נתונים בעת חוסר פעילות
+מסד הנתונים נטען רק כאשר יש חלון פעיל של "Everything". ניטור יתרחש רק כאשר מסד הנתונים טעון. מסד הנתונים יתעדכן בעת הטעינה זה עלול לקחת כמה שניות.
+&התרעה לפני סידור ארוך
+הצג חלון התראה לפני ביצוע של סידור ארוך.
+הגדרת מקש חם לפתיחת חלון חדש:
+הגדרת צירוף מקש חם, הגדרת צירוף למקש חם יכול לקבל את הערכים הבאים.\nWindows Key\nControl\nAlt\nShift
+לחצן חם לפתיחת חלון חדש:
+קוד מקש חם וירטואלי.
+חלש מאוד
+חלש
+מתחת לממוצע
+ממוצע
+מעל לממוצע
+חזק
+חזק מאוד
+עדכן תצוגה מיד לאחר גלילה
+עדכן את התצוגה מיד לאחר גלילה של חלון רשימת הפריטים. כיבוי של תכונה זו תאפשר עבודה מהירה יותר, וגלילה ידידותית יותר למשתמש. הפעלה של התכונה תגרום לתנועה חלקה של גלילת רשימת הפריטים.
+גלגול אוטומטי של התצוגה
+גלול אוטומטית את החלון כאשר הבחירה נגררה מחוץ לתצוגה. כיבוי של תכונה זו יגלול את החלון כאשר הבחירה נגררה מחוץ לתצוגה וסמן העכבר בתזוזה.
+הצג חלונית עזרה
+מציג חלונית עזרה בעת עמידה על תכונה
+האר שורה בעת מעבר עכבר
+מאיר את השורה כאשר העכבר עובר מעליה.
+הדגש את אותיות החיפוש
+מדגיש את אותיות החיפוש ברשימת התוצאות.
+הצג נתיב של פריט נבחר בשורת המצב
+מציג בשורת המצב את הנתיב של הקובץ או התיקיה שנבחרה.
+עדיפות טעינת סמל:
+עדיפות טעינת סמל.
+מקסימום גודל מטמון אייקונים:
+מקסימום גודל המטמון לסמלים באינדקס, בקילובייטים. 0 = לא מוגבל.
+עדיפות קריאת מידע קובץ:
+עדיפות קריאת מידע קובץ.
+מקסימום גודל קובץ מטמון מידע:
+מקסימום גודל מידע קובץ במטמון, קילובייטים. 0 = לא מוגבל.
+מיקום מסד נתונים:
+בחר את מיקום קובץ מסד הנתונים. זה קובץ מסד הנתונים של Everything ממנו נטען מידע ואליו נשמר מידע.\n(ריק = תיקייה התוכנה)
+עיון עבור בחירת מיקום למסד הנתונים.
+כונני NTFS &מקומיים:
+בחר כונן כדי לשנות את הגדרת הנפח.
+הפעל רישום בקובץ &USN Journal
+השתמש ברישום בקובץ NTFS USN Journal.
+גודל מקסימלי:
+הגודל המקסימלי ש NTFS מקצה עבור שינויי journal, בקילובייטים. ה journal לאחר השינוי יכול להיות גדול מערך זה, אבל הוא יחתך בבדיקת ה NTFS הבאה ויהיה פחות מערך זה.
+הקצאת גודל:
+גודל הקצאת הזיכרון שיתווסף לסוף ויוסר מהתחלת השינוי ב journal, בקילובייטים. ה journal לאחר השינוי יכול להיות גדול יותר מהגודל המקסימלי והגודל המוקצה לפני החיתוך.
+&כלול במסד הנתונים
+כלול כונן זה במסד הנתונים של Everything.
+&עקוב אחר שינויים
+עקוב אחר שינוי שמות קבצים בכונן זה.
+הגדרות עבור כונן זה:
+הגדרות עבור כונן ‏‪%s‬‏:
+בחר את התיקיה שבה ברצונך לאכסן את מסד הנתונים:
+פורט שרת &ETP/FTP:
+פורט שרת ETP/FTP.
+סיסמת שרת ETP/FTP:
+סיסמת שרת ETP/FTP.\n(ריק = ללא סיסמא)
+שרת חומת אש של שרת &ETP/FTP:
+שרת חומת אש לשרת ETP/FTP.\nאם מוגדר ושרת ETP/FTP והכניסה לשרת היא במוד פסיבי, יש להגדיר שרת:פורט כדי להאזין לחיבור.\n(ריק = פעיל)
+פורט חומת אש לשרת &ETP/FTP:
+פורט חומת אש לשרת ETP/FTP.\nהתעלם במקרה שמידע שרת ה ETP/FTP אינו מוגדר.\n
+הפעל יומן רישום לשרת ETP/FTP
+כתוב ביומן הרישום את כל הכניסות לשרת ה ETP/FTP.\n
+קובץ יומן הרישום לשרת ETP/FTP:
+קבע את שם הקובץ עבור קובץ היומן של שרת ETP/FTP.\n(ריק = תיקייה התוכנה\\Logs\\ETP_Server_Log.txt)
+הפעל את שרת ETP/FTP בעת הפעלת התוכנה
+הפעל את שרת ETP/FTP בעת הפעלת תוכנת Everything.\n
+בחר קובץ יומן רישום עבור שרת ETP/FTP.
+מקסימום גודל קובץ יומן רישום עבור שרת ETP/FTP, בקילובייטים. יומן הרישום יכול להיות גדול מהערך המצוין, אבל הוא יחתך בעת הרישום ויכתב בקובץ חדש\n(0 = לא מוגבל)
+גודל הקצאת הזיכרון שיוסר מתחילת קובץ יומן הרישום של שרת ETP/FTP, בקילובייטים.\n
+שמור קובץ יומן רישום לשרת ETP/FTP:
+פורט שרת &HTTP:
+פורט שרת HTTP.
+שם משתמש לשרת HTTP:
+שם משתמש לשרת HTTP.\n(ריק = ללא שם משתמש)\n
+סיסמת שרת HTTP:
+סיסמת שרת HTTP.\n(ריק = ללא סיסמא)\n
+הפעל יומן רישום בשרת HTTP
+רשום בקובץ יומן את כל ההתחברויות לשרת HTTP.
+קובץ יומן רישום HTTP:
+קבע את שם הקובץ עבור קובץ היומן של שרת HTTP.\n(ריק = תיקייה התוכנה\\Logs\\HTTP_Server_Log.txt)
+הפעל שרת HTTP בהפעלה
+הפעל שרת HTTP בעת הפעלת תוכנת Everything.
+בחר קובץ יומן רישום עבור שרת HTTP.
+מקסימום גודל קובץ יומן רישום עבור שרת HTTP, בקילובייטים. יומן הרישום יכול להיות גדול מהערך המצוין, אבל הוא יחתך בעת הרישום ויכתב בקובץ חדש\n(0 = לא מוגבל)
+גודל הקצאת הזיכרון שיוסר מתחילת קובץ יומן הרישום של שרת HTTP, בקילובייטים.
+שמור קובץ יומן רישום לשרת HTTP:
+שנה שפה
+שנה את שפת התצוגה מהפעם הבאה שתפתח את Everything.
+גרסה %d.%d.%d.%d זמינה להורדה.\n\n%s\n\nתרצה להוריד אותה כעת?
+גרסה %d.%d.%d.%d זמינה להורדה.\n\nתרצה להוריד אותה כעת?
+Everything מותקנת בגרסה העדכנית ביותר!
+מכיל פקודות עבודה בתוכנת everything.
+מכיל פקודות עריכה בתוצאות החיפוש.
+מכיל הגדרות חיפוש.
+מכיל פקודות כלים.
+מכיל פקודות עזרה.
+הצג נושאי עזרה.
+בחר את כל הטקסט.
+בוחר את כל הפריטים.
+הפוך את בחירת הפריטים, לפריטים שכעת אינם בבחירה.
+הסר את הטקסט שנבחר והדבק אותו ללוח.
+העתק טקסט שנבחר ללוח. על מנת להדביק אותו במקום אחר, על ידי שימוש בפקודת הדבק.
+פותח חלון חיפוש חדש.
+סוגר חלון זה.
+מחליף בין חיפוש מדויק שמתחשב ברישיות (אותיות גדולות/קטנות באנגלית) לבין חיפוש שמתעלם מזה. (לא מופעל כברירת מחדל)
+מחליף בין חיפוש של מילים שלמות לבין חיפוש של חלקי מילה. (לא מופעל כברירת מחדל)
+מחליף בין חיפוש של נתיב הקובץ לבין חיפוש של שם הקובץ בכל מקום שהוא. (לא מופעל כברירת מחדל)
+מציג מידע על התוכנה, מספר גרסה, וזכויות יוצרים.
+הסר פריטים שנבחרו והעתק אותם ללוח.
+העתק פריטים שנבחרו ללוח. על מנת להדביק אותם במקום אחר, על ידי שימוש בפקודת הדבק.
+הדבק את הפריטים שהעתקת או גזרת למיקום שנבחר.
+צור קיצור דרך לפריטים שהעתקת או גזרת במיקום שנבחר.
+התנתק מחיבור לשרת ETP.
+הדבק את הטקסט שהעתקת או גזרת למיקום שנבחר.
+עריכת אפשרויות.
+מפעיל שרת ETP/FTP, מאפשר למשתמשים מרוחקים לחפש ולגשת לתיקיות וקבצים שלך באמצעות תוכנת קליינט ETP/FTP.
+התחבר לשרת ETP, מאפשר לך לחפש ולגשת לתיקיות וקבצים בשרת מרוחק.
+הפעל שרת HTTP, מאפשר למשתמשים מרוחקים לחפש ולגשת לתיקיות וקבצים שלך באמצעות דפדפן האינטרנט.
+התחבר לאתר Everything על מנת לבדוק עדכונים
+פתח את אתר הבית של תוכנת Everything בדפדפן ברירת המחדל.
+הפעל חיפוש בניית ביטויים (לא מופעל כברירת מחדל)
+הגדל את גודל הגופן.
+הקטן את גודל הגופן.
+שחזר את גודל הגופן לגודל המוגדר בשולחן העבודה.
+פתח את דף ההורדות של חבילת השפה
+שרת
+פורט
+שם משתמש
+סיסמא
+השתמש בקישורי FTP
+אל תכלול
+\0
+\0
+בדוק מדיה
+אפשר גישה למדיה זו
+\0
+\0
+\0
+אל תכלול
+עיון עבור הגדרת תיקיות לא להכללה.
+סיומת קובץ
+סוג
+אפשר הורדת קבצים בפרוטוקול HTTP
+אפשר דרך התוכנה להוריד קבצים בפרוטוקול HTTP.\nאם אופציה זו אינה פעילה ניתן יהיה רק לחפש ולא להוריד את הקבצים שימצאו.
+אפשר הורדת קבצים משרת FTP
+אפשר דרך התוכנה להוריד קבצים משרת FTP.\nאם אופציה זו אינה פעילה ניתן יהיה רק לחפש ולא להוריד את הקבצים שימצאו.
+מציאת קבצים לא כלולים...
+בונה מחדש את אינדקס הקבצים...
+&ייצוא...
+סוג החיפוש
+שם משתמש בשרת ETP/FTP:
+שם המשתמש לכניסה לשרת ETP/FTP.\n(ריק = כל שם משתמש)
+!Created by\nDavid Carpenter\n\n!Contributors\nPiotr J. Balwierz\nZsolt Péter Basák (Shiki)\nMateus Scherer Cardoso\nCynikal\ndaspud\nLê Sỹ Đạt\nde4dcod3\ndis1\nalyzeedus dwadeh\nÅke Engelbrektson\nshai horn\nReza Jelodar\nJikoo\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nNedim Laletovic\nOdyssey\nozzii\nStefano Piccardi\nRedrube\nrexx\nSam\nScB\nJulian Seward\nDenis Sjostrom\nHenry Spencer\nStamimail\nZoltán Szabó (Bird)\nTekLord\nTom\n01 Vlatce\nSepp Winkler\nxbeta\nDmitry Yerokhin\n\n\n\n\n\nThanks for using Everything!
+&סוג
+&ערך
+&החל אל
+כלול
+כלול פריט זה במסד הנתונים.\nתן לי לבחור איזה תיקיות יכללו.
+&כלול
+כלול פריט זה במסד הנתונים
+אל תכלול
+אל תכלול פריט זה במסד הנתונים.\nכלול את כל הקבצים והתיקיות מלבד את הקבצים והתיקיות שאני אגדיר שלא לכלול.
+&אל תכלול
+אל תכלול פריט זה במסד הנתונים
+&קובץ זה
+קבצים ותיקיות
+החל על קבצים ותיקיות.
+קבצים בלבד
+החל על קבצים בלבד. (ברירת מחדל)
+תיקיות בלבד
+החל על תיקיות בלבד.
+תיקיה זו, &תתי תיקיות וקבצים
+החל על תיקיה זו, תתי תיקיות וקבצים. (ברירת מחדל)
+תיקיה זו בלבד
+החל על תיקיה זו בלבד.
+על תיקיה זו והקבצים שבתיקיה בלבד
+החל על תיקיה זו ועל הקבצים שבתוך התיקיה בלבד.
+\0
+\0
+\0
+\0
+&אל תכלול קבצים ותיקיות:
+הפעל רשימת לא מוכללים.
+רשימת הכללים המגדירים  איזה קבצים או תיקיות נכללים או לא נכללים במסד הנתונים.\nאתה יכול לכלול או לא לכלול רק קבצים או תיקיות שבדרך כלל מופיעים במסד הנתונים.\nהכללים חלים על פי הסדר מלמעלה למטה.\n\nכדי להכליל רק קבצים ותיקיות שאתה בוחר, בחר את הכלל הראשון כדי להכליל פריטים.\n\nכדי לכלול את כל הקבצים והתיקיות ולא להכליל קבצים או תיקיות מסוימים, בחר בחוק הראשון כדי לא להכליל פריטים.\n\n(ריק = אין קבצים או תיקיות שאינם מוכללים)
+הוסף תיקיה
+כלול או אל תכלול תיקיה
+הוסף קובץ
+כלול או אל תכלול קובץ
+הוסף מסנן
+כלול או אל תכלול מסנן תווים לתיקיות או קבצים
+הזז למעלה
+הזז למטה
+הסר
+כלול או אל תכלול תיקיה
+כלול או אל תכלול קובץ
+כלול או אל תכלול מסנן
+תיקיה:
+קובץ:
+מסנן:
+&קרדיט
+שניות
+<i>Everything</i>
+תוצאה <b>%s</b> עבור <b>
+<b>%s</b> תוצאות עבור <b>
+תוצאות <b>%s</b> - <b>%s</b> מתוך <b>%s</b> עבור <b>
+עיון עבור קובץ
+עיון עבור תיקיה
+תיקייה ספציפית.\nאפשר לעשות שימוש בתווים כלליים.
+קובץ ספציפי.\nאפשר לעשות שימוש בתווים כלליים.
+סינון ספציפי לפי תו כללי.\n* מייצגת 0 תווים או יותר.\n? מייצג תו בודד.\nכלול מפריד תיקיה כדי להגדיר נתיב
+הסתר תוצאות כאשר החיפוש ריק
+מציג תוצאות רק כאשר נכתב ביטוי לחיפוש.
+אל תכלול קבצים ותיקיות מוסתרים
+אל תכלול במסד הנתונים קבצים ותיקיות מוסתרים.
+אל תכלול קבצי ותיקיות מערכת
+אל תכלול במסד הנתונים קבצי ותיקיות מערכת.
+ייצא את תוצאות החיפוש לקובץ:
+ייצא את רשימת תוצאות החיפוש לקובץ טקסט.
+עזרה
+הסרת Everything
+לא הצלחנו לשנות את השם של מסד הנתונים
+שנה שם מסד נתונים
+פתח
+פתח מיקום. פתח תיקייה מכילה.
+פתח בסייר הקבצים המוגדר כברירת מחדל.
+פתח מיקום בסייר הקבצים המוגדר כברירת מחדל.
+העתק ללוח את מיקום הקובץ ושם הקובץ.
+העתק ללוח את נתיב הקובץ המלא.
+מכיל פקודות עבור התאמת גודל גופן.
+MB
+GB
+רשימות קבצים
+רישיות
+מילים שלמות בלבד
+נתיב
+Regex
+%s מתוך %s פריטים נבחרו
+1 מתוך 1 פריטים נבחרו
+קיצורי מקשים
+&פקודות:
+רשימת פקודות
+קיצורי מקשים עבור %s פקודה
+List of keyboard shortcuts for the selected command.
+&הוסף...
+Add a keyboard shortcut to the selected command.
+&ערוך...
+Edit the selected keyboard shortcut.
+&הסר
+Remove the selected keyboard shortcut
+שחזר &ברירת מחדל
+Restore settings to the default state.
+הוסף קיצור מקש
+ערוך קיצור מקש
+&השתמש ב:
+Specify the required focus.\nGlobal = any focus in the Everything window.
+כללי
+תוצאות החיפוש
+תיבת החיפוש
+עורך
+קיצור מקש:
+Press a new keyboard shortcut.
+&תצוגה
+Contains commands for manipulating the view.
+Search Syntax
+Show search syntax help.
+פתיחה בלחיצה אחת על סמל מגש המערכת
+Open Everything from the tray icon with a single click.
+הצג סמל במגש המערכת
+Show or hide the Everything icon in the taskbar notification area.
+Double &quote copy as path
+Include a starting double quote and trailing double quote when copying the path.
+Fast &ASCII search
+Use single byte comparisons when searching for ASCII text.\nCase mappings from non-ASCII to ASCII will be ignored.\nDisable this to fix case insensitive matching of i and I with dot.\nEnable Fast ASCII search to improve search performance.
+&Close window on execute
+Close the window after executing a result.
+Size &format:
+Display sizes in Bytes, KB or MB depending on the size or always display sizes in Bytes or KB.
+Auto
+Bytes
+KB
+Open &path with double click
+Open a path in the path column by double clicking.
+Execute in a separate thread
+Automatically show search history matches
+Sort by newest to oldest date/time first
+Sort by largest to smallest size first
+Remember last &search
+Remember the search between Everything sessions.
+Auto include new &removable volumes
+Everything will rebuild the database to include a new removable volume.
+Auto include new &fixed volumes
+Everything will rebuild the database to include a new fixed volume.
+הצג ספירת תוצאות יחד עם ספירת פריטים נבחרים
+כאשר בוחרים פריטים מתוך רשימת התוצאות, יוצג בשורת המצב ליד ספירת הפריטים הנבחרים גם מספר ספירת כל הפריטים המופיעים ברשימה.
+בחירת כל הטקסט שבתיבת החיפוש ב&קליק עכבר
+Select all the text in the search edit when it gains focus from a mouse click.
+התמקד בתיבת החיפוש כאשר נעשה החלון &פעיל
+Focus the search edit when the search window is activated.
+&Selection rectangle:
+Display an alpha blended selection mask or a XOR selection mask.
+Use system default
+Translucent mask
+XOR mask
+&שחזר ברירת מחדל
+Restore settings to the default state.
+Querying USN Change Journal on %s (%s)
+סורק ‪%s (%s)‬‏
+Unable to create USN Journal on %s
+Unable to delete USN Journal on %s
+אפשר חלונות מרובים מסמל מגש המערכת
+Create a new window or show an existing window when running Everything from the system tray.
+&New window Hotkey:
+Press a new keyboard shortcut to create a new search window.\nPress Backspace to clear.
+&Show window Hotkey:
+Press a new keyboard shortcut to show the search window.\nIf a search window does not exist a new window is created.\nPress Backspace to clear.
+&רשימות קבצים:
+List of file lists to include in the Everything index.
+&הוסף...
+Add a file list to the list.
+&הסר
+Remove the selected file list from the list.
+עורך רשימות קבצים
+Open the Everything file list editor to create new file lists or modify existing file lists.
+Select Everything filelist
+CSV Files
+EFU Everything File List
+URL &protocol
+Open Everything from ES: URLs.
+&Expand environment variables
+Expand environment variables inside % quotes.
+&גודל חלון
+Contains commands for adjusting the size of the window.
+&התאם אוטומטית
+Auto adjust column widths and window size.
+&קטן
+Set the size of the window to small.
+&בינוני
+Set the size of the window to medium.
+&גדול
+Set the size of the window to large.
+התאם &סימני ניקוד
+Toggles the search to match or ignore diacritical marks.
+סימני ניקוד
+גופנים וצבעים
+אינדקסים
+שיוך קבצי &EFU לתוכנת Everything
+הגדרת המערכת לשייך סיומת קובץ EFU לתוכנת Everything, כך שכל הקבצים במחשב בעלי סיומת EFU ייפתחו כברירת מחדל בתוכנה Everything. (שיוך קבצי "Everything File List" - "רשימת קבצים של Everything")
+פתח באמצעות
+תיקיות
+$s?{$s‏ - }‪$t‎$i?{ ($i)}
+‪$t‎$i?{ ($i)}
+Too many db create errors
+Failed to create %s
+Failed to write to %s
+אפשרויות שורת הפקודה
+הצג עזרה אודות אפשרויות שורת הפקודה.
+פותח רשימת קבצים...
+\0
+Normal
+Highlighted
+Current Sort
+Current Sort (Highlighted)
+Drop Target
+Drop Target (Highlighted)
+Selected
+Selected (Highlighted)
+Inactive Selected
+Inactive Selected (Highlighted)
+Mouseover
+Mouseover (Highlighted)
+Current Sort Mouseover
+Current Sort Mouseover (Highlighted)
+Alternate Row
+Alternate Row (Highlighted)
+Current Sort Alternate Row
+Current Sort Alternate Row (Highlighted)
+&גופן:
+Specify the font family name to use for the result list.
+&גודל:
+Specify the size of the result list font.
+(ברירת מחדל)
+&מצבי פריט:
+List of item states
+הגדרות עבור מצב פריט:  %s  
+Foreground &color:
+&Background color:
+עיצוב גופן:
+דוגמא:
+בר.מחדל
+מותאם
+מודגש
+אבגרשת AaBbCcXxYyZz
+&שחזר ברירת מחדל
+Restore settings to the default state.
+Use the default foreground color for this item state.
+Use the default background color for this item state.
+Use the default font style for this item state.
+Use the specified foreground color for this item state.
+Use the specified background color for this item state.
+Use the specified font style for this item state.
+Specify the foreground color for this item state.
+Specify the background color for this item state.
+Specify the font style for this item state.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/download.php
+david@voidtools.com
+www.voidtools.com
+http://www.voidtools.com/everything/update.ini
+https://support.voidtools.com/everything/
+http://support.voidtools.com/everything/Search_syntax
+http://support.voidtools.com/everything/Command_line_options
+http://support.voidtools.com/everything/Search_commands
+קרא &מידע מורחב
+Read the file size, date modified, date created and attributes for the current selection.
+קורא מידע מורחב...
+&מחק
+Deletes the selected items.
+&שנה שם
+Renames the selected items.
+&מאפיינים
+Displays the properties of the selected items.
+&רענן
+Refresh all extended information.
+Unable to open volume %s for reading...
+אל תכלול &תיקיות:
+&Include only files:
+אל תכלול &קבצים:
+הוסף &תיקיה...
+Browse for a folder to add to the exclude folder list.
+הוסף &מסנן...
+Enter a folder wildcard filter to add to the exclude folder list.
+&הסר
+Remove the selected item from the exclude folder list.
+בחר תיקיה
+List of folders to exclude.\nEmpty = no folders excluded
+Semi-colon delimited wildcard filters for which files to include.\nEmpty = include all files
+Semi-colon delimited wildcard filters for which files to exclude.\nEmpty = no files excluded
+Add wildcard filter
+Edit wildcard filter
+&מסנן:
+Type in a filter\n* = match zero or more characters\n? = match one character\nIncluding a backslash (\\) in your filter will match full paths.
+Semi-colon delimited list of folders on this volume to include.\nEmpty = Include all folders.
+&סימניות
+מכיל פקודות בשביל עבודה עם סימניות.
+&הוסף לסימניות...
+Adds the current search to your Bookmarks.
+&נהל סימניות...
+פותח את מנהל סימניות.
+סימניה חדשה
+ערוך סימניה
+&שם:
+Remember match &case
+Match c&ase
+Remember match &whole word
+Match w&hole word
+Remember match &path
+Match pa&th
+Remember match &diacritics
+Match d&iacritics
+Remember &regex
+Rege&x
+Remember s&ort
+%s (Ascending)
+%s (Descending)
+&Search:
+&חדש
+&ערוך
+&מחק
+העבר &למעלה
+&העבר למטה
+מנהל סימניות
+&יי&בוא...
+יי&צוא...
+Import Bookmarks File
+Export Bookmarks File
+&Macro:
+&Keyboard shortcut:
+Name of this bookmark
+Remember the match case setting for this bookmark. Enable to specify the match case setting for this bookmark. Disable to use the default match case setting.
+Match or ignore case when this bookmark is opened.
+Remember the match whole word setting for this bookmark. Enable to specify the match whole word setting for this bookmark. Disable to use the default match whole word setting.
+Match or ignore whole word when this bookmark is opened.
+Remember the match path setting for this bookmark. Enable to specify the match path setting for this bookmark. Disable to use the default match path setting.
+Match or ignore path when this bookmark is opened.
+Remember the match diacritics setting for this bookmark. Enable to specify the match diacritics setting for this bookmark. Disable to use the default match diacritics setting.
+Match or ignore diacritics when this bookmark is opened.
+Remember the regex setting for this bookmark. Enable to specify the regex setting for this bookmark. Disable to use the default regex setting.
+Enable or disable regex when this bookmark is opened.
+Remember the sort for this bookmark. Enable this to sort results after opening the bookmark. Disable to use the default sort.
+Sort results by this column when this bookmark is opened.
+Set the search to this value when this bookmark is opened.
+When typing this phrase in the search edit followed by a colon(:) the phrase is replaced by this bookmark's search.\nEmpty = no macro.
+Press a new keyboard shortcut for this bookmark.\nPress Backspace to clear.
+List of bookmarks.\nPress F2 or double click to edit an existing bookmark.\nPress Delete to delete an existing bookmark.
+Create a new bookmark.
+Edit the selected bookmark.
+Delete the selected bookmark.
+Move the selected bookmark up one position.
+Move the selected bookmark down one position.
+Import bookmarks from a Comma Separated Values (CSV) file.
+Export the bookmarks to a Comma Separated Values (CSV) file.
+י&ציאה
+Quits Everything.
+מחק (לצמיתות)
+ערוך
+פתח בחירה וסגור Everything
+פתח חדש
+פתח באמצעות
+Open With Default Verb
+נגן
+תצוגה מקדימה
+הדפס
+הדפס ל
+הפעל כ
+מסך מלא
+Console
+עורך רשימות קבצים...
+Open the Everything file list editor to create or modify file lists.
+Item Up
+Item Down
+Page Up
+Page Down
+Start of List
+End of List
+Item Up Extend
+Item Down extend
+Page Up Extend
+Page Down Extend
+Start of List Extend
+End of List Extend
+Focus Up
+Focus Down
+Focus Page Up
+Focus Page Down
+Focus Start of List
+Focus End of List
+Focus Up Extend
+Focus Down Extend
+Focus Page Up Extend
+Focus Page Down Extend
+Focus Start of List Extend
+Focus End of List Extend
+Focus Search Edit
+Focus Result List
+התאם גודל &כל העמודות
+תפריט הקשר
+Scroll Left
+Scroll Right
+Scroll Page Left
+Scroll Page Right
+Select Focus
+Toggle Focus Selection
+Delete Previous Word
+Next Everything Window
+Previous Everything Window
+Sort By Name
+Sort By Path
+Sort By Size
+Sort By Extension
+Sort By Type
+Sort By Date Modified
+Sort By Date Created
+Sort By Attributes
+Toggle Path Column
+Toggle Size Column
+Toggle Extension Column
+Toggle Type Column
+Toggle Date Modified Column
+Toggle Date Created Column
+Toggle Attributes Column
+Include &only:
+&עיון...
+&Force Rebuild
+Rebuild the database
+&שחזר ברירת מחדל
+Restore settings to the default state.
+&Download...‎
+ממשק
+8
+400
+0
+0
+MS Shell Dlg
+עורך רשימות קבצים של Everything
+&File
+Contains commands for working with the file list.
+&Edit
+Contains commands for manipulating the file list.
+&Help
+Contains commands for help.
+&New\tCtrl+N
+Create a new empty file list.
+&Open...\tCtrl+O
+Open an existing file list.
+&Save\tCtrl+S
+Save the current file list.
+Save &As...
+Save the current file list to a specific filename.
+&Close\tCtrl+W
+Close the file list editor.
+&Remove\tDelete
+Remove the current selection.
+Add F&older...
+Add a folder including subfolders and files to the file list.
+Add F&ile(s)...
+Add multiple files to the file list.
+Read Extended &Information\tCtrl+E
+Read the file size, date modified, date created and attributes for the current selection.
+Select &All\tCtrl+A
+Select all files and folders.
+&Help Topics\tF1
+Show Help Topics.
+&אודות עורך הקבצים של Everything\tCtrl+F1
+About Everything File List Editor.
+שומר...
+Error saving file list.
+Untitled
+The file list in the %s file has changed.\n\nDo you want to save the changes?
+פותח...
+Error opening file list.
+Scanning...
+Select folder to add to the file list.
+Select files to add to the file list.
+Sorting...
+Reading extended information...
+Filename
+Size
+Extension
+Type
+Date Modified
+Date Created
+Attributes
+&פתח רשימת קבצים...
+Open an existing file list.
+סגור רשימת קבצים
+Close an open file list.
+&הצג חלון חיפוש
+&שחזר ברירת מחדל
+Restore settings to the default state.
+&שחזר ברירת מחדל
+Restore settings to the default state.
+Do not select &extension when renaming
+Do not select the file names extension when renaming a file, otherwise the entire filename is selected.
+Sort &date descending first
+Display newest to oldest dates first.
+Sort &size descending first
+Display largest to smallest sizes first.
+Snap to desktop ed&ges at
+The Everything window borders will snap to the desktop edges when moved or sized with-in the specified range.\nUse the shift key to temporarily toggle this option while moving or sizing the search window.
+פיקסלים
+The number of pixels before the search window is snapped to the desktop edge.
+Result &list focus:
+Clamp: The focus can not be moved above the first item, or lower than the last item.\nRepeat: Moving the focus above the first item will wrap to the bottom item, moving the focus below the last item will wrap to the top item.\nRepeat with search: Moving the focus above the first item, or below the last item will focus the search edit.
+Clamp
+Repeat
+Repeat with search
+Allow &literal operators
+Allow AND, OR and NOT to be used as operators.
+&שחזר ברירת מחדל
+Restore settings to the default state.
+&Double buffer
+Use an off screen buffer when rendering the result list to avoid flickering.
+&צביעת שורות בהצללה לסירוגין
+הצגת צבע רקע שונה עבור כל שורה שנייה (סגנון תצוגה המסייע להבחין בין שורה לשורה).
+&הוסף...
+Add a folder to the list.
+&הסר
+Remove the selected folder from the list.
+&עדכן כעת
+Update the selected folder now.
+עדכן &הכל כעת
+Update all folders now.
+&תיקיות:
+List of folders to include in the Everything index.
+Attempt to &monitor changes
+Attempt to monitor local changes made to this folder.\nMultiple changes that occur with-in a small time frame can be missed.
+עדכן &כל
+Update this folder periodically at a specific time interval.
+ע&דכן
+Update this folder at a specific time on a certain day.
+ב-
+Specify the time of day to update.
+כל יום
+כל יום ראשון
+כל יום שני
+כל יום שלישי
+כל יום רביעי
+כל יום חמישי
+כל יום שישי
+כל יום שבת
+Specify the day to update.
+Specify the update interval time value.
+דקות
+שעות
+Specify the meaning of the update interval time value in minutes or hours.
+&אל תעדכן
+Never update this folder, click Update Now to update manually.
+הגדרות עבור %s
+הגדרות עבור התיקיה הנבחרת
+בחר תיקיה
+Everything File List
+ייצוא...
+טוען %s...
+סורק %s...
+Allow round &bracket grouping
+Allow left parenthesis '(' and right parenthesis ')' for grouping.
+Custom Verb 1
+Custom Verb 2
+Custom Verb 3
+Custom Verb 4
+Custom Verb 5
+Custom Verb 6
+Custom Verb 7
+Custom Verb 8
+Custom Verb 9
+Custom Verb 10
+Custom Verb 11
+Custom Verb 12
+צור &קיצור דרך
+Creates shortcuts to the selected items.
+&Regex Syntax
+Show regex syntax help.
+Regex Syntax - Everything
+‎a|b\tMatches a or b\r\n‎gr(a|e)y\tMatches gray or grey\r\n‎.\tMatches any single character\r\n‎[abc]\tMatches a single character a, b or c\r\n‎[^abc]\tMatches any single character except a, b or c\r\n‎[a-z]\tMatches a single charactor in the range a to z\r\n‎[a-zA-Z]\tMatches a single charactor in the range a to z or A to Z\r\n‎^\tMatches the start of the filename\r\n‎$\tMatches the end of the filename\r\n‎*\tMatches the preceding element zero or more times\r\n‎?\tMatches the preceding element zero or one time\r\n‎+\tMatches the preceding element one or more times\r\n‎{x}\tMatches the preceding element x times\r\n‎{x,}\tMatches the preceding element x or more times\r\n‎{x,y}\tMatches the preceding element between x and y times\r\n
+Search Syntax - Everything
+Operators:\r\n\tspace\tAND\r\n\t|\tOR\r\n\t!\tNOT\r\n\t< >\tGrouping\r\n\t" "\tSearch for an exact phrase.\r\n\r\nWildcards:\r\n\t*\tMatches zero or more characters.\r\n\t?\tMatches one character.\r\n\t*.*\tSame as *\r\n\r\nMacros:\r\n\tquot:\tLiteral double quote (")\r\n\tapos:\tLiteral apostrophe (')\r\n\tamp:\tLiteral ampersand (&)\r\n\tlt:\tLiteral less than (<)\r\n\tgt:\tLiteral greater than (>)\r\n\t#x:\tLiteral unicode character x code.\r\n\r\nModifiers:\r\n\tascii:\tEnable fast ASCII case comparisons.\r\n\tcase:\tMatch case.\r\n\tdiacritics:\tMatch diacritical marks.\r\n\tfile:\tMatch files only.\r\n\tfolder:\tMatch folders only.\r\n\tnoascii:\tDisable fast ASCII case comparisons.\r\n\tnocase:\tDo not match case.\r\n\tnodiacritics:\tDo not match diacritical marks.\r\n\tnofileonly:\tDo not allow files only.\r\n\tnofolderonly:\tDo not allow folders only.\r\n\tnopath:\tDo not match path.\r\n\tnoregex:\tDisable regex.\r\n\tnowfn:\tDo not match the whole filename.\r\n\tnowholefilename:\tDo not match the whole filename.\r\n\tnowholeword:\tDo not match whole words only.\r\n\tnowildcards:\tDisable wildcards.\r\n\tnoww:\tDo not match whole words only.\r\n\tpath:\tMatch path and file name.\r\n\tregex:\tEnable regex.\r\n\tutf8:\tDisable fast ASCII case comparisons.\r\n\twfn:\tMatch the whole filename.\r\n\twholefilename:\tMatch the whole filename.\r\n\twholeword:\tMatch whole words only.\r\n\twildcards:\tEnable wildcards.\r\n\tww:\tMatch whole words only.\r\n\r\nFunctions:\r\n\tattrib:<attributes>\tSearch for files and folders with the specified file attributes.\r\n\tattributes:<attributes>\tSearch for files and folders with the specified file attributes.\r\n\tchild:<filename>\tSearch for folders that contain a child with a matching filename.\r\n\tchildcount:<count>\tSearch for folders that contain the specified number of subfolders and files.\r\n\tchildfilecount:<count>\tSearch for folders that contain the specified number of files.\r\n\tchildfoldercount:<cnt>\tSearch for folders that contain the specified number of subfolders.\r\n\tdateaccessed:<date>\tSearch for files and folders with the specified date accessed.\r\n\tdatecreated:<date>\tSearch for files and folders with the specified date created.\r\n\tdatemodified:<date>\tSearch for files and folders with the specified date modified.\r\n\tdaterun:<date>\tSearch for files and folders with the specified date run.\r\n\tda:<date>\tSearch for files and folders with the specified date accessed.\r\n\tdc:<date>\tSearch for files and folders with the specified date created.\r\n\tdm:<date>\tSearch for files and folders with the specified date modified.\r\n\tdr:<date>\tSearch for files and folders with the specified date run.\r\n\tdupe:\tSearch for duplicated filenames.\r\n\tempty:\tSearch for empty folders.\r\n\tendwith:<text>\tFilenames (including extension) ending with text.\r\n\text:<list>\tSearch for files with a matching extension in the specified semi-colon delimited extension list.\r\n\tfilelist:<fn1|fn2|...>\tSearch for a list of file names.\r\n\tfilelistfilename:<name>\tSearch for files and folders belonging to the file list filename.\r\n\tfsi:<index>\tSearch for files and folders in the specified zero based internal file system index.\r\n\tinfolder:<path>\tSearch for files and folders in the specified path, excluding subfolders.\r\n\tlen:<length>\tSearch for files and folders that match the specified filename length.\r\n\tparent:<path>\tSearch for files and folders in the specified path, excluding subfolders.\r\n\tparents:<count>\tSearch for files and folders with the specified number of parent folders.\r\n\trc:<date>\tSearch for files and folders with the specified recently changed date.\r\n\trecentchange:<date>\tSearch for files and folders with the specified recently changed date.\r\n\troot:\tSearch for files and folders with no parent folders.\r\n\truncount:<count>\tSearch for files and folders with the specified run count.\r\n\tsize:<size>\tSearch for files with the specified size in bytes.\r\n\tsizedupe:\tSearch for duplicated sizes.\r\n\tstartwith:<text>\tFilenames starting with text.\r\n\ttype:<type>\tSearch for files and folders with the specified type.\r\n\r\nFunction Syntax:\r\n\tfunction:value\tEqual to value.\r\n\tfunction:<=value\tLess than or equal to value.\r\n\tfunction:<value\tLess than value.\r\n\tfunction:=value\tEqual to value.\r\n\tfunction:>value\tGreater than value.\r\n\tfunction:>=value\tGreater than or equal to value.\r\n\tfunction:start..end\tIs in the range of values from start to end.\r\n\tfunction:start-end\tIs in the range of values from start to end.\r\n\r\nSize Syntax:\r\n\tsize[kb|mb|gb]\r\n\r\nSize Constants:\r\n\tempty\r\n\ttiny\t0 KB < size <= 10 KB\r\n\tsmall\t10 KB < size <= 100 KB\r\n\tmedium\t100 KB < size <= 1 MB\r\n\tlarge\t1 MB < size <= 16 MB\r\n\thuge\t16 MB < size <= 128 MB\r\n\tgigantic\tsize > 128 MB\r\n\tunknown\r\n\r\nDate Syntax:\r\n\tyear\r\n\tmonth/year or year/month depending on locale settings\r\n\tday/month/year, month/day/year or year/month/day depending on locale settings\r\n\r\nDate Constants:\r\n\ttoday\r\n\tyesterday\r\n\ttomorrow\r\n\t<last|past|prev|current|this|coming|next><year|month|week>\r\n\t<last|past|prev|coming|next><x><years|months|weeks|hours|minutes|mins|seconds|secs>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tunknown\r\n\r\nAttribute Constants:\r\n\tA\tArchive\r\n\tC\tCompressed\r\n\tD\tDirectory\r\n\tE\tEncrypted\r\n\tH\tHidden\r\n\tI\tContent indexed\r\n\tL\tReparse point\r\n\tN\tNormal\r\n\tO\tOffline\r\n\tP\tSparse file\r\n\tR\tRead only\r\n\tS\tSystem\r\n\tT\tTemporary\r\n\tV\tDevice
+אפשרויות שורת הפקודה - Everything
+Everything.exe [filename] [options]\r\nEverything.exe [filename] [-options]\r\n\r\nfilename\tOpen the specified file list.\r\n\r\n-?\tShow this help.\r\n-admin\tRun Everything as Administrator.\r\n-admin-server-share-links\tUse \\\\Server\\C$ links for ETP connections.\r\n-app-data\tStore data in application data.\r\n-bookmark <name>\tOpen a bookmark.\r\n-case\tEnable case matching.\r\n-choose-language\tShow the language selection page.\r\n-choose-volumes\tDo not automatically index volumes.\r\n-close\tClose the current search window.\r\n-config <filename>\tThe filename of the ini file.\r\n-connect <user:pass@host:port>\tConnect to an ETP server.\r\n-console\tShow the debugging console.\r\n-create-filelist <filename> <path>\tCreate a file list of a path.\r\n-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\r\n-db <filename>\tThe filename of the database.\r\n-debug\tShow the debugging console.\r\n-delete-usn-journal <volume>\tDelete a USN Journal.\r\n-details\tShow results in detail view.\r\n-diacritics\tEnable diacritics matching.\r\n-disable-run-as-admin\tDisable run as administrator.\r\n-disable-update-notification\tDisable update notification on startup.\r\n-drive-links\tUse C: links for ETP connections.\r\n-edit <filename>\tOpen a file list with the file list editor.\r\n-enable-run-as-admin\tEnable run as administrator.\r\n-enable-update-notification\tEnable update notification on startup.\r\n-exit\tExit "Everything".\r\n-filelist <filename>\tOpen a file list.\r\n-filename <filename>\tSearch for a file or folder by filename.\r\n-filter <name>\tSelect a search filter.\r\n-ftp-links\tUse ftp://host/C: links for ETP connections.\r\n-fullscreen\tShow the search window fullscreen.\r\n-h\tShow this help.\r\n-help\tShow this help.\r\n-home\tOpen the home search.\r\n-install <location>\tInstall Everything to a new location.\r\n-install-client-service\tInstall the "Everything" client as a service.\r\n-install-config <filename>\tInstall the specified ini file.\r\n-install-desktop-shortcut\tInstall desktop shortcut.\r\n-install-efu-association\tInstall EFU file association.\r\n-install-folder-context-menu\tInstall folder context menus.\r\n-install-quick-launch-shortcut\tInstall Quick Launch shortcut.\r\n-install-run-on-system-startup\tInstall "Everything" from the system startup.\r\n-install-service\tInstall and start the "Everything" service.\r\n-install-service-port <port>\tInstall the Everything service on the specified port.\r\n-install-start-menu-shortcuts\tInstall "Everything" shortcuts from the Start menu.\r\n-install-url-protocol\tInstall URL Protocol.\r\n-instance <name>\tThe name of the Everything instance.\r\n-load-delay <milliseconds>\tThe delay in milliseconds before loading the database.\r\n-l\tLoad the local database.\r\n-language <langID>\tSet the language to the specified language ID.\r\n-local\tLoad the local database.\r\n-matchpath\tEnable full path matching.\r\n-maximized\tMaximize the search window.\r\n-minimized\tMinimize the search window.\r\n-newwindow\tCreate a new search window.\r\n-noapp-data\tStore data in executable location.\r\n-nocase\tDisable case matching.\r\n-nodb\tDo not save to or load from the "Everything" database file.\r\n-nodiacritics\tDisable diacritics matching.\r\n-nofullscreen\tShow the search window in a window.\r\n-nomatchpath\tDisable full path matching.\r\n-nomaximized\tUnmaximize the search window.\r\n-nominimized\tUnminimize the search window.\r\n-nonewwindow\tShow an existing search window.\r\n-noontop\tDisable always ontop.\r\n-noregex\tDisable Regex.\r\n-noverbose\tDisplay only basic debug messages.\r\n-nowholeword\tDisable match whole word.\r\n-noww\tDisable match whole word.\r\n-ontop\tEnable always ontop.\r\n-p <path>\tSearch for a path.\r\n-parent <path>\tSearch for files and folders in the specified folder.\r\n-parentpath <path>\tSearch for the parent of a path.\r\n-path <path>\tSearch for a path.\r\n-quit\tExit "Everything".\r\n-read-only\tLoads the database in read-only mode.\r\n-regex\tEnable Regex.\r\n-reindex\tForce database rebuild.\r\n-s <text>\tSet the search.\r\n-search <text>\tSet the search.\r\n-searchfilelist <filename>\tSearch the specified text file for a list of file names.\r\n-server-share-links\tUse \\\\Server\\C: links for ETP connections.\r\n-service-port <port>\tConnect to the Everything service on the specified port.\r\n-sort <name>\tSet the sort to the specified name.\r\n-sort-ascending\tSort ascending.\r\n-sort-descending\tSort descending.\r\n-start-client-service\tStart the Everything client service.\r\n-start-service\tStart the Everything service.\r\n-startup\tRun Everything in the background.\r\n-stop-client-service\tStop the Everything client service.\r\n-stop-service\tStop the Everything service.\r\n-svc\tRun Everything as a service.\r\n-svc-port <port>\tRun the Everything service on the specified port.\r\n-thumbnail-size <size>\tSpecify the size of thumbnails in pixels.\r\n-thumbnails\tShow results in thumbnail view.\r\n-toggle-window\tHides the current foreground search window or shows the search window.-uninstall [path]\tUninstall Everything from the specified path.\r\n-uninstall-client-service\tUninstall the "Everything" client service.\r\n-uninstall-desktop-shortcut\tUninstall desktop shortcut.\r\n-uninstall-efu-association\tUninstall EFU file association.\r\n-uninstall-folder-context-menu\tUninstall folder context menus.\r\n-uninstall-quick-launch-shortcut\tUninstall Quick Launch shortcut.\r\n-uninstall-run-on-system-startup\tRemove "Everything" from the system startup.\r\n-uninstall-service\tUninstall the "Everything" service.\r\n-uninstall-start-menu-shortcuts\tUninstall "Everything" shortcuts from the Start menu.\r\n-uninstall-url-protocol\tUninstall URL Protocol.\r\n-uninstall-user\tUninstall user files.\r\n-update\tSave the database to disk.\r\n-url <[es:]search>\tSet the search from an ES: URL.\r\n-verbose\tDisplay all debug messages.\r\n-wholeword\tEnable match whole word.\r\n-ww\tEnable match whole word.
+&Toggle Window Hotkey:
+Press a new keyboard shortcut to toggle the search window.\nIf a search window does not exist a new window is created.\nPress Backspace to clear.
+&מסננים
+מציג את תיבת המסננים.
+מיין &לפי
+מכיל פקודות בשביל למיין את רשימת התוצאות.
+&סדר עולה
+&סדר יורד
+חיפוש/הצגת פקודות המכילות:
+Search for commands containing this text.
+&מסננים
+מכיל פקודות בשביל עבודה עם מסננים.
+&הוסף למסננים...
+הוסף את החיפוש הנוכחי למסננים שלך.
+&נהל מסננים...
+פותח את מנהל מסננים.
+מסנן חדש
+ערוך מסנן
+&שם:
+Match &case
+Match &whole word
+Match &path
+Match &diacritics
+&Regex
+&Search:
+&חדש
+&ערוך
+&מחק
+הזז &למעלה
+&הזז למטה
+מנהל מסננים
+יי&בוא...
+יי&צוא...
+Import Filters File
+Export Filters File
+&Macro:
+&קיצור מקש:
+Name of this filter
+Match or ignore case when using this filter.
+Match or ignore whole word when using this filter.
+Match or ignore path when using this filter.
+Match or ignore diacritics when using this filter.
+Enable or disable regex when using this filter.
+Set the search to this value when using this filter.
+When typing this phrase in the search edit followed by a colon(:) the phrase is replaced by this filter's search.\nEmpty = no macro.
+Press a new keyboard shortcut for this filter.\nPress Backspace to clear.
+List of filters.\nPress F2 or double click to edit an existing filter.\nPress Delete to delete an existing filter.
+Create a new filter.
+Edit the selected filter.
+Delete the selected filter.
+Move the selected filter up one position.
+Move the selected filter down one position.
+Import filters from a Comma Separated Values (CSV) file.
+Export the filters to a Comma Separated Values (CSV) file.
+&איפוס
+משחזר למסנני ברירת המחדל.
+הכל
+אודיו
+קבצים דחוסים
+מסמכים
+קבצי הרצה
+תיקיות
+תמונות
+וידאו
+Remember &filter
+Remember the filter settings for this bookmark. Enable to specify the filter setting for this bookmark. Disable to use the default filter setting.
+Specify the filter to use when opening this bookmark.
+שורת מ&צב
+מציג או מסתיר את שורת המצב.
+Auto Complete Search
+היסטוריה
+חיפוש תוך כדי ה&קלדה
+מעדכן את תוצאות החיפוש בכל פעם שנוסחת החיפוש משתנה.
+&Multi-user database filename
+Use the database filename: "Everything.Computer.User.db".
+הצג היסטוריית חיפוש
+מציג את כל היסטוריית החיפוש
+&לך אל
+מכיל פקודות בשביל לדפדף בהיסטורית החיפוש.
+&אחורה
+Go to the previous search.
+&קדימה
+Go to the next search.
+Size Result List to Fit
+התאם גודל &עמודה
+היסטורית חיפוש
+&Enable search history
+Enable or disable search history.
+&Keep search history for
+ימים
+Keep search history for the specified number of days before it is deleted.
+&נקה עכשיו
+מחק את כל היסטורית החיפוש.
+Are you sure you wish to delete all search history now?\n\nThis action can not be undone.
+&שחזר ברירת מחדל
+Restore all settings on this page to their default state.
+&Always show search suggestions
+Display a list of suggested searches when typing in a search.
+&Compress database
+Compress the database when saving to disk.\nEnable compression to improve loading and saving performance on slow hard drives.
+Cancel current query?
+תפריט הקשר
+Unable to open the Everything service: %d
+Unable to create the Everything service: %d
+Unable to open the Service Control Manager: %d
+Unable to start the Everything service: %d
+Unable to stop the Everything service: %d
+Unable to delete the Everything service: %d
+Allow &forward slash path separator
+Treat forward slashes (/) as back slashes (\\).
+התקן את ה&שירות של Everything
+מתקין או מסיר את השירות של Everything.
+Service p&ort:
+Specify the service network port for localhost connections.
+הגדרות עבור פריט מתפריט הקשר:  %s  
+פתח (תיקיות)
+פתח (קבצים)
+פריטי תפריט &הקשר:
+&שחזר ברירת מחדל
+Restore all settings on this page to their default state.
+ה&צג פריט זה
+Show this item in the context menu.
+הצג פריט זה כאשר &מקש Shift לחוץ
+Show this item in the context menu when the Shift key is held down.
+&אל תציג פריט זה
+Do not show this item in the context menu.
+&פקודה:
+The command for this context menu item.\n$exec(application parameters) execute application with parameters.\n$parent(filename) returns the parent folder of the specified file or folder.\n$pathpart(filename) returns the parent folder of the specified file or folder.\n$namepart(filename) returns the name part of the specified file or folder.\n%1 = selected filename.\n$$ = $\n$( = (\n$) = )
+תוצאות
+&שחזר ברירת מחדל
+Restore all settings on this page to their default state.
+שמור הגדרות ונתונים בתיקייה ‎%APPDATA%\\Everything
+Store settings and data in %APPDATA%\\Everything.\nDisable to store data in the same location as Everything.exe
+Index of 
+Up one directory...
+%s result
+%s results
+%s to %s of %s results
+< Previous
+Next >
+Bind to &interfaces:
+Listen for new connections on the specified semi-colon delimited list of interfaces.\nEmpty = Listen on all interfaces.
+$s?{$s - }$t
+&בחר...
+&Serve pages from:
+Set the folder to load http files from.\nThese files are not required to be in the database.\n(Empty = server files from the sub folder HTTP Server in the default location for application data.)
+&עיון...
+Browse for the HTTP server root folder.
+&Default page:
+Set the default page.\n(Empty = Show volume list)
+ב&חר...
+Select the default page.
+Maximum si&ze:
+&שחזר ברירת מחדל
+Restore all settings on this page to their default state.
+Select the HTTP server root folder
+Select the Default Page
+Bind to &interfaces:
+Listen for new connections on the specified semi-colon delimited list of interfaces.\nEmpty = Listen on all interfaces.
+Maximum si&ze:
+&בחר...
+&שחזר ברירת מחדל
+Restore all settings on this page to their default state.
+Unable to start ETP server: %s
+Unable to start HTTP server: %s
+Unable to connect to ETP server: %s
+Disconnected from ETP server: %s
+IP or host name of the ETP server
+ETP server port number
+The ETP username.\nEmpty = anonymous
+The ETP password.
+&Link type:
+Select the path formatting.
+C:
+\\\\Server\\C
+\\\\Server\\C$
+ftp://host/C:
+listen failed %d
+bind failed %d
+connect failed %d
+getaddrinfo failed %d
+Connection closed by server
+socket failed %d
+WSAStartup failed %d
+Unsupported WSADATA %d %d
+recv failed %d
+send failed %d
+A connection could not be established.
+Invalid username or password.
+רשימת קבצים
+Toggle File List Filename Column
+Copy selection to clipboard as CSV
+Cancel current sort?
+Cancel current read extended information?
+&מעל כל החלונות
+Contains commands for keeping this window on top of other windows.
+&לעולם לא
+Allow other windows to overlap this window.
+&תמיד
+Always keep this window on top of other windows.
+בשעת &חיפוש
+Keep this window on top of other windows while searching.
+Unable to open file list: %s
+%s not found.
+%s is not a valid file list.
+Remem&ber index
+Remember the index for this bookmark. Enable to specify the index for this bookmark. Disable to leave the index unchanged.
+&Local database
+Load the local database when opening this bookmark.
+Fil&e list:
+Open the specified file list when opening this bookmark.
+עיון...
+Select a file list.
+ETP Ser&ver:
+Connect to the specified ETP server when opening this bookmark.
+Link type:
+Select the path formatting.
+Cle&ar selection on search
+Clear the result selection and focus when the search parameters change.
+&הפעל שרת ETP/FTP
+Allow remote users to search and access yours folders and files with an ETP/FTP client.
+&הפעל שרת HTTP
+Allow remote users to search and access yours folders and files with a web browser.
+קיצור מקש &כרגע בשימוש על ידי:
+A list of commands already assigned to the shortcut key.\nAdding a new shortcut key will remove any existing shortcut keys with the same scope and key.
+הפעל כמנהל נכשל
+Unable to update the Everything service: %d
+מונה תדירות פתיחה
+שינויים אחרונים
+Toggle Run Count Column
+Toggle Date Recently Changed Column
+Querying...
+Include USN Journal in recent &changes
+Include all the files and folders in the USN Journal on this volume in recent changes.\nEnabling may decrease performance.
+B
+Run History
+&Enable run history
+Enable or disable run history.
+&Keep run history for
+ימים
+Keep run history for the specified number of days before it is deleted.
+&נקה עכשיו
+Delete all run history.
+Are you sure you wish to delete all run history?\n\nThis action can not be undone.
+קבע תדירות פתיחה
+תדירות פתיחה:
+Set the number of times this item has been run.\nSet to 0 to remove the run count.
+קבע תדירות פתיחה...
+Set the number of times this item has been run.
+Toggle Date Accessed Column
+בית
+Use last value
+Enabled
+Disabled
+Match &case:
+Match case when opening a new search window.
+Match &whole word:
+Match whole word when opening a new search window.
+Match &path:
+Match path when opening a new search window.
+Match &diacritics:
+Match diacritics when opening a new search window.
+Match &regex:
+Match regex when opening a new search window.
+&Search:
+Set a custom search.
+Use this search when opening a new search window.
+&Filter:
+Use this filter when opening a new search window.
+Sor&t:
+Use this sort when opening a new search window.\nOnly Name, Run Count or Date Recently Changed sorts will be used for the last value.
+&אינדקס:
+Specify the index to use when opening a new search window.
+File &list:
+Specify the file list to use when opening a new search window.
+&עיון...
+Browse for a file list.
+&ETP server:
+Connect to an ETP server when opening a new search window.
+Lin&k type:
+Specify the link type.
+Custom
+בסיס נתונים מקומי
+File list
+ETP server
+&שחזר ברירת מחדל
+Restore all settings on this page to their default state.
+&בית
+החיפוש שמוגדר ראשונה כשפותחים חלון חדש.
+Match &whole filename when using wildcards
+If disabled, wildcard matches can occur anywhere in the filename. Use wholefilename: or nowholefilename: to override.
+תאריך פתיחה אחרון
+Toggle Date Run Column
+הפעל &כמנהל
+Ensure Everything is running as Administrator.\nThe "Everything" service is not required when running as administrator.\nWarning: When enabled, Applications run from "Everything" will also be run as administrator.\nRequires restart.
+הפוך &כיוון ימין/שמאל
+Toggle text direction of the result list between left to right and right to left.
+הגישה נדחתה. התקן את השירות של Everything או הפעל כמנהל כדי ליצור אינדקס לכונן זה.
+Everything זקוק להרשאות ניהול בכדי ליצור אינקדס לכונני NTFS. הפעל כמנהל או התקן את השירות של Everything בכדי ליצור אינדקס לכונני NTFS.
+בחר אפשרות:
+הפעל כמנהל
+התקן את ה&שירות של Everything
+&אל תיצור אינקדס לכונני NTFS
+&פרטים
+Displays information about each item in the window.
+&סמלים בינוניים
+Displays items by using medium thumbnails.
+&סמלים גדולים
+Displays items by using large thumbnails.
+סמלים גדולים &מאוד
+Displays items by using extra large thumbnails.
+Load &thumbnail priority:
+The priority of the thread to load thumbnails.
+Left Extend
+Right Extend
+Focus Left Extend
+Focus Right Extend
+Hot
+Hot (Highlighted)
+Hot Selected
+Hot Selected (Highlighted)
+ה&סר
+Remove the selected offline NTFS volume from the list.
+TB
+PB
+&Operator precedence:
+Higher OR precedence: A B | C D = A (B | C) D\nHigher AND precedence: A B | C D = (A B) | (C D)
+OR > AND
+AND > OR
+Thumbnail Mouseover
+Thumbnail Mouseover (Highlighted)
+לחיצה אחת לפתיחת פריט:
+הגדר אם לפתוח פריט בלחיצה אחת (קליק אחד) (במקרה זה די להצביע עם העכבר כדי לבחור את הפריט) או בלחיצה כפולה (דאבל קליק).
+השתמש בהגדרות המערכת
+לחיצה אחת
+לחיצה כפולה
+הוספת קו תחתון:
+הגדר מתי להוסיף קו תחתון לפריטים. (אפשרות זו פועלת רק אם נבחרה לחיצה אחת לפתיחת פריט)
+השתמש בהגדרות המערכת
+תמיד
+לעולם לא
+בהצבעה על פריט
+בחר את מלוא השורה
+מרחיב את גבולות הסימון של בחירת פריט לסימון בחירת כל השורה כולה.
+Indexing %s...
+Are you sure you want to permanently delete this file?\n\n%s
+Error %d: unable to permanently delete:\n%s\n\nRetry?
+ReFS
+ה&סר
+Remove the selected offline ReFS volume from the list.
+&כונני ReFS מקומיים:
+Select a volume to modify its values.
+Include &only:
+Semi-colon delimited list of folders on this volume to include.\nEmpty = Include all folders.
+Settings for selected local ReFS volume
+Settings for %s
+Automatically include new &removable volumes
+Everything will rebuild the database to include a new removable volume.
+Automatically include new &fixed volumes
+Everything will rebuild the database to include a new fixed volume.
+Enable &USN Journal
+Enable or disable the Update Sequence Number (USN) Journal on this volume.
+Maximum &size:
+Target maximum size of the change journal in kilobytes.
+Allocation &delta:
+Size of memory allocation that is added to the end and removed from the beginning of the change journal in kilobytes.
+&Include in database
+Include this volume in the Everything database.
+&Monitor changes
+Monitor file name changes on this volume.
+Access denied: Install the Everything service or run as administrator to index this volume.
+Include USN Journal in recent &changes
+Include all the files and folders in the USN Journal on this volume in recent changes.\nEnabling may decrease "Everything" startup performance.
+&תצוגה מקדימה
+מציג או מסתיר את חלונית התצוגה המקדימה.
+תצוגה מקדימה
+הצג &גודל בשורת המצב
+Show the total file selection size in the status bar. Size indexing must be enabled. Enabling will reduce the performance of Everything.
+Focus Highest Run Count Result
+Focus Last Run Result
+Sort by name.
+Sort by path.
+Sort by size.
+Sort by extension.
+Sort by type.
+Sort by date modified.
+Sort by date created.
+Sort by attributes.
+Sort by file list filename.
+Sort by run count.
+Sort by date recently changed.
+Sort by date accessed.
+Sort by date run.
+Sort by ascending order.
+Sort by descending order.
+&Process update directory notifications
+Rescan the folder, subfolders and files after receiving an update directory notification.\nAn update directory nofication will occur after too many changes have been made.\nEnabling may reduce folder indexing performance.
+&Monitor changes
+Reload the filelist if it has been modified.
+Settings for %s
+הגדרות עבור רשימת הקבצים הנבחרת
+מנהל היסטורית חיפוש
+Search:
+Filter the list by search.
+A list of all previous searches.
+&Open
+Open the current selection.
+&Delete
+Delete the current selection.
+Delete &All
+Delete all searches.
+&Import...
+Import searches from a csv file. Existing searches will be updated.
+&Export...
+Export all searches to a csv file.
+Search
+Search Count
+Last Search Date
+Import Search History
+Export Search History
+הצג את &כל ההיסטוריה
+פותח את מנהל היסטורית חיפוש.
+Index file size
+Store and maintain size information for files in the index. Requires an additional %d bytes of memory for each file.
+Index folder size
+Store and maintain size information for folders in the index. Enabling can reduce the performance of Everything. Requires an additional %d bytes of memory for each folder.
+Index date created
+Store and maintain date created information for files and folders in the index. Requires an additional %d bytes of memory for each file and folder.
+Index date modified
+Store and maintain date modified information for files and folders in the index. Requires an additional %d bytes of memory for each file and folder.
+Index date accessed
+Store and maintain date accessed information for files and folders in the index. Requires an additional %d bytes of memory for each file and folder.
+Index attributes
+Store and maintain attribute information for files and folders in the index. Requires an additional %d bytes of memory for each file and folder.
+Fast size sort
+Allow instant sorting by size. Requires an additional %d bytes of memory for each file and folder.
+Fast date created sort
+Allow instant sorting by date created. Requires an additional %d bytes of memory for each file and folder.
+Fast date modified sort
+Allow instant sorting by date modified. Requires an additional %d bytes of memory for each file and folder.
+Fast date accessed sort
+Allow instant sorting by date accessed. Requires an additional %d bytes of memory for each file and folder.
+Fast attributes sort
+Allow instant sorting by attributes. Requires an additional %d bytes of memory for each file and folder.
+Fast path sort
+Allow instant sorting by path. Requires an additional %d bytes of memory for each file and folder.
+Fast extension sort
+Allow instant sorting by extension. Requires an additional %d bytes of memory for each file and folder.
+Rename
+Old for&mat:
+Format to match old filenames.\n%0-%9 = Match zero or more characters (non-greedy) and store the matched string in variable 0-9\n%% = Literal %
+New &format:
+Format for the new filenames.\n%0-%9 = Replaced with the stored variable 0-9.\n%% = Literal %
+&Old filenames:
+List of the original filenames.
+&New filenames:
+List of new filenames generated from the new format.
+Error %d: unable to rename:\n%s\nto:\n%s\n\nRetry?
+<Old filename does not match old format>
+<Duplicated new filename>
+&חיפוש מתקדם...
+Perform more complex searches, such as searching file content, sizes, dates and type.
+חיפוש מתקדם
+Match case
+Match or ignore case.
+Match whole words
+Match words anywhere or only match whole words.
+Match diacritics
+Match or ignore accent marks.
+to
+File names containing...
+&all these words:
+Use spaces to separate words.\nUse * to match zero or more characters\nUse ? to match a single character.
+this &exact phrase:
+Spaces are included in the search.
+any &of these words:
+Use spaces to separate words.
+&none of these words:
+Use spaces to separate words.
+A word or phrase &in the file:
+Search file contents for the word or phrase.
+File content is not indexed. Combine with other filters for the best performance.
+Content type:
+Auto detect
+ANSI
+UTF-8
+UTF-16
+UTF-16 big endian
+Auto detect will attempt to read file contents with the associated IFilter.\nUTF-8 will be used if there is no associated IFilter.
+&Located in:
+Limit results to a specific path.
+עיון&...
+Browse for a path...
+Located In
+Include subfolders
+Include subfolders in the searched location.
+&Date modified:
+The start and end date for the date modified range.\nLeave both as none to search all files.\nSet only the start date to search for files modified on or after a specific date.\nSet only the end date to search for files modified on or before a specific date.\nSet both the start and end date to search for a range of dates.
+Date modified is not indexed. Combine with other filters for the best performance or enable date modified indexing.
+Date created:
+The start and end date for the date created range.\nLeave both as none to search all files.\nSet only the start date to search for files created on or after a specific date.\nSet only the end date to search for files created on or before a specific date.\nSet both the start and end date to search for a range of dates.
+Date created is not indexed. Combine with other filters for the best performance or enable date created indexing.
+Date last accessed:
+The start and end date for the date accessed range.\nLeave both as none to search all files.\nSet only the start date to search for files accessed on or after a specific date.\nSet only the end date to search for files accessed on or before a specific date.\nSet both the start and end date to search for a range of dates.
+Date accessed is not indexed. Combine with other filters for the best performance or enable date accessed indexing.
+Date recently changed:
+The start and end date for the date recently changed range.\nLeave both as none to search all files.\nSet only the start date to search for files recently changed on or after a specific date.\nSet only the end date to search for files recently changed on or before a specific date.\nSet both the start and end date to search for a range of dates.
+&Filter:
+Search with a pre-defined filter.
+&Type:
+Search for a type of file or limit the search to folders only.
+(All Files and Folders)
+All Files Types
+Files with no Extension
+Folders
+Empty Folders
+Roots
+E&xtension:
+Search for a list of extensions.\nSeparate extensions with a semicolon (;).
+&Size:
+The start and end size.\nLeave both empty to search all files.\nSet only the start size to search for files with the exact size or larger.\nSet only the end size to search for files with the exact size or smaller.\nSet both the start and end size to search for a range of sizes.
+Size is not indexed. Combine with other filters for the best performance or enable size indexing.
+Bytes
+KB
+MB
+GB
+Select the size format.\nKB = 1024 bytes.\nMB = 1024 KB.\nGB = 1024 MB.\n
+Attri&butes:
+Archive
+Compressed
+Directory
+Encrypted
+Hidden
+Not Content Indexed
+Reparse Point
+Normal
+Offline
+Sparse File
+Read Only
+System
+Temporary
+Device
+Check the desired attributes.\nLeave all attributes unchecked to search for all files.\n
+This information is not indexed and will take some time to gather, combine with other filters for the best performance or enable indexing of this information.
+Matches this &regular expression:
+Search for a basic regular expression.\nSee Help -> Regex Syntax for more information.\n
+File na&me length:
+The length of the filename in characters.
+Include path
+Use the length of the full path and filename.
+Folder de&pth:
+The number of folders deep from the root folder.
+R&un count:
+The number of times the file or folder has been opened in "Everything".
+Date run:
+The start and end date for the date run range.\nLeave both as none to search all files.\nSet only the start date to search for files run on or after a specific date.\nSet only the end date to search for files run on or before a specific date.\nSet both the start and end date to search for a range of dates.
+Folders with a &child subfolder or file name containing:
+Find folders only that contain a file or folder with the specified filename.
+Folders with this many subfolders and files:
+Find folders with the specified number of subfolders and files.
+Folders with this many files:
+Find folders with the specified number of files.
+Folders with this many subfolders:
+Find folders with the specified number of subfolders.
+Duplicated:
+Name
+Date modified
+Date created
+Date last accessed
+Size
+Attributes
+Find duplicated files and folders.\nThis finds duplicated files and folders in the entire index (not the current results).\nFor the best results use duplicates with an extension or a type search.
+Duplicated options will only work for information that is indexed and has fast sort enabled.
+File list file name containin&g:
+Find files and folders that are in an indexed file list where the file list file name matches this search.
+Searc&h for a list of files:
+Search for a list of file names from a text file or an "Everything" file list.\nEach file or folder must appear by its full name on its own line in text files.\nFile names can include a backslash (\\) to include full paths and filenames.
+עיון...
+Browse for a file list...
+Browse For File List
+Increase Thumbnail Size
+Decrease Thumbnail Size
+תרומה...
+עזור לתמוך בעתיד פיתוח התוכנה.
+https://www.voidtools.com/donate/
+Search Everything...
+העתק שם ללוח
+Copy the file name part only to the clipboard.
+Open Selection and do not Close Everything
+Automatically remo&ve offline volumes
+Automatically remove included volumes from the index when they go offline.
+Automatically remo&ve offline volumes
+Automatically remove included volumes from the index when they go offline.
+Hot Inactive Selected
+Hot Inactive Selected (Highlighted)
+Remember &view:
+Remember the view for this bookmark. Enable this to load the current view when opening the bookmark. Disable to use the default view.
+Set the view when this bookmark is opened.
+Details
+Thumbnails (%d x %d)
+Thumbnails (%d x %d) (Medium)
+Thumbnails (%d x %d) (Large)
+Thumbnails (%d x %d) (Extra Large)
+Remember &search:
+Remember the search for this bookmark. Enable to specify the search for this bookmark. Disable to leave the search unchanged when opening this bookmark.
+&ערוך...
+Modify the selected exclude folder or filter.
+Open most run
+Unable to save settings.\n\nStore settings and data in %APPDATA%\\Everything?
+Enable to keep search history for the specified number of days.\nDisable to keep search history forever.
+Enable to keep run history for the specified number of days.\nDisable to keep run history forever.
+Index recent changes
+Keep a list of changes to the Everything database.\nAllows searching and sorting by Date recently changed.\nEnabling may reduce the performance of Everything.\nRecent changes indexing is similar to Date Modified indexing except only recently modified files are indexed.\n
+Additional search options:
+Include additional search options at the end of the advanced search.
+Sort all search history results by:
+When clicking on the drop down button on the search edit, show all search results by this sort type.
+Date searched
+Search count
+Search
+Replace
+A list of file names.\nEach line represents one file.\nThe number of lines must match the initial number of files.
+&Replace...
+Find and replace text.
+העת&קה לתיקיה...
+Copy the selected files to another location.
+העב&רה לתיקיה...
+Move the selected files to another location.
+העתק אל
+העבר אל
+Preview
+Focus Preview
+&רישיון
+רישיון - Everything
+\r\nEverything\r\n\r\n\tCopyright (c) 2005-2016 David Carpenter\r\n\t\r\n\tPermission is hereby granted, free of charge, to any person obtaining a copy of\r\n\tthis software and associated documentation files (the "Software"), to deal in \r\n\tthe Software without restriction, including without limitation the rights to \r\n\tuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\r\n\tof the Software, and to permit persons to whom the Software is furnished to do\r\n\tso, subject to the following conditions:\r\n\t\r\n\tThe above copyright notice and this permission notice shall be included in all\r\n\tcopies or substantial portions of the Software.\r\n\t\r\n\tTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR \r\n\tIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, \r\n\tFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE \r\n\tAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER \r\n\tLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, \r\n\tOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE \r\n\tSOFTWARE.\r\n\r\nPerl-Compatible Regular Expressions\r\n\r\n\tCopyright (c) 1997-2012 University of Cambridge\r\n\t\r\n\tRedistribution and use in source and binary forms, with or without\r\n\tmodification, are permitted provided that the following conditions are met:\r\n\t\r\n\t* Redistributions of source code must retain the above copyright notice,\r\n\t  this list of conditions and the following disclaimer.\r\n\t\r\n\t* Redistributions in binary form must reproduce the above copyright\r\n\t  notice, this list of conditions and the following disclaimer in the\r\n\t  documentation and/or other materials provided with the distribution.\r\n\t\r\n\t* Neither the name of the University of Cambridge nor the names of its\r\n\t  contributors may be used to endorse or promote products derived from\r\n\t  this software without specific prior written permission.\r\n\t\r\n\tTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"\r\n\tAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\r\n\tIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\r\n\tARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\r\n\tLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\r\n\tCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\r\n\tSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\r\n\tINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\r\n\tCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\r\n\tARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\r\n\tPOSSIBILITY OF SUCH DAMAGE.\r\n
+Match &case
+Match case or ignore case.\nThe generated old format is always case sensitive.
+&Regex
+Enable regular expressions.\nOld format will be regenerated when toggled.
+Regular expression to match old filenames.\nAll matches in the filename will be replaced.\n
+Filenames that match the expression in old format are replaced with this expression.\nChanging the new format will generate new filenames.\n
+%s [Updating]
+&View
+Use this view when opening a new search window.
+מת&קדם
+Contains advanced commands.
+העת&קה לתיקיה...
+Copy the selected files to another location.
+העב&רה לתיקיה...
+Move the selected files to another location.
+Buffer &size:
+The size of the buffer for storing changes made to this folder, subfolder and files.\nChanges will be missed if Everything is unable to process this buffer fast enough.\nNetwork drives are limited to 64 KB.
+Rescan on full &buffer
+Rescan the entire folder, subfolders and files if the change buffer is full because too many changes occurred too quickly.
+Browse for folder
+Browse for folder...
+(.*?) Match and save any number of characters (lazy)
+(.*)  Match and save any number of characters (greedy)
+.    Any single character
+*    Zero or more times
++    One or more times
+^    Beginning of filename
+$    End of filename
+\\b   Word boundary
+[ ]  Any one character in the set
+[^ ] Any one character not in the set
+|    Or
+\\    Escape special character
+( )  Save the subexpression match
+Help...\tF1
+\\0   Text matched in old format
+\\%d   Saved match %d
+Help...\tF1
+%%%d   Match any number of characters and save the match in variable %d
+%%   Match a single literal %
+%%%d   replace with saved match in variable %d
+‮‭$pathpart(x)‬   ‭Path part of x‬
+$strippath(x)   Remove the path part of x
+$striproot(x)   Remove the root of x
+$uppercase(x)   Convert x to uppercase
+$lowercase(x)   Convert x to lowercase
+$titlecase(x)   Convert x to titlecase
+%%   A single literal %
+$$   A single literal $
+$(   A single literal (
+$)   A single literal )
+\0
+\0
+\0
+\0
+\0
+\0
+‪‏%S‎ %S
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+‫%S‬‎ ‫%S‬‏
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0

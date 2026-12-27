@@ -1,0 +1,7 @@
+LIBRARY shlwapi.dll
+EXPORTS
+PathAppendW@8
+PathFindFileNameW@4
+PathIsRootW@4
+PathRemoveFileSpecW@4
+SHDeleteKeyW@8

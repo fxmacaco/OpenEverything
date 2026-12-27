@@ -1,0 +1,3777 @@
+1170	Kurdî (Soranî)	0	1639
+Hemû Şitêk\n
+Vêrsyonî %s\tWergêrran bo kurdî: Qasim Chireh
+copyright © 2026 voidtools\n
+David Carpenter
+Başe
+Derbarey %s
+Dillniyay dethewê %d artîkil Rîz kirdin bikey?\nEw kare çend xulek dexayenê.
+Belê
+USN-jurnalî bo çê nabê\\\\.\\%c:
+USN-jurnal çê bike!
+USN-jurnal nasirrdirêtewe\\\\.\\%c:
+USN-jurnal bisrrewe
+USN-jurnal nakrêtewe\\\\.\\%c:
+USN-jurnal bikerewe
+Gorrankarî le ETP/FTP sêrvereke kirawe\nDethewê ETP/FTP sêrvereke rêstart bikeyewe?
+ ETP/FTP sêrvereke rêstart bikewe
+Dagirtinewey databas...
+Beroj kirdinewey databas...
+Pirsyar le databas...
+Dagirtinî databas çetî têkewit: %s
+Nawnîşanî databas wicûdî niye
+Faylî databas wicûdî niye
+natiwanê databas bikatewe bo xiwêndinewe
+natwanê teyarî databas daşêlê
+Databaseke basêkî guncawî Hemû Şitêk niye
+Em vêrsyoney databas bêpiştîwaneye %08x
+Natiwanê faylî databas bixiwênêtewe
+Databas lederewey tarîxe
+Databas xirap biwe
+Sirrînewey USN-jurnal...
+Çê kirdinî databas...
+Pirsyar le USN bo gorrînî jurnal amadeye %s (%c:)
+Çê kirdinî USN jurnal amadeye %s (%c:)
+Sikanî %s (%c:)
+Dabeş kirdinî folderekan index dekrê...
+Rîz kirdin folderî FRN index dekrê...
+gorrînî folderî seruy FRN bo folderî amaje pêkraw...
+Srînewey foldere bêdaykubabekan...
+Dozînewey foldere derekiyekan...
+Dariştinewey indexî folderekan...
+Rîzbendî nawî folderekan...
+Dananî offset bo nawî folderekan...
+Dabeş kirdinî indexî faylekan...
+gorrînî faylî FRNS bo folderî amajepêkraw...
+Sirrînewey fayle bêdaykubabekan...
+Rîzbendî nawî faylekan...
+hîsab kirdinî qebarey DECODE-kan...
+Tomar kirdin le DISK...
+Lîstey Fayl nedozrayewe
+Lîstey Fayl nekrayewe
+Lîstefaylî pestawte billaw nekrayewe
+Qebarey\\\\.\\%c: nekrayewe bo xiwêndinewe
+Qebarey %c:\\ bo xiwêndinewe nekrayewe
+Nekra pirsyar le USN Journal bikrê \\\\.\\%c
+Nekra zanyarî le ser qebarey %c:\\ bidrê
+Şwênî databas %s wicudî niye
+Nekra Everything.db.tmp  le %s çê bikrê bo nûsîn
+Nekra Everything.db.tmp  le %s binûsrê
+DATABAS pestawte nekra
+Nekra Everything.db.tmp le şwêni Everything.db le %s dabinrê
+Paşekewt kirdin...
+Rîz kirdin...
+Girêdan be sêrverî ETP...
+Dagîrsandinî Winsock...
+Girêdan be sêrverî ETP
+Pêwendî be %s nekra.\n%s
+Nekra Winsock hellbikrê.
+Girtinî nawî Xanexwê ...
+Nawî Xanexwê negîra.
+Çê kirdinî pirîz...
+pirîz çê nekra.
+Temaşa kirdin le %s...
+Temaşa kirdin le xanexwê nekra.
+Xanexwê bûnî niye.
+Pêwendî ret kirayewe.
+Pêwendî be %s...
+Pêwendî serî negirt.
+Pêwendî be %s kira çawerrwanî welam...
+Girêdanewey dûbarey server.
+Daway nawî computer ...
+Çawerrwanî wellam...
+Daway nawî komputer cêbecê nebû.
+nardinî nawî bekarhêner...
+Nawî bekarhêner narraste.
+Nardinî şifre...
+Şifre narraste.
+Nardinî pirsyar...
+Pirsiyar le sêrverî ETP 
+Pirsyar le ETP sêrverî %s cêbecê nebû.\n%s
+Çê kirdinî hêll...
+Pişkinîn bo beroj kirdinewey data
+Natwanê berojbûnewey: %s çêk bika
+Çê kirdinî hêll serî negirt.
+Dawa kirdinî vêrsiyon...
+Ew dawaye pêk nehat.
+Vêrsiyon wernegîra.
+Zanyarî le ser dwamîn vêrsiyon bûnî niye.
+Gerran le Hemû Şitêk
+Gerran
+Sercemî qebare
+mewday betall
+Naw
+Rêçke
+Qebare
+mêjûy deskarî
+napispor
+Helle
+Nedozrayewe
+Gorrankarî le sêrverî HTTP kirawe\nDexwazî HTTP sêrvereke rêstart bikeyewe?
+HTTP sêrvereke rêstart bikatewe?
+Dîskî lokal
+Dîskî seyyar
+Fayilgelî têkist
+Hemû core faylêk
+KB
+&Pencerey nwê bo Gerran
+&HTTP Sêrver dagîrsêne
+&ETP/FTP Sêrver dagîrsêne
+&pêwendî be Sêrverî ETP...
+&Bijardekan...
+&Derbikewe
+&Fayl
+&Deskarî
+&Gerran
+&Amraz
+&Yarmetî
+&Kopî êre bike
+&Bîgwazewe êre
+&Qedbirr lêre çê bike
+Kansêl
+1 babet hellbijêrdra
+%s babet hellbijêrdran
+1 babet
+%s babet
+Baz de bo
+&Pencerey nwê bo gerran
+&Bîbeste
+&Birrîn
+&Kopî
+&likandin
+&Hemûy hellbijêre
+&Hellbijardinî pêçewane
+&Zoom
+&Zoom bo nêzîk
+&Zoom bo dûr
+&Asayî
+&Hestiyar be halletî tîp
+&hestiyar be têkray wişe
+&Hestiyar be rêçke (path)
+&Be pêwaney Regex (destewajey asayî)
+&HTTP Sêrvereke dagîrsêne
+&ETP/FTP Sêrvereke dagîrsêne
+&ETP Sêrvereke girê bide...
+&ETP Sêrvereke piçrra
+&Bijardekan...
+&Yarmetî Hemû Şitêk
+&Wêbsaytî Hemû Şitêk
+&Beroj bûnewe kontiroll bike...
+&Derbarey Hemû Şitêk...
+Mêjûy deskarî
+Mêjûy çêbûnî fayl
+Mêjûy karpêkirdin
+Taybetmendiyekan
+&Rêçke bo mêzî kar kopî bike
+&Nawî tewaw le mêzî kar kopî bike
+Pişkinînî rêçke
+Pişkinîn
+Rêçke bikerewe
+&Bîkerewe
+Berrastî dexwazî Faylekanî %d bikeyewe?
+Bellê
+Bijardekanî Hemû Şitêk
+Kansêl
+Cêbecêy bike
+Giştî
+Dîmen
+NTFS
+Sêrverî ETP/FTP
+Sêrverî HTTP
+Na
+%s\n(%s standars)
+Detiwanê
+Natiwanê
+Betall
+&Ziman:
+Dabezandinî ziman le Hemû Şitêk.\nRêstartî gereke.
+Standardî bekarhêner
+&Kontrollî berojbûnewey le katî start
+Agadarim bikewe le katî beroj bûnewe le %s da.
+&Le piştewe kar bika
+Hemîşe le penawe demeşê, nabîndirê.
+&Programî Hemû Şitêk le katî hellkirdinî kamputer da bikrêtewe
+Her le xowe "Hemû Şitêk" hellbikrê katê le windows nawnûsî dekey.\nTikaye dillnya be ke wek berêweber programeke nemeşênî.
+&Lîstey babetekan le çwarçêwey folderêk da nîşan bide
+"Le Hemû Şitêk bigerê..." y le lîstey folderekan zyad bike.
+&Lîstey qedbirrekan hellke
+Lîstey qedbirrekan nîşan de.
+&Qedbirrî ser ekran
+Qedbirrî ser ekran nîşan de.
+&Qedbirr xêra bikewête berdest
+Qedbirrî berdest nişan de.
+&Ew rêçkeye destnîşan ke katêk peyvêkî gerran legellî cûte
+Le tewawî rêçke bigerrê katêk peyvî gerran hêllî larî (\\) têda bê.
+&Pencereyekî nwê bikerewe katêk Hemû Şitêk dajoy.
+Pencereyekî nwê bikerewe, yan yekî amade nîşan bide katêk Hemû Şitêk dajoy.
+&Minakî çend rehend qebull bike.
+Rêgedan be mînakî çend rehend proseyekî nwêy lêgerrîn çê deka, her kat Hemû Şitêk demeşênî.
+&Le katî naçalakbûn da databas xallî bike
+Databas tenya ew kate leber deste ke pencerey "Hemû Şitêk" kirabêtewe. Çawedêrî tenya katê rûdeda ke databas bargîrî kirabê. Databas lekatî bargîrî da beroj dekrêtewe û çend çirkeyek dexayenê.
+&Rîzkirdinî mezin bipejrîne
+Ber le rîzbendî mezin pencerey diyalogêkî "A yan Na" nîşan bide.
+&Pencereyekî nwê bo kilîlî qedbirr:
+Pêkhateyek le dugme qedbirrekan, Ewane detwanin pêkhateyek bin lem dugmaney xiwarewe.\nDugmey Windows\nControl\nAlt\nShift
+&Qedbirrî pencerey nwê:
+Kodî dugmey mecazî qedbirr.
+Xirap
+Nizimtirîn
+Jêr asayî
+Asayî
+Serûy Asayî
+Berz
+Kat hestiyar
+&Dway pêdaçûnewe, ekran yekser beroj bikerewe
+Ekran beroj bikenewe Dway helldanewe. Ewe detwanê performansî helldanewe dabezênê.
+&Be şêwey xudkar helldanewey dîmen
+Be şêwey dewreyî pencere helldenewe, katê maws dekewête nawçeyekî nediyar.
+&Rênwêniyekan nîşan bide
+Em amrazey rênwêniyane nîşan bide.
+&Ristey mawsleser nîşan bide
+Ew rîzey mawsî lesere pirreng deka. 
+&Destewaje pirrengkirawekan nîşan bide
+Destewaje lêgerrawekan be pirrengkirdin zeq bikewe.
+&Babetî hellbijêrdiraw le newarî dox (statusbar) nîşan bide
+Fayl yan folderî hellbijêrdraw be wirderîşall le newarî dox (statusbar) nîşan bide.
+&Aykon piryorîtî bar ke:
+Pêşengayetî mijarî barkirdinî aykonan.
+&Lanî here zorî qebarey kaşîmînney aykon:
+Qebarey here zorî kaşîmînney sîstemî aykonîndêks, be kîlobayt. 0 = bêsinûr.
+&Barkirdinî zanyarî zyade û dirêjkiraw:
+Pêşengayetî be babetî barkirdinî zanyarî berbillawe.
+&Lanî here zorî qebarey kaşîmînney faylinfo:
+Qebarey here zorî kaşîmînney faylinfo, be kîlobayt. 0 = bêsinûr.
+&Şwênî Databas:
+Şwênî faylî Databas diyarî bike.\nŞwênî standard bo karpêkirdinî data bo barkirdinî faylî Databas xallî bike.\n
+Pêdaçûnewe bo şwênî Databas.
+&NTFS qebaregelî xocêyî:
+Cilldêk hellbijêre bo gorrînî nirxekey.
+&Jurnallî USN çalak bike
+Jurnallî "Update Sequence Number (USN)", lem qebareye çalak yaxud naçalak bike.
+&Lanî here zorî qebare:
+Mezinêtî here zêdey Qebarey jurnall, bepêwaney kîlobayt, bigorrin.
+Dabeş kirdinî &Delta:
+Endazey dabeşînî bîrge ke le dwayî zyad dekrê û le despêkî jurnallgorrîn be kîlobayt la debrêt.
+&Daxillî Databasî bike
+Em qebareye daxillî Databasî Hemû Şitêk bike.
+&Çawedêrî gorranekan
+Gorranekanî nawî fayl lem qebareye çawedêrî bike.
+Tenzîmatî peywest be NTFS î xocêyî
+Tenzîmat hî %s
+Folderêk destnîşanke bo barkirdinî databas lewê:
+&Gwê le derwaze bigre:
+Le derwazey diyarîkiraw gwê bo pêwendiyekî nwê bigre.
+&Şifre:
+Şifrey sêrverî ETP/FTP.\nBetall = Şifre leber çaw negîra.
+&Xanexwêy Firewall î ETP/FTP Sêrver:
+Xanexwêy Firewall î ETP/FTP Sêrver.\nEger awa bê û sêrverî ETP/FTP kewtibête haletî naçalak, bo giwêdan be pêwendiyekan le host:port kelik werdegrê.\n(betall = çalak)
+&Derwazey Firewall î ETP/FTP Sêrver:
+Derwazey Firewall î ETP/FTP Sêrver.\nÇawpoşî dekrê eger xanexwêy data le ETP/FTP sêrver tenzîm nekrabê.\n
+&Nawnûsî (logging) çalak bike
+Bikewe naw Hemû pêwendî, daxwazî û wellamekanî sêrverî ETP/FTP.
+&Logfayl:
+Nawî perwendey logfaylî ETP/FTP sêrver tenzîm bike.\nBetall = Kewtine naw sîstemî loggekan\\ETP_Server_Log.txt le şwênî standard bo karpêkirdinî data.
+Katî startup `sêrverî ETP/FTP` iş hellbikrê
+Katî startupî Hemû Şitêk `sêrverî ETP/FTP` iş hellbikrê.\n
+Logfaylî sêrverî ETP/FTP hellbijêre.
+Lanî here zorî qebarey logfaylî ETP sêrver, be kîlobytes. (0 = bêsinûr)
+Endazey hafizey terxankiraw ke le despêkî daxillbûn be sêrverî ETP/FTP pak debêtewe, be kîlobytes.\n
+Logfaylî ETP/FTP sêrver paşekewt bike:
+&Gwê le derwaze bigre:
+Le derwazey diyarîkiraw gwê bo pêwendiyekî nwê bigre.
+&Şifre:
+Nawî bekarhêner bo destpêrrageyiştinî binerretî.\nBetall = Nawî bekarhêner leber çaw negîra.
+&Şifre:
+Şifre bo destpêrrageyiştinî binerretî.\nBetall = Şifre leber çaw negîra.
+&Nawnûsî (logging) çalak bike
+Bikewe naw Hemû daxwazî û wellamekanî HTTP sêrverî.
+&Logfayl:
+Nawî perwendey logfaylî HTTP sêrver tenzîm bike.\nBetall = Kewtine naw sîstemî loggekan\\HTTP_Server_Log.txt le şwênî standard bo karpêkirdinî data.
+Katî startup `sêrverî HTTP` iş hellbikrê
+Katî startupî Hemû Şitêk `sêrverî HTTP` iş hellbikrê.
+Logfaylî sêrverî HTTP hellbijêre.
+Lanî here zorî qebarey logfaylî HTTP sêrver, be kîlobytes. (0 = bêsinûr)
+Endazey hafizey terxankiraw ke le despêkî daxillbûn be sêrverî HTTP pak debêtewe, be kîlobytes.
+Logfaylî HTTP sêrver Hellbijêre:
+Gorrînî ziman
+Ziman katêk degorrê ke programeke daxrê û serlenwê bikrêtewe.
+Hemû Şitêk vêrsiyonî %d.%d.%d.%d leber deste.\n\n%s\n\nDexwazî êsta laperey barkiraw bikeyewe?
+Vêrsyonî %d.%d.%d.%d leber deste.\n\nDexwazî êsta bîkeyewe?
+Hemû Şitêk berroj kirawetewe!
+Ew fermananey têdaye bo karpêkirdinî Hemû Şitêk.
+Fermangelêk bo serrast kirdinewey akamekanî lêgerrîn.
+Dugme siwîçî lêgerrîn.
+Amûrî fermanekan (commands).
+Fermangelî yarmetîder.
+Pêşnyargelî yarmetî nîşan bide.
+Hemû têkst (deq) hellbijêre.
+Hemû babetekan destnîşan bike.
+Berewajûy ew babetaney hellbijêrdrawin, yan na.
+Deqî destnîşankiraw la deba û le mêzî kar kopî deka.
+Deqî destnîşankiraw kopî dekate ser mêzî kar. Bo ewey le şwênêkî tazey dabinêy, le fermanî Paste (likandin) kellik wergire.
+Pencereyekî nwêy lêgerrin dekrêtewe.
+Em pencereye debestê.
+Lêgerrîn siwîç deka le halletî hestiyar, yan nahestiyar be doxî şîft.
+Lêgerrîn siwîç deka mabeynî ´muqayesey tenya wişey kamill be deqawdeqî` û yan hemû ew wişaney em tîpaneyan têda bê.
+Lêgerrîn siwîç deka axo sertapay rêçke û nawî faylî têda bê yan tenya nawî fayl.
+Zanyarî le ser program, jimarey vêrsyon û mafî xawenîmtiyaz (copyright) nîşan deda.
+Babetgelî destnîşankiraw la deba û le mêzî kar kopîyan deka.
+Babetgelî destnîşankiraw kopî dekate ser mêzî kar. Bo ewey le şwênêkî tazey dabinêy, le fermanî Paste (likandin) kellik wergire.
+Ew babetgeley kopît kirdûn yan datbirrîwin le şwênî diyarîkiraw dayan binê.
+Qedbirran çê bike bo ew babetaney kopît kirdûn yan datbirrîwin bo şwênî dyarîkiraw.
+Pêwendî ETP sêrverêkî giredraw depiçrrênê.
+Ew deqey kopît kirdiwe yan birrîwte bixere naw şwênî dyarîkiraw.
+Deskarî bijardekan.
+Sêrverî ETP/FTP wekar dekewê ke rêga be bekarhêneranî dûr deda destyan be folder û faylekanî to rrabiga be hoy ETP/FTP clientêk.
+Weslî sêrverêkî ETP debê, bo ewey destit rrabiga be folder û fayilgelî xanexwê.
+Sêrverî HTTP wekar dekewê ke rêga be bekarhêneranî dûr deda destyan be folder û faylekanî to rrabiga le rêgey wêbgerrêkî internet.
+Be mallperî Hemû Şitêk girê dedrê bo beroj bûnewey program.
+Mallperî Hemû Şitêk le wêbgereket bikewe.
+Destewajey asayî (REGEX) çalak bike.
+Endazey tîp û aykon zyad bike.
+Endazey tîp û aykon kem bike.
+Endazey tîp û gewreyî aykon bigerrênewe bo qebarey standardî ser mêzî kar.
+Laperrey dabezandinî paketî zimanekan dekrêtewe
+&Xanexwê:
+&Derwaze:
+&Bekarhêner:
+&Şifre:
+Bestergelî (links) FTP bekar bêne
+Rîzperr (Exclude)
+Lîstey rêçke
+Lîstey rêçke
+&Medya bişopêne
+Medyay em berge dekar bike
+folderêk bo rîzperr hellbijêre
+Folder bisrrewe
+Rêçkey dyarikiraw le lîstey rîzperr bisrrewe.
+Folder zyad ke
+folderêk bo lîstey rîzperr zyad ke.
+Paşnaw
+Cor
+&Îcaze be dabezandinî fayl bide
+Muşterîyanî HTTP detwanin faylan dabezênin.
+&Îcaze be dabezandinî fayl bide
+Muşterîyanî dûrî ETP/FTP detwanin faylan dabezênin.
+Dozînewey fayle rîzperrekan...
+Serlenwê saz kirdinewey îndêksî faylekan...
+&Bînêre...
+Amade
+&Nawî bekarhêner:
+Nawî bekarhênerî ETP/FTP sêrver.\nBetall = Nawî bekarhêner pişt gwê xira.
+!Çêker\nDavid Carpenter\n\n!Wergêr bo ser zimanekan:\nQasim Chireh\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nSacher Collado Benitez (ScB)\nMateus Scherer Cardoso\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nde4dcod3\ndis1\nalyzeedus dwadeh\nÅke Engelbrektson\nshai horn\nReza Jelodar\njeiea\nJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nOdyssey\nozzii\nStefano Piccardi\nrexx\nSam\nJulian Seward\nDenis Sjostrom\nHenry Spencer\nStamimail\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\nUniversity of Cambridge\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nDmitry Yerokhin\nCarl Yuan\n\n\n\n\n\nSipas bo bekarhênanî Hemû Şitêk!
+&Cor
+&Nirx
+&Dawa bike
+Birîtî bê le
+Em babete bixere naw databas.\nRêgam bide xom dyarî bikem kam folder û fayl bixrêne naw databas.
+&Bîxere naw
+Em babete bixere naw databas.
+Le derewy bihêle
+Em babete le derewey databas bihêle.\nHemû fayl u folderêk bixere naw cige lewaney rîzperrim kirdûn.
+&Le derewey bihêle
+Em babete le derewey databas bihêle
+&Em fayle
+&Fayl û folderekan
+Le ser fayl û folderan bekarî bêne.
+&Tenya fayl
+Tenya bo faylane (standard)
+&Tenya folder
+Tenya le ser folder bekarî bêne.
+Em foldere, &Jêrfolder û faylekan
+Bo em foldere, jêrfolder û faylekan. (Standard)
+&Tenya em foldere
+Tenya le ser em foldere bekarî bêne.
+&Tenya em foldere û faylekanî nawî.
+Tenya bo em foldere û faylekanî nawî bekarî bêne.
+&Fayl û foldere şarawekanîşî bixere nawî
+&Fayl û foldere şarawekanî databasîş bixere nawî.
+&Sîstem fayl û folderîş bixere nawî
+Databas &sîstemfyl û folderanîş bigrêtewe.
+&Lîstey derxirawekan çalak bike
+Lîstey derxirawekan çalak bike.
+Lîsteyêk lew rêwşwênane binûse ke dyarî deken kame fayl û folder bixrêne naw databas yan lederewey bimênnewe.\nEweş tenya ew folder û faylane degrêtewe ke beşêwey asayî le databas derdekewin .\nRêwûşwênekan be nore le serewe bo xwarê cêbecê dekrên.\n\nKe tenya biritî lew fayl û folderane bê min hellyandebjêrim, yekemîn yasa le corî birîtîbûn (Include) bê.\n\nKe birîtî lew folder û faylane bê ke min hellimnebjardûn, yekemîn yasa le corî nabirîtîbûn (Exclude) bê.\n\n(betall = Hîç fayl û folderêk naxrêne derewe)
+&Folder zyad bike
+Xistine naw yan le derewe hêştnewey folder
+&Fayl zyad bike
+Xistine naw yan le derewe hêştnewey fayl
+&Fîlter zyad bike
+Fîlterêkî Coker bo fayl û folder daxill yan hezif bike
+&Bo serêy bigwazewe
+&Bo xwarêy bigwazewe
+&Lay bere
+Daxill kirdin yan hezfî folder
+Daxill kirdin yan hezfî fayl
+Daxill kirdin yan hezfî fîlter
+&Folder:
+&Fayl:
+&Fîlter:
+&Piştgîrî
+Çirke
+<i>Hemû Şitêk</i>
+<b>%s</b>netîce bo<b>
+<b>%s</b> netîce bo <b>
+encamekan <b>%s</b> - <b>%s</b> le <b>%s</b> bo <b>
+Bo faylêk bigerrê
+Bo folderêk bigerrê
+Folderêk destnîşan bike.\nDekrê le coker kellik werbigîrê.
+Faylêk destnîşan bike.\nDekrê le coker kellik werbigîrê.
+Fîlterêkî coker destnîsan bike.\n* hîç yan çendîn herfan degrêtewe.\n? Le ciyatî herfêk.\nCiwêkereweyekî rêçke dabinên bo dozînewey tewawî rêrrew
+&Encamî pûç le katî gerran bişarewe
+Tenya le katî tayp kirdin da encamekan nîşan bide.
+&Fayl û foldere şarawekan daxill meke
+Fayl û foldere şarawekan daxillî databas meke.\nRenge le katî labirdinî folderêk rêkxistinewey serlenwêy databas pêwîst bê.
+&Folder û sîstemfaylekanî têda nebê
+Folder û sîstemfaylekan daxillî databas nekrê.\nRenge le katî labirdinî sîstem Atrîbuts le folderêk, rêkxistinewey serlenwêy databas pêwîst bê.
+Lîstey encamekan binêre
+Lîstey berdestî encamekan bo faylêk binêre.
+Yarmetî Hemû Şitêk
+Hemû Şitêk helweşênewe 
+Nawgorrînî databas nakirê
+Nawî databas bigorre
+Bîkerewe
+Folderî terxankiraw bikerewe.
+Le faylwegerrî standard da bikerewe.
+Folderî elaqedar le faylwegerrî standard da bikerewe.
+Nawî fayl û sercem rêçkekey kopî ser mêzî kar bike.
+Rêçke be tewawî kopî ser mêzî kar bike.
+Birîtîye le fermangelêk bo rêkkirdinî tîp û endazey aykon.
+MB
+GB
+Lîstgelî faylekan
+DOX (CASE)
+TEWAWÎ WIŞE
+RÊÇKE
+REGEX
+%s le %s babetan hellbijêrdra
+1 le 1 babet hellbijêrdra
+Textekilîl
+& Fermanekan:
+ Lîstey fermanekan
+Qedbirr î %s 
+ Lîstey qedbirrekanî textekilîl bo fermanî dyarîkiraw.
+& Lêy zyad ke...
+ Qedbirrêkî textekilîl bo fermanî dyarîkiraw zyad ke.
+& Deskarî...
+ Qedbirrî textekilîl bo fermanî dyarîkiraw deskarî bike.
+& Bîsirrewe
+ Qedbirrî dyarîkiraw bisrrewe
+& Bigerrêwe bo doxî standard
+ Hemû deskarîyekan bigerrênewe bo doxî standard.
+Qedbirrî textekilîl zyad bike
+Qedbirrî textekilîl deskarî bike
+&Ew qedbirre dekar bike:
+Fokusî pêwîst dyarî bike.\nGlobal = Her fokusêk le pencery Hemû Şitêk.
+Cîhanî
+Lîstey encamekan
+Dozînewey deskarî
+Rêdaktekar
+&Dugmey qedbirr:
+Dugmeyekî nwêy qedbirr dagire
+&Nîşandan
+Birîtîye le fermangelî pêwîst bo deskarî le dîmenî pencere.
+&Sîntaksî gerran
+Yarmetî sîntaksî gerran nîşan bide.
+&keşefî yekcar dugmedagirtin
+Le keşefî aykon be taqe klîkêk Hemû Şitêk bikerewe.
+&Aykonî keşef nîşan bide 
+Aykonî Hemû Şitêk le newarî erk (şwênî peyaman) nîşan bide yan bîşarewe.
+&Kopî nîşaney neqlî qewlî duwane wek ("") wek rêçke.
+Le katî kopî kirdinî rêçke nîşaney neqlî qewlî duwane (") le despêk û kotayî dabinê.
+&Gerranî xêray ASCII
+Bo muqayesey deqêkî ASCII, taqe baytan pêk bigre.\nMuqayesey hestyar be doxî şîft le na-ASCII bo ASCII pişt gwê dexrê.\nBo ewey hestyar nebê be tîpî mezinî I û i be nuxtewe, doxî şîft naçalak bike.\nBo baştir kirdinî karkirdî pişkinîn gerranî ASCII xêra çalak bike.
+&Pencere bibeste kati meşandin
+Dway pêkhênanî encamêk pencere bibeste.
+&Formatî qebare:
+Qebare bepêy gewreyî, be KB yan MB nîşan bide, yaxud hemîşe be Bytes yan KB.
+Xudkar
+Bytes
+KB
+&Rêçke be cûteklîk le estûnî rêrrewan bikerewe
+Be cûteklîkêk le estûnî rêrrewan rêçke bikerewe.
+Le hêllêkî cuda encamî bide
+Be şêwey xudkar, tarîxçey gerranekan nîşan bide
+Be tertîbî le nwêtirîn tarîx\\katjimêr ra bo kontirîn rîzyan bike
+Be tertîbî le qebbetirîn ra bo biçûktirîn endaze rîzyan bike
+&Dwayîn gerranit lebîr bê
+Gerranî nêwan kobendekanî Hemû Şitêkit lebîr bê.
+Xobexo, qebare nwê û &`ewaney dekrê labirdirên` wexo bigrê
+Hemû Şitêk databas serlenwê rêkdexatewe bo daxill kirdinî cilldî nwê û seyyar.
+Xobexo, qebare nwê û &cêgîrekanîş wexo bigrê
+Hemû Şitêk databas serlenwê rêkdexatewe bo daxill kirdinî cilldêkî nwêy seyyar.
+&Hejmarî encamekan be jimarey bijardekan nîşan bide
+Katî nimayiştî hejmarî babetî hellbijarde, hejmarî encamîş bixene nawî.
+Be &mawsklîkêk pişkinînê hellbijêre
+Hemû têkisteke hellbijêre katêk le deskarî gerran da be mawsklîkêk pirreng debê.
+Fokus bixere ser &çalak kirdinî gerran
+Fokus bixere ser deskarî gerran katêk pencerey gerran çalak kirawe.
+&Lakêşey Bijar:
+Maskêkî ALPHA têkellawî bijar yan maskêkî XORî bijar nîşan bide.
+Standardî sîstem dekar bike
+Maskî ´ew dîw bedyar`
+Maskî XOR
+&Bigerrêwe bo tenzîmatî binerretî
+Hemû tenzîmatî em laperreye bigerrênewe bo doxî standard.
+Pirsyarî USN Change Journal le %s (%s)
+Pêdaçûnewey %s (%s)
+USN jurnal le %s çê nabê
+USN jurnal le %s lanabirêt
+&Pencereyêkî nwê le keşefî sîstem çê bike
+Penceryekî nwê yan yekî hazir nîşan bide katî kirdinewey Hir Tişt le sînî sîstem.
+&Dogmey qedbirr bo pencerey nwê:
+Dugmeyekî nwêy qedbirr dagire taku penceryekî nwê bikrêtewe.\nDugmey "Backspace" dagre bo pakkirdinewe.
+&Pencerey texteklîlî qedbirr nîşan bide:
+Dugmeyekî nwêy qedbirr dagire bo nîşandanî pencerey gerran.\nEger pencerey gerran wcûdî nebê pencereyekî nwê saz debê.\nDugmey "Backspace" dagire bo pakkirdinewe.
+&Lîstgelî faylan:
+Lîstey fayillîst bo îndêks kirdin le Hemû Şitêk da.
+&Zyad ke...
+Lîsteyekî fayl le lîste zyad bike
+&Bîsirrewe
+Fayillîstey hellbijêrdiraw le lîst bisrrewe.
+&Êdîtorî fayillîst
+Êdîtorî fayillîstey Hemû Şitêk bikerewe bo çêkirdin yan deskarî fayillîsteyan.
+Fayillîstî Hemû Şitêk hellbijêre
+Fayilgelî CSV
+Fayillîstey EFUy Hemû Şitêk
+URL &protokol
+"Hemû Şitêk" le ES: URLs bikerewe.
+&Rişte bigorrekanî dewrûber billaw bikerewe
+Rişte bigorrekanî dewrûber le nawbeynî % "" billaw bikerewe.
+&Endazey pencere
+Birîtîye le fermangelêk bo rasturîs kirdinî endazey pencere.
+&Guncandinî pirbepêst
+Tenzîmî otomatîkî berînayî estûnekan û gewreyî pencere.
+&Biçûk
+Endazey pencere biçûk bê.
+&Mamnawendî
+Endazey pencere mamnawendî bê.
+&Mezin
+Endazey pencere mezin bê.
+Hestyar be tîpî çukledar (Diacritics)
+Le katî gerran çuklekanî le nezer dabê yan pistgwêyan bixa.
+Çukley tîpekan (DIACRITICS)
+Font û rengekan
+Îndêks
+&Peywendîyekanî Faylî EFU
+Fayillîstekanî (EFU files)"Hemû Şitêk" be "Hemû Şitêk"girê bide
+Bîkewe be
+folderekan
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+Helley yekcar zorî db
+%s çê nebû
+Nûsîn le %s nekra
+&Rişte fermangelî bijardekan
+Le rişte fermangelî bijardekan yarmetî nîşan bide.
+Kirdinewey lîstey fayil...
+Fayillîstey %s nekrayewe
+Asayî
+zeqkirawe
+Rîzbendî henûke
+Rîzbendî henûke (zeqkirawe)
+"Drop target"
+"Drop target" (zeqkirawe)
+Hellbijêrdira
+Hellbijêrdira (zeqkirawe)
+Naçalak destnîşan kira
+Naçalak destnîşan kira (zeqkirawe)
+Mawsleser
+Mawsleser (zeqkirawe)
+Rîzbendî henûkeyî mawsleser
+Rîzbendî henûkeyî mawsleser (zeqkirawe)
+Rîzî yekdermiyan
+Rîzî yekdermiyan (zeqkirawe)
+Rîzbendî henûkeyî rîzî yekdermiyan
+Rîzbendî henûkeyî rîzî yekdermiyan (zeqkirawe)
+&Font:
+Nawî ew grûp fonte dyarî bike ke bo lîstey encamekan dekar dekrên.
+&Endaze:
+Endazey fontî lîstey encamekan dyarî bike.
+(Standard)
+&Hallatî babet:
+Lîstey haLLatî babet
+Tenzîmat bo %s doxî babet
+&Rengî pêşdawêne:
+&Rengî paşdawêne:
+&Staylî font:
+Mînak:
+Standard
+Guncaw
+Qellew
+AaBbCcXxYyZz
+&Bigerêwe bo doxî standard
+Hemû tenzîmatî em lapereye bigerrênewe bo doxî standard.
+Rengî pêşdawêney standard dekar bike bo doxî em daneye.
+Rengî dawêney standard dekar bike bo doxî em daneye.
+Staylî fontî standard dekar bike bo doxî em daneye.
+Rengî pêşdawêneyêkî dyarîkiraw dekar bike bo doxî em daneye.
+Rengî dawêneyekî dyarîkiraw dekar bike bo doxî em daneye.
+Staylêkî dyarîkirawî fontî dekar bike bo doxî em daneye.
+Rengî pêşdawêneyêk bo doxî em daneye destnîşan bike.
+Rengêkî dawêne bo doxî em daneye destnîşan bike.
+Staylêkî font bo doxî em daneye destnîşan bike.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+david@voidtools.com
+www.voidtools.com
+http://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+http://support.voidtools.com/everything/Search_syntax
+http://support.voidtools.com/everything/Command_line_options
+http://support.voidtools.com/everything/Search_commands
+&Zanyarî zyadkiraw bixwênewe
+Qebarey fayl,mêjûy deskarî,mêjûy çêbûn û taybetmendiyekanî faylî hellbijêrdrawî berdest bixwênewe.
+Xerîke zanyarye zyadkirawekan dexwênêtewe...
+&Bîsirrewe
+Babete destnîşankirawekan desirêtewe
+&Naw bigorre
+Nawî babetî hellbijêrdraw degorrê.
+&Xesletekan
+Xesletekanî babetî hellbijêrdraw nîşan deda.
+&Nwê Kirdinewe
+Gişt zanyariye zyadkirawekan, aykon û wênoçkekan nwê kerewe.
+Qebarey %s bo xwêndinewe nakrêtewe...
+&Folderekan derbixe:
+&Tenya faylan têbawê:
+&Faylekan derbixe:
+&Folder zyad bike...
+Bo folderêk bigerrê ta le lîstey foldere derxirawekanî zyad bikey.
+&Fîlter zyad bike...
+Fîlterêkî cokerî bo folderêk dabinê ta le lîstey foldere derxirawekanî zyad bikey.
+&Bîsirrewe
+Babetî destnîşankiraw le lîstey foldere derxirawekan bisrrewe.
+Bo folder helldewe
+Lîstey ew folderaney derdexrên.\nBetall = Hîç folderêk dernexran.
+Cokerfîlterî be ";" ciyakiraw bo ew faylaney daxill dekrên.\nBetall = Hemû faylekan daxill bikrên.
+Cokerfîlterî be ";" ciyakiraw bo ew faylaney daxill nakrên.\nBetall = Hîç faylêk dernexran.
+Fîlterî coker zyad bike
+Fîlterî coker deskarî bike
+&Fîlter:
+Fîlterêk binûse\n* = hîç yan çendîn tîpan degrêtewe\n? = yek tîp degrêtewe\nHêllêkî lar le fîltereket dabê (\\) hemû rêçke ba kamillî degrêtewe.
+Lîsteyekî be ";" ciyakirawî folderan lem berge bo daxill kirdin.\nBetall = Hemû folderêk têbawê.
+&Nîşanokekan
+Fermanekan bo kar legell nîşanokekan
+&Eme le nîşanokekan zyad ke...
+Em gerraney êstat le nîşanokekan zyad deka.
+&Nîşanokekan rêkupêk bike...
+Rêkxerî nîşanokekan dekatewe.
+Nîşanokî nwê
+Nîşanok deskarî bike
+&Naw:
+&Hestyarbûn be doxî tîpit lebîr bê:
+&Hestyar be doxî tîp
+&Le bîrit bê tewawî wişeke mebest bê:
+&Hestyar be têkray wişeke
+&Le bîrit bê pişkinînî rêçke:
+&Pişkinînî rêçke
+&Le bîrit bê pişkinînî çukley tîpekan:
+&Hestyar be çukley tîpekan:
+&"Regex"it lebîr bê:
+&Regex
+&Rîzbendît lebîr bê:
+%s (Berew jûr)
+%s (Berew jêr)
+&Bigerrê:
+&Nwê...
+&Deskarî bike...
+&Bîsirrewe
+&Bo jûrî bigwêzewe
+&Bo jêrî bigwêzewe
+Nîşanokekan rêkupêk bike
+&Hawirdey bike...
+&Henardey bike...
+Faylî nîşanokekan hawirde bike
+Faylî nîşanokekan henarde bike
+&Makro:
+&Qedbirrî textekilîl:
+Nawî em nîşanoke
+Hestyar be doxî tîpit le bîr bê bo em nîşanoke. Hestyar be doxî tîp bo em nîşanoke çalak bike. Dena naçalakî bike bo dekar kirdinî tenzîmî standard.
+Hestyar be doxî tîp bibê yan na, katêk em nîşanoke dekirêtewe.
+Hestyar be tewawetî wişet le bîr bê bo em nîşanoke. Hestyar be tewawetî wişe bo em nîşanoke çalak bike. Dena naçalakî bike bo dekar kirdinî tenzîmî standard.
+Hestyar be tewawetî wişe bibê yan na, katêk em nîşanoke dekirêtewe.
+Tenzimatî muqayesey rêçket le bîr bê bo em nîşanoke. Muqayesey rêçke bo em nîşanoke çalak bike. Dena naçalakî bike bo dekar kirdinî tenzîmî standard.
+Hestyar be rêçke bibê yan na, katêk em nîşanoke dekirêtewe.
+Tenzîmatî hestyar be tîpe çukledarekanit le bîr bê bo em nîşanoke. Hestyar be tîpe çukledarekan bo em nîşanoke çalak bike. Dena naçalakî bike bo dekar kirdinî tenzîmî standard.
+Hestyar be tîpe çukledarekan bibê yan na, katêk em nîşanoke dekirêtewe.
+Tenzîmatî muqayese be pêwaney REGEXit lebîr bê bo em nîşanoke. Muqayese be pêwaney REGEX bo em nîşanoke çalak bike. Dena naçalakî bike bo dekar kirdinî tenzîmî standard.
+REGEX çalak yan naçalak bike katêk em nîşanoke dekirêtewe
+Rîzbendît bo em nîşanoke lebîr bê. Eme çalak bike bo rîzbendî encamekan dway kirdinewey em nîşanoke. Dena naçalakî bike bo dekar kirdinî tenzîmî standard.
+Encamekan lem estûne rîzbendî bike katêk em nîşanoke kirawetewe.
+Lêgerrînê leser em nirxe dabinê katêk em nîşanoke kirawetewe.
+Katêk le êdîtorî gerran da destewajeyek denûsî û bedway ewîşda nîşaney(:)êk, destewajeke degorrê bo gerranî em nîşanoke.\nBetall = No macro.
+Dugmey qedbirrî nwê dagire bo em nîşanoke.\nBo sirrînewe dugmey "Backspace" dagire.
+Lîstey nîşanokekan.\ndugmey F2 dagire yan cûtekilîk bike bo deskarî nîşanokeyêkî mewcûd.\nDugmey "Delete" dagire bo sirrînewey nîşanokeyêkî mecûd.
+Nîşanokeyêkî nwê çê bike.
+Nîşanokey destnîşankiraw deskarî bike.
+Nîşanokey destnîşankiraw bisrrewe.
+Nîşanokey destnîşankiraw pileyek biqwazewe jûr.
+Nîşanokey destnîşankiraw pileyek biqwazewe jêr.
+nîşanokekan le faylêkî "be wêrgul ciyakirawey nirx,(CSV)" hawirde bike.
+Nîşanokekan bo faylêkî "be wêrgul ciyakirawey nirx,(CSV)" henarde bike.
+&Derbikewe
+Hemû Şitêk dadexa.
+Bîsirrewe (Bo hemîşe)
+Deskarî
+Nîşanokekan bikewe û Hemû Şitêk bibeste
+Yekî nwê bikerewe
+Be...bîkerewe
+Be kirdey standard bîkewe
+Bîmeşêne
+Pêşbînîn
+Çapî bike
+Çapî bike le
+Encamî bide weku
+Sertapay ekran
+Rênumayî
+&Edîtorî lîstey fayl...
+Edîtorî lîstefaylî Hemû Şitêk bikerewe bo çêkirdin yan serrastkirdinewey fayllîst.
+Bebet bo jûr
+Babet bo jêr
+Lapere bo jûr
+Lapere bo jêr
+Despêkî lîste
+Kotayî lîste
+Dirêjey babetî jûr
+Dirêjey babetî jêr
+Dirêjey laperey jûr
+Dirêjey laperey jêr
+Dirêjey despêkî lîste
+Dirêjey kotayî lîste
+Fokus bixere jûr
+Fokus bixere jêr
+Fokus bixere laperre jûr
+Fokus bixere laperre jêr
+Fokus bixere despêkî lîste
+Fokus bixere kotayî lîste
+Fokus bixere ban extend
+Fokus bixere jêr Extend
+Fokus bixere laperre ban Extend
+Fokus bixere laperre jêr Extend
+Fokus bixere despêkî lîste extend
+Fokus bixere kotayî lîste extend
+Fokus bixere ser deskarî gerran
+Fokus bixere ser lîstey encaman
+&Endazey guncawî hemû estûnekan
+Pêrristî nawerok
+Helldewe bo çep yan wênuçkey çep
+Helldewe bo rast yan wênuçkey rast
+Laperre bo çep helldewe yaxud wênuçkey fokusî çep
+Laperre bo rast helldewe yaxud wênuçkey fokusî rast
+Fokus hellbijêre
+Gorrînewey bijardey fokus
+Wişey pêşû bisrrewe
+Pencereyekî dîkey "Hemû Şitêk"
+Pencerey pêşûy "Hemû Şitêk"
+Rîzbendî be pêy naw
+Rîzbendî be pêy rêçke
+Rîzbendî be pêy qebare
+Rîzbendî be pêy paşnaw
+Rîzbendî be pêy cor
+Rîzbendî be pêy mêjûy deskarî
+Rîzbendî be pêy mêjûy çêbûnî fayl
+Rîzbendî be pêy tabetmendiyekan
+Gorrînewey estûnî rêçke
+Gorrînewey estûnî endaze
+Gorrînewey estûnî paşnaw
+Gorrînewey estûnî cor
+Gorrînewey estûnî mêjûy deskarî
+Gorrînewey estûnî mejûy çêbûnî fayl
+Gorrînewey estûnî taybetmendiyekan
+&Tenya birîtî bê le:
+&Gerran...
+&Rêkxistinewey bezor
+Databas rêkbixerewe
+&Bigerrêwe bo tenzîmatî binerretî
+Hemû tenzîmatî em laperreye bigerrênewe doxî standard.
+&Dabezandin...
+UI
+8
+400
+0
+0
+MS Shell Dlg
+Edîtorî lîstefaylî Hemû Şitêk
+&Fayl
+Ew fermananey têdaye bo karkirdin leser lîstey faylan.
+&Deskarî
+Ew fermananey têdaye bo deskarî le lîstey faylan.
+&Yarmetî
+Fermanekanî yarmetî.
+&nwê\tCtrl+N
+Lîstey faylêkî taze çê bike.
+&Bîkerewe...\tCtrl+O
+Lîstey faylêkî hazir bikerewe.
+&Paşekewtî bike\tCtrl+S
+Lîstey faylî berdest paşekewt bike.
+Paşekewtî bike &wekû...
+Lîstey faylî berdest be nawêkî taybet paşekewt bike.
+&Daybixe\tCtrl+W
+Edîtorî lîstey fayil dabixe.
+&Bîsirrewe\tLaybere
+Bijardey berdest bisrrewe.
+&Folder zyad bike...
+Folderêk be jêrfolder û faylekanîyewe le lîstey fayl zyad bike.
+Fayl(an) zyad bike...
+Çendîn faylan le lîstey fayl zyad bike.
+&Zanyarî zyadtir bixwênewe\tCtrl+E
+Qebarey fayl,mejûy deskarî,mêjûy çêbûn û taybetmendyekanî bijardey berdest bixwênewe.
+&Hemûy helbijêre\tCtrl+A
+Hemû fayl û folderekan hellbijêre.
+&Pêşniyare yarmetîderekan\tF1
+Pêşniyare yarmetîderekan nîşan bide.
+&Derbarey edîtorî lîstey faylî Hemû Şitêk\tCtrl+F1
+Derbarey edîtorî lîstey faylî Hemû Şitêk.
+Xerîke paşekewtî deka...
+Paşekewt kirdinî lîstey fayl pekî kewit.
+Bênawnîşan
+Lîstey fayl le faylî %s gorrawe.\n\nDexwazî ew gorrankariyane paşekewt bikey?
+Xerîkî kirdineweye...
+Kirdinewey lîstey fayl pekî kewit.
+Xerîkî pêdaçûnewe...
+Folder hellbijêre bo zyad kirdin le lîstey fayl.
+Faylekan hellbijêre bo zyad kirdin le lîstey fayl.
+Xerîkî rêkûpêk kirdine...
+Xerîkî xiwêndinewey zanyarî zêde ye...
+Nawî fayl
+Qebare
+Paşnaw
+Cor
+Mêjûy deskarî
+Mêjûy çêbûn
+Taybetmendiyekan
+&Lîstey faylan bikerewe...
+Lîstey faylêkî mewcûd bikerewe.
+Lîstey faylan bibeste.
+Lîstey faylî kirawe bibeste..
+&Pencerey gerran nîşan bide
+&Bigerrêwe doxî standard
+Hemû tenzîmatî em perre bigerrênewe doxî standardî caran.
+&Bigerrêwe doxî standard
+Hemû tenzîmatî em perre bigerrênewe doxî standardî caran.
+&Paşnawan destnîşan meke katêk nawan degorrî
+Paşnawî fayl destnîşan meke katêk nawî fayl degorrî, Eger wa nekey tewawetî nawî fayl degorrê.
+&Rîzbendî bepêy "tarîx berew jêr" 
+Rîzbendî le nwêtirîn bo kontirîn tarîx.
+&Rîzbendî bepêy qebare, gewre lepêşda 
+Rîzbendî le qebetirîn endaze le serewe bo biçûktirîn endaze.
+&Bikewête ser lêwarekanî dêsktopeke
+Dîwarekanî pencerey Hemû Şitêk we lêwarekanî mase dekewin katêk le mewday diyarîkiraw da bicûllên.\nDugmey "shift" dekar ke katêk ecaleten,em bijardeye siwîç bikey lekatî cûllandin yan endazedanan bo pencerey gerran.
+pixels
+Hejmarî pîksilekan ber lewey pencerey gerran we lewarekanî mase bikewê.
+&Fokusî lîstey encamekan:
+Gîre: Fokus nagwazrêtewe bo ser yekem babet, Yan nizimtire le axirîn babet.\nDûpatî bikewe: Gwastinewey fokus bo ser yekem babet dekewête ser babetî jêreweş, Fokus xistine ser axirîn babet dekewête ser babetî here jûr.\nBerdewam be le gerran: Eger fokus bixrête ser serûy yekem babet, yan xwaruy dwayîn babet fokus dexrête ser êdîtî gerran.
+Gîre
+Dûpatî bikerewe
+Dûpatî bikerewe katî gerran
+Rêga bide be kargêrrî rastnûsîn
+Rêga bide AND, OR û NOT wekû kargêrr dekar bikrên.
+&Bigerrêwe bo tenzîmatî binerretî
+Hemû tenzîmatî em laperre bo doxî standard bigerrênewe.
+&Dubill nêwangir
+Katêk lîstey netîcan dedeye derê, bo pêşgîrî le trusketrusk buffertêkî derewy ekran bekar bêne.
+&Rengî ciyawaz bo rîzî yekdermiyan
+Bo her rîzêkî yekdermiyan rengêkî cuda bekar bêne.
+&Zyad bike...
+Folderêk le lîste zyad bike
+&Bîsirrewe
+Folderî destnîşankiraw le lîste pak kerewe
+&Êsta serlenwê skanî bikerewe
+Folderî destnîşankiraw reskan bikewe
+&Êsta hemûy rêskan bikewe
+Hemû folderekan rêskan bikewe.
+&Folderekan:
+Lîstey ew folderaney le Hemû Şitêk îndêks dekrên.
+&Hewill bo agadarbûn le gorranekan
+Hewill bo agadarî le gorranekanî em foldere.\nAllugorrî zor le mewdayêkî teskî zemenî da, lewaneye, lekîs biçin.
+&Rêskanî bike her:
+Em foldere, nawenawe, le mewdayekî zemenî dyarîkiraw da Rêscan bikewe.
+&Rêskan
+Em foldere le katêkî dyarîkiraw le rojêkî taybet rêskan bikewe.
+&Le
+Dyarî bike le çi katêkî roj da rêskan bikrê.
+Rojane
+Rojanî yekşem
+Rojanî dûşem
+Rojanî sêşem
+Rojanî çwarşem
+Rojanî pêncşem
+Rojanî heynî
+Rojanî şemme
+Rojêk bo rêskan diyarî bike.
+Mewday zemenî rêskan dyarî bike.
+Xûlek
+Katjimêr
+Manay mewday zemenî rêskan be xulek û katjimêran dyarî bike.
+&Hergîz rêskan nekrê
+Hergîz em foldere rêskan meke, Bo rêskan kirdinî destî (nek xudkar) kilîkî ser "Rescan" bike.
+Tenzîmat hî %s
+Tenzîmat bo folderî destnîşankiraw
+Folder dyarî bike
+Lîstey faylî Hemû Şitêk
+Nardin...
+Barkirdinî %s...
+Sikan kirdinî %s...
+&Kewaney xir bo begrupkirdin
+Perantêzî çep '(' û perantêzî rast ')' bo begrupkirdin.
+Kirdey guncaw 1
+Kirdey guncaw 2
+Kirdey guncaw 3
+Kirdey guncaw 4
+Kirdey guncaw 5
+Kirdey guncaw 6
+Kirdey guncaw 7
+Kirdey guncaw 8
+Kirdey guncaw 9
+Kirdey guncaw 10
+Kirdey guncaw 11
+Kirdey guncaw 12
+&Qedbirr çê bike
+Qedbirr bo babetekanî hellbijêrdraw berhem dên.
+&Ristebendî REGEX (destewajey asayî)
+Yarmetî bo sîntaksî REGEX nîşan bide.
+Sîntaksî REGEX - Hemû Şitêk
+\r\n\tSîntaksî REGEX (Rêzimanî destewajey asayî):\r\n\t\r\n\ta|b\ta yan b degrêtewe\r\n\tgr(a|e)y\tgray yan grey degrêtewe\r\n\t.\tHemû taqe tîpêk degrêtewe\r\n\t[abc]\tTaqe tîpî a, b yan c degrêtewe\r\n\t[^abc]\tHemû taqe tîpêk cige le a, b yan c degrêtewe\r\n\t[a-z]\tYek taqe tîp le mewday nêwan a bo z degrêtewe\r\n\t[a-zA-Z]\tYek taqe tîp le mewday nêwan a bo z yan A bo Z degrêtewe\r\n\t^\tlegell despêkî nawî fayl cût dêtewe\r\n\t$\tlegell kotayî nawî fayl cût dêtewe\r\n\t( )\tJêrnûsêkî nîşankiraw pênase deka\r\n\t\\n\tlegell n:hemîn jêrnûsî nîşankiraw cût dêtewe, katê n jimareyekî 1 ta 9 ye.\r\n\t\\b\tlegell sinûrekanî wişe cût dêtewe\r\n\t*\tlegell unsurî pêşû hîç yan çendîn car cût dêtewe\r\n\t?\tlegell unsurî pêşû hîç yan carêk cût dêtewe\r\n\t+\tlegell unsurî pêşû carêk yan çendîn car cût dêtewe\r\n\t*?\tBezehmet legell unsurî pêşû hîç yan çendîn car cût dêtewe\r\n\t+?\tBezehmet legell unsurî pêşû carêk yan çendîn car cût dêtewe\r\n\t{x}\tlegell unsurî pêşû x caran cût dêtewe\r\n\t{x,}\tlegell unsurî pêşû x caran yan zyatir cût dêtewe\r\n\t{x,y}\tlegell unsurî pêşû le nêwan x bo y caran cût dêtewe\r\n\t\\\tBazdan be ser tîpî taybet\r\n
+Rêzmanî gerran - Hemû Şitêk
+\r\n  Kargêrrekan:\r\n\tSpace\tAND\tHerweha (û)\r\n\t|\tOR\tYan\r\n\t!\tNOT\tNa\r\n\t< >\tGruping\tGrûp\r\n\t" "\tGerran le destewajeyek be deqawdeqî.\r\n\r\n  Cokerekan:\r\n\t*\tHîç yan çendîn tîp degrêtewe.\r\n\t?\tTaqe tîpêk degrêtewe.\r\n\t*.*\tHer wekû *.\r\n\r\n  Kelle fermanekan (Macros):\r\n\tquot:\tNîşaney qise gwastinewey rastewxo (")\r\n\tapos:\tNîşaney Apostrof (')\r\n\tamp:\tNîşaney ett (&)\r\n\tlt:\tBiçûktir le (<)\r\n\tgt:\tMezintir le (>)\r\n\t#<n>:\tTîpî unikodî rastîn <n> Be sîstemî degane.\r\n\t#x<n>:\tTîpî unikodî rastîn <n> Be sîstemî hexadecimal.\r\n\taudio:\tGerran bedway faylî deng.\r\n\tzip:\tGerran bedway faylî pestawte (.zip).\r\n\tdoc:\tGerran bedway faylî belgeyî (dokument).\r\n\texe:\tGerran bedway faylî programmeşên (.exe).\r\n\tpic:\tGerran bedway faylî wêne û foto.\r\n\tvideo:\tGerran bedway faylî dîmen û vîdeo.\r\n\r\n  Serrastkerewekan (Modifiers):\r\n\tascii:\tÇalak kirdinî muqayese be pêy ASCII xêra.\r\n\tcase:\tHestiyar be halletî tîp (doxî shift-gewre û biçûkî tîp).\r\n\tdiacritics:\tHestiyar be tîpe çukledarekan (diacritics).\r\n\tfile:\tTenya faylan bigrêtewe.\r\n\tfolder:\tTenya folderan bigrêtewe.\r\n\tnoascii:\tMuqayese bepêy ASCII xêra naçalak bê.\r\n\tnocase:\tHestiyar be halletî tîp naçalak bê.\r\n\tnodiacritics:\tHestiyar nebê be tîpe çukledarekan.\r\n\tnofileonly:\tNa bo gerran le tenya fayl.\r\n\tnofolderonly:\tNa bo gerran le tenya folder.\r\n\tnopath:\tRêçkey faylan pêk megre.\r\n\tnoregex:\tREGEX naçalak bike.\r\n\tnowfn:\tGerranî deqawdeqi wişe,´Tewawî wişe` naçalak bê.\r\n\tnowholefilename:\tNa bo gerran le tewawî nawî fayl.\r\n\tnowholeword:\tNa bo gerran le tenya ´Tewawî wişe`.\r\n\tnowildcards:\tCokertîpan naçalak bike.\r\n\tnoww:\tNa bo gerran le tenya ´Tewawî wişe`.\r\n\tpath:\tRêçkey fayl û nawî fayl pêk bigre.\r\n\tregex:\tREGEX çalak bike.\r\n\tutf8:\tMuqayese be pêy ASCII xêra naçalak bike.\r\n\twfn:\tTewawetî nawî fayl pêk bigre.\r\n\twholefilename:\tTewawetî nawî fayl pêk bigre.\r\n\twholeword:\tTenya tewawetî wişekan pêk bigre.\r\n\twildcards:\tCokerekan çalak bike.\r\n\tww:\tTenya tewawetî wişekan pêk bigre.\r\n\r\n  Karkirdekan (fonctions):\r\n\talbum:<text>\tBo zanyarî leser albom le medyay pêwendîdar bigerrê.\r\n\tansicontent:<text>\tBo deq le nawerokî faylî ANSI bigerrê.\r\n\tartist:<text>\tBo zanyarî leser hunermendan le medyay pêwendîdar bigerrê.\r\n\tattrib:<attributes>\tLew fayl û folderaney taybetmendiyan diyarîkirawe bigerrê.\r\n\tattribdupe:\tGerran lew fayl û folderaney taybetmendî yeksanyan heye.\r\n\tattributes:<attributes>\tLew fayl û folderaney taybetmendiyan diyarîkirawe bigerrê.\r\n\tbitdepth:<bitdepth>\tEw wênane bidozewe ke rêjeyekî dyarîkirawî bit//pîksêl yan heye.\r\n\tchild:<filename>\tGerran Lew folderane, ke le jêreweyan babetêkî be heman nawî têdaye.\r\n\tchildcount:<count>\tGerran lew folderaney ke xawenî hejmarêkî dyarîkirawî jêrfolder û faylin.\r\n\tchildfilecount:<count>\tGerran lew folderaney xawenî hejmarêkî dyarîkirawî faylin.\r\n\tchildfoldercount:<n>\tGerran lew folderaney xawenî hejmarêkî dyarîkirawî jêrfolderin.\r\n\tcomment:<text>\tGerran le medya bo komêntî pêwendîdar.\r\n\tcontent:<text>\tGaerran le nawerokî fayl bo têkistêkî dyarîkiraw.\r\n\tcount:<max>\tHejmarî encamî lêgerrîn sinûrdar bê.\r\n\tdateaccessed:<date>\tGerran lew fayl û folderaney ´dwayîn mêjûy bekarhênraw`î dyarîkirawyan heye.\r\n\tdatecreated:<date>\tGerran lew fayl û folderaney ´mêjûy çêbûn`î dyarîkirawyan heye.\r\n\tdatemodified:<date>\tGerran lew fayl û folderaney ´mêjûy deskarî`î dyarîkirawyan heye.\r\n\tdaterun:<date>\tGerran lew fayl û folderaney ´mêjûy ajotin`î dyarîkirawyan heye.\r\n\tda:<date>\tGerran lew fayl û folderaney ´dwayîn mêjûy bekarhênraw`î dyarîkirawyan heye.\r\n\tdadupe:\tDozînewey ew fayl û folderaney ´mêjûy bekarhênraw`î yeksanyan heye.\r\n\tdc:<date>\tGerran lew fayl û folderaney ´mêjûy çêbûn`î dyarîkirawyan heye.\r\n\tdcdupe:\tDozînewey ew fayl û folderaney ´mêjûy çêbûn`î yeksanyan heye.\r\n\tdimensions:<w>X<h>\tDozînewey wêne be panayî û berzayî dyarîkira (pxb).\r\n\tdm:<date>\tGerran lew fayl û folderaney ´dwayîn deskarî`î dyarîkirawyan heye.\r\n\tdmdupe:\tDozînewey fayl û folderî xawen heman ´mêjûy deskarî`.\r\n\tdr:<date>\tGerran lew fayl û folderaney ´mêjûy ajotin`î dyarîkirawyan heye.\r\n\tdupe:\tGerran le faylî dûbare (nawî yeksan).\r\n\tempty:\tGerran le folderî betall.\r\n\tendwith:<text>\tNawî faylan (be paşnawîşewe) ke bew <têkist>e kotayî dêt.\r\n\text:<ext1;ext2;...>\tGerran le fayl be paşnawî dyarîkiraw, le lîsteyekî bem şêweye: <ext1;ext2;ext3...>.\r\n\tfilelist:<fn1|fn2|...>\tGerran le lîsteyek le nawî faylan bem şêweye:<fn1|fn2|fn3...> (|).\r\n\tfilelistfilename:<name>\tGerran le fayl û folderî girêdiraw be nawî fayllîst.\r\n\tfrn:<frn>\tGerran lew fayl û folderaney jimare rêfêrênsêkî dyarîkirawyan heye.\r\n\tfsi:<index>\tGerran le fayl û folder,´in the specified zero based internal file system index`.\r\n\theight:<height>\tDozînewey wêney xawen berziyekî dyarîkiraw be pîksêl.\r\n\tinfolder:<path>\tGerran le fayl û folder le rêçkeyekî dyarîkiraw, jêrfolderî legell nebê.\r\n\tlen:<length>\tGerran le fayl û folderî xawen dirêjayî dyarîkiraw.\r\n\tnamepartdupe:\tGerran lew fayl û folderaney parçeyek le nawekanyan yeksane.\r\n\torientation:<type>\tGerran le wêne be pêy araste, asoyî yan estûnî (dîmen yan portre).\r\n\tparent:<path>\tGerran le fayl û folder le rêçkeyekî dyarîkiraw, cige le jêrfolder.\r\n\tparents:<count>\tGerran le fayl û folder be hejmarêkî dyarîkiraw le folderî bantir.\r\n\trc:<date>\tGerran lew fayl û folderaney bem zûyane deskarî kirawin.\r\n\trecentchange:<date>\tGerran lew fayl û folderaney bem zûyane deskarî kirawin\r\n\troot:\tGerran le fayl û folder ke folderî bantir yan niye .\r\n\truncount:<count>\tGerran lew fayl û folderaney ke be dyarîkirawî çend car karyan pêkirawe.\r\n\tsize:<size>\tGerran le faylî xawen qebareyekî dyarîkiraw be pêwaney bytes.\r\n\tsizedupe:\tGerran le faylî xawen endazey yeksan (sayzî dûbare).\r\n\tstartwith:<text>\tGerran le fayl ke nawî bem <têkist>e destpêdeka.\r\n\ttype:<type>\tGerran le corêkî dyarîkirawî fayl û folder.\r\n\tutf16content:<text>\tGerran le nawerokî faylî corî´utf16`bo <têkist>.\r\n\tutf16becontent:<text>\tGerran le nawerokî faylî corî´utf16 Big Endian`bo <têkist>.\r\n\tutf8content:<text>\tGerran le nawerokî faylî corî´utf8`bo <têkist>\r\n\twidth:<width>\tDozînewey wêney xawen panayekî dyarîkiraw be pîksêl.\r\n\r\n  Sîntaksî karkird:\r\n\tfunction:value\tYeksane be .\r\n\tfunction:<=value\tKemtir yaxud yeksane be.\r\n\tfunction:<value\tKemtire le.\r\n\tfunction:=value\tYeksane be.\r\n\tfunction:>value\tMezintire le.\r\n\tfunction:>=value\tMezintire le yaxud yeksane be .\r\n\tfunction:start..end\tLe mewday nêwan despêk û kotayiyekey daye .\r\n\tfunction:start-end\tLe mewday nêwan despêk heta kotayiyekey daye.\r\n\r\n  Sîntaxî Qebare:\r\n\tSize[kb|mb|gb]\r\n\r\n  Qebaregelî negorr (sabît):\r\n\tempty\tBetall\r\n\ttiny\t0 KB < qebare <= 10 KB\r\n\tsmall\t10 KB < qebare <= 100 KB\r\n\tmedium\t100 KB < qebare <= 1 MB\r\n\tlarge\t1 MB < qebare <= 16 MB\r\n\thuge\t16 MB < qebare <= 128 MB\r\n\tgigantic\tqebare > 128 MB\r\n\tunknown\tNadiyar\r\n\r\n  Sîntaksî Rêkewt (date syntax):\r\n\tyear\tsall\r\n\tmonth/year or year/month\tmang/sall yan sall/mang be gwêrey nawçe\r\n\troj/mang/sall, mang/roj/sall yan sall/mang/roj be gwêrey nawçe\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMM[DD[Thh[mm[ss[.sss]]]]]\r\n\r\n  Rêkewtî negorr (Date Constants):\r\n\ttoday\tEmrro\r\n\tyesterday\tDiwênê\r\n\ttomorrow\tSibey (Beyanî)\r\n\t<last|past|prev|current|this|coming|next><year|month|week>\r\n\t<last|past|prev|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tunknown\tNadiyar\r\n\r\n  Taybetmendiye negorrekan:\r\n\tA\tArchive\tArşîv\r\n\tC\tCompressed\tPestawte\r\n\tD\tDirectory\tPêrrist\r\n\tE\tEncrypted\tBeremizkiraw\r\n\tH\tHidden\tŞarawe\r\n\tI\tNot content indexed\tNawerokî îndêks nekraw\r\n\tL\tReparse point\tXallî berewajî\r\n\tN\tNormal\tAsayî\r\n\tO\tOffline\tNe leser xet\r\n\tP\tSparse file\tFaylî perakende\r\n\tR\tRead only\tTenya bo xwêndinewe\r\n\tS\tSystem\tSîstem\r\n\tTemporary\tKatî\r\n\tV\tDevice\tYeke (Sazî)
+Bijardegelî hêllî ferman - Hemû Şitêk
+\r\nEverything.exe [Nawî fayl] [-bijardekan]\r\n\r\nfilename\tFaylîsteyêkî dyarîkiraw bikerewe.\r\n-?\tEw yarmetîye nîşan bide.\r\n-admin\tWek berrêweber "Hemû Şitêk" bajwê.\r\n-admin-server-share-links\tBesterekanî \\\\Server\\C$ dekar bike bo pêwendiyekanî ETP.\r\n-app-data\tData le AppData paşekewt bike.\r\n-bookmark <naw>\tNîşanok(dilxwaz)êk bikerewe.\r\n-case\tHestyar be doxî şîft çalak bike.\r\n-choose-language\tLaperrey paketî zimanekan nîşan bide.\r\n-choose-volumes\tQebarekan xobexo (beşêwey xudkar) pêrrist nekrên.\r\n-close\tPencerey henûkeyî gerran bibeste.\r\n-config <nawî fayl>\tNawî fayle bo ini-fayl.\r\n-connect <user:pass@host:port>\tBe ETP-sêrverêk girê bide.\r\n-console\tKonsulî helledoz nîşan bide.\r\n-copyto <filename1> <...>\tNawbigorr (renamer)î çendîn-fayl be nawanî dyarîkirawewe nîşan bide.\r\n-create-file-list <nawî fayl> <rêçke>\tFayllîsteyêk bo rêçke çêbike.\r\n-create-file-list-exclude-files <list>\tCokerfîlterekanî be ";" ciyakirawe mexere naw faylekan.\r\n-create-file-list-exclude-folders <list>\tCokerfîlterekanî be ";" ciyakirawe mexere naw folderan.\r\n-create-file-list-include-only-files <list>\tTenya Cokerfîlterekani be ";" ciyakirawe bo faylan leberçaw bigîrên.\r\n-create-usn-journal <qebare> <max-size-bytes> <allocation-delta-bytes>\r\n-db <filename>\tNawî faylî databas.\r\n-debug\tKonsulî helledoz nîşan bide.\r\n-debug-log\tZaniyarîyekanî helleçinînekan bixere naw dîsk\r\n-delete-usn-journal <qebare>\tYek USN-jurnal bisrrewe.\r\n-details\tEncamekan le dîmenêk be wirderîşallewe nîşan bide.\r\n-diacritics\tHestyar be tîpe çukledarekan çalak bike.\r\n-disable-run-as-admin\t"wek berrêweber bîmeşêne"y naçalak bike.\r\n-disable-update-notification\tPeyamî ´berojkirdinewe` katî werêxistinî program naçalak bike.\r\n-drive-links\tBestergelî C: dekar bike bo girêdan be ETP.\r\n-edit <filename>\tLîstefaylêk le êdîtorî fayllîstan bikerewe.\r\n-enable-run-as-admin\t"wek berrêweber bîmeşêne"y çalak bike.\r\n-enable-update-notification\tPeyamî ´berojkirdinewe` katî werêxistinî program çalak bike.\r\n-exit\tDerbikewe le "Hemû Şitêk".\r\n-first-instance\tTenya katêk bajwê ke eme yekem nimûney "Hemû Şitêk" bê.\r\n-filelist <filename>\tFayllîsteyêk bikerewe.\r\n-filename <filename>\tLe fayl yan folderêk bigerrê lerêy nawekeyewe.\r\n-filter <naw>\tFîlterêkî gerran hellbijêre.\r\n-focus-bottom-result\tFokus bixere ser xwarûy encam.\r\n-focus-last-run-result\tFokus bixere ser encamî dwayîn ajotin.\r\n-focus-most-run-result\tFokus bixere ser encamî ´here zor ajotraw`.\r\n-focus-results\tFokus bixere ser encamî lîstey encamekan.\r\n-focus-top-result\tFokus bixere ser serûy encam.\r\n-ftp-links\tBestergelî ftp://host/C: dekar bike bo pêwendiyekanî ETP.\r\n-fullscreen\tPencerey gerran wa nîşan bide ke tewawî ekran dabigrê.\r\n-h\tEm yarmetî ye nîşan bide.\r\n-help\tEm yarmetî ye nîşan bide.\r\n-home\tGerranî mallewe (rupelî serekî) bikerewe.\r\n-install <location>\t"Hemû Şitêk" le şwênêkî nwê damezrêne.\r\n-install-client-service\t"Hemû Şitêk"-client wek raje (sêrwîs) damezrêne.\r\n-install-config <filename>\tFaylî corî íni` dyarîkiraw damezrêne.\r\n-install-desktop-shortcut\tQedbirrî ser mase damezrêne.\r\n-install-efu-association\tKomellefaylî EFU damezrêne.\r\n-install-folder-context-menu\tPêrristî folderekan damezrêne.\r\n-install-quick-launch-shortcut\tQedbirrî werrêxistinî xêra damezrêne.\r\n-install-run-on-system-startup\t"Hemû Şitêk" werrêbikewê katî startî sîstem.\r\n-install-service\tRajekarî "Hemû Şitêk" (Hemû Şitêk-sêrwîs) dabimezrê û werêbikewê.\r\n-install-start-menu-shortcuts\tQedbirrekanî "Hemû Şitêk" le start-mênu damezrêne.\r\n-install-url-protocol\tURL Protokol damezrêne.\r\n-instance <name>\tNawî nimûne bo "Hemû Şitêk".\r\n-l\tDatabasî lokal pirr kewe.\r\n-language <langID>\t(ID)î dyarîkiraw bo zimaneke dabinê.\r\n-load-delay <milliseconds>\tWedirengî kewtinî pirrbûnewey databas be yekhezaromî çirke.\r\n-local\tDatabasî xocêyî bar ke.\r\n-matchpath\tHestyar be rêçke çalak bike.\r\n-maximized\tPencerey gerran betewawetî gewre kerewe.\r\n-minimized\tPencerey gerran betewawetî biçûk kerewe.\r\n-moveto <filename1> <...>\tNawbigorr (renamer)î çendîn-fayl be nawanî dyarîkirawewe nîşan bide.\r\n-name-part <filename>\tGerran le beşêk le nawî fayl.\r\n-newwindow\tPencereyekî nwêy gerran çêbike.\r\n-noapp-data\tDatakan le şwênêkî programmeşên paşekewt bike.\r\n-nocase\tHestyar be doxî şîft naçalak bê.\r\n-nodb\tLe databasfaylî "Hemû Şitêk" paşekewtî meke, yan lewêrra hîç bar meke.\r\n-nodiacritics\tHestyar be tîpe çukledarekan naçalak bê.\r\n-nofullscreen\tPencerey gerran le doxî ´wek pencere` nîşan bide.\r\n-nomatchpath\tHestyar be rêçke naçalak bike.\r\n-nomaximized\tPencerey gerran le halletî ´here mezin`da berew çûketir dagerrênê.\r\n-nominimized\tPencerey gerran le halletî ´here biçûk`da berew mezintir hellgerrênê.\r\n-nonewwindow\tPencerey gerranî berdest nîşan bide, nek hî taze.\r\n-noontop\t´Hemîşe le serewe` naçalak bike.\r\n-noregex\tRegex naçalak bê.\r\n-noverbose\tTenya peyame helleçinekanî binerretî nîşan bide.\r\n-nowholeword\tPêkgirtinî ´wişe be kamillî`naçalak bê.\r\n-noww\tPêkgirtinî ´wişe be kamillî`naçalak bê.\r\n-ontop\t´Hemîşe le serewe` çalak bike.\r\n-p <path>\tLe rêçkeyêk bigerrê.\r\n-parent <path>\tLe fayl û folderî naw folderêkî dyarîkiraw bigerrê.\r\n-parentpath <path>\tLe folderêkî serûy rêçkeyêk bigerrê.\r\n-path <path>\tBo rêçkeyêk bigerrê.\r\n-quit\tLe "Hemû Şitêk" derbikewe.\r\n-read-only\tLe doxî ´bes bo xwêndinewe`faylan le databas dehênê.\r\n-regex\tRegex çalak bê.\r\n-reindex\tDatabas leserrawe rêkbixewe.\r\n-rename <filename1> <...>\tNawbigorr (renamer)î çendîn-fayl be nawanî dyarîkirawewe nîşan bide.\r\n-s <text>\tTêkistêk binûse bo gerran.\r\n-search <text>\tTêkistêk binûse bo gerran.\r\n-search-file-list <filename>\tLe faylêkî têkistî dyarîkiraw da bo lîsteyêk le nawî faylan bigerrê.\r\n-select <filename>\tFokus bixere ser encamî dyarîkiraw û hellîbijêre.\r\n-server-share-links\tBestergelî \\\\Server\\C: dekar bike bo pêwendiyekanî ETP.\r\n-service-pipe-name <name>\tBe nawî dyarîkirawewe wesill bin be rarewî sêrwîs.\r\n-sort <name>\tCorî rîzbendî bo nawî dyarîkiraw dyarî biken.\r\n-sort-ascending\tRîzkirdinî berew jûr.\r\n-sort-descending\tRîzkirdinî berew jêr.\r\n-start-client-service\tSêrwîsî mişterî "Hemû Şitêk" start bike.\r\n-start-service\tSêrwîsî "Hemû Şitêk" start bike.\r\n-startup\t"Hemû Şitêk" le piştewe bajwê.\r\n-stop-client-service\tSêrwîsî mişterî "Hemû Şitêk" rawestêne.\r\n-stop-service\tSêrwîsî "Hemû Şitêk" rawestêne.\r\n-svc\t"Hemû Şitêk" wek sêrwîs bimeşêne.\r\n-svc-pipe-name <name>\tNawî dyarîkiraw bo rarewî sêrverî xanexwê.\r\n-svc-security-descriptor <sd>\tTaybetmendî ewlekarî bo rarewî sêrverî xanexwê.\r\n-thumbnail-size <size>\tDyarî bike wênuçkekan çend pîksêl bin.\r\n-thumbnails\tEncamekan be wênuçke nîşan bide.\r\n-toggle-window\tPencerey gerranî pêşzemîne deşarêtewe yan pencerey gerran nîşan deda.\r\n-uninstall [path]\tProgramî "Hemû Şitêk" le rêçkey dyarîkiraw hellweşênewe.\r\n-uninstall-client-service\tSêrwîsî mişterî "Hemû Şitêk" hellweşênewe.\r\n-uninstall-desktop-shortcut\tQedbirrî ser mase hellweşênewe.\r\n-uninstall-efu-association\tKomellefaylî EFU hellweşênewe.\r\n-uninstall-folder-context-menu\tFolderî Pêrrist hellweşênewe.\r\n-uninstall-quick-launch-shortcut\tQedbirrî werrêxistinî xêra hellweşênewe.\r\n-uninstall-run-on-system-startup\tAwtostartî "Hemû Şitêk" pak kerewe.\r\n-uninstall-service\tRajekarî "Hemû Şitêk" hellweşênewe.\r\n-uninstall-start-menu-shortcuts\tQedbirrekanî "Hemû Şitêk" le startlîste hellweşênewe.\r\n-uninstall-url-protocol\tURL-Protokol hellweşênewe.\r\n-uninstall-user\tFayilgelî bekarhêner hellweşênewe.\r\n-update\tDatabas le dîsk paşekewt bike.\r\n-url <[es:]search>\tDestewajey gerran wekû ´ES: URL`êk dabinê.\r\n-verbose\tHemû peyame helleçinekan nîşan bide.\r\n-wholeword\tPêkgirtinî ´wişe be kamillî`çalak bike.\r\n-ww\tPêkgirtinî ´wişe be kamillî`çalak bike.\r\n
+&Gorrînî dugmeqedbirrî pencere:
+Qedbirrêkî nwê dagire bo allugorrkirdinî pencerey gerran.\nEger pencereyek wicûdî nebê yekî nwê dête arawe.\nDugmey "Backspace" dagire bo sirrînewe.
+&Fîlterekan
+Newarî fîlteran nîşan dedrê yan deşardirêtewe.
+&Rîzbendî bepêy
+Birîtîye le fermangelî rîzbendî lîstey encamekan.
+&Berew jûr
+&Berew jêr
+&Ew fermangele nîşan bide ke birîtîn le:
+Lew fermangele bigerrê ke em têkisteyan têdaye.
+&Fîlterekan
+Birîtîye le fermangelêk bo kar legell fîlter.
+&Le fîlteranî zyad bike...
+Gerranî henûkeyî le fîlterekanit zyad deka.
+&Fîlterekan rêkupêk bike...
+Berêweberî fîlteran dekrêtewe.
+Fîlterî nwê
+Fîlter deskarî bike
+&Naw:
+&Hestyar be doxî şîft
+&Deqawdeqî wişe
+&Rêçke
+&Hestyar be tîpî çukledar
+&Regex (destewajey asayî)
+&Gerran:
+&nwê...
+&Deskarî...
+&Bîsirrewe
+&Raygwêze bo jûr
+&Raygwêze bo jêr
+Fîlterekan rêkupêk bike
+&Hawirdey bike...
+&Henardey bike...
+Faylî fîlterekan bihêne
+Faylî fîlterekan binêre
+&Macro (Kelle ferman):
+&Dugmey qedbirr:
+Nawî em fîlter
+Hestyar yaxud nahestyar be doxî şîft
+Hestyar yaxud nahestyar be deqawdeqî wişe.
+Hestyar yaxud nahestyar be rêçke.
+Hestyar yaxud nahestyar be tîpî çukledar.
+REGEX çalak yaxud naçalak bike.
+Lem têkiste bigerrê katêk fîltereke çalake.
+Katêk le êdîtorî gerran destewajeyêk denûsî û bedway ewîşda nîşaney (:)êk, destewajeke cêy xoy deda be gerranî em fîltere.\nLe makroke <naw>î lê zyad bike ta hemû rûdanî naw bêne şwênî: Le lêgerrînî be paramêtrewe denêrdirête "macro cll".\nBetall = No macro.
+Dugme qedbirrêkî nwê dagire bo em fîltere.\nDugmey "Backspace" dagire bo sirrînewe.
+Lîstey fîlterekan.\nDugmey F2 dagire yaxud cutekilîk bike bo deskarî kirdinî fîlterêkî mewcûd.\nDugmey "Delete" dagire bo sirrînewey fîlterêkî mewcûd.
+Fîlterêki nwê çê bike.
+Fîlterî destnîşankiraw serrast bikewe
+Fîlterî destnîşankiraw bisrrewe.
+Fîlterî destnîşankiraw bo pileyek jûrtir ragwêze.
+Fîlterî destnîşankiraw bo pileyek jêrtir ragwêze.
+Fîlterekan le faylêkî corî (CSV) hawirde bike.
+Fîlterekan bo faylêkî corî (CSV) henarde bike.
+&Wekû pêşêy lêbikewe
+Fîltere standardekan bigerrênewe.
+Hemû Şitêk
+Deng
+Pestawte
+Belge
+Programmeşên
+Folder
+Wêne
+Vîdeo
+&fîlterit lebîr bê:
+Tenzîmatî fîlterit lebîr bê bo em nîşanoke. Tenzîmatî fîlter bo em nîşanoke çalak bê. Naçalak bê bo bekarhênanî tenzîmatî standard.
+Fîlter dyarî bike bo karpêkirdinî katêk em nîşanoke dekrêtewe.
+&Newarî dox
+Newarî dox nîşan bide yan bîşarewe.
+Lêgerrînî xoseraney kamill
+Tarîxçe
+&Bigerrê her ke deynûsî
+Eger le doxî çalak dabê, akamî gerranekan beroj debnewe her ke paramêtrekani gerran degorrên, denana, tenya le katî dagirtinî dugmey "Enter"î  cabey gerran beroj debinewe.
+&Nawî faylî databasî çend bekarhêner
+Nawî faylî databas dekar bike: "Everything.Computer.User.db".
+Tarîxçey gerranekan nîşan bide
+Tarîxçey hemû gerranekan nîşan bide
+&Birro bo
+Birîtîye le fermangelêk bo pêdaçûnewey tarîxçey gerranekan.
+&Paş
+Birro bo bijardey pêşû.
+&Pêş
+Birro bo bijardeyekî tir.
+Lîstey encamekan be endazey guncaw dabinê
+&Endazey guncawî estûn
+Tarîxçey gerranekan
+&Tarîxçey gerran çalak bike
+Çalak yan naçalak kirdinî tarîxçey gerran.
+&Tarîxçey gerran paşekewt bike bo
+Roj
+Tarîxçey çend rojêkî dyarîkiraw le gerranekan paşekewt bike ber le sirrîneweyan.
+&Êsta bîsirrewe
+Hemû tarîxçey gerran le dîsk û le hafize da bisrrewe.
+Berast dexwazî hemû tarîxçey gerranekan bisirrîyewe?\n\nEm kare paşgezbûnewey bo niye.
+&Bigerrêwe bo tenzîmatî binerretî
+Hemû tenzîmatî em laperreye bigerrênewe bo doxî standard.
+&Hemîşe pêşniyargelî gerran nîşan bide
+Katî nûsîn lîsteyek le pêşniyaran nîşan bide.\nEger gerran le katusatî nûsîn da naçalak bê, pêşniyarekan hemîşe nîşan dedrên.\nTo herweha, detwanî be gerranî kamillî xudkar,(Ctrl+Space) pêşniyarekan nîşan bidey.
+&Pestawte kirdini databas
+Databas daşêle katî paşekewt kirdinî le dîsk.\nPestawte kirdin çalak bike bo baştir kirdinî twanayî kamputerî xawen hardî temell le barkirdin û paşekewt kirdin.
+Pirsyarî henukeyî kansêl bike?
+Pêrristî nawerok
+Kiranewey Hemû Şitêk-sêrwîs meyser nebû: %d
+Çêkirdinî Hemû Şitêk-sêrwîs meyser nebû: %d
+Kiranewey gerrênendey sêrwîs kontroll meyser nebû: %d
+Startî Hemû Şitêk-sêrwîs meyser nebû: %d
+Stopkirdinî Hemû Şitêk-sêrwîs meyser nebû: %d
+Sirrînewey Hemû Şitêk-sêrwîs meyser nebû: %d
+Leciyatî &hêllî larî berewpêş (/) hêllî larî berewpaş (\\) dabinê
+hêllî larî berewpêş (/) xirane cêgay hêllî larî berewpaş (\\).
+&Hemû Şitêk-Sêrwîs
+"Hemû Şitêk"-sêrwîsî dabezêne yan laybere.\nHemû Şitêk-sêrwîs pêwîste bo îndêkskirdinî qebaregelî NTFS bo xawen kontoyekî standard.\nÇalak kirdinî sêrwîs rêga be hemû xawen kontokanî mehellî deda ke gişt faylî naw qebaregelî NTFS îndêks biken.
+&Derwazey Sêrwîs:
+Derwazey rayellî sêrwîs dyarî bike bo pêwendiyekanî xanexwê lokaliyekan.
+Tenzîmatî %s pêrristî babet
+Bîkewe (Folderekan)
+Bîkewe (Faylekan)
+&Pêrristî xêray babetekan:
+&Bigerrêwe bo tenzîmatî binerretî
+Hemû tenzîmatî em rûpele begerrênewe bo doxî standard.
+&Em babete nîşan bide
+Em babete le pêrristî zemîne nîşan bide.
+Em babete nîşan bide katê &dugmey "Shift" le xwarê ye
+Em babete le pêrristî zemîne nîşan bide katê dugmey "Shift"it dagirtwe xwarê.
+&Em babete nîşan mede
+Em babete le pêrristî zemîne nîşan mede.
+&Ferman:
+Fermanî em pêrristey tiştekan.\n$exec(application parameters) programeke bem paramêtrane werrêbixe.\n$openpath(filename) Ew foldere bikewe ke faylî bem nawey têdaye û fayleke destnîşan bike.\n$parent(filename) Folderî serûy  fayl yan folderî dyarîkiraw berhem dênê.\n$pathpart(filename) Folderî serûy  fayl yan folderî dyarîkiraw berhem dênê.\n$namepart(filename) beşêk le nawî fayl yan folderî dyarîkiraw berhem dênê.\n%1 = Nawî faylî destnîşankiraw.\n$$ = $\n$( = (\n$) = )
+Encamekan
+&Bigerrêwe bo tenzîmatî binerretî
+Hemû tenzîmatî em laperreye begerrênewe bo doxî standard.
+Tenzîmat û datakan le %APPDATA%\\Everything paşekewt bike
+Tenzîmat û datakan le %APPDATA%\\Everything paşekewt bike.\nNaçalak bê bo paşekewt kirdinî tenzîmat û data le heman şwên ke "Everything.exe"î lêye
+Pêrrist 
+Pêrristêk bo serê...
+%s encam
+%s encam
+%s bo %s le %s encaman
+< Pêşû
+Yekî tir >
+&Be rabitekanî girê bide:
+Gwê radêre bo pêwendîgelî taze le lîstey dyarîkirawî be wêrgul ciyakirawe.\nBetall = Gwê bo hemû pêwendiyek radêre.
+$s?{$s - }$t
+&Hellbijêre...
+&Rûpelan bêne le:
+Folderêk amade bike bo barkirdinî faylekanî HTTP.\nPêwîst naka em faylane le databas dabin.\nBetall = Faylan le sêrverî HTTPy naw jêrfolder, le şwênî standardî aplîkaşunî data raje deka.
+&Helldewe...
+Helldewe bo folderî binerretî HTTP sêrver.
+&Rûpelî standard:
+Rûpelî standard dabinê.\nBetall = Lîstey qebare nîşan bide.
+&Hellbijêre...
+Rûpelî standard hellbijêre.
+&Endazey here mezin:
+&Bigerrêwe bo tenzîmatî binerretî
+Hemû tenzîmatî em rûpele bigerrênewe bo doxî standard.
+Folderî binerretî HTTP sêrver destnîşan bike
+Rûpelî standard destnîşan bike
+&Be rabitekanî girê bide:
+Gwê radêre bo pêwendîgelî taze le lîstey dyarîkirawî be wêrgul ciyakirawe.\nBetall = Gwê bo hemû pêwendiyek radêre.
+&Endazey here mezin:
+&Hellbijêre...
+&Bigerrêwe bo tenzîmatî binerretî
+Hemû tenzîmatî em rûpele bigerrênewe bo doxî standard.
+ETP-sêrver nakrêtewe: %s 
+HTTP-sêrver nakrêtewe: %s 
+Pêwendî be ETP-sêrver çênabê: %s 
+Pêwendî be ETP-sêrver piçrrawe: %s 
+IP yan nawî xanexwêy ETP-sêrver
+Jimare derwazey ETP-sêrver
+Nawî bekarhênerî ETP.\nBetall = bênawnîşan
+Şifrey ETP.
+&Corî pêwendî:
+Formatî rêçke hellbijêre.
+C:
+\\\\Server\\C
+\\\\Server\\C$
+ftp://host/C:
+Bîstin çetî têkewit %d
+pêwendî çetî têkewit %d
+Girêdan piçrra %d
+Hîç zanyariyek le adrês wernegîra %d
+Sêrver dergay pêwendî best
+socket têk çû %d
+"WSAStartup" têk çû %d
+"WSAStartup" saport nakirê %d %d
+Hawirdin nekra %d
+Henardin nekra %d
+Pêwendîyek nekra berqerar bê.
+Nawî bekarhêner yaxud şifre nabecêye.
+Nawî faylî lîstefayl
+Paşupêş kirdinî estûnî fayllîste
+&Be formatî CSV kopî bike
+Rîzbendî henûkeyî hellweşênewe?
+Xwêndinewey zanyarî zêdey henûkeyî hellweşênewe?
+&Le jûr
+Birîtîye le fermangelêk bo hêştinewey em pencereye le ban pencerekanî dîke.
+&Hergîz
+Wa deka pencery dîke beser em pemcereye da bikşên.
+&Hemîşe
+Bo hemîşe em pencereye le ban pencerey tir dehêllêtewe.
+&Le katî gerran da
+Le katî gerran da em pencereye le ban ewanîtir dehêllêtewe.
+Fayllîste: %s nakrêtewe
+%s Nedozrayewe.
+%s Fayillîsteyekî guncaw niye.
+&Îndêksit lebîr bê:
+Îndêksî em nîşanoket le bîr bê. Çalak bê bo dyarîkirdinî îndêksî em nîşanoke. Naçalak bê bo ewey îndêks wek xoy bimênêtewe.
+&Databasî lokal
+Databasî lokal pirr bikewe katêk em nîşanoke dekeyewe.
+&Fayillîste:
+Fayllîstey dyarîkiraw bikrêtewe katî kirdinewey em nîşanoke.
+Helldanewe...
+Fayllîsteyek hellbijêre.
+&ETP Sêrver:
+Be ETP-sêrverêkî dyarîkiraw girê bide katêk em nîşanoke dekeyewe.\nusername:password@host:port
+Corî pêwendî:
+Formatî rêçke hellbijêre.
+&Destnîşankirawekan le pêrristî gerranekan bisrrewe
+Encamî bijardekan bisrrewe û fokus bike katêk pêwanî gerran degorrdirê
+&ETP/FTP sêrver çalak bike
+Rêga bide be karberanî dûr ke behoy "ETP/FTP client", destyan be fayl û folderî to rrabiga.
+&HTTP sêrver çalak bike
+Rêga bide be karberanî dûr ke behoy wêbgerrêk, destyan be fayl û folderî to rrabiga.
+&Dugmey qedbirr ke êstake karî pêdekrê:
+Lîsteyek le fermangelî amade, ke bo dugmey qedbirr terxan kirawe.\nEger dugmey qedbirrêkî nwê zyad bikey hemû qedbirrekanî mewcûdî xawen heman dawênew pakdebnewe.
+Nekra wek berrêweber bimeşêndirê
+Hemû Şitêk-sêrwîs beroj nakrêtewe: %d
+Jimardinî destewlecê
+Bem dwayîyane gorrdiraw
+Paşupêş kirdinî estûnî hejmarî ajotin
+Paşupêş kirdinî estûnî ´bem dwayîyane gorrdiraw`
+Pirsiyar...
+&Dwayîn gorrankariyekan le USN-jurnal bar ke
+Hemû fayl û folderekan le USN change jurnalî naw databasî dwayin gorranekan bar bike.\nÇalak kirdin lewaneye twanayî wekarkewtinî "Hemû Şitêk" dabezênê.\nÎndêksî dwayîn gorranekan pêwîste çalak bê.
+bytes
+Tarîxçe
+&Tarîxçe çalak bike
+Tarîce çalak yan naçalak bike.\nTarîxçeajotin leyadî debê çend caran encamekan kirawnetewe.\nEger dugmey "Enter" le pencerey gerran dabigîre, fokus dekewête ser ew encame ke zyatirîn car kirawetewe.
+&Tarîxçey ajotin ragire bo
+rojan
+Tarîxçey ajotin ragire bo çend rojêkî diyarîkiraw berlewey bisrrênewe.
+&Êsta bîsirrewe
+Hemû tarîxçey ajotinêk le dîsk û le hafize pak kerewe.
+Dillniyay dexwazî gişt dîrokî ajotin pak keyewe?\n\nEm kirdeye paşgezbûnewey bo niye.
+Hejmarî ajotin dyarî bike
+Hejmarî ajotin:
+Çend caran em babete ajotrawe bînûse.\n0î dabinê bo sirrînewey hejmarî ajotin.
+Hejmarî ajotin dyarî bike...
+Hejmarî ajotin bo babetî destnîşankiraw dabinê.
+Paşûpêş kirdinî estûnî mêjûy destpêrageyiştin
+Mall
+ Dwayîn nirx dekar bike
+ Çalake
+ Naçalake
+&Hestyar be doxî şîft:
+Hestyar debê be doxî şîft,(gewre û biçûkî tîp) katêk pencereyekî nwê dekrêtewe.
+&Hestyar be tewawetî wişe:
+Tewawetî wişe be kamillî leber çaw degrê katêk pencereyekî nwê dekrêtewe.
+&Hestyar be rêçke:
+Rîçke pêk degre katêk pencereyekî nwê dekrêtewe.
+&Hestyar be çukle (diacritics):
+Hestyar debê be tîpe çukledarekan katêk pencereyekî nwê dekrêtewe.
+&Hestyar be regex:
+Hestyar debê be regex (destewajey asayî) katêk pencereyekî nwê dekrêtewe.
+&Bigerrê:
+Gerranêkî guncaw.
+Em tenzîme dabinê katêk pencereyekî nwê dekrêtewe.
+&Fîlter:
+Em fîltere dabinê katêk pencereyekî nwê dekrêtewe.
+&Rîzbendî:
+Em rîzbendiye dabinê katêk pencereyekî nwê dekrêtewe.\nTenya rîzbendî xêra dekar dekrên bo halletî dwayîn nirx.
+&Îndêks:
+Ew îndêksey dekar dekrê dyarî bike katêk pencereyekî nwê dekrêtewe.
+&Fayllîste:
+Ew fayllîstey dekar dekrê dyarî bikekatêk pencereyekî nwê dekrêtewe.
+&Helldewe...
+Bo fayllîsteyêk bigerrê.
+&ETP sêrver:
+Pêwendî be ETP sêrverêk bikrê katêk pencereyekî nwê dekrêtewe.\nusername:password@host:port
+&Corî pêwendî:
+Corî pêwendî dyarî bike.
+ Sifarîşt
+ Databasî xocêyî
+ Lîstey fayl
+ ETP sêrver
+&Bigerrêwe bo tenzîmatî binerretî
+Gişt tenzîmatî em rûpele bigerrênewe doxî binerretî.
+&Mall
+Bigerrêwe bo mall (rûpelî serekî).
+Le katî dekar kirdinî cokerekan nawî fayl be kamillî pêk bigrîn
+Eger naçalak bê, lewaneye cokerekan legell her şwênêkî nawî fayl cût bênewe. Bo derbaz bûn leme "wholefilename:"  yan "nowholefilename:" dekar bike.
+Mêjûy ajotin
+Gorrînî estûnî mêjûy ajotin.
+&Wekû berêweber bîmeşêne
+Lêt eyan bê ke Hemû Şitêk wekû berrêweber demeşê.\n"Hemû Şitêk" sêrwîs pêwîst naka katêk wek berrêweber demeşê.\nHoşdarî: katêk çalak bê, bernamekanîş le "Hemû Şitêk" wek berrêweber demeşên.\nWerêxistinewey dûbare pêwîst deka.
+Arastey ÇBR/RBÇ bigorre
+Arastey têkist le Hemû Şitêk bigorre.
+Destpêrageyiştin ret kirayewe: Hemû Şitêk sêrwîs dabezêne yan wek berrêweber bîmeşêne taku em qebareye îndêks bikey.
+"Hemû Şitêk" gewahî berrêweberayetî gereke taku NTFS qebarekan îndêks bika. Wek berrêweber bîmeşêne yan Hemû Şitêk sêrwîs dabezêne bo îndêks kirdinî qebaregely NTFS.
+Bijardeyek hellbijêre:
+Wek &berrêweber bîmeşêne
+"Hemû Şitêk" &sêrwîs
+&NTFS qebarekan îndêks meke
+&Wirderîşall
+Zanyarî derbarey her babetêk le pencere derdekewê.
+&Wênuçkey mamnawendî
+Babetekan be wênuçkey mamnawendî nîşan deda.
+&Wênuçkey mezin
+Babetekan be wênuçkey mezin nîşan deda.
+&Wênuçkey zêde mezin
+Babetekan be wênuçkey zêde mezin nîşan deda.
+&Pêşengayetî wênuçkegel bar ke:
+Pêşengayetî babet bo barkirdinî wênuçkan.
+Dirêjkirdinewey lay çep
+Dirêjkirdinewey lay rast
+Fokus le ser dirêjkirawey çep
+Fokus le ser dirêjkirawey rast
+Germ
+Gerim (Zeq kirawe)
+Gerim hellbijêrdra
+Gerim hellbijêrdra (Zeq kirawe)
+&Bîsirrewe
+NTFS qebarey neleserxet le lîste bawêje derewe.
+TB
+PB
+&Pêşengayetî operator:
+Beriztir yan lepêştirbûn: A B | C D = A (B | C) D\nBeriztir û lepêştirbûn: A B | C D = (A B) | (C D)
+OR > AND
+AND > OR
+Wênuçkey mawsleser
+Wênuçkey mawsleser (zeqkirawe)
+Taqe kilîk &bîkerewe:
+Babetêk be taqe kilîk yan cutkilîk bikerewe.
+Tenzîmatî sîstem dekar bike
+Taqe kilîk
+Cute kilîk
+&Jêrî aykontaytil xetkêşan:
+Dyarî bike key jêrî aykontaytil xet dekêşî. Taqekilîk bîkewe pêwîste çalak kirabê.
+Tenzîmatî sîstem dekar bike
+Hemîşe
+Hergîz
+Şinawer
+&Rîz bekamillî hellbijêre
+Sinûrekani babetî bijarde hemû rîz degrêtewe.
+Îndêkskirdinî %s...
+Dillniyay dexwazî bo hemîşe, em fayle bisirrîyewe?\n\n%s
+Helle %d: nakrê bo hemîşe pak bikrêtewe:\n%s\n\nDîsan hewill bide?
+ReFS
+&Bîsirrewe
+Qebarey ReFS lexetbederî destnîşankiraw le lîste pak kerewe.
+&Qebaregelî ReFSî lokal:
+Qebareyêk dyarî bike bo deskarî le nirxekanî.
+&Birîtî bê tenya le:
+Lîsteyêk le folderî be xall-wêrgul ciyakirawey em qebareye daxill bikrên.\nBetall = Gişt folderekan bigrêtewe.
+Tenzîmatî qebarey ReFSî xocêyî destnîşankiraw
+Tenzîmat î %s
+Xobexo &qebare nwê û ´ewaney dekrê labirdirên` wexo bigrê
+Hemû Şitêk serlenwê databas rêkdexatewe becorêk qebare nwêye seyyarekeş bigrête xo.
+Xobexo, qebare nwê û &cêgîrekanîş wexo bigrê
+Hemû Şitêk serlenwê databas rêkdexatewe boewey qebare nwêye cêgîrekeş bigrête xo.
+&USN Jurnal çalak bike
+Jurnalî "Update Sequence Number (USN)" lem qebareye çalak yaxud naçalak bike.
+&Endazey here mezin:
+Endazey here mezinî jornalî gorran be kîlobayts.
+Dabeşkirdinî &delta:
+Endazey hafizeterxankirdin ke dexrête ser kotayî jurnalî gorran û le despêkekey ladebrê, be kîlobayt.
+&Bixere naw databas
+Em qebareye bixere naw databasî Hemû Şitêk.
+&Çawedêrî gorranekan bike
+Çawedêrî gorranekanî nawî fayl lem qebareye bike.
+Çûne jûrewe ret kirayewe: Hemû Şitêk-sêrwîs damezrêne yaxud wek berrêweber bîmeşêne bo pêrrist kirdinî em qebareye.
+&USN jurnal bixere naw dwayîn gorranekan
+Dwayîn gorranekan sercem fayl û folderekani USN jurnalî ser em qebareye bigrêtewe.\nÇalak kirdin renge twanayî werêxistinî "Hemû Şitêk" kem katewe.\n"Îndêks kirdin î dwayîn gorranekan" debê çalak bikrê.
+&Dîmenî berê
+Pencerey pêşbînîn (PREVIEW) nîşan deda yaxud deyşarêtewe.
+Pêşbînîn
+&Endaze le newarî dox nîşan bide
+Endazey sercem faylî hellbijêrdraw le newarî dox nîşan bide.\n"Îndêks kirdinî endaze" debê çalak kirabê.\nÇalak kirdin renge twanayî Hemû Şitêk kem bikatewe.
+Zortirîn hejmarî ajotin zeq bikewe
+Encamî dwayîn ajotin zeq bikewe
+Rîzbendî bepêy naw.
+Rîzbendî bepêy rêçke.
+Rîzbendî bepêy qebare.
+Rîzbendî bepêy paşnaw.
+Rîzbendî bepêy cor.
+Rîzbendî bepêy mêjûy deskarî.
+Rîzbendî bepêy mêjûy çêbûn.
+Rîzbendî bepêy taybetmendî.
+Rîzbendî bepêy nawî faylî perwendekan.
+Rîzbendî bepêy hejmarî ajotin.
+Rîzbendî bepêy dwayîn deskarî.
+Rîzbendî bepêy mêjûy despêrageyiştin.
+Rîzbendî bepêy mêjûy ajotin.
+Rîzbendî bepêy berew jûr hellkişan.
+Rîzbendî bepêy berew jêr dakişan.
+&Pêrristî prosey berrojkirdinewe
+Dway geyiştinî peyamî berojkirdinewe Folder, jêrfolder û faylekan sikan bikewe.\nPeyamî dayrektorî berojkirdinewe katê rûdeda ke gorrankariyekî zor rûyan dabê.\nÇalak kirdin, renge karkirdî îndêks kirdinî folder kem katewe.
+&Çawedêrî gorranekan bike
+Fayllîste serlenwê dagirewe eger deskarî kirabê.
+Tenzîmat î %s
+Tenzîmatî fayillîstey destnîşankiraw
+Tarîxçey gerran rêkupêk bike
+Gerran:
+Lîste behoy gerran bipallêwe.
+Lîsteyêk le sercem gerranekanî pêşû.
+&Bîkerewe
+Bijardey berdest bikerewe.
+&Bîsirrewe
+Bijardey berdest bisrrewe.
+&Giştî bisrrewe
+Gişt gerranekan bisrrewe.
+&Hawirdey bike...
+Gerranekan le faylêkî corî CSV bihêne. Gerranekanî mewcûd beroj debinewe.
+&Henardey bike...
+Hemû gerranekan bo faylêkî corî CSV binêre
+Bigerê
+Hejmarî gerran
+Mêjûy dwayîn gerran
+Tarîxçey gerran hawirde bike
+Tarîxçey gerran henarde bike
+&Sercem tarîxçey gerran nîşan bide
+Operatorî tarîxçey gerran dekatewe.
+&Qebarey fayl îndêks bike
+Zanyarî sebaret be endazey faylekan, be peroşewe, le îndêx zexîre bike. %d bytes hafizey zyadî pêwîste bo her faylêk.
+&Qebarey folder îndêks bike
+Zanyarî sebaret be qebarey folderekan, be peroşewe, le îndêx zexîre bike. Renge, le twanayî Hemû Şitêk kem bikatewe. %d bytes hafizey zyadî pêwîste bo her folderêk.
+&Mêjûy çêbûn îndêks bike
+Zanyarî sebaret be mêjûy çêbûnî fayl û folderekan, be peroşewe, le îndêx zexîre bike. %d bytes hafizey zyadî pêwîste bo her fayl û folderêk.
+&Mêjûy deskarî îndêks bike
+Zanyarî sebaret be mêjûy deskarî fayl û folderekan, be peroşewe, le îndêx zexîre bike. %d bytes hafizey zyadî pêwîste bo her fayl û folderêk.
+&Mêjûy bekarhênan îndêks bike
+Zanyarî sebaret be mêjûy bekarhênanî fayl û folderekan, be peroşewe, le îndêx zexîre bike. %d bytes hafizey zyadî pêwîste bo her fayl û folderêk.
+&Taybetmendiyekan îndêks bike
+Zanyarî sebaret be taybetmendiyekanî fayl û folderekan, be peroşewe, le îndêx zexîre bike. %d bytes hafizey zyadî pêwîste bo her fayl û folderêk.
+&Rîzbendî xêra bepêy qebare
+Rêga be ´rîzbendî destbecê bepêy qebare` deda. %d bytes hafizey zyadî pêwîste bo her fayl û folderêk.\nTwanayî gerranî Hemû Şitêk le katî ´rîzbendî bepêy qebare` kem deka.
+Rîzbendî xêra bepêy mêjûy çêbûn
+Rêga be ´rîzbendî destbecê bepêy mêjûy çêbûn` deda. %d bytes hafizey zyadî pêwîste bo her fayl û folderêk.\nTwanayî gerranî Hemû Şitêk le katî ´rîzbendî bepêy mêjûy çêbûn` kem deka.
+&Rîzbendî xêra bepêy mêjûy deskarî
+Rêga be ´rîzbendî destbecê bepêy mêjûy deskarî` deda. %d bytes hafizey zyadî pêwîste bo her fayl û folderêk.\nTwanayî gerranî Hemû Şitêk le katî ´rîzbendî bepêy mêjûy deskarî` kem deka.
+&Rîzbendî xêra bepêy mêjûy bekarhênan
+Rêga be ´rîzbendî destbecê bepêy mêjûy bekarhênan` deda. %d bytes hafizey zyadî pêwîste bo her fayl û folderêk.\nTwanayî gerranî Hemû Şitêk le katî ´rîzbendî bepêy mêjûy bekarhênan` kem deka.
+&Rîzbendî xêra bepêy taybetmendiyekan
+Rêga be ´rîzbendî destbecê bepêy taybetmendiyekan` deda. %d bytes hafizey zyadî pêwîste bo her fayl û folderêk.\nTwanayî gerranî Hemû Şitêk le katî ´rîzbendî bepêy taybetmendiyekan` kem deka.
+&Rîzbendî xêra bepêy rêçke
+Rêga be ´rîzbendî destbecê bepêy rêçke` deda. %d bytes hafizey zyadî pêwîste bo her fayl û folderêk.\nTwanayî gerranî Hemû Şitêk le katî ´rîzbendî bepêy rêçke` kem deka.
+&Rîzbendî xêra bepêy paşnaw
+Rêga be ´rîzbendî destbecê bepêy paşnaw` deda. %d bytes hafizey zyadî pêwîste bo her fayl û folderêk.\nTwanayî gerranî Hemû Şitêk le katî ´rîzbendî bepêy paşnaw` kem deka.
+Naw bigorre
+&Formatî kon:
+Format bo nawe konekanî fayl.\nTêkrray nawî fayl muqayese kirawe
+& Formatî nwê:
+Format bo nawe nwêyekanî fayl.\nEw faylaney legell formatî kon karîger nabin leser formatî nwê.\nGorrînî formatî nwê nawî tazey fayl berhem dehênê.
+&Nawe konekanî fayl:
+Lîstey nawe eslîyekanî fayl.
+&Nawe nwêyekanî fayl:
+Lîstey ew nawe tazaney le formatî nwê berhem hatûn.
+Helle %d: Gorrînî naw meyser nebû:\n%s\nbo:\n%s\n\nhewllî dûbare?
+<Nawî konî fayl legell formatî kon cût nayetewe>
+<Nawe nwêyekanî dûpatekiraw>
+&Gerranî Pêşrefte...
+Gerranêkî wirdtir bike, wekû nawerokî Fayl, qebare, tarîx û corî Fayl.
+Gerranî wird
+Hestyar be doxî şîft
+Hestiyr yan nahestiyar.
+Hestyar be tewawî wişe
+Wişey herderê yan tenya wişey kamill.
+Hestyar be tîpe çukledarekan
+Hestyar yan nahestyar be Nîşane rawêjiyekan.
+Bo
+Nawî Fayl birîtî bê le...
+&Hemû em wişane:
+Dugmey "Boşayî" dekar bike bo dû wişey cuda.\ndugmey * dekar bike lecyatî hîç yan çendîn tîp.\ndugmey ? dekar bike lecyatî taqe tîpêk.
+Deqawdeq &em destewajeye:
+Destewaje şimûlî fasîlekanîş deka.
+Her kam &lew wişane:
+Boşayî dekar bike bo cuda kirdinewey wişekan.
+&Hîç kam lem wişane:
+Boşayî dekar bike bo cuda kirdinewey wişekan.
+&Wişeyêk yan destewajeyêk le naw Fayl:
+Lew Faylane bigerrê ke em wişe yan destewajeyan têdaye.
+Nawaxinî Fayl îndêks nekrawe. Bo tiwanayî baştir legell Fîlterî dîke pêkî bigre.
+Corî nawerok:
+Dozînewey otomatîk
+ANSI
+UTF-8
+UTF-16
+UTF-16 big endian
+Dozînewey otomatîk hewll deda be hoy IFilterî elaqedar nawerokî Fayl bipişkinê.\nUTF-8 dekar bikrê eger IFilter î elaqedar wcûdî nebê.
+&Le şiwênî:
+Encamekan bo rêçkeyêkî dyarîkiraw sinûrdar bike.
+&Helldewe...
+Helldewe bo rêçkeyêk...
+Le şiwênî
+Jêrfolderekanîş le nawî da
+Jêrfolderekaniş bixere naw şwênî destnîşankiraw.
+&Mêjûy deskarî:
+mêjûy despêk û kotayî bo mewday mejûy deskarî.\nHîçyan nîşane meke bo ewey le gişt faylan bigerêy.\nTenya mêjûy despêk danê bo gerran be dway faylî serrastkiraw dway em tarîxe.\nTenya mêjûy kotayî danê bo gerran be dway faylî serrastkirawî ber le em tarîxe.\nHer dû tarîx dabinê bo gerran be dway faylî nawberî em dû tarîxe.
+Mêjûy deskarî îndêks nekrawe. Bo baştirîn rêkar legell fîlterî dîke dekarî ke yan îndêks kirdinî mêjûy deskarî çalak bike.
+Mêjûy çêkirdinî fayl:
+mêjûy despêk û kotayê bo mewday mejûy çêkirdinî fayl.\nHîçyan nîşane meke bo ewey le gişt faylan bigerêy.\nTenya mêjûy despêk danê bo gerran be dway faylî çêkiraw dway em tarîxe.\nTenya mêjûy kotayî danê bo gerran be dway faylî çêkiraw ber le em tarîxe.\nHer dû tarîx dabinê bo gerran be dway faylî nawberî em dû tarîxe.
+Mêjûy çêkirdinî fayl îndêks nekrawe. Bo baştirîn rêkar legell fîlterî dîke dekarî ke yan îndêks kirdinî mêjûy çêkirdin çalak bike.
+Axir mêjûy desresî:
+mêjûy despêk û kotayê bo mewday mejûy desresî be fayl.\nHîçyan nîşane meke bo ewey le gişt faylan bigerêy.\nTenya mêjûy despêk danê bo gerran be dway faylî despêrrageyiştû dway em tarîxe.\nTenya mêjûy kotayî danê bo gerran be dway faylî despêrageyiştû ber le em tarîxe.\nHer dû tarîx dabinê bo gerran be dway faylî nawberî em dû tarîxe.
+Mêjûy despêrageyiştin be fayl îndêks nekrawe. Bo baştirîn rêkar, legell fîlterî dîke dekarî ke yan îndêks kirdinî mêjûy desresî çalak bike.
+Faylî bem dwayîyane deskarîkiraw:
+mêjûy despêk û kotayê bo mewday `mejûy bem zuyane gorraw`.\nHîçyan nîşane meke bo ewey le gişt faylan bigerêy.\nTenya mêjûy despêk danê bo gerran be dway faylî bem zuyane gorraw dway em tarîxe.\nTenya mêjûy kotayî danê bo gerran be dway faylî bem zuyane gorraw ber le em tarîxe.\nHer dû tarîx dabinê bo gerran be dway faylî nawberî em dû tarîxe.
+&Fîlter:
+Le rêgay fîlterêkî lepêşda pênasekiraw bigerrê.
+&Cor:
+Le corêkî taybetî fayl bigerrê yan gerraneke be folderan sinûrdar bike.
+(Gişt fayl û folderêk)
+Gişt core faylêk
+Fayl bê paşnawekanyan
+folderekan
+Folderî betal
+Makekan(regurîşe)
+&Paşnaw:
+Bo lîsteyek le paşnawekan bigerrê.\nPaşnawekan cuda bin (bêcge le xall) be xall û wêrgulêk (;).
+&Qebare:
+Kemtirîn û mezintirîn qebare.\nHîçyan nîşane meke bo ewey le gişt faylan bigerrêy.\nTenya qebarey here kem nîşane ke bo gerran be dway faylî xawen heman qebare û mezintir.\nTenya qebarey here mezin nîşane ke bo gerran be dway faylî xawen heman qebare û biçûktir.\nHer dû endazan dabinê bo gerran be dway faylî qebare nêwan em duwane.
+Qebare îndêks nekrawe. Bo baştirîn rêkar legell fîlterî dîke dekarî ke yan îndêks kirdinî qebare çalak bike.
+Bytes
+KB
+MB
+GB
+Formatî qebare hellbijêre.\nKB = 1024 bytes.\nMB = 1024 KB.\nGB = 1024 MB.\n
+&Taybetmendiyekan:
+Arşîv
+Pestawte
+Katalog
+Şifre kiraw
+Şarawe
+Nawerok îndêks nekrawe
+Xallî ciyakerewe
+Asayî
+Girê nedraw
+Faylî perakende
+Tenê bo xiwêndinewe
+Sîstem
+Katî
+Yeke
+Taybetmendî nîşanokekan çêk bike.\nHîç le taybetmendiyekan nîşane meke bo gerran be dway hemû faylêk.\n
+Em înformasyone îndêks nekrawe boye katêkî ziyatir degrê, bo baştirîn çareser legell fîlterî dîke dekarî bike yan îndêks kirdinî eme çalak bike.
+&legell em destewaje asayîye cût dêtewe:
+Bo destewajeyêkî asayî binerretî bigerrê.\n
+&dirêjayî nawî fayl:
+dirêjayî nawî fayl be giwêrey hejmarî tîp.
+Rêçkey legell bê
+Hemû rêçke û dirêjayî nawî fayl dekar bike.
+&Qûllayî folder:
+Hejmarî folderekan ta degate folderî make.
+&Hejmarî meşandin:
+Hejmarî ew katane ke fayl yan folderêk le "Hemû Şitêk" kirawetewe.
+Mêjûy ajotin:
+Mêjûy despêk û kotayî tarîxçey ajotin.\nHerdûkyan xallî bihêllewe ger bithewê le hemû faylêk bigerrêy.\nTenya mêjûy despêk dabinê bo gerran lew faylaney lem tarîxe û dwatir kirawnetewe.\nTenya mêjûy kotayî dabinê bo gerran lew faylaney lem tarîxe û pêştir kirawnetewe.\nHer dû tarîxan dabinê bo gerran lew faylaney lem nêwane da kirawnetewe.
+&Ew folderaney xawen yek jêrfolderin yan faylêk nawekey birîtî bê le:
+Tenya ew folderane bidozewe ke xawen faylêk yaxud jêrfolderêk bin be nawêkî dyarîkirawewe.
+Foldergelêkî xawen çendîn jêrfolder û fayil:
+Foldergelêk bidozewe xawen hejmarêkî dyarîkiraw le jêrfolder û faylan bê.
+Foldergelêk xawen ewende fayil:
+Foldergelêk bidozewe xawen hejmarêkî dyarîkiraw le faylan bê.
+Foldergelêk xawen ewende jêrfolder:
+Foldergelêk bidozewe xawen hejmarêkî dyarîkiraw le jêrfolder bê.
+Dûpate:
+Naw
+Mêjûy deskarî
+Mêjûy çêbûn
+Mêjûy axircar kewtbête berdest
+Endaze
+Taybetmendiyekan
+Fayl û folderî dûpate bidozewe.\nEme fayl û foldere dûpatebiwekan le sercem îndêks dedozêtewe (nek encamî heyî).\nBo encamî baştir, yek bijardey dûpate dekar bike be gerranî paşnaw yaxud corî fayl.
+Bijardey dûpate tenya bo zanyarî îndêkskiraw ke rîzkirdinî xêrayan çalak kirabê reemel dên.
+&Nawî faylî lîste birîtîye le:
+Ew fayl û folderane bidozewe ke le lîstî perwende pêrristkirawekan dan, ew şwêney nawî faylî lîstefayl legell em gerrane cût dêtewe.
+&Bo lîsteyêk le nawî faylan bigerrê:
+ Bo lîsteyêk le nawî faylan bigerrê.\nNawî faylekan be hêllêkî estûnî (|) lêk ciyakerewe.\n Larehêllêkî pêçewane (\\)y têdabî bo ewey nawî fayl û rêçke bekamillî bigrêtewe.
+Helldewe...
+ Faylêk hellbijêre bo pirrkirdinewey lîstey nawî faylekan.\n Her dêrrêk le faylî têkist nawî faylêk pênase dekat.\n Her rîzêkî jêr estûnî nawîfayl le fayilgelî corî efu yan csv pênasey nawî faylêk deka.
+ Le fayllîste bigerrê
+ Endazey wênuçke bibe serê
+ Endazey wênuçke bihêne xwarê
+&Hedye û destxoşane
+Yarmetî û piştgîrî bike bo berewpêşçûnî "Hemû Şitêk".
+https://www.voidtools.com/donate/
+Gerran le Hemû Şitêk...
+Naw kopî bike ser mêzî kar
+Tenya ew beşî nawî fayl le "clipboard"ê kopî bike.
+ Destnîşankirdin bikewe û Hemû Şitêk damexe
+&Qebaregelî lexetbeder xobexo pak bikrênewe
+Qebaregelî îndêkskiraw katêk le xet derdekewin, xobexo le pêrrist pak dekrênewe.
+&Qebaregelî lexetbeder xobexo, pak bikrênewe
+Qebaregelî îndêkskiraw katêk le xet derdekewin, xobexo le pêrrist pak dekrênewe.
+"Germ naçalak" hellbijêrdrawe
+"Germ naçalak" hellbijêrdrawe (zeq kirawetewe)
+&Dîmen´it lebîr bê:
+Dîmenî em nîşanokeyet lebîr bê. Eme çalak bê taku em dîmeney êsta bar bikrê lekatî kirdinewey nîşanokeke. Naçalak bê bo dekar kirdinî dîmenî standard.
+Tenzîmî dîmen katêk em nîşanoke kirawetewe.
+ Wirderîşall
+ Mînyator  (%d x %d)
+ Mînyator  (%d x %d) (Mamnawendî)
+ Mînyator  (%d x %d) (Qebe)
+ Mînyator  (%d x %d) (Yekcar qebe)
+& Gerran´it lebîr bê:
+Gerran´it lebîr bê bo em nîşanoke. Çalak bê bo gerranêkî dyarîkiraw bo em nîşanoke. Naçalak bê bo doxî negorrawî pêşû katî kirdinewey em bûkmarkeye.
+&Deskarî...
+Folder yan fîlterî rîzperrî destnîşankiraw deskarî bike.
+Zyatirîn babetî karpêkraw bikewe
+Tenzîmatekan paşekewt nakrê.\n\nTenzîmat û datakan le %APPDATA%\\Everything? paşekewt bike
+Tarîxçey gerran bo hejmarêkî dyarîkirawî roj çalak ragire.\nNaçalak bê wekî dî.
+Tarîxçey ajotin bo hejmarêkî dyarîkirawî roj çalak ragire.\nNaçalak bê wekî dî.
+&Dwayîn gorrankariyekan pêrrist bike
+Lîsteyêk le gorranekan le databasî Hemû Şitêk ragire.\nRêga deda be pişkinîn û rîzbendî bepêy dwayîn mêjûy allugorr.\nÇalak kirdinî eme, renge, twanayî Hemû Şitêk dabezênê.\nPêrrist kirdinî dwayîn gorrankariyekan herwekû îndêks kirdinî mêjûy deskarî waye, bem ciyawaziye, ke tenya fayilgelî dwacar deskarîkiraw îndêks dekrên.\n
+Çend bijardey zêdetirî gerran:
+Le kotayî gerranî pêşkewtû, bijardey pişkinînî zêdetir biguncêne.
+&Akamî sercem tarîxçey gerran rîzbendî bike bepêy:
+Lekatî dagirtinî dugmey keşoyî "helldanewe", le xiştey deskarî gerran, gişt encamekanî gerran be rîzbendiyekî lem core nîşan bide.
+Mêjûy gerran
+Hejmarî pişkinîn
+Gerran
+Le birî dabinê
+Lîsteyêk le nawekanî fayl.\nHer dêrrey faylêk nîşan deda.\nHejmarî dêrrekan debê legell hejmarî hewellêy faylekan yek bigrêtewe.
+&Le birî dabinê...
+Deq bidozewe û bîgorre be.
+&Bo folder kopî bike...
+Fayilgelî destnîşankiraw le şwênêkî dîke kopî bike.
+&Raygwêze bo folder...
+Fayilgelî destnîşankiraw bo şwênêkî dîke ragwêze.
+Kopî bike le
+Bîgwazewe bo
+Pêşû
+Fokus bixe ser pêşû
+&Îcaze
+Îcaze - Hemû Şitêk
+\r\nEverything\r\n\r\n\tCopyright (c) 2005-2018 David Carpenter\r\n\t\r\n\tPermission is hereby granted, free of charge, to any person obtaining a copy of\r\n\tthis software and associated documentation files (the "Software"), to deal in \r\n\tthe Software without restriction, including without limitation the rights to \r\n\tuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\r\n\tof the Software, and to permit persons to whom the Software is furnished to do\r\n\tso, subject to the following conditions:\r\n\t\r\n\tThe above copyright notice and this permission notice shall be included in all\r\n\tcopies or substantial portions of the Software.\r\n\r\n\tTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR \r\n\tIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, \r\n\tFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE \r\n\tAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER \r\n\tLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, \r\n\tOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE \r\n\tSOFTWARE.\r\n\r\nPerl-Compatible Regular Expressions\r\n\r\n\tCopyright (c) 1997-2012 University of Cambridge\r\n\t\r\n\tRedistribution and use in source and binary forms, with or without\r\n\tmodification, are permitted provided that the following conditions are met:\r\n\t\r\n\t* Redistributions of source code must retain the above copyright notice,\r\n\t  this list of conditions and the following disclaimer.\r\n\t\r\n\t* Redistributions in binary form must reproduce the above copyright\r\n\t  notice, this list of conditions and the following disclaimer in the\r\n\t  documentation and/or other materials provided with the distribution.\r\n\t\r\n\t* Neither the name of the University of Cambridge nor the names of its\r\n\t  contributors may be used to endorse or promote products derived from\r\n\t  this software without specific prior written permission.\r\n\t\r\n\tTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"\r\n\tAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\r\n\tIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\r\n\tARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\r\n\tLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\r\n\tCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\r\n\tSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\r\n\tINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\r\n\tCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\r\n\tARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\r\n\tPOSSIBILITY OF SUCH DAMAGE.\r\n\r\n\t-----------------------------------------------------------------------------\r\n\r\nHemû Şitêk\r\n\r\n\tCopyright (c) 2005-2018 David Carpenter\r\n\t\r\n\tBem şêweye, be her kesêk ke nusxeyekî em nermewzare û belgekanî\r\n\tpêwendîdarî (the"Software") dest bikewêt, ew mafaney dedrêtê ke,\r\n\tbe belaş û bêsinur, bekarhênan, kopîkirdin,gorrîn, likandin,\r\n\tbillaw kirdinewe, pexiş kirdin û herweha/yan firoştinî kopî programeke\r\n\tencam bida bew mercaney xiwarewe:\r\n\r\n\t´copyright mesaj`î serû û em icazenameye le hemû nusxe û beşe\r\n\tgirîngekanî programeke da hebê.\r\n\r\n
+&Hestyar be doxî şîft
+Hestyar yan nahestyar be doxî şîft.\nFormate konekey çêkiraw hemîşe hestyare be doxî şîft (halletî tîp).
+&Regex
+Regex (destewajey asayî) çalak bike.\nFormatî kon le katî siwîç kirdinda berhem dêtewe.
+Destewajey asayî bo pişkinînî nawe konekanî fayl.\nHemû cûtbûnekan le nawî fayl da degorrdirên.\n
+Hemû ew nawîfaylaney be formatî kon derbirrawin  degorrên bo em derbirrîne.\nGorrînî formatî nwê nawî nwê bo fayl berhem dênê.\n
+%s [Pêdaçûnewe=Rescan]
+&Dîmen:
+Katî kirdinewey pencereyekî nwêy gerran em dîmene dekar bike.
+&Pêşkewtû
+Birîtî ye le fermanî pêşkewtû.
+Kopî kirdinî pêşreftetir bo &Folder...
+Fayle destnîşankirawekan bo şwênêkî dîke kopî bike.
+&Gwastinewey pêşreftetir bo Folder...
+Fayle destnîşan kirawekan bo şwênêkî dîke bigwazewe.
+&Qebarey nêwangir:
+Endazey nêwangir (buffer) bo paşekewt kirdinî deskariyekan lem foldere, jêrfolder û faylekan.\nGorrankariyekan lekîs deçin, bêtû Hemû Şitêk, be xêrayî pêwîst, em nêwangire dekar neka.\nYekînekanî nêtwork sinûrdarin be 64 KB.
+&Sercem nêwangir rêskan bikewe
+Folder, jêrfolder û faylekan rêskan bikewe eger nêwangir pirr buwe, gorrankarî fire xêra rû deden.
+Bo folder bigerrê
+Bo folder bigerrê...
+(.*?) Hejmarêk le tîpan pêkbigre û paşekewtyan bike (bezehmet)
+(.*)  Hejmarêk le tîpan pêkbigre û paşekewtyan bike (çawbirsî)
+.    Her taqe tîpêk
+*    Sifir yan çendîn car
++    Yek yan zor 
+^    Despêkî nawî fayl
+$    Kotayî nawî fayl
+\\b   Serûbinî wişe
+[ ]  Her dane tîpêkî naw taqm
+[^ ] Her dane tîpêkî derewey taqm
+|    Yan
+\\    Bazdan beser tîpêkî taybet
+( )  Muqayesey jêrderbirrîn paşekewt bike
+Yarmetî...\tF1
+\\0   Deqeke legell formatî kon pêkdêtewe
+\\%d   Muqayesey paşekewtkiraw %d
+Yarmetî...\tF1
+%%%d   Herçend hejmar le tîpan pêkbigre û le (bigorr=variable) paşekewtyan bike %d
+%%   Teqe denkêk tîp pêk bigre %
+%%%d   Bîgorrewe be dane paşekewt kirawekey naw bigorr %d
+$pathpart(x)   Beşerêçkey x
+$strippath(x)   Beşerêçkey x bisrrewe
+$striproot(x)   Rîşey x bisrrewe
+$uppercase(x)   X bigorrewe be tîpî mezin
+$lowercase(x)   X bigorrewe be tîpî biçûk
+$titlecase(x)   X bigorrewe be tîpî serdêrr
+%%   Be watay rasteqîne %
+$$   Be watay rasteqîne $
+$(   Be watay rasteqîne (
+$)   Be watay rasteqîne )
+\0
+\0
+\0
+\0
+Dwayîn ajotin bikerewe
+Dîsk lederewey xet
+%S %S
+&Formatî kon:
+Format bo rêçkegel û faylekanî kon be kamillî.\nSertapay rêçkegel û nawî faylekan be kamillî cût dêtewe.
+&Formatî nwê:
+Format bo rêçkegelî kamill û nawî faylekanî.\nRêçkegelî kamill û ew faylaney legell formatî kon cût nayenewe nakewne jêr karîgerî formatî nwê.\nGorrînî formatî nwê rêçkegelî kamillî nwê û faylî nwê berhem dênê.
+&Nawî kon û rêçkey pêşûy faylekan:
+Lîstey nawî faylekanî orgînall û rêçkey kamillyan.
+&Rêçkey kamill û taze le gell nawî faylekan:
+Formatî nwê Lîstey tazey rêçkegel û nawî fayl berhem hêna.
+%S %S
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0

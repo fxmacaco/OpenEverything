@@ -1,0 +1,3777 @@
+1038	Magyar	0	1639
+Everything
+%s verzió
+Copyright © 2026 voidtools
+David Carpenter
+OK
+A programról
+Biztosan rendez %d elemet?\nAz adatok összegyűjtése és a rendezés több percet is igénybe vehet.
+Rendezés megerősítése
+Nem sikerült létrehozni az USN Journalt a \\\\.\\%c köteten:
+USN Journal létrehozása
+Nem sikerült törölni az USN Journalt a \\\\.\\%c köteten:
+USN Journal törlése
+Nem sikerült a kötet megnyitása \\\\.\\%c:
+USN Journal megnyitása
+Változások történtek az ETP/FTP kiszolgálón\nÚjraindítja az ETP/FTP kiszolgálót?
+ETP/FTP kiszolgáló újraindítása?
+Adatbázis betöltése ...
+Adatbázis frissítése ...
+Adatbázis lekérése ...
+Nem sikerült betölteni a létrehozott %s adatbázist:
+Az adatbázis elérési útja nem létezik
+Az adatbázisfájl nem létezik
+Nem lehet megnyitni az adatbázis fájlt olvasásra
+Nem lehet tömöríteni az adatfolyamot
+Az adatbázis nem egy Everything adatbázis
+Nem támogatott adatbázis-verzió %08x
+Az adatbázis nem olvasható
+Az adatbázis elavult
+Az adatbázis sérült
+USN Journal törlése...
+Adatbázis létrehozása ...
+USN változásnapló lekérése a következőn:%s (%c:)
+USN változásnapló készítése a következőn:%s (%c:)
+%s beolvasása (%c:)
+Mappaindexek kiosztása ...
+Mappa FRN indexek rendezése...
+Mappa szülő FRN-ek konvertálása mappamutatókká ...
+Árva mappák eltávolítása ...
+Kizárt mappák keresése ...
+Mappaindexek újraépítése ...
+Mappanevek rendezése ...
+Mappa néveltolások beállítása ...
+Fájlindexek kiosztása ...
+Fájl FRN-ek konvertálása mappamutatókká ...
+Árva fájlok eltávolítása ...
+Fájlnevek rendezése ...
+A dekódolási méret kiszámítása ...
+Mentés lemezre...
+A fájllista nem található
+Nem sikerült megnyitni a fájllistát
+Nem sikerült kicsomagolni a fájllista tömörítési adatfolyamot
+Nem sikerült megnyitni a \\\\.\\%c kötetet olvasáshoz
+Nem sikerült megnyitni a \\\\.\\%c -t olvasáshoz
+Nem sikerült lekérdezni vagy létrehozni az USN Journalt a következőn: \\\\.\\%c
+A(z) %c:\\ kötetinformáció lekérése sikertelen volt
+A(z) %s adatbázis hely nem létezik
+Nem sikerült létrehozni a Everything.db.tmp fájlt az íráshoz a következőn: %s
+Nem sikerült írni a Everything.db.tmp fájlba a következőn: %s
+Nem sikerült az adatbázis tömörítése
+Nem sikerült lecserélni a Everything.db fájlt a Everything.db.tmp-re itt: %s
+Mentés lemezre...
+Rendezés...
+Kapcsolódás az ETP kiszolgálóhoz...
+Winsock indítása...
+Csatlakozás az ETP kiszolgálóhoz
+Nem sikerült csatlakozni a következőhöz:%s.\n%s
+A Winsock indítása nem sikerült.
+A gazdagép nevének lekérése...
+Nem sikerült a gazdagépnév lekérése...
+Socket létrehozása ...
+Nem sikerült a socket létrehozása.
+%s keresése ...
+Nem sikerült megkeresni a gazdagépet.
+A gazdagép nem található.
+A kapcsolódás elutasítva.
+Csatlakozás a következőhöz: %s...
+Nem sikerült csatlakozni.
+Csatlakozva ehhez: %s, válaszra vár...
+A kiszolgáló újraindította a kapcsolatot.
+A számítógép nevének lekérése ...
+Várakozás válaszra...
+A számítógépnév lekérése nem sikerült.
+Felhasználónév küldése ...
+Érvénytelen felhasználónév.
+Jelszó küldése...
+Érvénytelen jelszó.
+Lekérés küldése...
+ETP kiszolgáló lekérdezése
+Nem sikerült lekérdezni a(z)%s ETP skiszolgálótt.\n%s
+Szál létrehozása ...
+Frissítések keresése
+Nem lehet ellenőrizni a frissítéseket: %s
+Nem sikerült létrehozni a szálat.
+Verzió lekérés küldése...
+A verzió lekérés küldése sikertelen.
+A verzió lekérés fogadása sikertelen.
+A legfrissebb verzióról információ nem található.
+Keresés az Everything-gel
+Keresés
+Teljes méret
+Szabad tárhely
+Név
+Elérési út
+Méret
+Módosítás időpontja
+Jogosulatlan
+Hiba
+Nem található
+Változások történtek a HTTP kiszolgálón\nSzeretné újraindítani a HTTP kiszolgálót?
+Újraindítja a HTTP kiszolgálót?
+Helyi meghajtó
+Külső meghajtó
+Szöveges fájlok
+Minden fájl
+KB
+Új keresési ablak
+HTTP kiszolgáló indítása
+ETP/FTP kiszolgáló indítása
+Kapcsolódás ETP kiszolgálóhoz...
+Beállítások...
+Kilépés
+&Fájl
+&Szerkesztés
+&Keresés
+&Eszközök
+&Súgó
+&Másolás ide
+&Áthelyezés ide
+&Parancsikon létrehozása ide
+Mégse
+1 elem kijelölve
+%s elem jelölve
+1 elem
+%s elem
+Ugrás ide:
+&Új keresési ablak
+&Bezárás
+Kivágás
+Másolás
+Beillesztés
+Összes kijelölése
+Kijelölés megfordítása
+Betűméret
+Nagyítás
+Kicsinyítés
+Alaphelyzet
+Nagybetű érzékeny
+Pontos egyezés
+Elérési út egyezése
+Regex engedélyezése
+HTTP kiszolgáló indítása
+ETP/FTP kiszolgáló indítása
+Csatlakozás az ETP szerverhez...
+Kapcsolat bontása az ETP kiszolgálóval
+Beállítások...
+Az Everything Súgója
+Az Everything Weboldala
+Frissítések keresése...
+A programról...
+Módosítás dátuma
+Létrehozás dátuma
+Hozzáférés dátuma
+Attribútumok
+Elérési út másolása a vágólapra
+A teljes név másolása a vágólapra
+Elérési út tallózása
+Tallózás
+Elérési út megnyitása
+Megnyitás
+Biztos, hogy megnyit %d fájlt?
+Megnyitás megerősítése
+Everything beállítások
+Mégse
+Alkalmazás
+Általános
+Nézet
+NTFS
+ETP/FTP kiszolgáló
+HTTP kiszolgáló
+Nincs
+%s\n(%s alapértelmezett)
+Engedélyezve
+Letiltva
+Üres
+&Nyelv:
+Állítsa be azt a nyelvet, amelyet az Everything használjon.\nÚjraindítást igényel.
+Felhasználói alapértelmezett
+Frissítések keresése az indításkor
+Értesítsen, ha frissítések érhetők el itt: %s.
+Futás a háttérben
+Mindig fusson, ennek letiltásával az Everything kilép, ha egyetlen ablaka sincs megnyitva.
+Everything indítása a Windows-zal együtt
+Az Everything automatikus indítása, amikor bejelentkezik a Windows rendszerbe.\nHem indulna a program, ellenőrizze, hogy a rendszergazdaként jelentkezett-e be.
+Mutassa a helyi menüben a keresés az Everything-gel elemet
+A keresés az Everything-gel elem hozzáadása a helyi menühöz 
+Start menü parancsikon
+Start menüben parancsikon mutatása.
+Asztali parancsikon
+Asztal parancsikon mutatása.
+Gyorsindító parancsikon
+Gyorsindító parancsikon mutatása.
+Elérési út egyezése, ha egy keresési kifejezés tartalmaz egy elválasztót
+Teljes elérési utat keressen, ha a keresési kifejezés tartalmaz visszaperjelet (\\).
+Új ablak létrehozása az Everything futtatásakor
+Minden futtatásakor hozzon létre egy új ablakot vagy a már meglévő ablakot mutassa.
+Több példány engedélyezése
+A több példány engedélyezése új keresési folyamatot hoz létre, ha az Everythinget futtatja.
+Adatbázis törlése inaktív állapotban
+Az adatbázis csak akkor töltődik be, ha Everything ablak van nyitva. A monitorozás csak az adatbázis betöltésekor fog bekövetkezni. Az adatbázis betöltéskor frissül és ez néhány másodpercet igénybe vehet.
+Nagy mennyiségű rendezés megerősítése
+Mutasson egy megerősítő párbeszédpanelt, mielőtt hosszadalmas rendezés kezdődne.
+Új ablak gyorsbillentyű módosítása:
+Gyorsbillentyű-módosító kombináció, a gyorsbillentyű-módosító a következőkből képzett kombináció lehet.\nWindows Key\nControl\nAlt\nShift
+Új ablak gyorsbillentyű gomb:
+Hotkey virtuális gomb kód.
+Készenlét
+Legalacsonyabb
+Átlagos alatt
+Átlagos
+Átlagos felett
+Magas
+Idő kritikus
+A kijelző frissítése görgetés után azonnal
+Görgetés után frissítse a kijelzőt. Ennek engedélyezése csökkentheti a görgetés teljesítményét.
+Automatikus görgetés
+Időnként görgesse az ablakot, amikor az egeret a látható területen kívülre húzza.
+Tippek megjelenítése
+Jelenítse meg az ilyen felugró tippeket.
+Egérmutató alatti sor kiemelése
+Kiemeli azt a sort ami felett az egérmutató áll.
+Keresési kifejezés kiemelése a találatokban
+A találatokban félkövéren kiemeli a keresett kifejezést.
+A kijelölt elem megjelenítése az állapotsorban
+A kijelölt fájl vagy mappa részleteinek megjelenítése az állapotsorban.
+Ikonbetöltés prioritása:
+A feladat prioritása az ikonok betöltésére.
+Az ikon gyorsítótárának maximális mérete:
+A rendszerikonok gyorsítótárba történő indexelésének maximális mérete KB-ban. 0=korlátlan.
+A bővített információk betöltési prioritása:
+A feladat prioritása a bővített információk betöltésére.
+A fájlinformációk gyorsítótárának maximális mérete:
+A gyorsítótárba helyezhető fájlinformációk maximális mérete kilobájtban. 0 = korlátlan.
+Adatbázis helye:
+Az adatbázisfájl helyének megadása.\nHagyja üresen, ha a helyi alkalmazásadatok alapértelmezett helyén akarja tárolja.\n
+Tallózás az adatbázis helyéhez.
+Helyi NTFS kötetek:
+Válasszon egy kötetet az értékeinek módosításához.
+USN Journal engedélyezése
+Az Update Sequence Number (USN) Journal be- vagy kikapcsolása ezen a köteten.
+Maximális méret:
+A változásnapló kívánt maximum mérete KB-ban.
+Delta allokáció:
+A memóriafoglalás mérete KB-ban, ami a változásnapló végéhez hozzáadódik, illetve az elejéről eltávolításra kerül.
+Belefoglalás az adatbázisba
+Vegye fel ezt a kötetet az Everything adatbázisba.
+Változások figyelése
+A fájlnév változásainak figyelése ezen a köteten.
+A kijelölt helyi NTFS-kötet beállításai
+Beállítás ehhez: %s
+Válasszon egy mappát, ahol az adatbázist tárolni kívánja:
+Figyelendő port:
+Figyelje az új kapcsolatokat a megadott porton.
+Jelszó:
+ETP/FTP kiszolgáló jelszó.\nÜres = Nincs jelszó.
+ETP/FTP kiszolgáló tűzfal gazdagép:
+ETP FTP kiszolgáló tűzfal gazdagépe.\nHa ez be van állítva és az ETP/FTP kiszolgáló passzív módba lép, akkor a gazdagép:port-ot fogja használni az adatkapcsolatok figyeléséhez.\n(üres = aktív)
+ETP/FTPkiszolgáló tűzfal port:
+ETP/FTP kiszolgáló tűzfal portja.\nFigyelmen kívül hagyva, ha az ETP/FTP kiszolgáló adat gazdájgépe nincs beállítva.\n
+Naplózás engedélyezése
+Minden ETP/FTP kiszolgáló kapcsolat, kérés és válasz naplózása.
+Naplófájl:
+Állítsa be az ETP/FTP kiszolgáló naplófájljának nevét.\nÜres = Naplózás a Logs\\ETP_Server_Log.txt fájlba az alkalmazásadatok alapértelmezett helyén.
+ETP/FTP kiszolgáló automatikus indítása
+ETP/FTP kiszolgáló elindítása az Everything indításákor
+ETP/FTP kiszolgáló naplófájl kiválasztása.
+Az ETP kiszolgáló naplófájljának maximális mérete KB-ban (0 = korlátlan)
+Az ETP/FTP kiszolgáló naplójának elejéről eltávolított memóriafoglalás mérete KB-ban.\n
+ETP/FTP kiszolgáló naplófájljának mentése:
+Figyelendő port:
+Figyeljen az új kapcsolatokra a megadott porton.
+Felhasználónév:
+Alapszintű felhasználónév hitelesítés.\nÜres = A felhasználónév figyelmen kívül hagyva.
+Jelszó:
+Alapszintű jelszó hitelesítés.\nÜres = A jelszó figyelmen kívül hagyva.
+Naplózás engedélyezése
+Minden HTTP-kiszolgáló kérés és válasz naplózása.
+Naplófájl:
+A HTTP kiszolgáló naplófájl fájlnevének beállítása.\nÜres = Naplózás a Logs\\HTTP_Server_Log.txt fájlba az alkalmazásadatok alapértelmezett helyén.
+A HTTP kiszolgáló automatikus indítása
+HTTP kiszolgáló elindítása az Everything indításákor
+HTTP kiszolgáló naplófájl kiválasztása.
+A HTTP kiszolgáló naplófájljának maximális mérete KB-ban (0 = korlátlan)
+A HTTP kiszolgáló naplójának elejéről eltávolított memóriafoglalás mérete KB-ban.\n
+HTTP kiszolgáló naplófájl kiválasztása.
+Nyelv megváltoztatása
+A nyelv megváltoztatására a következő indításkor kerül sor.
+Az Everything %d.%d.%d.%d verziója elérhető.\n\n%s\n\nMegnyitja a letöltési weboldalt?
+%d.%d.%d.%d verzió elérhető.\n\nLetölti most?
+Az Everything naprakész!
+Fájlkezelés opciói és kilépés.
+Keresési találatok szerkesztésének opciói.
+Keresési lehetőségek opciói.
+Eszközök opciói.
+Súgó opciói.
+Súgótémák megtekintése.
+Kiválasztja az összes szöveget.
+Kiválasztja az összes elemet.
+Megfordítja az elemek kijelölését
+Eltávolítja a kijelölt szöveget és átmásolja a vágólapra.
+Kimásolja a kijelölt szöveget a vágólapra. Új helyre helyezéshez használja utána a beillesztés parancsot.
+Új keresési ablakot nyit.
+Bezárja ezt az ablakot.
+Váltja a keresésben a kis- és nagybetűk figyelembe vételét.
+Váltja a keresési opciót a pontos szóegyezés és a szavakon belüli találatok között.
+Váltja a keresési opciót aközött, hogy az elérési út és fájlnév is vagy csak a fájlnév legyen belefoglalva.
+Megjeleníti a program adatait, verziószámát, szerzői jogokat.
+Eltávolítja a kijelölt elemeket és átmásolja őket a vágólapra.
+A kijelölt elemeket a vágólapra másolja. Ha új helyre szeretné helyezni őket, használja a beillesztés parancsot.
+Helyezze be a másolt vagy kivágott elemeket a kiválasztott helyre.
+Hozzon létre parancsikonokat azokhoz az elemekhez, amelyeket másolt vagy kivágott a kiválasztott helyre.
+Leválaszt egy csatlakoztatott ETP kiszolgálóról.
+Helyezze be a másolt vagy kivágott szöveget a kiválasztott helyre.
+Szerkesztési opciók.
+Elindít egy ETP/FTP szervert, amely lehetővé teszi a távoli felhasználók számára, hogy egy ETP/FTP kliens segítségével keressen és hozzáférjen az ön a mappáihoz és fájljaihoz.
+Csatlakozik egy ETP szerverhez, lehetővé téve a gazdagép mappáinak és fájljainak keresését és elérését.
+Elindít egy HTTP szervert, amely lehetővé teszi a távoli felhasználók számára, hogy egy webböngésző segítségével keressen és hozzáférjen az ön a mappáihoz és fájljaihoz.
+Csatlakozik az Everything weboldalhoz és ellenőrzi a programfrissítéseket.
+Az Everything weboldalának megnyitása böngészőben.
+Engedélyezze a reguláris kifejezéseket (regex).
+Betűtípus és az ikonméret növelése.
+Betűtípus és az ikonméret csökkentése.
+A betűtípus és az ikonméret visszaállítása az alapértelmezett asztali betűtípusra és ikonra.
+Megnyitja a nyelvi csomagok letöltési oldalát
+Gazdagép:
+Port:
+Felhasználónév:
+Jelszó:
+FTP linkek használata
+Kizárások
+Elérési út lista
+Elérési út lista
+Média keresése
+Hozzáférés a kötet médiafájljaihoz
+Mappa kijelölése kizáráshoz
+Mappa eltávolítása
+Elérési út eltávolítása a kizárási listából.
+Mappa hozzáadása
+Mappa hozzáadása a kizárási listához.
+Kiterjesztés
+Típus
+Fájlletöltés engedélyezése
+HTTP kliensek fájlletöltésének engedélyezése.
+Fájlletöltés engedélyezése
+Távoli ETP/FTP kliensek fájlletöltésének engedélyezése.
+Kizárt fájlok keresése...
+Fájlindexek újraépítése...
+Exportálás...
+Kész
+Felhasználónév:
+ETP/FTP kiszolgáló felhasználónév.\nÜres = A felhasználónév figyelmen kívül hagyva.
+!Created by\nDavid Carpenter\n\n!Contributors\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nEgyed Ferenc\nSacher Collado Benitez (ScB)\nMateus Scherer Cardoso\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nde4dcod3\ndis1\nalyzeedus dwadeh\nÅke Engelbrektson\nshai horn\nReza Jelodar\njeiea\nJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nOdyssey\nozzii\nStefano Piccardi\nrexx\nSam\nJulian Seward\nDenis Sjostrom\nHenry Spencer\nStamimail\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\nUniversity of Cambridge\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nDmitry Yerokhin\nCarl Yuan\n\n\n\n\n\nKöszönjük, hogy az Everything-et használja!
+Típus
+Érték
+Alkalmazás erre
+Beleértve
+Felveszi ezt az elemet az adatbázisba.\nÉn dönthessem el, mely mappák és fájlok lesznek belefoglalva.
+Beleértve
+Vegye fel ezt az elemet az adatbázisba
+Kizárások
+Nem veszi fel ezt az elemet az adatbázisba.\nVegyen be minden fájlt és mappát, kivéve az általam kizárt fájlokat és mappákat.
+Kizárások
+Az elem kizárása az adatbázisból
+Ez a fájl
+Fájlok és mappák
+Alkalmazás fájlokra és mappákra.
+Csak fájlokra
+Csak fájlokra alkalmazza. (alapértelmezett)
+Csak mappákra
+Csak mappákra alkalmazza. (alapértelmezett)
+Erre a mappára, almappákra és fájlokra
+Erre a mappára, almappákra és fájlokra alkalmazza (alapértelmezett).
+Csak erre a mappára
+Csak erre a mappára alkalmazza.
+Csak erre a mappára és a fájljaira
+Csak erre a mappára és a fájljaira alkalmazza.
+Rejtett fájlok és mappák is
+Rejtett fájlok és mappák is kerüljenek be az adatbázisba.
+Rendszerfájlok és rendszermappák is
+Rendszerfájlok és rendszermappák is kerüljenek be az adatbázisba.
+Kizárási lista használata
+Kizárási lista engedélyezése.
+Azon szabályok listája, amelyek meghatározzák, hogy mely fájlok vagy mappákat kerüljenek az adatbázisba.kKizárólag olyan fájlokat vagy mappákat vehet fel vagy zárhat ki, amelyek normál esetben megjelennének az adatbázisban.\nA szabályokat fentről lefelé érvényesülnek.\n\nKizárólag az általam kiválasztott fájlok és mappák felvételéhez állítsa be az első szabályt beléefoglalásra.\n\nAz összes fájl és mappa felvételéhez, kivéve az általam kiválasztott fájlokat és mappákat, állítsa az első szabályt kizárásra.\n\n(Üres = Nincsenek kizárt fájlok vagy mappák)
+Mappa hozzáadása
+Mappa belevétele vagy kizárása
+Fájl hozzáadása
+Fájl belevétele vagy kizárása
+Szűrő hozzáadása
+Helyettesítő karakteres szűrő fájlokra belevétele vagy kizárása
+Felfelé
+Lefelé
+Eltávolítás
+Mappa belevétele vagy kizárása
+Fájl belevétele vagy kizárása
+Szűrő belevétele vagy kizárása
+Mappa:
+Fájl:
+Szűrő:
+Készítők
+mp
+<i>Everything</i>
+<b>%s</b> találat erre <b>
+<b>%s</b> találat erre <b>
+találatok <b>%s</b> - <b>%s</b> / <b>%s</b> erre <b>
+Egy fájl betallózása
+Egy mappa betallózása
+Mappa megadása.\nHelyettesítő karakterek használhatóak.
+Fájl megadása.\nHelyettesítő karakterek használhatóak.
+Helyettesítő karakter szűrő megadása.\nA * nulla vagy több karakteres egyezést jelent.\nA ? egy karakteres egyezést jelent.\nElérési út elválasztó a teljes elérési útvonalak elkerüléséhez
+Találatok elrejtése, ha a keresés mező üres
+Csak akkor jelenítsen meg találatokat, ha a keresés mezőbe gépel.
+Rejtett fájlok és mappák kizárása
+Kihagyja a rejtett fájlokat és mappákat az adatbázisból.\nMappa elrejtésekor szükség lehet az adatbázis újraépítésére.
+Rendszerfájlok és mappák kizárása
+Kihagyja a rendszerfájlokat és rendszermappákat az adatbázisból.\nAz adatbázis újraépítésé szükséges lehet, ha egy mappánál törölve lesz a rendszerattribútum jelölés.
+Találati lista exportálása
+Találati lista exportálása fájlba
+Everything Súgó
+Everything eltávolítása
+Nem lehet átnevezni az adatbázist
+Adatbázis átnevezése
+Megnyitás
+Tartalmazó mappa megnyitása.
+Megnyitás az alapértelmezett fájlböngészőben.
+Tartalmazó mappa megnyitása az alapértelmezett fájlböngészőben.
+Másolja a teljes elérési utat és fájlnevet a vágólapra.
+ A teljes elérési ut és fájlnév vágólapra másolása
+Betűtípus és szín beállításának opciói.
+MB
+GB
+Fájllisták
+NAGYBETŰ-ÉRZÉKENY
+PONTOS SZÓ
+ELÉRÉSI ÚT
+REGEX
+%s / %s elem kiválasztva
+1 / 1 elem kiválasztva
+Billentyűzet
+Parancs:
+Parancsok listája
+Billentyűkombináció ehhez: %s parancs
+A kiválasztott parancs billentyűparancsainak listája.
+Hozzáadás...
+Billentyűparancs hozzáadása a kiválasztott parancshoz.
+Szerkesztés...
+A kiválasztott billentyűparancs szerkesztése.
+Eltávolítás
+A kiválasztott billentyűparancs törlése.
+Alaphelyzetbe állítás
+Ezen az oldalon az összes beállítás alapértelmezett állapotra való visszaállítása.
+Billentyűparancs hozzáadása.
+Billentyűparancs szerkesztése.
+Billentyűparancs használata itt:
+Az aktív mező megadása.\nÁltalános = Bármi az Everything ablakában.
+Általános
+Találati lista
+Keresés szerkesztése
+Szerkesztő
+Gyorsbillentyű:
+Új billentyűparancs megadása.
+&Nézet
+Nézet opciók.
+Keresési segédjelek és -szavak
+Keresési szintaxisok felsorolása.
+Egy kattintásos megnyitás
+Nyissa meg az Everythinget a tálcaikonról egyetlen kattintással.
+Tálcaikon mutatása
+Az Everything ikon megjelenítése vagy elrejtése a tálca értesítési területén.
+Dupla idézőjelek elérési út másolásakor
+Az elérési út másolásakor tegyen hozzá egy kezdő és egy záró dupla idézőjelet
+Gyors ASCII keresés
+Használjon egybájtos összehasonlításokat az ASCII szöveg keresésekor.\nA nem ASCII és ASCII közötti hozzárendelések figyelmen kívül lesznek hagyva.\nTiltsa le ezt kis-nagybetű érzékeny keresések javításához.\nA keresés teljesítményének javítása érdekében engedélyezze a gyors ASCII keresést.
+Ablak bezárása fájl megnyitásakor
+Egy fájl indítása / megnyitása után után zárja be a keresési ablakot.
+Méret és formátum:
+Megjelenítés mérettől függően bájtban, KB-ban vagy MB-ban, vagy pedig mindig bájtban vagy KB-ban.
+Automatikus
+bájt
+KB
+Fájl helyének megnyitása dupla kattintással az elérési út oszlopban
+Dupla kattintással az elérési út oszlopban megnyitja a fájl helyét.
+Futtatás külön folyamatként
+A keresési előzmények egyezésének automatikus megjelenítése
+Rendezés a legújabbtól a legrégebbi dátumig
+Rendezés a legnagyobb a legkisebb méretűig
+Emlékezzen a legutóbbi keresésre
+Emlékezzen az Everything munkamenetek közötti keresésre.
+Új cserélhető kötetek automatikus belevétele
+Az Everything újraépíti az adatbázist, amikor új cserélhető kötetet észlel.
+Új nem cserélhető kötetek automatikus belevétele
+Az Everything újraépíti az adatbázist, amikor új nem cserélhető kötetet észlel.
+A találatszám megjelenítése a kiválasztási számlálóval
+A kiválasztott elemek számának megjelenítésekor vegye bele a találatok számát.
+A keresőszó választása egérkattintással
+A keresőmezőben az egész szó kijelölése vagy sem.
+Fókusz a keresési mezőre
+A keresési mező legyen aktív, ha a keresési ablak előtérben van.
+Kijelölő téglalap:
+Áttetsző vagy szegély kijelölő maszk használata.
+Rendszer szerinti
+Áttetsző maszk
+Szegély maszk
+Alaphelyzetbe állítás
+Ezen az oldalon az összes beállítás alapértelmezett állapotra való visszaállítása.
+USN változásnapló lekérdezése itt: %s (%s)
+Keresés %s (%s)
+Nem sikerült létrehozni az USN Journalt a következőn: %s
+Nem sikerült törölni az USN Journalt a következőn: %s
+Új ablak létrehozása a tálcáról
+Új ablakot hozzon létre vagy a meglévő ablakot mutassa az Everything tálcáról történő megnyitásakor.
+Új keresési ablak gyorsbillentyű:
+Az új billentyűparancs új keresési ablak létrehozásához.\nA törléséhez nyomja meg a Backspace-t.
+Keresési ablak mutatása gyorsbillentyű:
+Az új billentyűparancs a keresési ablak megjelenítéséhez.\nHa még nem létezik keresési ablak, új ablak jön létre.\nA törléshez nyomja meg a Backspace-t.
+Fájlisták:
+Az Everything indexelésbe felvenni kívánt fájllisták listája.
+Hozzáadás...
+Fájllista hozzáadása a listához.
+Eltávolítás
+A kijelölt fájllista eltávolítása a listáról.
+Fájllista szerkesztő
+Nyissa meg az Everything fájllista szerkesztőt új fájllisták létrehozásához vagy a meglévő fájllisták módosításához.
+Everything fájllista kiválasztása
+CSV fájlok
+EFU Everything fájllista
+URL protokoll
+Everything megnyitása az ES-ből: URL-ek.
+Környezeti változók kibontása
+A környezeti változók kibontása a(z) % idézetek belsejében.
+Ablakméret
+Parancsok az ablak méretének beállításához.
+Kitöltés
+Oszlopszélesség és ablakméret automatikus beállítása.
+Kicsi
+Az ablakméret kicsire állítása.
+Közepes
+Az ablakméret közepesre állítása.
+Nagy
+Az ablakméret nagyra állítása.
+Mellékjelek egyezése
+A keresésben a mellékjelek egyezésének vagy figyelmen kívül hagyásának kapcsolója.
+MELLÉKJELEK
+Betűtípusok és színek
+Indexelés
+EFU fájltársítás
+Everything fájl listák (EFU fájlok) társítása az Everything-hez
+Megnyitás ezzel
+Mappák
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+Túl sok adatbázis létrehozása hiba
+%s létrehozása sikertelen
+%s-ba írás sikertelen
+Parancssori kapcsolók
+Felsorolás megjelenítése a parancssori kapcsolókról.
+Fájllista megnyitása...
+%s fájllista megnyitása sikertelen
+Normál
+Kiemelt
+Aktuális rendezés
+Aktuális rendezés (kiemelés)
+Ráejtéshez kijelölt
+Ráejtéshez kijelölt (kiemelés)
+Kijelölve
+Kijelölve (kiemelés)
+Inaktív kijelölve
+Inaktív kijelölve (kiemelés)
+Egérmutató alatti
+Egérmutató alatti (kiemelés)
+Jelenlegi rendezés egérmutatóval felette
+Jelenlegi rendezés egérmutatóval felette (kiemelés)
+Páros sor
+Páros sor (kiemelés)
+Jelenlegi rendezés páros sor
+Jelenlegi rendezés páros sor (kiemelés)
+Betűtípus:
+Az eredménylistához használni kívánt betűtípus megadása.
+Méret:
+Az eredménylistához használni kívánt betűméret megadása.
+(Alapértelmezett)
+Elem állapotok:
+Elemállapotok listája
+%s elemállapot beállításai
+Előtér színe:
+Háttér színe:
+Betűstílus:
+Minta:
+Alapértelmezett
+Egyéni
+Félkövér
+AaBbCcXxYyZz
+Alaphelyzetbe állítás
+Ezen az oldalon az összes beállítás alapértelmezett állapotra való visszaállítása.
+Ehhez az elemhez az alapértelmezett előtérszínt használja.
+Ehhez az elemhez az alapértelmezett háttérszínt használja.
+Ehhez az elemhez az alapértelmezett betűtípust használja.
+Ehhez az elemállapothoz használja a megadott előtérszínt.
+Ehhez az elemállapothoz használja a megadott háttérszínt.
+Ehhez az elemállapothoz használja a megadott betűtípust.
+Az elem állapot előtérszínének megadása.
+Az elem állapot háttérszínének megadása.
+Az elem állapot betűtípusának megadása.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+david@voidtools.com
+www.voidtools.com
+http://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+http://support.voidtools.com/everything/Search_syntax
+http://support.voidtools.com/everything/Command_line_options
+http://support.voidtools.com/everything/Search_commands
+További információk beolvasása
+Olvassa be az aktuális kijelölés fájlméretét, módosítási dátumát, létrehozási dátumát és attribútumait.
+További információk beolvasása...
+Törlés
+A kijelölt elemek törlése.
+Átnevezés
+A kijelölt elemek átnevezése
+Tulajdonságok
+A kijelölt elemek tulajdonságai.
+Frissítés
+A bővített információk és az ikon- miniatűrgyorsítótárak frissítése.
+Nem sikerült megnyitni ezt a kötetet olvasásra ...: % s
+Kizárt mappák:
+Csak az alábbi fájlok:
+Kizárt fájlok:
+Mappa hozzáadása...
+A mapp kizárási listára felvenni kívánt mappa betallózása.
+Szűrő hozzáadása...
+Mappa helyettesítő szűrő megadása, a mappa kizárási listához való hozzáadáshoz.
+Eltávolítás
+A kijelölt elem eltávolítása a kízárt mappák listájáról.
+Mappa betallózása
+Mappa kizárási lista.\nÜres = Nincs kizárt mappa.
+pontosvesszővel elválasztott helyettesítő karakterszűrős felsorolás több fájl belefoglalásához.\nÜres = Minden fájl belefoglalása.
+pontosvesszővel elválasztott helyettesítő karakterszűrős felsorolás több fájl kizárásához.\nÜres = Nincs kizárt fájl.
+Helyettesítő karakteres szűrő hozzáadása
+Helyettesítő karakteres szűrő szerkesztése
+Szűrő:
+A szűrőbe beírva\n* = 0 vagy több karakter egyezése\n? = 1 karakter egyezése\nVisszaperjel (\\) =l teljes elérési út egyezése.
+pontosvesszővel tagolt mappák listája ebben a kötetben.\nÜres = Minden mappa belefoglalása.
+&Könyvjelzők
+Könyvjelzők opciói.
+Hozzáadás a könyvjelzőkhöz ...
+Hozzáadja az aktuális keresést a könyvjelzőkhöz.
+Könyvjelzők rendezése ...
+Megnyitja a könyvjelzőkezelőt.
+Új könyvjelző
+Könyvjelző szerkesztése
+Név:
+Emlékezzen a nagybetűs egyezésre:
+Nagybetű érzékeny
+Emlékezzen a pontos egyezésre:
+Pontos egyezés
+Emlékezzen az elérési út egyezésre:
+Elérési út egyezés
+Emlékezzen a mellékjelek egyezésre:
+Mellékjelek egyezése
+Emlékezzen a regexre:
+Regex
+Emlékezzen a rendezésre:
+%s (növekvő)
+%s (csökkenő)
+Keresés:
+Új...
+Szerkesztés...
+Törlés
+Felfelé
+Lefelé
+Könyvjelzők rendezése ...
+Importálás...
+Exportálás...
+Könyvjelző fájl importálása
+Könyvjelző fájl exportálása
+Makró:
+Billentyűkombináció:
+A könyvjelző neve
+Emlékezzen a könyvjelző nagybetű-érzékeny keresési módjának beállítására. Engedélyezve a tárolt egyéni beállítás, letiltva az alapértelmezett beállítás szerint vizsgálja az egyezéseket.
+Könyvjelzőhöz tartozó nagybetű-érzékeny beállítás
+Emlékezzen a könyvjelző pontos egyezés keresési módjának beállítására. Engedélyezve a tárolt egyéni beállítás, letiltva az alapértelmezett beállítás szerint vizsgálja az egyezéseket.
+Könyvjelzőhöz tartozó pontos egyezés beállítás
+Emlékezzen a elérési út egyezés keresési módjának beállítására. Engedélyezve a tárolt egyéni beállítás, letiltva az alapértelmezett beállítás szerint vizsgálja az egyezéseket.
+Könyvjelzőhöz tartozó elérési út beállítás
+Emlékezzen a mellékjelek egyezés keresési módjának beállítására. Engedélyezve a tárolt egyéni beállítás, letiltva az alapértelmezett beállítás szerint vizsgálja az egyezéseket.
+Könyvjelzőhöz tartozó mellékjel beállítás
+Emlékezzen a könyvjelző regex keresési módjának beállítására. Engedélyezve a tárolt egyéni beállítás, letiltva az alapértelmezett beállítás szerint vizsgálja az egyezéseket.
+Könyvjelzőhöz tartozó regex beállítás
+Emlékezzen a könyvjelző keresési találatok rendezési beállítására. Engedélyezve a tárolt egyéni beállítás, letiltva az alapértelmezett beállítás szerint rendezi a találatokat.
+Könyvjelzőhöz tartozó rendezés
+A könyvjelző megnyitásakor állítsa a keresést erre az értékre.
+Amikor beírja ezt a kifejezést a keresési mezőbe, amelyet kettőspont követ (:), akkor a kifejezést lecseréli ennek a könyvjelzőnek a keresére.\nÜres = Nincs makró.
+Billentyűkombináció ehhez a könyvjelzőhöz.\nBackspace a törléséhez.
+Könyvjelzők listája.\nNyomja meg az F2 billentyűt vagy kattintson duplán egy meglévő könyvjelző szerkesztéséhez.\nA meglévő könyvjelző törléséhez nyomja meg a Törlés gombot.
+Új könyvjelző létrehozása.
+A kijelölt könyvjelző szerkesztése.
+A kijelölt könyvjelző törlése.
+Vigye a kijelölt könyvjelzőt egy pozícióval feljebb.
+Vigye a kijelölt könyvjelzőt egy pozícióval lejjebb.
+Könyvjelzők importálása CSV fájlból.
+Könyvjelzők exportálása CSV fájlba.
+Kilépés
+Kilépés az Everything-ből.
+Törlés (véglegesen)
+Szerkesztés
+A kijelölt megnyitása és az Everything bezárása
+Új megnyitása
+Megnyitás ezzel
+Megnyitás az alapértelmezettel
+Lejátszás
+Előnézet
+Nyomtatás
+Nyomtatás ezzel
+Futtatás mint
+Teljes képernyős
+Konzol
+Fájllista szerkesztő...
+Az Everything fájllista szerkesztő megnyitása fájllista létrehozásához vagy módosításához.
+Elem fel
+Elem le
+Lapozás fel
+Lapozás le
+Lista eleje
+Lista vége
+Elem felfele kibontása
+Elem lefele kibontása
+Oldal felfele kiterjesztése
+Oldal lefele kiterjesztése
+A lista elejének kiterjesztése
+A lista végének kiterjesztése
+Fókusz feljebb
+Fókusz lejjebb
+Fókusz 1 oldallal feljebb
+Fókusz 1 oldallal lejjebb
+Fókusz a lista elejére
+Fókusz a lista végére
+Fókusz felfelé kiterjesztése
+Fókusz lefelé kiterjesztése
+Fókusz 1 oldallal feljebb kiterjesztése
+Fókusz 1 oldallal lejjebb kiterjesztése
+Fókusz a lista elején kiterjesztve
+Fókusz a lista végén kiterjesztve
+Fókusz a keresési mezőre
+Fókusz a találati listára
+Minden oszlop a tartalomhoz illeszkedjen
+Helyi menü
+Balra görgetés vagy miniatűr balra
+Jobbra görgetés vagy miniatűr jobbra
+Oldalgörgetés balra vagy miniatűr fókusz balra
+Oldalgörgetés jobbra vagy miniatűr fókusz jobbra
+Fókusz választása
+Fókusz választás váltása
+Előző szó törlése
+Következő Everything ablak
+Előző Everything ablak
+Rendezés név alapján
+Rendezés elérési út alapján
+Rendezés méret alapján
+Rendezés kiterjesztés alapján
+Rendezés típus alapján
+Rendezés módosítás időpontja alapján
+Rendezés létrehozás időpontja alapján
+Rendezés attribútum alapján
+Elérési út oszlop fordítása
+Méret oszlop fordítása
+Kiterjesztés oszlop fordítása
+Típus oszlop fordítása
+Módosítva oszlop fordítása
+Létrehozva oszlop fordítása
+Attribútumok oszlop fordítása
+Belefoglalás csak:
+Tallózás...
+Kényszerített újralistázás
+Az adatbázis újraépítése
+Alaphelyzetbe állítás
+Ezen az oldalon az összes beállítás alapértelmezett állapotra való visszaállítása.
+Letöltés...
+Felület
+8
+400
+0
+0
+MS Shell Dlg
+Everything Fájllista szerkesztő
+Fájl
+Fájllista műveletek opciói.
+Szerkesztés
+Fájllista szerkesztő opciói.
+Súgó
+Súgó opciói.
+Új\tCtrl+N
+Új üres fájllista
+Megnyitás...\tCtrl+O
+Meglévő fájllista megnyitása.
+Mentés\tCtrl+S
+Az aktuális fájllista mentése.
+Mentés másként...
+Az aktuális fájllista mentése egy adott fájlnévbe.
+Bezárás\tCtrl+W
+Fájllista szerkesztő bezárása
+Eltávolítás\tDelete
+Az aktuális kijelölés eltávolítása.
+Mappa hozzáadása...
+Adjon hozzá egy, az almappákat és fájlokat tartalmazó mappát a fájllistához.
+Fájl hozzáadása...
+Több fájl hozzáadása a fájllistához.
+Bővített információk beolvasása\tCtrl+E
+Olvassa be az aktuális kijelölés fájlméretét, módosítás időpontját, létrehozás időpontját és attribútumait is.
+Összes kijelölése\tCtrl+A
+Összes fájl és mappa kijelölése
+&Súgó témákörök\tF1
+Súgó témák megjelenítése.
+Az Everything Fájllista szerkesztő névjegye\tCtrl+F1
+Az Everything Fájllista szerkesztő névjegye
+Mentés...
+Hiba a fájllista mentése során.
+Névtelen
+A fájlista a(z) %s fájlban megváltozott.\n\nMenti a változásokat?
+Megnyitás...
+Hiba a fájllista megnyitása során.
+Keresés...
+Válassza ki a mappát, amelyet hozzá kíván adni a fájllistához.
+Válassza ki a fájlokat, amelyet hozzá kíván adni a fájllistához.
+Rendezés...
+Bővített információk beolvasása...
+Fájlnév
+Méret
+Kiterjesztés
+Típus
+Módosítás időpontja
+Létrehozás időpontja
+Attribútumok
+Fájllista megnyitása ...
+Egy meglévő fájlista megnyitása.
+Fájllista bezárása
+Egy fájllista bezárása.
+Keresési ablak mutatása
+Alaphelyzetbe állítás
+Ezen az oldalon az összes beállítás alapértelmezett állapotra való visszaállítása.
+Alaphelyzetbe állítás
+Ezen az oldalon az összes beállítás alapértelmezett állapotra való visszaállítása.
+Kiterjesztés kihagyása átnevezéskor
+A fájl átnevezésekor a kiterjesztést ne jelölje ki, kivéve ha a teljes fájlnév kerül kiválasztásra.
+Dátum szerint csökkenő rendezés
+Rendezés a legújabbtól a legrégebbiig
+Dátum szerint növekvő rendezés
+Rendezés a legnagyobbtól a legkisebbig
+Asztal széléhez illesztés
+Az Everything ablakának szegélyei az asztal széléhez tapadnak a megadott tartományon belüli áthelyezéskor vagy átméretezéskor.\nA művelet közben a Shift gombot nyomva átmenetileg kikapcsolható ez az opció.
+képpont
+A képpontok száma, amin belül a keresési ablak már az asztal széléhez tapad.
+Mozgás a találati listában:
+Rögzítés: Iránynyilakkal nem mozgatható az első elem fölé és az utolsó elem alá.\nIsmétlés: Ha iránynyilakkal az első elem fölé lép, akkor az alsó elemre kerül, ha az alsó elem alá, akkor pedig az első elemre.\nIsmétlés kereséssel: Iránnyilakkal az első elem fölé vagy az utolsó elem alá lépve a keresési mezőbe ugrik.
+Rögzítés
+Ismétlés
+Ismétlés kereséssel
+Literál operátorok engedélyezése
+ÉS, VAGY, NEM logikai műveletként való használatának engedélyezése.
+Alaphelyzetbe állítás
+Ezen az oldalon az összes beállítás alapértelmezett állapotra való visszaállítása.
+Dupla puffer
+Pufferelje a képernyőnnem látható találati eredményeket, hogy elkerülhető legyen a lista villogása.
+Váltakozó sorszín
+Különböző háttérszín megjelenítése minden 2. sorhoz.
+Hozzáadás...
+Mappa hozzáadása a listához.
+Eltávolítás
+Mappa eltávolítása a listából.
+Újrakeresés most
+Újravizsgálja a kijelölt mappát.
+Újrakeresés mindenhol most
+Újravizsgálja az összes mappát.
+Mappák:
+Az Everything indexelésébe felvenni kívánt mappák listája.
+Kísérlet a változások figyelésére
+Kísérlet a mappában végrehajtott módosulások figyelésére.\nRövid idő alatt történő több változásnál kimaradhat.
+Újrakeresés gyakorisága
+Rendszeresen, meghatározott időnként átvizsgálja újra ezt a mappát.
+Újrakeresés
+Meghatározott időpontban átvizsgálja újra ezt a mappát.
+ekkor:
+Az újrakeresés időpontjának megadása.
+Naponta
+Vasárnaponként
+Hétfőnként
+Keddenként
+Szerdánként
+Csütörtökönként
+Péntekenként
+Szombatonként
+Újraolvasás napjának megadása
+Az újraolvasás gyakoriságának megadása
+Perc
+Óra
+Az újraolvasási gyakoriság időértékének mértékegysége percben és órában
+Soha ne olvassa be újra
+Soha ne olvassa be újra ezt a mappát, a kézi újbóli beolvasás az Újrakeresés most gombbal.
+Beállítás ehhez: %s
+Beállítások a kiválasztott mappához
+Mappa kiválasztása
+Everything fájllista
+Exportálás...
+%s betöltése...
+%s beolvasása...
+Kerek zárójeles csoportosítás engedélyezése
+Bal oldali '(' és jobb oldali ')' zárójelek engedélyezése csoportosításhoz.
+Egyéni parancs 1
+Egyéni parancs 2
+Egyéni parancs 3
+Egyéni parancs 4
+Egyéni parancs 5
+Egyéni parancs 5
+Egyéni parancs 7
+Egyéni parancs 8
+Egyéni parancs 9
+Egyéni parancs 10
+Egyéni parancs 11
+Egyéni parancs 12
+Új billentyűkombináció
+Billentyűkombinációkat hoz létre a kijelölt elemekhez.
+Regex kapcsolók
+Regex kapcsolók felsorolása
+Regex kapcsolók - Everything
+\r\nRegex szintaxisok:\r\n\r\na|b\tEgyezik az a vagy b\r\ngr(a|e)y\tEgyezik a szürkével vagy a szürkével\r\n.\tBármelyik karakterrel egyezik\r\n[abc]\tEgyetlen a, b vagy c karakterrel egyezik\r\n[^abc]\tBármelyik karakterrel egyezik, kivéve a, b vagy c\r\n[a-z]\tMEgyetlen karakterrel egyezik az a-z tartományban\r\n[a-zA-Z]\tEgyetlen karakterrel egyezik az a-z vagy az A-Z tartományban\r\n^\tEgyezik a fájlnév kezdetével\r\n$\tEgyezik a fájlnév végével\r\n( )\tMegjelölt részkifejezést határoz meg\r\n\\n\tEgyezik az n-edik jelű részkifejezéssel, ahol n 1 és 9 közötti számjegy\r\n\\b\tEgyezik a szóhatárokkal\r\n*\tNulla vagy többször egyezik a megelőző elemmel\r\n?\tNulla vagy egyszer egyezik a megelőző elemmel\r\n+\tEgyszer vagy többször egyezik a megelőző elemmel\r\n*?\tNulla vagy többször egyezik lazily módon a megelőző elemmel\r\n+?\tEgyszer vagy többször egyezik lazily módon a megelőző elemmel\r\n{x}\tX alkalommal egyezik a megelőző elemmel\r\n{x,}\tX vagy több alkalommal egyezik a megelőző elemmel\r\n{x,y}\tX és y közötti alkalommal egyezik a megelőző elemmel\r\n\\\tKülönleges karakter\r\n
+Keresési segédjelek és -szavak - Everything
+\r\nOperátorok:\r\n\tspace\tÉS\r\n\t|\tVAGY\r\n\t!\tNEM\r\n\t< >\tCsoportosítás\r\n\t" "\tPontos kifejezés.\r\n\r\nHelyettesítő karakterek:\r\n\t*\t0 vagy több karakter egyezik.\r\n\t?\t1 karakter egyezik.\r\n\r\nMakrók:\r\n\tquot:\tDupla idézőjel (")\r\n\tapos:\tDupla aposztróf (')\r\n\tamp:\tszöveges és (&)\r\n\tlt:\tszöveges kisebb mint (<)\r\n\tgt:\tszöveges nagyobb mint (>)\r\n\t#<n>:\tszöveges unicode karakter decimális <n>.\r\n\t#x<n>:\tszöveges unicode karakter hexadecimális <n>.\r\n\taudio:\tAudio fájlok keresése.\r\n\tzip:\tTömörített fájlok keresése.\r\n\tdoc:\tDokumentumok keresése.\r\n\texe:\tFuttatható fájlok keresése.\r\n\tpic:\tKépek keresése.\r\n\tvideo:\tVideók keresése.\r\n\r\nMódosítók:\r\n\tascii:\tGyors ASCII egyezésvizsgálat be.\r\n\tcase:\tNagybetű-érzékeny.\r\n\tdiacritics:\tMellékjelek egyezése.\r\n\tfile:\tCsak fájlok.\r\n\tfolder:\tCsak mappák.\r\n\tnoascii:\tGyors ASCII egyezésvizsgálat ki.\r\n\tnocase:\tNem nagybetű-érzékeny.\r\n\tnodiacritics:\tMellékjelek nem számítanak.\r\n\tnofileonly:\tNem csak fájlok.\r\n\tnofolderonly:\tNem csak mappák\r\n\tnopath:\tElérési út nem.\r\n\tnoregex:\tRegex ki.\r\n\tnowfn:\tNem pontos fájlnév egyezés.\r\n\tnowholefilename:\tNem pontos fájlnév egyezés.\r\n\tnowholeword:\tDo not match whole words only.\r\n\tnowildcards:\tHelyettesítő karakterek ki.\r\n\tnoww:\tDo not match whole words only.\r\n\tpath:\tElérési út és fájlnéb egyezés.\r\n\tregex:\tRegex be.\r\n\tutf8:\tGyors ASCII egyezésvizsgálat ki.\r\n\twfn:\tPontos fájlnév egyezés.\r\n\twholefilename:\tPontos fájlnév egyezés.\r\n\twholeword:\tPontos egyezés.\r\n\twildcards:\tHelyettesítő karakterek be.\r\n\tww:\tCsak pontos egyezés.\r\n\r\nFunkciók:\r\n\talbum:<text>\tAlbum metaadatok keresése a médiában.\r\n\tansicontent:<text>\tSzöveg keresése az ANSI fájl tartalmában.\r\n\tartist:<text>\tElőadó metaadatok keresése a médiában.\r\n\tattrib:<attributes>\tFájlok és mappák keresése a megadott attribútumokkal.\r\n\tattribdupe:\tFájlokat és mappák keresése egyforma attribútumokkal.\r\n\tattributes:<attributes>\tFájlok és mappák keresése a megadott attribútumokkal.\r\n\tbitdepth:<bitdepth>\tKépek keresése a megadott bit/pixel értékkel.\r\n\tchild:<filename>\tMappák keresése, amelyek egy almappát tartalmaznak egyező fájlnévvel.\r\n\tchildcount:<count>\tMappák keresése, amelyek megadott számú almappát és fájlt tartalmaznak.\r\n\tchildfilecount:<count>\tMappák keresése, amelyek megadott számú fájlt tartalmaznak.\r\n\tchildfoldercount:<n>\tMappák keresése, amelyek megadott számú almappát tartalmaznak.\r\n\tcomment:<text>\tMegjegyzés metaadatok keresése a médiában.\r\n\tcontent:<text>\tSzöveg keresése a fájl tartalmában.\r\n\tcount:<max>\tMaximum ennyi találat legyen.\r\n\tdateaccessed:<date>\tFájlok és mappák keresése a megadott hozzáférési dátummal.\r\n\tdatecreated:<date>\tFájlok és mappák keresése a megadott létrehozási dátummal.\r\n\tdatemodified:<date>\tFájlok és mappák keresése a megadott módosítási dátummal.\r\n\tdaterun:<date>\tFájlok és mappák keresése a megadott megnyitási dátummal.\r\n\tda:<date>\tFájlok és mappák keresése a megadott hozzáférési dátummal.\r\n\tdadupe:\tFájlok és mappák keresése megegyező hozzáférési dátummal.\r\n\tdc:<date>\tFájlok és mappák keresése a megadott létrehozási dátummal.\r\n\tdcdupe:\tFájlok és mappák keresése megegyező létrehozási dátummal.\r\n\tdimensions:<w>X<h>\tKépek keresése a megadott szélesség és hosszúság méretekkel.\r\n\tdm:<date>\tFájlok és mappák keresése a megadott módosítási dátummal.\r\n\tdmdupe:\tFájlok és mappák keresése a megegyező módosítási dátummal.\r\n\tdr:<date>\tFájlok és mappák keresése a megadott megnyitási dátummal.\r\n\tdupe:\tDuplikált fájlnevek keresése.\r\n\tempty:\tÜres mappák keresése.\r\n\tendwith:<text>\tAdott szövegre végződő fájlnevek (beleértve a kiterjesztését is) keresése.\r\n\text:<ext1;ext2;...>\tA listával megegyező kiterjesztésű fájlok keresése.\r\n\tfilelist:<fn1|fn2|...>\tA listával megegyező fájlnevek keresése.\r\n\tfilelistfilename:<name>\tA fájlistához fájlnevéhez tartozó fájlnevek keresése.\r\n\tfrn:<frn>\tFájlok és mappák keresése a megadott fájl hivatkozási számmal.\r\n\tfsi:<index>\tFájlok és mappák keresése a megadott nulla alapú belső fájlrendszer-indexben.\r\n\tgenre:<text>\tMűfaj metaadatok keresése a médiában\r\n\theight:<height>\tKépek keresése a megadott képpont magassággal.\r\n\tinfolder:<path>\tFájlok és mappák keresése a megadott elérési útvonalon, az almappák kivételével.\r\n\tlen:<length>\tFájlok és mappák keresése, amelyek megfelelnek a megadott fájlnév hossznak.\r\n\tnamepartdupe:\tFájlok és mappák keresése azonos névrésszel.\r\n\torientation:<type>\tKépek keresése a megadott tájolással (fekvő vagy álló).\r\n\tparent:<path>\tFájlok és mappák keresése a megadott elérési útvonalon, az almappák kivételével.\r\n\tparents:<count>\tFájlok és mappák keresése a megadott számú szülőmappával.\r\n\trc:<date>\tFájlok és mappák keresése a megadott mostanában módosított dátummal.\r\n\trecentchange:<date>\tFájlok és mappák keresése a megadott mostanában módosított dátummal.\r\n\troot:\tFájlok és mappák keresése a megadott 0 szülőmappával.\r\n\truncount:<count>\tFájlok és mappák keresése a megadott megnyitási számmal.\r\n\tshell:<name>\tIsmert shell mappanév keresése, beleértve az almappákat és fájlokat is.\r\n\tsize:<size>\tFájlok keresése a megadott bájtméretben.\r\n\tsizedupe:\tDuplikált méretek keresése.\r\n\tstartwith:<text>\tA szöveggel kezdődő fájlnevek keresése.\r\n\ttitle:<text>\tCím metaadat keresése a médiában.\r\n\ttrack:<number>\tMédiafájlok keresése a megadott darab zeneszámmal.\r\n\ttype:<type>\tMegadott típusú fájlok és mappák keresése.\r\n\tutf16content:<text>\tSzöveg keresése UTF-16 fájl tartalmában.\r\n\tutf16becontent:<text>\tSzöveg keresése UTF-16 Big Endian fájl tartalmában.\r\n\tutf8content:<text>\tSzöveg keresése UTF-8 fájl tartalmában.\r\n\twidth:<width>\tKépek keresése a megadott képpont szélességgel.\r\n\r\nFunkció szintaxisok:\r\n\tfunction:value\tEgyenlő az értékkel.\r\n\tfunction:<=value\tKisebb vagy egyenlő az értékkel.\r\n\tfunction:<value\tKisebb az értéknél.\r\n\tfunction:=value\tEgyenlő az értékkel.\r\n\tfunction:>value\tNagyobb az értéknél.\r\n\tfunction:>=value\tNagyobb vagy egyenlő az értékkel.\r\n\ttiny\t0 KB < size <= 10 KB\r\n\tsmall\t10 KB < size <= 100 KB\r\n\tmedium\t100 KB < size <= 1 MB\r\n\tlarge\t1 MB < size <= 16 MB\r\n\thuge\t16 MB < size <= 128 MB\r\n\tgigantic\tméret > 128 MB\r\n\tunknown\r\n\r\nDátum formátumok:\r\n\tyear\r\n\tmonth/year vagy year/month a helyi beállításoktól függően\r\n\tday/month/year, month/day/year vagy year/month/day a helyi beállításoktól függően\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMM[DD[Thh[mm[ss[.sss]]]]]\r\n\r\nDátum állandók:\r\n\ttoday\r\n\tyesterday\r\n\ttomorrow\r\n\t<last|past|prev|current|this|coming|next><year|month|week>\r\n\t<last|past|prev|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tunknown\r\n\r\nAttribútum állandók:\r\n\tA\tArchivum\r\n\tC\tTömörített\r\n\tD\tKönyvtár\r\n\tE\tTitkosított\r\n\tH\tRejtett\r\n\tI\tTartalma nem indexelt\r\n\tL\tÚjraelemzési pont\r\n\tN\tNormál\r\n\tO\tOffline\r\n\tP\tRitka fájl\r\n\tR\tCsak olvashatóó\r\n\tS\tRendszer\r\n\tT\tIdeiglenes\r\n\tV\tEszköz
+Parancssori kapcsolók - Everything
+\r\nEverything.exe [fájlnév [-kapcsolók]\r\n\r\nfilename\tNyissa meg a megadott fájllistát.\r\n\r\n-?\tEz a súgó.\r\n-admin\tFuttatás rendszergazdaként.\r\n-admin-server-share-links\t\\\\Server\\C$ linkek használata az ETP csatlakozásokhoz.\r\n-app-data\tAdat tárolása az alkalmazás adatkönyvtárában.\r\n-bookmark <name>\tEgy könyvjelző megnyitása.\r\n-case\tNagybetű-érzékenység be.\r\n-choose-language\tNyelvválasztó oldal megjelenítése.\r\n-choose-volumes\tNe indexelje automatikusan a köteteket.\r\n-close\tZárja be az aktuális keresési ablakot.\r\n-config <filename>\tAz ini fájl fájlneve.\r\n-connect <user:pass@host:port>\tCsatlakozás egy ETP kiszolgálóhoz.\r\n-console\tHibakeresési konzol mutatása.\r\n-copyto <filename1> <...>\tMutassa a több fájlból álló átnevezést a megadott fájlnevekkel.\r\n-create-file-list <filename> <path>\tHozzon létre egy fájl elérési útvonalát.\r\n-create-file-list-exclude-files <list>\tzárja ki a pontosvesszővel elválasztott helyettesítő karakter szűrőt a fájloknál.\r\n-create-file-list-exclude-folders <list>\tzárja ki a pontosvesszővel elválasztott helyettesítő karakter szűrőt a mappáknál.\r\n-create-file-list-include-only-files <list>\tcsak a pontosvesszővel elválasztott helyettesítő karakter szűrőt tartalmazza a fájlokhoz.\r\n-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\tUSN Journal létrehozása a megadott köteten, mérettel és delta allokációval\r\n-db <filename>\tAz adatbázis fájlneve.\r\n-debug\tHibakeresési konzol mutatása.\r\n-debug-log\tNaplózza a hibakeresési információkat a lemezre\r\n-delete-usn-journal <volume>\tEgy USN Journal törlése.\r\n-details\tTalálatok mutatása részletes nézetben.\r\n-diacritics\tMellékjelek egyezése be.\r\n-disable-run-as-admin\tFuttatás rendszergazdaként letiltása.\r\n-disable-update-notification\tIndításkor tiltsa le a frissítésről szóló értesítést.\r\n-drive-links\tC: linkek használata ETP kapcsolatokhoz.\r\n-edit <filename>\tNyisson meg egy fájllistát a fájllista szerkesztővel.\r\n-enable-run-as-admin\tFuttatás rendszergazdaként engedélyezése.\r\n-enable-update-notification\tIndításkor engedélyezze a frissítésről szóló értesítést.\r\n-exit\tKilépés a programból.\r\n-first-instance\tCsak akkor fusson, ha ez az Everything első példánya.\r\n-filelist <filename>\tNyisson meg egy fájllistát.\r\n-filename <filename>\tFájl vagy mappa keresése fájlnév szerint.\r\n-filter <name>\tKeresési szűrő választása.\r\n-focus-bottom-result\tFókusz az alsó találatra.\r\n-focus-last-run-result\tFókusz az utoljára megnyitott találatra.\r\n-focus-most-run-result\tFókusz a legtöbbször megnyitott találatra.\r\n-focus-results\tFókusz a találati listára.\r\n-focus-top-result\tFókusz a felső találatra.\r\n-ftp-links\tftp://host/C: linkek használata ETP kapcsolatokhoz.\r\n-fullscreen\tA keresési ablak teljes képernyős megjelenítése.\r\n-h\tEz a súgó.\r\n-help\tEz a súgó.\r\n-home\tKeresés megnyitása.\r\n-install <location>\tAz Everything telepítése egy új helyre.\r\n-install-client-service\tAz Everything kliens telepítése szolgáltatásként.\r\n-install-config <filename>\tTelepítse a megadott ini fájlt.\r\n-install-desktop-shortcut\tTelepítse az asztali parancsikont.\r\n-install-efu-association\tTásítsa az EFU fájlokat.\r\n-install-folder-context-menu\tTelepítse a mappa helyi menüit.\r\n-install-quick-launch-shortcut\tTelepítse a Gyorsindító parancsikont.\r\n-install-run-on-system-startup\tÁllítsa az Everythinget automatikus indulásra.\r\n-install-service\tTelepítse és indítsa el az Everything szolgáltatást.\r\n-install-service-pipe-name <name>\tHasználja a megadott nevet a az Everything szervizcsatorna nevéhez.\r\n-install-service-security-descriptor\tCsatorna biztonsági leíró megadása.\r\n-install-start-menu-shortcuts\tTelepítse az Everything parancsikont a Start menüből.\r\n-install-url-protocol\tTelepítse az URL-protokollt.\r\n-instance <name>\tAz Everything példány neve.\r\n-l\tTöltse be a helyi adatbázist.\r\n-language <langID>\tÁllítsa be a nyelvet a megadott nyelvazonosítónak megfelelően.\r\n-load-delay <milliseconds>\tKésleltetés ms-ban az adatbázis betöltése előtt.\r\n-local\tTöltse be a helyi adatbázist.\r\n-matchpath\tEngedélyezze a teljes elérési út egyezést.\r\n-maximized\tMaximalizálja a keresési ablakot.\r\n-minimized\tMinimalizálja a keresési ablakot.\r\n-moveto <filename1> <...>\tMutassa a több fájlból álló átnevezést a megadott fájlnevekkel.\r\n-name-part <filename>\tKeresse a fájlnév névrészét.\r\n-newwindow\tHozzon létre egy új keresési ablakot.\r\n-noapp-data\tAdatok tárolása futtatható fájl mappájában.\r\n-nocase\tTiltsa le a nagybetű-érzékenységet.\r\n-nodb\tNe mentsen az Everything adatbázisfájlba, és ne is töltsön onnan.\r\n-nodiacritics\tTiltsa le a mellékjelek egyezését.\r\n-nofullscreen\tA keresési ablak megjelenítése ablakban.\r\n-nomatchpath\tTiltsa le a teljes elérési út egyezést.\r\n-nomaximized\tNe maximalizálja a keresési ablakot.\r\n-nominimized\tNe minimalizálja a keresési ablakot.\r\n-nonewwindow\tMutasson egy meglévő keresési ablakot.\r\n-noontop\tMindig látható letiltása.\r\n-noregex\tRegex letiltása.\r\n-noverbose\tCsak az alapvető hibakeresési üzeneteket jelenítse meg.\r\n-nowholeword\tTiltsa le a pontos egyezést.\r\n-noww\tTiltsa le a pontos egyezést.\r\n-ontop\tMindig látható engedélyezése.\r\n-p <path>\tKeressen egy elérési utat.\r\n-parent <path>\tKeressen fájlokat és mappákat a megadott mappában.\r\n-parentpath <path>\tKeresse meg az elérési út szülőjét.\r\n-path <path>\tKeressen egy elérési utat.\r\n-quit\tKilépés a programból.\r\n-read-only\tAdatbázis betöltése csak olvasható módban.\r\n-regex\tRegex engedélyezése.\r\n-reindex\tKényszerítse az adatbázis újraépítését.\r\n-rename <filename1> <...>\tMutassa a több fájlból álló átnevezést a megadott fájlnevekkel.\r\n-s <text>\tÁllítsa be a keresést.\r\n-search <text>\tÁllítsa be a keresést.\r\n-search-file-list <filename>\tKeresse meg a megadott szövegfájlban a fájlnevek listáját.\r\n-select <filename>\tFókuszáljon, és válassza ki a megadott találatot.\r\n-server-share-links\t\\\\Server\\C: linkek használata ETP kapcsolatokhoz.\r\n-service-pipe-name <name>\tCsatlakozzon a szolgáltatáscsatornához a megadott névvel.\r\n-sort <name>\tÁllítsa be a rendezést a megadott névre.\r\n-sort-ascending\tNövekvő rendezés.\r\n-sort-descending\tCsökkenő rendezés.\r\n-start-client-service\tIndítsa el az Everything kliens szolgáltatást.\r\n-start-service\tIndítsa el az Everything szolgáltatást.\r\n-startup\tFuttassa az Everythinget a háttérben.\r\n-stop-client-service\tÁllítsa le az Everything kliens szolgáltatást.\r\n-stop-service\tÁllítsa le az Everything szolgáltatást.\r\n-svc\tFuttassa az Everythinget szolgáltatásként.\r\n-svc-pipe-name <name>\tHostolja a csővezeték kiszolgálót a megadott névvel.\r\n-svc-security-descriptor <sd>\tHostolja a csővezeték kiszolgálót a megadott biztonsági leíróval.\r\n-thumbnail-size <size>\tAdja meg a bélyegképek méretét képpontban.\r\n-thumbnails\tTalálatokk megjelenítése bélyegkép nézetben.\r\n-toggle-window\tElrejti az aktuális előtér keresési ablakot, vagy megjeleníti a keresési ablakot.\r\n-uninstall [path]\tTávolítsa el az Everything alkalmazást a megadott elérési úton.\r\n-uninstall-client-service\tTávolítsa el az Everything kliens szolgáltatást.\r\n-uninstall-desktop-shortcut\tTávolítsa el az asztali parancsikont.\r\n-uninstall-efu-association\tTörölje az EFU fájl társítását.\r\n-uninstall-folder-context-menu\tTávolítsa el a mappa helyi menüit.\r\n-uninstall-quick-launch-shortcut\tTávolítsa el a Gyorsindító parancsikont.\r\n-uninstall-run-on-system-startup\tTávolítsa el az Everythinget az automatikus indításból.\r\n-uninstall-service\tTávolítsa el az Everything szolgáltatást.\r\n-uninstall-start-menu-shortcuts\tTávolítsa el az Everything parancsikont a Start menüből.\r\n-uninstall-url-protocol\tTávolítsa el az URL-protokollt.\r\n-uninstall-user\tTávolítsa el a felhasználói fájlokat.\r\n-update\tMentse az adatbázist lemezre.\r\n-url <[es:]search>\tÁllítsa be a keresést egy ES: URL-ből.\r\n-verbose\tAz összes hibakeresési üzenet megjelenítése.\r\n-wholeword\tPontos egyezés engedélyezése.\r\n-ww\tPontos egyezés engedélyezése.
+Keresési ablakra váltás gyorsbillentyű:
+Adjon meg egy új billentyűparancsot a keresési ablakra váltásához.\nHa nem létezik keresési ablak, akkor új ablakként jön létre.\nA törléshez nyomja meg a Backspace billentyűt.
+Szűrők
+Megjeleníti vagy elrejti a szűrősávot.
+Rendezés
+Találati lista rendezési opciók.
+Növekvő
+Csökkenő
+Ezt tartalmazó parancsok megjelenítése:
+Az ezt a szöveget tartalmazó parancsok keresése.
+Szűrők
+Szűrök kezelésének opciói.
+Szűrőtípusokhoz adás...
+Hozzáadja az aktuális keresést a saját szűrőkhöz.
+Szűrők rendezése ...
+Megnyitja a szűrőkezelőt.
+Új szűrő
+Szűrő szerkesztése
+Név:
+Nagybetű érzékeny
+Pontos szóegyezés
+Elérési út egyezése
+Mellékjelek egyezése
+Regex
+Keresés:
+Új...
+Szerkesztés...
+Törlés
+Felfelé
+Lefelé
+Szűrők rendezése
+Importálás...
+Exportálás...
+Szűrők fájljának importálása
+Szűrők fájljának exportálása
+Makró:
+Billentyűkombináció:
+A szűrő neve
+Nagybetű-érzékeny vagy sem.
+Teljes szóegyezés vagy sem
+Elérési út egyezés vagy sem.
+Mellékjel egyezés vagy sem.
+Regex be/ki.
+Keresse meg ezt a szöveget, amikor a szűrő aktív.
+Amikor beírja ezt a kifejezést a keresési mezőbe kettősponttal a végén (:), akkor a kifejezést ennek a szűrőnek a keresése helyettesíti.\nA makrót <név> -vel egészítse ki a név összes előfordulásának cseréjéhez: a paraméteres keresésben igazodik a makró híváshóz.\nÜres = Nincs makró.
+Nyomjon meg egy új billentyűparancsot ehhez a szűrőhöz.\nA törléshez nyomja meg a Backspace billentyűt.
+Szűrők listája.\nMeglévő szűrő szerkesztéséhez nyomja meg az F2 billentyűt vagy kattintson duplán.\nMeglévő szűrő törléséhez nyomja meg a Delete gombot.
+Új szűrő létrehozása.
+A kijelölt szűrő szerkesztése
+A kijelölt szűrő törlése
+A kijelölt szűrőt egy pozícióval feljebb mozgatása.
+A kijelölt szűrőt egy pozícióval lejjebb mozgatása.
+Szűrők importálása CSV fájlból.
+Szűrők exportálása CSV fájlba.
+Alaphelyzetbe
+Alapértelmezett szűrők visszaállítása.
+Nincs szűrés
+Hang
+Tömörített
+Dokumentum
+Futtatható
+Mappa
+Kép
+Videó
+Emlékezzen a szűrőre:
+Emlékezzen ennek a könyvjelzőnek a szűrőbeállításaira. Engedélyezze a könyvjelző szűrőbeállításainak megadásához. Tiltsa le az alapértelmezett szűrőbeállítások használatához.
+Adja meg a könyvjelző megnyitásakor használni kívánt szűrőt.
+Állapotsáv
+Megjeleníti vagy elrejti az állapotsort.
+Keresőszó automatikus kiegészítése
+Előzmények
+Keresés gépelés közben
+Ha engedélyezve van, a keresési eredmények minden alkalommal frissülnek, amikor a keresési paraméterek megváltoznak, egyébként a találati lista csak akkor frissül, ha megnyomja az Enter gombot.
+Többfelhasználós adatbázis fájlnév
+Használja az következő adatbázis fájlnevet: "Everything.Computer.User.db".
+Keresési előzmények mutatása
+Mutasson minden keresési előzményt
+Ugrás
+Keresési előzmények böngészési opciók.
+Vissza
+Ugrás az előző keresésre.
+Előre
+Tovább a következő keresésre
+Találati lista mérete automatikusan illeszkedjen
+Oszlopok mérete automatikusan illeszkedjen
+Keresési előzmények
+Keresési előzmények naplózása
+Keresési előzmények naplózásának ki- vagy bekapcsolása
+Keresési előzmények megtartása
+nap
+A keresési előzmények megőrzése a megadott számú napig a törlés előtt.
+Törlés most
+Törölje az összes keresési előzményt a lemezen és a memóriában.
+Biztosan törli az összes keresési előzményt?\n\nA műveletet nem lehet visszavonni.
+Alaphelyzetbe állítás
+Ezen az oldalon az összes beállítás alapértelmezett állapotra való visszaállítása.
+Mindig mutasson keresési javaslatokat
+A keresés mezőbe történő beíráskor jelenítse meg a javasolt keresések listáját.\nA keresési javaslatok mindig megjelennek, ha a keresés gépelés közben opció le van tiltva.\nA keresési javaslatokat az Automatikus teljes keresés (Ctrl + szóköz) segítségével is megjelenítheti.
+Adatbázis tömörítése
+Tömörítse az adatbázist lemezre mentéskor.\nA tömörítés engedélyezésével javíthatja a lassú merevlemezek teljesítményét a betöltés és mentés során.
+Törli az aktuális lekérdezést?
+Helyi menü
+Nem lehet megnyitni az alábbi Everything szolgáltatást: %d
+Nem lehet létrehozni az alábbi Everything szolgáltatást: %d
+A Service Control Manager nem nyitható meg: %d
+Nem lehet elindítani az alábbi Everything szolgáltatást: %d
+Nem lehet leállítani az alábbi Everything szolgáltatást: %d
+Nem lehet törölni az alábbi Everything szolgáltatást: %d
+Jobbra dőlő perjel cseréje balra dőlőre
+A jobbra dőlő perjel (/) balra dőlőre lesz cserélve (\\).
+Everything szolgáltatás
+Az Everything szolgáltatás telepítése vagy eltávolítása.\nAz Everything szolgáltatás szükséges az NTFS-kötetek szabványos felhasználói fiókkal történő indexeléséhez.\nA szolgáltatás engedélyezésével MINDEN helyi felhasználói fiók indexelni tudja az összes fájlnevet az NTFS-köteteken.
+Szolgáltatás port:
+Adja meg a szolgáltatás hálózati portot a helyi gazdagép kapcsolatokhoz.
+Beállítás ehhez: %s helyi menü elem
+Megnyitás (mappák)
+Megnyitás (fájlok)
+Helyi menü elemek:
+Alaphelyzetbe állítás
+Ezen az oldalon az összes beállítás alapértelmezett állapotra való visszaállítása.
+Mutassa ezt az elemet
+Az elem megjelenítése a helyi menüben.
+Mutassa ezt az elemet, ha a Shift gomb lenyomva
+Az elem megjelenítése a helyi menüben, ha Shift le van nyomva.
+Ne mutassa ezt az elemet
+Ne jelenítse meg ezt az elemet a helyi menüben.
+Parancs:
+A parancs ehhez a helyi menü elemhez.\n$exec(alkalmazásparaméterek) futtatja az alkalmazást a paraméterekkel.\n$openpath(fájlnév) megnyitja a fájlnevet tartalmazó mappát és kiválasztja a fájlnevet.\n$parent(fájlnév) visszaadja a megadott fájl vagy mappa szülőkönyvtárát.\n$pathpart(fájlnév) a megadott fájl vagy mappa szülőmappáját adja vissza.\n$namepart(fájlnév) a megadott fájl vagy mappa névrészét adja vissza.\n%1 = kijelölt fájlnév.\n$$ = $\n$( = (\n$) = )
+Találatok
+Alaphelyzetbe állítás
+Ezen az oldalon az összes beállítás alapértelmezett állapotra való visszaállítása.
+A beállítások és adatok tárolása a %APPDATA%\\Everything mappában
+A beállítások és adatok tárolása a %APPDATA%\\Everything mappában
+Index ehhez 
+Egy könyvtárral feljebb...
+%s találat
+%s találat
+%s - %s / %s találat
+< Előző
+Következő >
+Társítás az interfészekhez:
+Figyelje az új kapcsolatokat a megadott, pontosvesszővel elválasztott interfészek listáján.\nÜres = Figyeljen mindegyiken.
+$s?{$s - }$t
+Kiválasztás...
+Oldalak kiszolgálása innen:
+A http fájlok betöltésére használandó mappa beállítása.\nEzeknek a fájloknak nem szükséges az adatbázisban lenniük.\nÜres = Szerverfájlok a HTTP Server almappából az alkalmazásadatok alapértelmezett helyén.
+Tallózás...
+A HTTP kiszolgáló gyökérmappájának betallózása.
+Kezdőoldal:
+Állítsa be az alapértelmezett oldalt.\nÜres = Kötetlista megjelenítése.
+Kiválasztás...
+Az alapértelmezett oldal kiválasztása.
+Maximális méret:
+Alaphelyzetbe állítás
+Ezen az oldalon az összes beállítás alapértelmezett állapotra való visszaállítása.
+Válassza ki a HTTP kiszolgáló gyökérmappáját
+Válassza ki az alapértelmezett oldalt
+Társítás az interfészekhez:
+Figyelje az új kapcsolatokat a megadott, pontosvesszővel elválasztott interfészek listáján.\nÜres = Figyeljen mindegyiken.
+Maximális méret:
+Kijelölés...
+Alaphelyzetbe állítás
+Ezen az oldalon az összes beállítás alapértelmezett állapotra való visszaállítása.
+Nem indítható az ETP kiszolgáló: %s
+Nem indítható a HTTP kiszolgáló: %s
+Nem sikerült csatlakozni az ETP kiszolgálóhoz: %s
+Lecsatlakozva az ETP kiszolgálóról: %s
+Az ETP kiszolgáló IP-címe vagy neve
+Az ETP-kiszolgáló port száma
+Az ETP felhasználónév.\nÜres = anonymous
+Az ETP jelszó.
+Link típus:
+Az útvonal-formázás kiválasztása.
+C:
+\\\\Server\\C
+\\\\Server\\C$
+ftp://host/C:
+sikertelen hallgatás %d
+sikertelen társítás %d
+sikertelen kapcsolódás %d
+sikertelen címlekérés %d
+A kapcsolatot a kiszolgáló bontotta
+socket hiba %d
+WSAStartup sikertelen %d
+Nem támogatott WSADATA %d %d
+fogadás sikertelen %d
+küldés sikertelen %d
+A kapcsolat felépítése nem sikerült.
+Érvénytelen felhasználónév vagy jelszó.
+Fájllista fájlnév
+Fájlista fájlnév oszlop fordítása
+Másolás CSV-be
+Rendezés megszakítása?
+Bővített információk beolvasásának leállítása?
+Láthatóság
+Mindig felül lévő ablak opciói.
+Soha
+Más ablakok fedhetik ezt az ablakot.
+Mindig
+Az ablakot nem takarhatja el más ablak
+Keresés közben
+Az ablak a keresés során látható marad.
+Nem sikerült megnyitni a fájllistát: %s
+%s nem található.
+%s nem fájllista.
+Emlékezzen az indexelésre:
+Emlékezzen a könyvjelző indexelésére. Engedélyezze a könyvjelző indexelésének megadásához. Kapcsolja ki az indexelés állapotának változatlanul hagyásához.
+Helyi adatbázis
+A könyvjelző megnyitásakor töltse be a helyi adatbázist.
+Fájllista:
+Nyissa meg a megadott fájllistát, amikor megnyitja ezt a könyvjelzőt.
+Tallózás...
+Válasszon egy fájllistát.
+ETP kiszolgáló:
+Csatlakozzon a megadott ETP kiszolgálóhoz a könyvjelző megnyitásakor.\nfelhasználónév:jelszó@gazdagép:port
+Link típus:
+Válassza ki az útvonal-formázást.
+Kijelölés törlése kereséskor
+Törölje a találat kijelölését és fókuszáljon, amikor a keresési paraméterek megváltoznak.
+ETP/FTP kiszolgáló engedélyezése
+Engedélyezze a távoli felhasználóknak, hogy ETP/FTP kliens segítségével keressenek és elérhessék a mappáit és fájljait.
+HTTP kiszolgáló engedélyezése
+Engedélyezze a távoli felhasználók számára, hogy webböngészővel keressenek és elérhessék a mappáit és fájljait.
+Gyorsbillentyű, amelyet jelenleg használ:
+A gyorsbillentyűkhöz már hozzárendelt parancsok listája.\nÚj gyorsbillentyű hozzáadásával minden meglévő, azonos hatókörű és kombinációjú gyorsbillentyűt eltávolításra kerül.
+Nem sikerült futtatni rendszergazdaként
+Nem sikerült frissíteni az Everything szolgáltatást: %d
+Megnyitások száma
+Mostanában történt módosítás időpontja
+Megnyitási számláló oszlop fordítása
+Mostanában módosítva oszlop fordítása
+Lekérés...
+Legutóbbi változások betöltése az USN Journalból
+Töltsön be minden fájlt és mappát az USN változásnaplójából a legutóbbi változások adatbázisába.\nAz engedélyezés csökkentheti az Everything indulási sebességét.\nA mostanában módosítottak indexelését engedélyezni kell.
+bájt
+Találatválasztási előzmények
+Találatválasztási előzmények figyelembe vétele
+Találatválasztási előzmények figyelembe vételének ki- vagy bekapcsolása
+Találatválasztási előzmények megtartása
+napig
+A találatválasztási előzmények megőrzése a megadott számú napig törlés előtt.
+Törlés most
+Az összes megnyitási előzmény törlése a lemezről és a memóriából.
+Biztosan törli az összes megnyitási előzményt?\n\nEzt a műveletet nem lehet visszavonni.
+Megnyitás szám beállítása
+Megnyitás szám:
+Az elem megnyitási számának beállítása.\nA szám eltávolításához állítsa 0-ra.
+Megnyitás szám beállítása...
+Megnyitás szám beállítása a kijelölt elemhez
+Hozzáférés időpontja oszlop megfordítása
+Új keresés
+A legutóbbi
+Be
+Ki
+Nagybetű érzékeny:
+Nagybetű érzékenység be, amikor új keresési ablakot nyit.
+Pontos egyezés:
+Pontos egyezés be, amikor új keresési ablakot nyit.
+Elérési út egyezés:
+Elérési út egyezés be, amikor új keresési ablakot nyit.
+Mellékjelek egyezés:
+Mellékjel egyezés be, amikor új keresési ablakot nyit.
+Regex egyezés:
+Regex egyezés be, amikor új keresési ablakot nyit.
+Keresés:
+Egyéni keresés beállítása.
+Használja ezt a keresést, amikor új keresési ablakot nyit meg.
+Szűrő:
+Használja ezt a szűrőt, amikor új keresési ablakot nyit meg.
+Rendezés:
+Használja ezt a rendezést, amikor új keresési ablakot nyit meg.
+Index:
+Az új keresési ablak megnyitásakor használandó index helyének megadása.
+Fájllista:
+Fájllista megadása új keresési ablak megnyitásához.
+Tallózás...
+Fájllista betallózása.
+ETP kiszolgáló:
+ETP kiszolgálóhoz kapcsolódás új keresési ablak megnyitásakor.\nfelhasználónév:jelszó@gazdagép:port
+Link típus:
+Linktípus megadása.
+Egyéni
+Helyi adatbázis
+Fájllista
+ETP kiszolgáló
+Alaphelyzetbe állítás
+Ezen az oldalon az összes beállítás alapértelmezett állapotra való visszaállítása.
+Új keresés
+Új keresés indítása.
+Teljes fájlnév egyezés helyettesítő karakterek használatakor
+Ha letiltott, akkor a helyettesítő karakterek bárhol lehet a fájlnévben. Használja a wholefilename: vagy a nowholefilename: parancsokat a felülíráshoz.
+Megnyitás időpontja
+Megnyitás időpontja oszlop fordítása
+Futtatás rendszergazdaként
+Győződjön meg róla, hogy rendszergazdaként futtatja.\nAz Everything szolgáltatásra nincs szükség, ha rendszergazdaként futtatja.\nVigyázat: Ha engedélyezve van, akkor az Everything alól futó alkalmazások is rendszergazdai jogosultsággal futnak.\nÚjraindítást igényel.
+Balról/jobbról írás váltása
+A szövegirány átváltása az Everything felületén.
+Hozzáférés megtagadva: Telepítse az Everything szolgáltatást vagy futtassa rendszergazdaként a kötet indexeléséhez.
+ Az Everythingrendszergazdai jogosultságokat igényel az NTFS-kötetek indexeléséhez. Futtassa rendszergazdaként vagy telepítse az Everything szolgáltatást az NTFS-kötetek indexeléséhez.
+Válasszon egy lehetőséget:
+Futtatás rendszergazdaként
+Az Everything szolgáltatás telepítése
+Az NTFS-köteteket ne indexelje
+Részletek
+Információ megjelenítése az ablak minden eleméről.
+Közepes miniatűrök
+Az elemek közepes méretű indexképekként jelennek meg.
+Nagy miniatűrök
+Az elemek nagy méretű indexképekként jelennek meg.
+Extra nagy miniatűrök
+Az elemek nagyon nagy méretű indexképekként jelennek meg.
+Miniatűrök betöltési prioritása:
+A feladat prioritása a miniatűrök betöltésére.
+Bal kiterjesztés
+Jobb kiterjesztés
+Bal kiterjesztés fókusz
+Jobb kiterjesztés fókusz
+Javasolt
+Javasolt (kiemelés)
+Javasolt kijelölt
+Javasolt kijelölt (kiemelés)
+Eltávolítás
+A kijelölt offline NTFS kötet eltávolítása a listáról.
+TB
+PB
+Operátorok prioritása:
+Magasabb VAGY prioritás: A B | C D = A (B | C) D\nMagasabb ÉS prioritás: A B | C D = (A B) | (C D)
+VAGY > ÉS
+ÉS > VAGY
+Egérmutató alatti miniatűr
+Egérmutató alatti miniatűr (kiemelés)
+Egy kattintásos megnyitás:
+Egy elem egy vagy dupla kattintással történő megnyitása
+Rendszert követi
+Egy kattintás
+Dupla kattintás
+Ikonfeliratok aláhúzása:
+Annak megadása, hogy mikor kell aláhúzni az ikonfeliratokat. Engedélyezni kell az egy kattintásos megnyitást is.
+Rendszert követi
+Mindig
+Soha
+Rámutatva
+Teljes sor kiválasztása
+Az elemválasztási határok kiterjesztik az egész sort.
+Indexelés %s...
+Biztosan véglegesen törli ezt a fájlt?\n\n%s
+%d hiba: nem lehetett véglegesen törölni:\n%s\n\nÚjra?
+ReFS
+Eltávolítás
+Távolítsa el a kiválasztott offline ReFS kötetet a listáról.
+Helyi ReFS kötetek:
+Válasszon egy kötetet az értékeinek módosításához.
+Belefoglalás csak:
+pontosvesszővel elválasztott mappák listája ebben a kötetben a belefoglaláshoz.\nÜres = Minden mappa belefoglalása.
+A kiválasztott helyi ReFS-kötet beállításai
+Beállítás ehhez: %s
+Új, cserélhető kötetek automatikus belefoglalása
+Az Everything újraépíti az adatbázist az új cserélhető kötetek belefoglaláshoz.
+Új, nem cserélhető kötetek automatikus belefoglalása
+Az Everything újraépíti az adatbázist az új nem cserélhető kötetek belefoglaláshoz.
+USN Journal engedélyezése
+Engedélyezze vagy tiltsa le a köteten az Update Sequence Number (USN) Journal-t.
+Maximális méret:
+A változásnapló kívánt maximum mérete KB-ban.
+Delta allokáció:
+A memóriafoglalás mérete KB-ban, ami a változásnapló végéhez hozzáadódik, illetve az elejéről eltávolításra kerül.
+Belefoglalás az adatbázisba
+Vegye fel ezt a kötetet az Everything adatbázisába.
+Változások figyelése
+A fájlnév változásainak figyelése ezen a köteten.
+Hozzáférés megtagadva: a kötet indexeléséhez telepítse az Everything szolgáltatást vagy futtassa rendszergazdaként 
+Az USN Journal felvétele a legutóbbi változásokba
+A köteten az USN Journal összes fájlját és mappáját vegye fel a mostanában történt változások közé.\nAz engedélyezés csökkentheti az Everything indulási sebességét.\nA mostanában történt módosítások indexelését engedélyezni kell.
+Előnézet
+Előnézet panelje be/ki
+Előnézet
+Méret mutatása az állapotsávon
+Mutatja a kiválasztott fájlok összesített méretet az állapotsorban. Ehhez engedélyezni kell a méret indexelést. Ez csökkenti a Everything teljesítményét.
+Fókusz a legmagasabb megnyitásszámú találatra
+Fókusz az utoljára futtatott találatra
+Rendezés név alapján
+Rendezés elérési út alapján
+Rendezés méret alapján
+Rendezés kiterjesztés alapján
+Rendezés típus alapján
+Rendezés módosítás időpontja alapján
+Rendezés létrehozás időpontja alapján
+Rendezés attribútumok alapján
+Rendezés fájlista fájlneve alapján
+Rendezés megnyitások száma alapján
+Rendezés mostanában módosítva időpont alapján
+Rendezés hozzáférés időpontja alapján
+Rendezés megnyitás időpontja alapján
+Rendezés növekvő sorrend szerint.
+Rendezés csökkenő sorrend szerint.
+Frissült könyvtár értesítések keresése
+A mappa, az almappák és a fájlok újbóli beolvasása egy frissült könyvtár értesítésének kézhezvétele után.\nTúl gyors sok módosítás esetén az értesítés kimaradhat.\nAz engedélyezése csökkentheti a mappa indexelés teljesítményét.
+Változások figyelése
+Töltse be újra a fájllistát, ha módosult.
+Beállítás ehhez: %s
+Beállítások a kijelölt fájllistához
+Keresési előzmények kezelése
+Keresés:
+Szűrje a listát keresés alapján.
+Az összes korábbi keresés listája.
+Megnyitás
+A kijelölt megnyitása.
+Törlés
+A kijelölt törlése.
+Összes törlése
+Minden keresés törlése.
+Importálás...
+A keresések importálása egy csv fájlból. A meglévő keresések frissülnek.
+Exportálás...
+Minden keresés exportálása egy csv fájlba.
+Keresés
+Keresés számláló
+Utolsó keresés időpontja
+Keresési előzmények importálása
+Keresési előzmények importálása
+Minden keresés megjelenítése
+A keresési előzmények kezelőjének megnyitása.
+Fájlméret indexelése
+Tárolja a fájlok méretinformációit az indexben. Minden fájlhoz további %d bájt memória szükséges.
+Mappaméret indexelése
+Tárolja a mappák méretinformációit az indexben. Az engedélyezése csökkentheti az Everything teljesítményét. Minden mappához további %d bájt memória szükséges.
+Létrehozás idejének indexelése
+Tárolja a fájlok létrehozásának időpontátt az indexben. Minden fájlhoz és mappához további %d bájt memória szükséges.
+Módosítás idejének indexelése
+Tárolja a fájlok módosításának időpontját az indexben. Minden fájlhoz és mappához további %d bájt memória szükséges.
+Hozzáférés idejének indexelése
+Tárolja a fájlok hozzáférésének időpontját az indexben. Minden fájlhoz és mappához további %d bájt memória szükséges.
+Attribútomok indexelése
+Tárolja a fájlok attribútum információit az indexben. Minden fájlhoz és mappához további %d bájt memória szükséges.
+Gyors méret szerinti rendezés
+Engedélyezi az azonnali méret szerinti azonnali rendezést. Minden fájlhoz és mappához további %d bájt memória szükséges.\nA rendezéskor az Everything keresési teljesítménye csökken.
+Gyors létrehozás szerinti rendezés
+Engedélyezi a létrehozás időpontja szerinti azonnali rendezést. Minden fájlhoz és mappához további %d bájt memória szükséges.\nA rendezéskor az Everything keresési teljesítménye csökken.
+Gyors módosítás szerinti rendezés
+Engedélyezi a módosítás időpontja szerinti azonnali rendezést. Minden fájlhoz és mappához további %d bájt memória szükséges.\nA rendezéskor az Everything keresési teljesítménye csökken.
+Gyors hozzáférés szerinti rendezés
+Engedélyezi a hozzáférés időpontja szerinti azonnali rendezést. Minden fájlhoz és mappához további %d bájt memória szükséges.\nA rendezéskor az Everything keresési teljesítménye csökken.
+Gyors attribútum szerinti rendezés
+Engedélyezi az attribútumok szerinti azonnali rendezést. Minden fájlhoz és mappához további %d bájt memória szükséges.\nA rendezéskor az Everything keresési teljesítménye csökken.
+Gyors elérési út szerinti rendezés
+Engedélyezi az elérési utak szerinti azonnali rendezést. Minden fájlhoz és mappához további %d bájt memória szükséges.\nA rendezéskor az Everything keresési teljesítménye csökken.
+Gyors kiterjesztési szerinti rendezés
+Engedélyezi a kiterjesztések szerinti azonnali rendezést. Minden fájlhoz és mappához további %d bájt memória szükséges.\nA rendezéskor az Everything keresési teljesítménye csökken.
+Átnevezés
+Régi formátum:
+Formátum a régi fájlnevek egyezéséhez.\nThe whole filename is matched
+Új formátum:
+Formátum az új fájlnevek egyezéséhez.\nFilenames that do not match the old format are not effected by the new format.\nChanging the new format will generate new filenames.
+Régi fájlnevek:
+Az eredeti fájlnevek listája.
+Új fájlnevek:
+Az új formátumból létrehozott új fájlnevek listája.
+%d hiba: Nem lehetett átnevezni ezt:\n%s\nerre:\n%s\n\nÚjra?
+<A régi fájlnév nem egyezik a régi formátummal>
+<Ismétlődő új fájlnév>
+Összetett keresés...
+Bonyolultabb keresések végrehajtása, például keresés a fájlok tartalmában, méretében, dátumában és típusában.
+Összetett keresés
+Nagybetű érzékeny
+Kis- nagybetű eltérést figyelembe vegye-e
+Pontos egyezés
+Teljes szóegyezés vagy egyezés a szón belül
+Mellékjelek egyezése
+Az ékezetes jelölések egyezése vagy figyelmen kívül hagyása.
+erre
+A fájlnév tartalmazza...
+ezeket a szavakat együtt:
+Használja a szóközöket a szavak elkülönítéséhez.\n* használata nulla vagy több karakter egyezéséhez\n? használata egy karakter egyezéséhez.
+ezt a pontos kifejezést:
+Szóközök belefoglalása a keresésbe.
+valamelyik szót:
+Szóközök használata a szavak elválasztásához.
+ezeket a szavakat nem:
+Szóközök használata a szavak elválasztásához.
+A fájlban található szó vagy kifejezés:
+Szó vagy kifejezés keresése a fájl tartalmában.
+Fájltartalom nincs indexelve. A legjobb teljesítmény érdekében kombinálja más szűrőkkel.
+Karakterkódolás:
+Automatikus felismerés
+ANSI
+UTF-8
+UTF-16
+UTF-16 big endian
+Az automatikus észlelés megkísérli olvasni a fájl tartalmát a társított IFilter segítségével.\nUTF-8 lesz használva, ha nincs társítva IFilter.
+Itt tárolt:
+Korlátozza a találatokat egy adott elérési útra.
+Tallózás...
+Elérési út betallózása...
+Tárolás helye
+Almappákban is
+A keresésre kijelölt helyen az almappákban is.
+Módosítás időpontja:
+A módosítási időpont kezdő és befejező értéke.\nAz összes fájl kereséséhez hagyja bejelölés nélkül mindkét elemet.\nMegegyező és későbbi módosítási időpontú fájlok kereséséhez csak a kezdő értéket állítsa be.\nMegegyező és korábbbi módosítási időpontú fájlok kereséséhez csak a befejező értéket állítsa be.\nIdőtartományban való kereséshez mindkét értéket adja meg.
+A módosítási időpontok nincsenek indexelve. Kombinálja más szűrőkkel a legjobb teljesítmény érdekében vagy engedélyezze az indexelésüket.
+Létrehozás időpontja:
+A létrehozási időpont kezdő és befejező értéke.\nAz összes fájl kereséséhez hagyja bejelölés nélkül mindkét elemet.\nMegegyező és későbbi létrehozási időpontú fájlok kereséséhez csak a kezdő értéket állítsa be.\nMegegyező és korábbbi létrehozási időpontú fájlok kereséséhez csak a befejező értéket állítsa be.\nIdőtartományban való kereséshez mindkét értéket adja meg.
+A létrehozási időpontok nincsenek indexelve. Kombinálja más szűrőkkel a legjobb teljesítmény érdekében vagy engedélyezze az indexelésüket.
+Utolsó hozzáférés időpontja:
+A hozzáférési időpont kezdő és befejező értéke.\nAz összes fájl kereséséhez hagyja bejelölés nélkül mindkét elemet.\nMegegyező és későbbi hozzáférési időpontú fájlok kereséséhez csak a kezdő értéket állítsa be.\nMegegyező és korábbbi hozzáférési időpontú fájlok kereséséhez csak a befejező értéket állítsa be.\nIdőtartományban való kereséshez mindkét értéket adja meg.
+A hozzáférési időpontok nincsenek indexelve. Kombinálja más szűrőkkel a legjobb teljesítmény érdekében vagy engedélyezze az indexelésüket.
+Mostanában változottak időpontja:
+A mostanában változottak időpontjának kezdő és befejező értéke.\nAz összes fájl kereséséhez hagyja bejelölés nélkül mindkét elemet.\nMegegyező és későbbi mostanában változott fájlok kereséséhez csak a kezdő értéket állítsa be.\nMegegyező és korábbbi mostanában változott fájlok kereséséhez csak a befejező értéket állítsa be.\nIdőtartományban való kereséshez mindkét értéket adja meg.
+Szűrő:
+Keresés egy előre megadott szűrővel.
+Típus
+Csak bizonyos típusú fájlra, illetve csak mappára keressen.
+(Minden fájl és mappa)
+Minden fájltípus
+Kiterjesztés nélküli fájlok
+Mappák
+Üres mappák
+Gyökérkönyvtárak
+Kiterjesztés:
+Kiterjesztések listájának keresése.\nVálassza el a kiterjesztéseket (a pont nélkül) pontosvesszővel (;).
+Méret:
+A minimális és a maximális méret.\nHagyja üresen mindkettőt az összes fájl kereséséhez.\nNagyobb vagy egyenlő méretű fájlok kereséséhez csak a minimális méretet adja meg.\nKisebb vayg egyenlő méretű fájlok kereséséhez csak a maximális méretet adja meg.\nMérettartománybeli kereséshez mindkét értéket adja meg. 
+A méret nincs indexelve. Kombinálja más szűrőkkel a legjobb teljesítmény érdekében vagy engedélyezze a méretek indexelését is.
+Bájt
+KB
+MB
+GB
+A méretformátum kiválasztása.\n1 KB = 1024 bájt.\n1 MB = 1024 KB.\n1 GB = 1024 MB.\n
+Attribútumok:
+Archivum
+Tömörített
+Könyvtár
+Titkosított
+Rejtett
+Tartalmában nem indexelt
+Újraelemzési pont
+Normál
+Offline
+Ritka fájl
+Csak olvasható
+Rendszer
+Ideiglenes
+Eszköz
+A kívánt attribútumok ellenőrzése.\nAz összes fájl kereséséhez hagyja bejelölés nélkül az összes attribútumot.\n
+Ez az információ nincs indexelve és egy kis időbe telhet az összegyűjtése, kombinálja más szűrőkkel a legjobb teljesítmény érdekében vagy tegye lehetővé információk indexelését.
+Megfelel ennek a reguláris kifejezésnek:
+Keresés egy alapvető reguláris kifejezéshez.\n
+A fájlnév hossza:
+A fájlnév hossza karakterben.
+Elérési út is
+A teljes elérési út és fájlnév hosszának használata.
+Mappa mélysége:
+A gyökérmappától számítva a mappaszintek száma.
+Megnyitás számláló:
+A fájl vagy mappa megnyitásának száma az Everythingből.
+Megnyitás időpontja:
+A megnyitási időpont kezdő és befejező értéke.\nAz összes fájl kereséséhez hagyja bejelölés nélkül mindkét elemet.\nMegegyező és későbbi módosítási időpontú fájlok kereséséhez csak a kezdő értéket állítsa be.\nMegegyező és korábbbi módosítási időpontú fájlok kereséséhez csak a befejező értéket állítsa be.\nIdőtartományban való kereséshez mindkét értéket adja meg.
+Mappák gyermek almappával vagy fájlnévvel, melyek tartalmazzák a következőket:
+Csak olyan mappák keresése, amelyek a megadott fájlnévvel rendelkező fájlt vagy almappát tartalmaznak.
+Mappák ennyi almappával és fájllal:
+Megadott számú almappát és fájlt tartalmazó mappák keresése.
+Mappák ennyi fájllal:
+Megadott számú fájlt tartalmazó mappák keresése.
+Mappák ennyi almappával:
+Megadott számú almappát tartalmazó mappák keresése.
+Duplilkált:
+Név
+Módosítás időpontja
+Létrehozás időpontja
+Utolsó hozzáférés időpontja
+Méret
+Attribútumok
+Ismétlődő fájlok illetve mappák keresése.\nEz duplikált fájlokat és mappákat keres a teljes indexben (nem az aktuális találatokban).\nA legjobb eredmény érdekében használjon egy párhuzamos opciót: kiterjesztés vagy típus szerinti kereséssel.
+A párhuzamos opciók csak indexelt és gyors rendezésre engedélyezett információknál működnek.
+Fájllista fájl neve, amely tartalmazza:
+Keressen olyan fájlokat és mappákat, amelyek egy olyan indexelt fájllistában vannak, ahol a fájllista fájlneve megegyezik ezzel a kereséssel.
+Fájlnevek listájának keresése:
+Fájlnevek listájának keresése.\nA fájlnevek elkülönítése függőleges sávval (|).\nVisszaperjellel kiegészítve (\\) a teljes elérési útnak is egyeznie kell.
+Tallózás...
+Válasszon egy fájlt a fájlnevek listájának kitöltéséhez.\nA txt fájlban minden sor egy fájlnév.\nEFU vagy CSV fájlban a fájlnév oszlop alatt minden sora egy fájlnév.
+Fájllista betallózása
+Miniatűr méretének növelése
+Miniatűr méretének csökkentése
+Adományozás
+Támogatás az Everything jövőbeni fejlesztéséhez.
+https://www.voidtools.com/donate/
+Everything keresés...
+Név másolása a vágólapra
+Csak a fájlnév egy részének másolása a vágólapra.
+Nyissa meg a kijelöltet és ne zárja be az Everything-et
+Offline kötetek automatikus eltávolítása
+Automatikusan távolítsa el a mellékelt köteteket az indexből, amikor offline állapotba kerülnek.
+Offline kötetek automatikus eltávolítása
+Automatikusan távolítsa el a mellékelt köteteket az indexből, amikor offline állapotba kerülnek.
+Javasolt inaktív kijelölt
+Javasolt inaktív kijelölt (kiemelés)
+Emlékezzen a nézetre:
+Emlékezzen a könyvjelző nézetére. Engedélyezze ezt az aktuális nézet betöltéséhez a könyvjelző megnyitásakor. Az alapértelmezett nézet használatához tiltsa le.
+Nézet beállítása a könyvjelző megnyításához.
+Részletek
+Miniatűrök (%d x %d)
+Miniatűrök (%d x %d) (közepes)
+Miniatűrök (%d x %d) (nagy)
+Miniatűrök (%d x %d) (nagyon nagy)
+Emlékezzen a keresésre:
+Emlékezzen a könyvjelző keresési beállításaira. Engedélyezze megadott keresési opciók alkalmazásához ehhez a könyvjelzőhöz. Kapcsolja ki, ha a keresési opciókat változatlanul hagyja a könyvjelző megnyitásakor.
+Szerkesztés...
+A kijelölt kizárt mappa vagy szűrő módosítása.
+Legtöbbször megnyitott megnyitása
+Nem lehet menteni a beállításokat.\n\nA beállítások és az adatok az %APPDATA%\\Everything mappában tárolva?
+Engedélyezi a keresési előzmények megadott számú napig történő megőrzését.\nLetiltva korlátlan ideig tárolja.
+Engedélyezi a megnyitási előzmények megadott számú napig történő megőrzését.\nLetiltva korlátlan ideig tárolja.
+A legutóbbi változások indexelése
+Az Everything adatbázis változásairól nyilvántartást vezet.\nLehetővé teszi a keresést és rendezést a mostanában történt módosítás időpontja paraméter alapján.\nAz engedélyezés csökkentheti a program teljesítményét.\nA mostanában történt módosítás időpontja indexelése hasonló a módosítás időpontja indexeléshez, de előbbinél csak a mostanában módosított fájlokat indexeli.\n 
+További keresési lehetőségek:
+További keresési lehetőségeket tartalmaz a speciális keresés végén.
+A találati előzményeket ez alapján rendezze:
+A keresés szerkesztésben a legördülő gombra kattintva az összes találati eredményt eszerint rendezze.
+Keresés időpontja
+Rákeresés száma
+Keresés
+Csere
+A fájlnevek listája.\nMinden sor egy fájlt képvisel.\nA sorok számának meg kell egyeznie a fájlok kezdeti számával.
+Csere...
+A szöveg megkeresése és cseréje
+Másolás mappába ...
+Másolja a kijelölt fájlokat egy másik helyre.
+Áthelyezés mappába ...
+Helyezze át a kijelölt fájlokat egy másik helyre.
+Másolás ide
+Áthelyezés ide
+Előnézet
+Előnézet fókusz
+Licensz
+Everything - Licensz
+\r\nEverything\r\n\r\n\tCopyright (c) 2021 David Carpenter\r\n\t\r\n\tPermission is hereby granted, free of charge, to any person obtaining a copy of\r\n\tthis software and associated documentation files (the "Software"), to deal in \r\n\tthe Software without restriction, including without limitation the rights to \r\n\tuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\r\n\tof the Software, and to permit persons to whom the Software is furnished to do\r\n\tso, subject to the following conditions:\r\n\t\r\n\tThe above copyright notice and this permission notice shall be included in all\r\n\tcopies or substantial portions of the Software.\r\n\t\r\n\tTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR \r\n\tIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, \r\n\tFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE \r\n\tAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER \r\n\tLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, \r\n\tOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE \r\n\tSOFTWARE.\r\n\r\nPerl-Compatible Regular Expressions\r\n\r\n\tCopyright (c) 1997-2012 University of Cambridge\r\n\t\r\n\tRedistribution and use in source and binary forms, with or without\r\n\tmodification, are permitted provided that the following conditions are met:\r\n\t\r\n\t* Redistributions of source code must retain the above copyright notice,\r\n\t  this list of conditions and the following disclaimer.\r\n\t\r\n\t* Redistributions in binary form must reproduce the above copyright\r\n\t  notice, this list of conditions and the following disclaimer in the\r\n\t  documentation and/or other materials provided with the distribution.\r\n\t\r\n\t* Neither the name of the University of Cambridge nor the names of its\r\n\t  contributors may be used to endorse or promote products derived from\r\n\t  this software without specific prior written permission.\r\n\t\r\n\tTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"\r\n\tAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\r\n\tIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\r\n\tARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\r\n\tLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\r\n\tCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\r\n\tSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\r\n\tINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\r\n\tCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\r\n\tARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\r\n\tPOSSIBILITY OF SUCH DAMAGE.\r\n
+Nagybetű érzékeny
+Nagybetű-érzékeny vagy sem.\nA létrehozott régi formátum mindig nagybetű-érzékeny.
+Regex
+Engedélyezze a reguláris kifejezéseket.\nA régi formátumot a rendszer átváltja.
+Reguláris kifejezés a régi fájlnevek egyezéséhez.\nAll matches in the filename will be replaced.\n
+A régi formátumú kifejezéssel megegyező fájlnevek ezzel a kifejezéssel cserélődnek le.\nChanging the new format will generate new filenames.\n
+%s [beolvasás újra]
+Nézet:
+Használja ezt a nézetet, amikor új keresési ablakot nyit.
+Haladó
+További lehetőségeket tartalmaz.
+Speciális másolás mappába ...
+Másolja a kijelölt fájlokat egy másik helyre.
+Speciális áthelyezés mappába ...
+Helyezze át a kijelölt fájlokat egy másik helyre.
+Puffer mérete:
+Ebben a mappában, almappában és a fájlokban végrehajtott változtatások tárolására szolgáló puffer mérete.\nA változások elmaradnak, ha az Everything nem tudja elég gyorsan feldolgozni ezt a puffert.\nHálózati meghajtók 64 KB-ra korlátozódnak.
+Újrakeresés a teljes pufferben
+Vizsgálja meg újra a teljes mappát, almappákat és fájlokat, ha a változáspuffer megtelt azért, mert túl sok változás történt túl gyorsan.
+Mappa betallózása
+Tallózás mappában...
+(.*?) Bármennyi számú karakter egyezése és mentése (lazy mód)
+(.*)  Bármennyi számú karakter egyezése és mentése (greedy mód)
+.   Bármelyik karakter
+*   Nulla vagy többször
++   Egy vagy többször
+^  Fájlnév kezdete
+$   Fájlnév vége
+\\b   Szóhatár
+[ ]   Bármelyik karakter ezekből
+[^ ]   Egyik karakter sem ezekből
+|    Vagy
+\\    Speciális karakter megőrzése
+( )   Az alkifejezés egyezés mentése
+Súgó...\tF1
+\\0   Szövegegyezés a régi formátumban
+\\%d   Mentett egyezés %d
+Súgó...\tF1
+%%%d   Tetszőleges számú karakter egyezése, és mentés a változóba: %d
+%%   Egyetlen szó szerinti egyezés %
+%%%d   csere a mentett egyezésre a változóban%d
+$pathpart(x)  x elérési út rész
+$strippath(x)   x elérési út rész eltávolítása
+$striproot(x)   x gyökér eltávolítása
+$uppercase(x)   x nagybetűsítése
+$lowercase(x)   x kisbetűsítése
+$titlecase(x)   x címként
+%%   Egyetlen szó %
+$$   Egyetlen szó $
+$(   Egyetlen szó (
+$)   Egyetlen szó )
+\0
+\0
+\0
+\0
+Utolsó megnyitás
+Offline Lemez
+%S %S
+Régi formátum:
+Formázás a régi teljes elérési utaknak és fájlneveknek megfelelő formátumra.\nThe whole full paths and filename is matched
+Új formátum:
+Formázás az új teljes elérési utaknak és fájlneveknek megfelelő formátumra.\nFull paths and filenames that do not match the old format are not effected by the new format.\nChanging the new format will generate new full paths and filenames.
+Régi teljes elérési utak és fájlnevek:
+Az eredeti teljes elérési utak és fájlnevek listája.
+Új teljes elérési utak és fájlnevek:
+Az új formátumból létrehozott új teljes elérési utak és fájlnevek listája.
+%S %S
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0

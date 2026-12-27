@@ -1,0 +1,3777 @@
+1054	ภาษาไทย	0	1639
+Everything
+เวอร์ชัน %s
+ลิขสิทธิ์ © 2026 voidtools
+David Carpenter
+ตกลง
+เกี่ยวกับ %s
+คุณแน่ใจหรือไม่ว่าต้องการเรียงลำดับ %d รายการ?\nรวบรวมข้อมูลและเรียงลำดับอาจจะใช้เวลาหลายนาที.
+ยืนยันเรียงลำดับ
+ไม่สามารถสร้างวารสาร USN บนไดรฟ์ข้อมูล \\\\.\\%c:
+สร้างวารสาร USN
+ไม่สามารถลบวารสาร USN บนพาร์ติชัน \\\\.\\%c:
+ลบวารสาร USN
+ไม่สามารถเปิดไดรฟ์ข้อมูล \\\\.\\%c:
+เปิดวารสาร USN
+มีการเปลี่ยนแปลงกับเซิร์ฟเวอร์ ETP/FTP\nคุณต้องการรีสตาร์ทเซิร์ฟเวอร์ ETP/FTP หรือไม่?
+รีสตาร์ทเซิร์ฟเวอร์ ETP/FTP?
+โหลดฐานข้อมูล...
+อัปเดตฐานข้อมูล...
+สืบค้นฐานข้อมูล
+ไม่สามารถโหลดฐานข้อมูลที่สร้าง: %s
+ไม่มีพาธฐานข้อมูล
+ไม่มีไฟล์ฐานข้อมูล
+ไม่สามารถเปิดอ่านไฟล์ฐานข้อมูล
+ไม่สามารถบีบอัดฐานข้อมูล
+ฐานข้อมูลไม่ถูกต้อง
+เวอร์ชันฐานข้อมูลไม่รองรับ %08x
+ไม่สามารถอ่านไฟล์ฐานข้อมูล
+ฐานข้อมูลล้าสมัย
+ฐานข้อมูลเสียหาย
+ลบวารสาร USN...
+สร้างฐานข้อมูล...
+สืบค้นวารสาร USN เมื่อเปลี่ยนแปลง %s (%c:)
+สร้างวารสาร USN เมื่อเปลี่ยนแปลง %s (%c:)
+สแกน %s (%c:)
+จัดสรรดัชนีโฟลเดอร์...
+เรียงดัชนีโฟลเดอร์  FRN...
+แปลงโฟลเดอร์หลัก FRNs เป็นตัวชี้โฟลเดอร์...
+ลบบรรทัดสุดท้ายของโฟลเดอร์...
+ค้นหาโฟลเดอร์ที่ยกเว้น...
+สร้างดัชนีโฟลเดอร์ใหม่...
+เรียงชื่อโฟลเดอร์...
+ตั้งค่าชื่อโฟลเดอร์ออฟเซ็ต...
+จัดสรรดัชนีไฟล์...
+แปลงไฟล์ FRN เป็นตัวชี้โฟลเดอร์...
+ลบบรรทัดสุดท้ายของไฟล์...
+เรียงชื่อไฟล์...
+คำนวณขนาดการถอดรหัส...
+บันทึกลงดิสก์...
+ไม่พบชื่อไฟล์
+ไม่สามารถเปิดรายชื่อไฟล์
+ไม่สามารถคลายไฟล์บีบอัด
+ไม่สามารถเปิดไดรฟ์ข้อมูล \\\\.\\%c:
+ไม่สามารถเปิดอ่านไดรฟ์ข้อมูล %c:\\
+ไม่สามารถสืบค้นหรือสร้างวารสาร USN ใน \\\\.\\%c
+ไม่สามารถรับปริมาณข้อมูล %c:\\
+ไม่มีที่ตั้ง %s ฐานข้อมูล
+ไม่สามารถสร้าง Everything.db.tmp %s
+ไม่สามารถเขียน Everything.db.tmp %s
+ไม่สามารถบีบอัดฐานข้อมูล
+ไม่สามารถแทนที่  Everything.db ด้วย Everything.db.tmp %s
+บันทึกลงดิสก์...
+เรียงลำดับ...
+เชื่อมต่อเซิร์ฟเวอร์ ETP...
+เริ่ม Winsock...
+เชื่อมต่อเซิร์ฟเวอร์ ETP
+ไม่สามารถเชื่อมต่อ %s.\n%s
+ไม่สามารถเริ่ม Winsock
+รับชื่อโฮสต์...
+ไม่สามารถรับชื่อโฮสต์ในเครื่อง.
+สร้างซ็อกเก็ต...
+ไม่สามารถสร้างซ็อกเก็ต.
+ค้นหา %s...
+ไม่สามารถค้นหาโฮสต์.
+ไม่พบโฮสต์.
+เชื่อมต่อถูกปฏิเสธ.
+เชื่อมต่อ %s...
+เชื่อมต่อล้มเหลว.
+เชื่อมต่อ %s แล้วรอตอบกลับ...
+รีเซ็ตเชื่อมต่อเซิร์ฟเวอร์.
+ขอชื่อคอมพิวเตอร์...
+รอคำตอบ...
+ร้องขอชื่อคอมพิวเตอร์ล้มเหลว.
+ส่งผู้ใช้...
+ชื่อผู้ใช้ไม่ถูกต้อง.
+ส่งรหัสผ่าน...
+รหัสผ่านไม่ถูกต้อง.
+ส่งการสอบถาม...
+สอบถามเซิร์ฟเวอร์ ETP
+ไม่สามารถสอบถามเซิร์ฟเวอร์ ETP %s.\n%s
+สร้างเธรด...
+ตรวจสอบอัปเดต
+ไม่สามารถตรวจสอบอัปเดต: %s
+ไม่สามารถสร้างเธรด.
+ส่งคำขอเวอร์ชัน...
+ไม่สามารถส่งคำขอเวอร์ชัน.
+ไม่สามารถรับเวอร์ชัน.
+ไม่พบข้อมูลเวอร์ชันล่าสุด.
+Search Everything
+ค้นหา
+ขนาดทั้งหมด
+ที่ว่าง
+ชื่อ
+พาธ
+ขนาด
+วันที่แก้ไข
+ไม่มีสิทธิ
+เออเร่อ
+ไม่พบ
+มีการเปลี่ยนแปลงกับเซิร์ฟเวอร์ HTTP\nคุณต้องการรีสตาร์ทเซิร์ฟเวอร์ HTTP หรือไม่?
+รีสตาร์ทเซิร์ฟเวอร์ HTTP?
+ดิสก์ภายในเครื่อง
+ดิสก์แบบถอดได้
+ไฟล์ข้อความ
+ไฟล์ทั้งหมด
+กิโลไบต์
+&เปิดหน้าต่างใหม่
+เริ่ม&เซิร์ฟเวอร์ HTTP
+เริ่ม&เซิร์ฟเวอร์ ETP/FTP
+&เชื่อมต่อเซิร์ฟเวอร์ ETP...
+&ตัวเลือก...
+อ&อก
+&ไฟล์
+&แก้ไข
+&ค้นหา
+&เครื่องมือ
+&ช่วยเหลือ
+&คัดลอกที่นี่
+&ย้ายที่นี่
+สร้าง&ทางลัดที่นี่
+ยกเลิก
+เลือก 1 วัตถุ
+%s เลือกรายการวัตถุ
+1 วัตถุ
+%s วัตถุ
+ข้ามไปที่
+&เปิดหน้าต่างใหม่
+&ปิด
+ตั&ด
+&คัดลอก
+&วาง
+&เลือกทั้งหมด
+&สลับที่เลือก
+&ขยาย
+&ขยาย&เข้า
+&ขยาย&ออก
+&รีเซ็ต
+ตรงกับ&กรณี
+ตรงกับ&ทั้งคำ
+ตรงกับ&พาธ
+รูปแบบ&หรือกลุ่มคำ
+เริ่ม&เซิร์ฟเวอร์ HTTP
+เริ่ม&เซิร์ฟเวอร์ ETP/FTP
+&เชื่อมต่อเซิร์ฟเวอร์ ETP...
+&ยกเลิกเชื่อมต่อเซิร์ฟเวอร์ ETP
+&ตัวเลือก...
+&ช่วยเหลือ
+&เว็บไซต์
+ตรวจสอบ&อัปเดต...
+&เกี่ยวกับ...
+วันที่แก้ไข
+วันที่สร้าง
+วันที่เข้าถึง
+คุณลักษณะ
+คัดลอก&พาธไปที่คลิปบอร์ด
+คัดลอก&ชื่อเต็มไปที่คลิปบอร์ด
+สำรวจพาธ
+สำรวจ
+เปิดพาธ
+&เปิด
+คุณแน่ใจหรือว่าต้องการเปิด %d ไฟล์?
+ยืนยันการเปิด
+ตัวเลือก
+ยกเลิก
+ใช้
+ทั่วไป
+มุมมอง
+NTFS
+เซิร์ฟเวอร์ ETP/FTP
+เซิร์ฟเวอร์ HTTP
+ไม่มี
+%s\n(%s ค่าเริ่มต้น)
+เปิดใช้งาน
+ปิดใช้งาน
+ว่าง
+&ภาษา:
+ภาษา
+ค่าเริ่มต้น
+ตรวจสอบ&อัปเดต
+ตรวจสอบอัปเดต
+ทำงาน&อยู่เบื่องหลัง
+ทำงางอยู่เบื่องหลัง
+เริ่มการทำงาน&เมื่อเปิดเครื่อง
+เริ่มการทำงานเมื่อเปิดเครื่อง
+แสดงที่&เมนูคลิกขวา
+แสดงที่เมนูคลิกขวา
+แสดงทาง&ลัดที่เมนูเริ่ม
+แสดงทางลัดที่เมนูเริ่ม
+แสดงทางลัด&ที่หน้าจอ
+แสดงทางลัดที่หน้าจอ
+&แสดงทางลัดที่แถบด้านล่าง
+แสดงทางลัดที่แถบด้านล่าง
+ค้นหาเครื่องหมายแบ็กสแลช (\\)
+ค้นหาเครื่องหมายแบ็กสแลช (\\)
+เปิด&หน้าต่างใหม่แบบไม่จำกัด
+เปิดหน้าต่างใหม่แบบไม่จำกัด
+แสดงตัวอย่างแบบไม่จำกัด
+แสดง&ตัวอย่างแบบไม่จำกัด
+&ยกเลิกการโหลดฐานข้อมูลเมื่อไม่ได้ใช้งาน
+&ยกเลิกการโหลดฐานข้อมูลเมื่อไม่ได้ใช้งาน
+&ยืนยันเรียงลำดับขนาดใหญ่
+ยืนยันเรียงลำดับขนาดใหญ่
+หน้าต่างใหม่&ปรับแต่งคีย์ลัด:
+หน้าต่างใหม่ปรับแต่งคีย์ลัด
+หน้าต่างใหม่&คีย์ลัด:
+หน้าต่างใหม่คีย์ลัด
+ปิดใช้งาน
+ต่ำสุด
+ต่ำ
+ปกติ
+สูง
+สูงสุด
+เวลาสำคัญ
+&แสดงผลทันทีเมื่อเลื่อน Scrolling
+อัปเดตการแสดงผลที่จอในทันทีหลังจากเลื่อน Scrolling. การเปิดใช้งานสิ่งนี้จะทำให้ประสิทธิภาพการเลื่อน Scrolling ลดลง.
+สามารถ&เลื่อนดูรายการเมื่อเมาส์ออกนอกหน้าต่าง
+เลื่อนหน้าต่างเป็นระยะเมื่อลากเมาส์ออกนอกพื้นที่ที่จอสามารถมองเห็นได้.
+แสดงเคล็ดลับของ&เครื่องมือ
+แสดงเคล็ดลับของเครื่องมือเหล่านี้.
+แสดงไฮไลต์&ตำแหน่งที่เมาส์ชี้
+แสดงไฮไลต์สีที่ตำแหน่งที่เมาส์ชี้.
+แสดงไฮไลต์&คำที่ค้นหา
+แสดงไฮไลต์แถวที่คำค้นหาโดยทำให้ผลลัพธ์เป็นตัวหนา.
+แสดงข้อมูลรายละเอียดที่แถบสถานะ&ขณะชี้เมาส์
+แสดงข้อมูลรายละเอียดที่แถบสถานะขณะชี้เมาส์.
+&ลำดับความสำคัญไอคอน:
+ลำดับความสำคัญเธรดเพื่อโหลดไอคอน.
+ขนาดแคชไอคอน&สูงสุด:
+ขนาดแคชสูงสุดของไอคอนในระบบดัชนีที่แคช, ในหน่วยกิโลไบต์. 0 = ไม่จำกัด.
+&ลำดับของเธรด:
+ให้ความสำคัญกับลำดับของเธรดเพื่อโหลดข้อมูลเพิ่มเติม.
+ขนาดแคชไฟล์ข้อมูล&สูงสุด:
+ขนาดสูงสุดของไฟล์ข้อมูลที่แคช, ในหน่วยกิโลไบต์. 0 = ไม่จำกัด.
+&ฐานข้อมูล:
+ระบุพาธของไฟล์ฐานข้อมูล.\nปล่อยว่างไว้เพื่อเก็บไฟล์ฐานข้อมูลในพาธเริ่มต้นของข้อมูลแอปพลิเคชันในเครื่อง.\n
+เรียกดูพาธฐานข้อมูล.
+&รายการ NTFS:
+เลือกไดรฟ์ข้อมูลเพื่อปรับเปลี่ยน.
+เปิดใช้งาน&วารสาร USN
+เปิดใช้งานหรือปิดใช้งานอัปเดตลำดับเลขหมายวารสาร (USN) ในเล่มนี้.
+ขนาด&สูงสุด:
+ขนาดเป้าหมายสูงสุดของการเปลี่ยนแปลงวารสารในหน่วยกิโลไบต์.
+จัดสรร&เดลต้า:
+ขนาดการจัดสรรหน่วยความจำสูงสุดของการเปลี่ยนแปลงวารสารในหน่วยกิโลไบต์
+&รวมอยู่ในฐานข้อมูล
+รวมไดรฟ์ข้อมูลนี้ในฐานข้อมูล.
+&ตรวจสอบการเปลี่ยนแปลง
+ตรวจสอบการเปลี่ยนแปลงชื่อไฟล์ในไดรฟ์ข้อมูลนี้.
+ตั้งค่า
+ตั้งค่า %s
+เลือกโฟลเดอร์ที่คุณต้องการจัดเก็บฐานข้อมูล:
+&พอร์ต:
+พอร์ตที่ระบุ.
+รหัส&ผ่าน:
+รหัสผ่านเซิร์ฟเวอร์ ETP/FTP.\nว่าง = ละเว้นรหัสผ่าน.
+&โฮสต์ไฟร์วอลล์เซิร์ฟเวอร์ ETP/FTP:
+โฮสต์ไฟร์วอลล์ของเซิร์ฟเวอร์ ETP/FTP.\nหากมีการตั้งค่าไว้และเซิร์ฟเวอร์ ETP/FTP เข้าสู่โหมดพาสซีฟ, มันจะใช้โฮสต์:พอร์ตเพื่อคอยฟังการเชื่อมต่อข้อมูล.\n(ว่าง = แอ็คทีฟ)
+&พอร์ตไฟร์วอลล์เซิร์ฟเวอร์ ETP/FTP:
+พอร์ตไฟร์วอลล์ของเซิร์ฟเวอร์ ETP/FTP.\nได้รับการแจ้งเตือนหากไม่ได้ตั้งค่าโฮสต์ข้อมูลเซิร์ฟเวอร์ ETP/FTP.\n
+เปิดใช้งาน&เข้าสู่ระบบ
+บันทึกการเชื่อมต่อ, คำขอและการตอบกลับของเซิร์ฟเวอร์ ETP/FTP.
+บันทึก&ไฟล์:
+ตั้งชื่อไฟล์บันทึกของเซิร์ฟเวอร์ ETP/FTP.\nว่าง = เข้าสู่ระบบเพื่อบันทึก\\ETP_Server_Log.txt ในตำแหน่งเริ่มต้นของข้อมูลแอปพลิเคชัน.
+เริ่มเซิร์ฟเวอร์ ETP/FTP เมื่อเปิดเครื่อง
+เริ่มของเซิร์ฟเวอร์ ETP/FTP เมื่อเปิดเครื่อง.\n
+เลือกไฟล์บันทึกเซิร์ฟเวอร์ ETP/FTP.
+ขนาดสูงสุดของไฟล์บันทึก, เซิร์ฟเวอร์ ETP หน่วยเป็นกิโลไบต์. (0 = ไม่จำกัด)
+ขนาดของการจัดสรรหน่วยความจำที่ถูกลบตั้งแต่ต้นบันทึกไฟล์, เซิร์ฟเวอร์ ETP/FTP ในหน่วยกิโลไบต์.\n
+บันทึกไฟล์เซิร์ฟเวอร์ ETP/FTP:
+&พอร์ต:
+พอร์ตที่ระบุ.
+&ชื่อผู้ใช้:
+ชื่อของผู้ใช้การพิสูจน์ตัวตนการเข้าถึงระดับต้น.\nว่าง = ชื่อของผู้ใช้ที่ถูกละเว้น.
+รหัส&ผ่าน:
+รหัสผ่านการพิสูจน์ตัวตนการเข้าถึงระดับต้น.\nว่าง = รหัสผ่านถูกละเว้น.
+เปิดใช้งาน&เข้าสู่ระบบ
+บันทึกร้องขอและตอบกลับของเซิร์ฟเวอร์ HTTP.
+บันทึก&ไฟล์:
+ตั้งชื่อไฟล์บันทึกเซิร์ฟเวอร์ HTTP.\nว่าง = เข้าสู่ระบบเพื่อบันทึก\\HTTP_Server_Log.txt ในตำแหน่งเริ่มต้นของข้อมูลแอปพลิเคชัน.
+เริ่มเซิร์ฟเวอร์ HTTP เมื่อเปิดเครื่อง
+เริ่มเซิร์ฟเวอร์ HTTP เมื่อเมื่อเปิดเครื่อง.
+เลือกไฟล์บันทึกเซิร์ฟเวอร์ HTTP.
+ขนาดสูงสุดของไฟล์บันทึก, เซิร์ฟเวอร์ HTTP ในหน่วยกิโลไบต์. (0 = ไม่จำกัด)
+ขนาดการจัดสรรของหน่วยความจำที่ถูกลบจากจุดเริ่มต้นของบันทึก, เซิร์ฟเวอร์ HTTP ในหน่วยกิโลไบต์.
+เลือกไฟล์บันทึกเซิร์ฟเวอร์ HTTP
+เปลี่ยนภาษา
+การเปลี่ยนแปลงภาษาจะเกิดขึ้นในครั้งต่อไปเมื่อเปิดใหม่อีกครั้ง.
+เวอร์ชัน %d.%d.%d.%d สามารถใช้ได้.\n\n%s\n\nคุณต้องการเปิดหน้าดาวน์โหลดทันที?
+เวอร์ชัน %d.%d.%d.%d สามารถใช้ได้.\n\nคุณต้องการดาวน์โหลดทันที?
+เวอร์ชันล่าสุดแล้ว!
+บรรทัดคำสั่งการทำงาน.
+บรรทัดคำสั่งแก้ไขผลค้นหา.
+บรรทัดคำสั่งสลับค้นหา.
+บรรทัดคำสั่งเครื่องมือ.
+บรรทัดคำสั่งช่วยเหลือ.
+ช่วยเหลือ.
+เลือกข้อความทั้งหมด.
+เลือกรายการทั้งหมด.
+ย้อนกลับรายการที่เลือกและที่ไม่เลือก
+ลบข้อความที่เลือกและคัดลอกลงในคลิปบอร์ด.
+คัดลอกข้อความที่เลือกไปที่คลิปบอร์ด. หากต้องการวางไว้ในตำแหน่งใหม่, ให้ใช้บรรทัดคำสั่งวาง.
+เปิดหน้าต่างใหม่.
+ปิดหน้าต่างนี้.
+สลับค้นหาเพื่อตรงกับตัวพิมพ์เล็กและตัวพิมพ์ใหญ่.
+สลับค้นหาเพื่อตรงกับทั้งคำหรืออนุญาตให้พบตรงกับคำภายใน.
+สลับค้นหาเพื่อรวมพาธเต็มและชื่อไฟล์หรือเฉพาะชื่อไฟล์.
+แสดงข้อมูลโปรแกรม, หมายเลขเวอร์ชัน, และลิขสิทธิ์.
+ลบรายการที่เลือกและคัดลอกลงในคลิปบอร์ด.
+คัดลอกรายการที่เลือกไปที่คลิปบอร์ด หากต้องการวางไว้ในตำแหน่งใหม่, ให้ใช้บรรทัดคำสั่งวาง
+แทรกรายการที่คัดลอกหรือตัดไปที่ตำแหน่งที่เลือก.
+สร้างทางลัดไปที่รายการที่คัดลอกหรือตัดไปที่ตำแหน่งที่เลือก.
+ตัดการเชื่อมต่อเซิร์ฟเวอร์ ETP ที่เชื่อมต่อ.
+แทรกข้อความที่คัดลอกหรือตัดไปที่ตำแหน่งที่เลือก.
+แก้ไขตัวเลือก.
+เริ่มเซิร์ฟเวอร์ ETP/FTP ช่วยให้ผู้ใช้ระยะไกลสามารถค้นหาและเข้าถึงโฟลเดอร์และไฟล์ของคุณด้วยไคลเอนต์ ETP/FTP.
+เชื่อมต่อเซิร์ฟเวอร์ ETP, ช่วยให้คุณค้นหาและเข้าถึงโฟลเดอร์โฮสต์และไฟล์.
+เริ่มเซิร์ฟเวอร์ HTTP ที่อนุญาตให้ผู้ใช้รีโมตค้นหาและเข้าถึงโฟลเดอร์และไฟล์ของคุณด้วยเว็บเบราว์เซอร์.
+เชื่อมต่อเว็บไซต์และตรวจสอบอัปเดตโปรแกรม.
+เปิดไปยังเว็บไซต์.
+เปิดใช้งานนิพจน์ทั่วไป.
+เพิ่มขนาดแบบอักษรและไอคอน.
+ลดขนาดแบบอักษรและไอคอน.
+คืนค่าแบบอักษรและขนาดไอคอนเป็นขนาดแบบอักษรและไอคอนเดสก์ทอปค่าเริ่มต้น.
+เปิดหน้าดาวน์โหลดชุดภาษา
+&โฮสต์:
+&พอร์ต:
+&ชื่อผู้ใช้:
+รหัส&ผ่าน:
+ใช้ลิงก์ FTP
+ยกเว้น
+รายการพาธ
+รายการของพาธ
+&ตรวจสอบสื่อ
+เข้าถึงไดรฟ์ข้อมูลสื่อ
+เลือกโฟลเดอร์ที่ยกเว้น
+ลบโฟลเดอร์
+ลบพาธที่เลือกออกจากรายการยกเว้น.
+เพิ่มโฟลเดอร์
+เพิ่มโฟลเดอร์ลงในรายการยกเว้น.
+นามสกุล
+ชนิด
+&เปิดใช้งานดาวน์โหลดไฟล์
+เปิดใช้งานดาวน์โหลดไฟล์ให้ไคลเอนต์  HTTP ดาวน์โหลดไฟล์.
+&เปิดใช้งานดาวน์โหลดไฟล์
+เปิดใช้งานดาวน์โหลดไฟล์ให้ไคลเอนต์ ETP/FTP ดาวน์โหลดไฟล์ระยะไกล.
+ค้นหาไฟล์ที่ยกเว้น...
+สร้างดัชนีไฟล์ใหม่...
+&ส่งออก...
+พร้อมแล้ว
+&ชื่อผู้ใช้:
+ชื่อของผู้ใช้เซิร์ฟเวอร์ETP/FTP.\nว่าง = ชื่อของผู้ใช้ที่ถูกละเว้น.
+!Created by\nDavid Carpenter\n\n!Contributors\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nSacher Collado Benitez (ScB)\nMateus Scherer Cardoso\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nde4dcod3\ndis1\nalyzeedus dwadeh\nÅke Engelbrektson\nshai horn\nReza Jelodar\njeiea\nJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nOdyssey\nozzii\nStefano Piccardi\nrexx\nSam\nJulian Seward\nDenis Sjostrom\nHenry Spencer\nStamimail\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\nUniversity of Cambridge\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nDmitry Yerokhin\nCarl Yuan\n\n\n\n\n\nThanks for using Everything!
+&ชนิด
+&ราคา
+&ใช้กับ
+ประกอบด้วย
+รวมรายการในฐานข้อมูล.\nให้ฉันเลือกโฟลเดอร์และไฟล์ที่จะรวม.
+&ประกอบด้วย
+รวมรายการในฐานข้อมูล
+ยกเว้น
+ยกเว้นรายการจากฐานข้อมูล.\nยกเว้นไฟล์และโฟลเดอร์ทั้งหมด.
+&ยกเว้น
+ยกเว้นรายการจากฐานข้อมูล
+&ไฟล์นี้
+ไฟล์และโฟลเดอร์&s
+นำไปใช้กับไฟล์และโฟลเดอร์.
+ไฟล์&เท่านั้น
+ใช้กับไฟล์เท่านั้น. (ค่าเริ่มต้น)
+โฟลเดอร์ &เท่านั้น
+ใช้กับโฟลเดอร์เท่านั้น.
+โฟลเดอร์นี้,&โฟลเดอร์ย่อยและไฟล์
+นำไปใช้กับโฟลเดอร์, โฟลเดอร์ย่อยและไฟล์นี้. (ค่าเริ่มต้น)
+โฟลเดอร์นี้&เท่านั้น
+ใช้กับโฟลเดอร์นี้เท่านั้น.
+โฟลเดอร์และไฟล์ในโฟลเดอร์นี้เท่า&นั้น
+ใช้กับโฟลเดอร์นี้และไฟล์ในโฟลเดอร์นี้เท่านั้น.
+รวม&ไฟล์และโฟลเดอร์ที่ซ่อน
+รวม&ไฟล์ที่ซ่อนและโฟลเดอร์ในฐานข้อมูล.
+รวม&ไฟล์ระบบและโฟลเดอร์
+รวม&ไฟล์ระบบและโฟลเดอร์ในฐานข้อมูล.
+&เปิดใช้งานรายการยกเว้น
+เปิดใช้งานรายการยกเว้น.
+รายการกฎที่กำหนดว่าจะรวมหรือแยกไฟล์หรือโฟลเดอร์ใดในฐานข้อมูล.\nคุณสามารถรวมหรือแยกไฟล์หรือโฟลเดอร์ที่ปกติจะปรากฏในฐานข้อมูล.\nมีการใช้กฎตามลำดับจากบนลงล่าง.\n\nถึง รวมเฉพาะไฟล์และโฟลเดอร์ที่ฉันเลือก, ตั้งค่ากฎข้อแรกเป็นประเภทรวม.\n\nหากต้องการรวมไฟล์และโฟลเดอร์ทั้งหมดยกเว้นไฟล์และโฟลเดอร์ที่ฉันเลือก, ตั้งกฎแรกเป็นประเภทยกเว้น.\n\n(ว่าง = ไม่รวมไฟล์หรือโฟลเดอร์ที่ยกเว้น)
+เพิ่ม&โฟลเดอร์
+รวมหรือยกเว้นโฟลเดอร์
+เพิ่ม&ไฟล์
+รวมหรือยกเว้นไฟล์
+เพิ่มตัว&กรอง
+รวมหรือแยกตัวกรองสัญลักษณ์แทนไฟล์หรือโฟลเดอร์
+ย้าย &ขึ้น
+ย้าย ล&ง
+ล&บ
+รวมหรือยกเว้นโฟลเดอร์
+รวมหรือยกเว้นไฟล์
+รวมหรือยกเว้นตัวกรอง
+โฟล&เดอร์:
+ไฟ&ล์:
+ตัว&กรอง:
+&เครดิต
+วินาที
+<i>Everything</i>
+<b>%s</b> ผลลัพธ์ <b>
+<b>%s</b> ผลลัพธ์ <b>
+ผลลัพธ์ <b>%s</b> - <b>%s</b> of <b>%s</b> for <b>
+เรียกดูไฟล์
+เรียกดูโฟลเดอร์
+ระบุโฟลเดอร์.\nสามารถใช้สัญลักษณ์แทนได้.
+ระบุไฟล์.\nสามารถใช้สัญลักษณ์แทนได้.
+ระบุตัวกรองสัญลักษณ์แทน.\n* ตรงกับอักขระศูนย์หรือมากกว่านั้น.\n? ตรงกับอักขระหนึ่งตัว.\nรวมตัวคั่นพาธเพื่อตรงกับพาธแบบเต็ม
+&ซ่อนผลลัพธ์เมื่อไม่มีไฟล์ที่ค้นหา
+ไม่แสดงผลลัพธ์ค้นหาถ้าค้นหาไม่ตรงกันในขณะที่พิพม์.
+ยกเว้น&ไฟล์และโฟลเดอร์ที่ซ่อน
+ยกเว้นไฟล์และโฟลเดอร์ที่ซ่อนอยู่จากฐานข้อมูล.\nการสร้างฐานข้อมูลอาจจำเป็นเมื่อทำการซ่อนโฟลเดอร์.
+ยกเว้น&ไฟล์และโฟลเดอร์ของระบบ
+ยกเว้นไฟล์ของระบบและโฟลเดอร์ออกจากฐานข้อมูล.\nการสร้างฐานข้อมูลอาจจำเป็นเมื่อลบไฟล์ที่ซ่อนของระบบออกจากโฟลเดอร์.
+ส่งออกรายการผลลัพธ์
+ส่งออกรายการผลลัพธ์ปัจจุบันไปที่ไฟล์.
+ช่วยเหลือ
+ถอนการติดตั้ง
+ไม่สามารถเปลี่ยนชื่อฐานข้อมูล
+เปลี่ยนชื่อฐานข้อมูล
+เปิด
+เปิดโฟลเดอร์ที่บรรจุ.
+เปิดในเบราว์เซอร์ไฟล์เริ่มต้น.
+เปิดโฟลเดอร์ที่มีในเบราว์เซอร์ไฟล์เริ่มต้น.
+คัดลอกพาธเต็มและชื่อไฟล์ไปที่คลิปบอร์ด.
+คัดลอกพาธแบบเต็มไปที่คลิปบอร์ด.
+บรรทัดคำสั่งปรับขนาดตัวอักษรและไอคอน.
+เมกะไบต์
+กิกะไบต์
+ไฟล์
+กรณี
+ทั้งคำ
+พาธ
+ทั่วไป
+%s of %s วัตถุที่เลือก
+เลือก 1 จาก 1 วัตถุ
+ปุ่มคีย์ลัด
+&บรรทัดคำสั่ง:
+รายการข้อมูลบรรทัดคำสั่ง
+ตั้งค่า %s
+ตั้งค่าคำสั่งปุ่มคีย์ลัดที่เลือก.
+&เพิ่ม...
+คำสั่งเพิ่มปุ่มคีย์ลัดที่เลือก.
+&แก้ไข...
+แก้ไขปุ่มคีย์ลัดที่เลือก.
+&ลบ
+ลบปุ่มคีย์ลัดที่เลือก
+&ค่าเริ่มต้น
+คืนค่าการตั้งค่าเป็นค่าเริ่มต้น.
+เพิ่มปุ่มคีย์ลัด
+แก้ไขปุ่มคีย์ลัด
+&ใช้ทางลัดใน:
+โฟกัสระบุที่ต้องการ.\nสากล = โฟกัสในหน้าต่าง.
+สากล
+รายการผลลัพธ์
+แก้ไขค้นหา
+บรรณาธิการ
+ปุ่ม&ลัด:
+กดปุ่มคีย์ลัดใหม่.
+&มุมมอง
+คำสั่งจัดการมุมมอง.
+&รายการไวยากรณ์
+แสดงความช่วยเหลือด้านไวยากรณ์ค้นหา.
+คลิกถาด&ครั้งเดียว
+เปิดจากไอคอนถาดด้วยการคลิกเพียงครั้งเดียว.
+แสดงถาด&ไอคอน
+แสดงหรือซ่อนไอคอนในพื้นที่แจ้งเตือนของแถบงาน.
+คัดลอกพาธ&พร้อมเพิ่มเครื่องหมายคำพูด (") ที่หน้าและหลังพาธ
+เมื่อทำการคัดลอกพาธให้ทำการเพิ่มเครื่องหมายคำพูดไปที่หน้าและหลังของพาธ.
+ค้นหา &ASCII อย่างรวดเร็ว
+ใช้การเปรียบเทียบไบต์เดียวกันเมื่อค้นหาข้อความ ASCII text.\nกรณีตรงกับจากไม่ใช่ ASCII ถึง ASCII จะถูกละเว้น.\nปิดใช้งานนี้เพื่อแก้ไขตรงกับที่ไม่คำนึงถึงขนาดตัวพิมพ์ของ i และ I ด้วยจุด.\nการเปิดใช้งานค้นหา ASCII ที่รวดเร็วเพื่อปรับปรุงประสิทธิภาพค้นหา.
+&ปิดหน้าต่างค้นหาหลังจากเปิดไฟล์
+ปิดหน้าต่างค้นหาหลังจากเปิดไฟล์.
+&ขนาด:
+แสดงขนาดเป็นไบต์, กิโลไบต์ หรือ เมกะไบต์ ขึ้นอยู่กับขนาดหรือแสดงขนาดเป็นไบต์หรือ กิโลไบต์ เสมอ.
+อัตโนมัติ
+ไบต์
+กิโลไบต์
+เปิด&พาธด้วยการดับเบิ้ลคลิก
+เปิดพาธโดยการดับเบิ้ลคลิก.
+ดำเนินการในเธรดแยกต่างหาก
+แสดงประวัติค้นหาที่ตรงกับโดยอัตโนมัติ
+เรียงตามวันที่/เวลาใหม่สุดไปหามากสุด
+เรียงตามขนาดใหญ่สุดไปหาน้อยสุด
+บันทึกข้อมูล&ค้นหาล่าสุด
+บันทึกค้นหาระหว่างเซสชัน.
+รวมไดรฟ์ข้อมูลแบบถอดได้ใหม่&โดยอัตโนมัติ
+สร้างฐานข้อมูลใหม่เพื่อรวมไดรฟ์ข้อมูลแบบถอดได้ใหม่.
+รวมไดรฟ์ข้อมูลแบบคงที่ใหม่&โดยอัตโนมัติ
+สร้างฐานข้อมูลใหม่เพื่อรวมไดรฟ์ข้อมูลคงที่ใหม่.
+แสดงจำนวนผลลัพธ์&ที่มีจำนวนตัวเลือก
+รวมจำนวนผลลัพธ์เมื่อแสดงจำนวนรายการที่เลือก.
+เลือกค้นหา&ด้วยการคลิกเมาส์
+โฟกัสเลือกค้นหาข้อความด้วยการคลิกเมาส์.
+เปิดใช้งาน&โฟกัสค้นหา
+เปิดใช้งานโฟกัสข้อความที่ค้นหา.
+&หน้าต่าง:
+แสดงมาสก์การเลือก แบบหน้าต่าง โปร่งแสง หรือ มาส์กการเลือก รูปแบบ XOR.
+ค่าเริ่มต้น
+แบบ โปร่งแสง
+แบบ XOR
+&ค่าเริ่มต้น
+คืนค่าการตั้งค่าเป็นค่าเริ่มต้น.
+สอบถามวารสาร USN เปลี่ยนใน %s (%s)
+สแกน %s (%s)
+ไม่สามารถสร้างวารสาร USN ใน %s
+ไม่สามารถลบวารสาร USN ใน %s
+สร้าง&หน้าต่างใหม่จากถาดระบบ
+สร้างหน้าต่างใหม่หรือแสดงหน้าต่างที่มีอยู่เมื่อเปิดจากถาดระบบ.
+&สร้างหน้าต่าง:
+กดปุ่มคีย์ลัดใหม่เพื่อสร้างหน้าต่างใหม่.\nกด Backspace เพื่อล้าง.
+&แสดงหน้าต่าง:
+กดปุ่มคีย์ลัดใหม่เพื่อแสดงหน้าต่างค้นหา.\nหากหน้าต่างค้นหาไม่มีอยู่หน้าต่างใหม่จะถูกสร้างขึ้น.\nกด Backspace เพื่อล้าง.
+&ไฟล์:
+รายการไฟล์ที่จะรวมไว้ในดัชนี.
+&เพิ่ม...
+เพิ่มรายชื่อไฟล์ลงในรายการ.
+&ลบ
+ลบรายชื่อไฟล์ที่เลือกออกจากรายการ.
+เครื่องมือ&แก้ไขรายการไฟล์
+ปิดเครื่องมือแก้ไขรายการไฟล์เพื่อสร้างรายการไฟล์ใหม่หรือแก้ไขรายการไฟล์ที่มีอยู่.
+เลือกรายการไฟล์
+ไฟล์ CSV
+รายการไฟล์ Search Everything ของ EFU
+โปรโตคอล &URL
+เปิด "Everything" จาก ES: URLs.
+&ขยายตัวแปรสภาพแวดล้อม
+ขยายตัวแปรสภาพแวดล้อมภายใน % เครื่องหมายคำพูด.
+&ขนาดหน้าต่าง
+คำสั่งปรับขนาดของหน้าต่าง.
+&ขนาดพอดีอัตโนมัติ
+ปรับขนาดของหน้าต่างพอดีอัตโนมัติ.
+&ขนาดเล็ก
+กำหนดขนาดของหน้าต่างเป็นขนาดเล็ก.
+&ขนาดกลาง
+กำหนดขนาดของหน้าต่างเป็นขนาดกลาง.
+&ขนาดใหญ่
+กำหนดขนาดของหน้าต่างเป็นขนาดใหญ่.
+ตรงกับ&เครื่องหมายการออกเสีย
+สลับค้นหาเพื่อตรงกับหรือละเว้นเครื่องหมายการออกเสีย.
+เครื่องหมายการออกเสีย
+แบบอักษรและสี
+ดัชนี
+ เชื่อมต่อ&ไฟล์ EFU
+เชื่อมต่อ "Everything" รายการไฟล์ (ไฟล์ EFU) กับ "Everything"
+เปิดด้วย
+โฟลเดอร์
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+db มากเกินไปเออเร่อ
+ไม่สามารถสร้างได้ %s
+ไม่สามารถเขียนได้ %s
+&รายการคำสั่งตัวเลือกบรรทัด
+แสดงวิธีใช้เกี่ยวกับคำสั่งตัวเลือกบรรทัด.
+เปิดรายการไฟล์...
+ไม่สามารถเปิดรายชื่อไฟล์ %s
+ปกติ
+ไฮไลต์
+เรียงปัจจุบัน
+เรียงปัจจุบัน (ไฮไลต์)
+วางเป้าหมาย
+วางเป้าหมาย (ไฮไลต์)
+เลือก
+เลือกแล้ว (ไฮไลต์)
+ไม่ได้เลือกใช้งาน
+ไม่มีการใช้งานที่เลือก (ไฮไลต์)
+วางเมาส์
+วางเมาส์ (ไฮไลต์)
+วางเมาส์ เรียงปัจจุบัน
+วางเมาส์ เรียงปัจจุบัน (ไฮไลต์)
+แถวสำรอง
+แถวสำรอง (ไฮไลต์)
+เรียงลำดับ แถวปัจจุบันสลับกัน
+เรียงลำดับ แถวปัจจุบันสลับกัน (ไฮไลต์)
+&ตัวอักษร:
+ระบุชื่อตระกูลฟอนต์.
+&ขนาด:
+ระบุขนาด.
+(ค่าเริ่มต้น)
+&รายการ:
+รายการแบบอักษรและสี
+ตั้งค่า %s
+สี&พื้นหน้า:
+สี&พื้นหลัง:
+รูปแบบ&ตัวอักษร:
+ตัวอย่าง:
+ค่าเริ่มต้น
+กำหนดเอง
+ตัวหนา
+AaBbCcXxYyZz
+&ค่าเริ่มต้นปุ่ม
+ค่าเริ่มต้นปุ่ม.
+ค่าเริ่มต้นสีพื้นหน้า.
+ค่าเริ่มต้นสีพื้นหลัง.
+ค่าเริ่มต้นรูปแบบตัวอักษร.
+เลือกสีพื้นหน้า.
+เลือกสีพื้นหลัง.
+สไตล์ตัวอักษรที่ระบุ.
+สีพื้นหน้า.
+สีพื้นหลัง.
+รูปแบบตัวอักษร.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+david@voidtools.com
+www.voidtools.com
+http://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+http://support.voidtools.com/everything/Search_syntax
+http://support.voidtools.com/everything/Command_line_options
+http://support.voidtools.com/everything/Search_commands
+ข้อมูล&เพิ่มเติม
+อ่านขนาดไฟล์, วันที่แก้ไข, วันที่สร้างและคุณลักษณะการเลือกปัจจุบัน.
+ข้อมูลเพิ่มเติม...
+&ลบ
+ลบรายการที่เลือก.
+เปลี่ยน&ชื่อใหม่
+เปลี่ยนชื่อรายการที่เลือก.
+คุณ&สมบัติ
+แสดงคุณสมบัติของรายการที่เลือก.
+&รีเฟรช
+รีเฟรชข้อมูลที่ขยายเพิ่มเติม, ไอคอนและแคชภาพขนาดย่อ.
+ไม่สามารถอ่านไดรฟ์ข้อมูล %s...
+รายการ&:
+&ไฟล์รวม:
+&ไฟล์:
+เพิ่ม&โฟลเดอร์...
+เรียกดูโฟลเดอร์เพื่อเพิ่มไปที่รายการยกเว้นโฟลเดอร์.
+เพิ่ม&ตัวกรอง...
+ป้อนตัวกรองสัญลักษณ์โฟลเดอร์เพื่อเพิ่มลงในรายการยกเว้นโฟลเดอร์.
+&ลบ
+ลบรายการที่เลือกออกจากรายการยกเว้นโฟลเดอร์.
+ค้นหาโฟลเดอร์
+รายการยกเว้นโฟลเดอร์.\nว่าง = ไม่มีรายการยกเว้นโฟลเดอร์.
+ใช้สัญลักษณ์แทนตัวกรองแบบอัฒภาคเพื่อคั่นไฟล์ที่จะรวม.\nว่าง = รวมไฟล์ทั้งหมด.
+อักขระแทนที่คั่นด้วยเครื่องหมายอัฒภาคเพื่อคั่นไฟล์ที่จะยกเว้น.\nว่าง = ไม่มีการยกเว้นไฟล์.
+เพิ่มตัวกรองสัญลักษณ์แทน
+แก้ไขตัวกรองสัญลักษณ์แทน
+&ตัวกรอง:
+พิมพ์ตัวกรอง\n* = ตรงกับศูนย์หรือมากกว่าอักขระ\n? = ตรงกับหนึ่งอักขระ\nรวมเครื่องหมายแบ็กสแลช (\\) ในตัวกรองของคุณจะตรงกับพาธแบบเต็ม.
+รายการที่คั่นด้วยเครื่องหมายอัฒภาคของโฟลเดอร์บนไดรฟ์ข้อมูลนี้เพื่อรวม.\nว่าง = รวมโฟลเดอร์ทั้งหมด.
+&บุ๊คมาร์ค
+คำสั่งการทำงานกับบุ๊คมาร์ค.
+&เพิ่มบุ๊คมาร์ค...
+เพิ่มค้นหาปัจจุบันไปที่บุ๊คมาร์คของคุณ.
+&จัดระเบียบบุ๊คมาร์ค...
+เปิดตัวจัดการบุ๊คมาร์ค.
+บุ๊คมาร์คใหม่
+แก้ไขบุ๊คมาร์ค
+&ชื่อ:
+บันทึกตรงกับ&กรณี:
+ตรงกับ&กรณี
+บันทึกตรงกับ&ทั้งคำ:
+ตรงกับ&ทั้งคำ
+บันทึกตรงกับ&พาธ:
+ตรงกับ&พาธ
+บันทึกตรงกับ&เครื่องหมายการออกเสีย:
+ตรงกับ&เครื่องหมายการออกเสีย
+บันทึก&รูปแบบหรือกลุ่มคำ:
+บันทึก&รูปแบบหรือกลุ่มคำ
+บันทึก&เรียงลำดับ:
+%s (น้อยไปหามาก)
+%s (มากไปหาน้อย)
+&ค้นหา:
+&ใหม่...
+&แก้ไข...
+&ลบ
+ย้าย&ขึ้น
+ย้าย&ลง
+จัดระเบียบบุ๊คมาร์ค
+&นำเข้า..
+&ส่งออก...
+นำเข้าไฟล์บุ๊คมาร์ค
+ส่งออกไฟล์บุ๊คมาร์ค
+&มาโคร:
+&ปุ่มคีย์ลัด:
+ชื่อของบุ๊คมาร์คนี้
+บันทึกการตั้งค่ากรณีตรงกับบุ๊คมาร์คนี้. การเปิดใช้งานเพื่อระบุการตั้งค่ากรณีตรงกับบุ๊คมาร์คนี้. ปิดใช้งานการตั้งค่ากรณีตรงกับบุ๊คมาร์คนี้.
+ตรงกับหรือเพิกเฉยตัวพิมพ์ใหญ่เมื่อเปิดบุ๊กมาร์กนี้.
+บันทึกการตั้งค่าคำที่ตรงกับบุ๊คมาร์คนี้. การเปิดใช้งานเพื่อระบุการตั้งค่าคำที่ตรงกับบุ๊กมาร์กนี้. ปิดใช้งานการตั้งค่าคำที่ตรงกับบุ๊กมาร์กนี้.
+ตรงกับหรือเพิกเฉยทั้งคำเมื่อเปิดบุ๊กมาร์กนี้.
+บันทึกการตั้งค่าพาธตรงกับบุ๊คมาร์คนี้. การเปิดใช้งานเพื่อระบุการตั้งค่าพาธตรงกับบุ๊คมาร์คนี้. การปิดใช้งานการตั้งค่าพาธตรงกับบุ๊กมาร์กนี้.
+ตรงกับหรือละเว้นพาธเมื่อเปิดบุ๊กมาร์กนี้.
+บันทึกการตั้งค่าเครื่องหมายการออกเสียที่ตรงกับบุ๊คมาร์คนี้. การเปิดใช้งานเพื่อระบุการตั้งค่าเครื่องหมายการออกเสียกับบุ๊กมาร์กนี้. ปิดใช้งานการตั้งค่าเครื่องหมายการออกเสียกับบุ๊กมาร์กนี้.
+ตรงกับหรือเพิกเฉยเครื่องหมายการออกเสียเมื่อเปิดบุ๊คมาร์คนี้.
+บันทึกการตั้งค่ารูปแบบที่กำหนดหรือกลุ่มคำบุ๊คมาร์คนี้. การเปิดใช้งานเพื่อระบุการตั้งค่ารูปแบบที่กำหนดหรือกลุ่มคำบุ๊คมาร์คนี้. การปิดใช้งานการตั้งค่ารูปแบบที่กำหนดหรือกลุ่มคำกับบุ๊กมาร์กนี้.
+เปิดใช้งานหรือการปิดใช้งานรูปแบบที่กำหนดหรือกลุ่มคำเมื่อเปิดบุ๊คมาร์คนี้.
+บันทึกการตั้งค่าเรียงลำดับกับบุ๊กมาร์กนี้. การเปิดใช้งานเพื่อระบุการตั้งค่าเรียงลำดับกับบุ๊กมาร์กนี้. ปิดใช้งานเรียงลำดับกับบุ๊กมาร์กนี้.
+เรียงผลลัพธ์ตามคอลัมน์นี้เมื่อเปิดบุ๊กมาร์กนี้.
+ตั้งค่าค้นหาเป็นค่านี้เมื่อเปิดบุ๊กมาร์กนี้.
+เมื่อพิมพ์วลีนี้ในการแก้ไขค้นหาตามด้วยเครื่องหมายโคลอน (:) วลีจะถูกแทนที่ด้วยค้นหาบุ๊คมาร์คนี้.\nว่าง = ไม่มีมาโคร.
+กดปุ่มคีย์ลัดใหม่บุ๊กมาร์กนี้.\nกด Backspace เพื่อล้าง.
+รายการบุ๊กมาร์ก.\nกด F2 หรือดับเบิ้ลคลิกเพื่อแก้ไขบุ๊กมาร์กที่มีอยู่.\nกดลบเพื่อลบบุ๊กมาร์กที่มีอยู่.
+สร้างบุ๊คมาร์คใหม่.
+แก้ไขบุ๊คมาร์คที่เลือก.
+ลบบุ๊คมาร์คที่เลือก.
+ย้ายบุ๊คมาร์คที่เลือกขึ้นหนึ่งตำแหน่ง.
+ย้ายบุ๊กมาร์กที่เลือกลงหนึ่งตำแหน่ง.
+นำเข้าไฟล์บุ๊คมาร์คไปที่ค่าที่คั่นด้วยเครื่องหมายจุลภาค (CSV).
+ส่งออกไฟล์บุ๊กมาร์กไปที่ค่าที่คั่นด้วยเครื่องหมายจุลภาค (CSV).
+อ&อก
+ออกจาก.
+ลบ (อย่างถาวร)
+แก้ไข
+เปิดที่เลือกและปิด
+เปิดใหม่
+เปิดด้วย
+เปิดด้วยกริยาค่าเริ่มต้น
+เล่น
+แสดงตัวอย่าง
+พิมพ์
+พิมพ์ไปที่
+เรียกใช้
+เต็มจอ
+ควบคุม
+เครื่องมือแก้ไข&รายการไฟล์...
+เปิดเครื่องมือแก้ไขรายการไฟล์เพื่อสร้างหรือแก้ไขรายการไฟล์.
+รายการ ขึ้น
+รายการ ลง
+เลื่อนหน้า ขึ้น
+เลื่อนหน้า ลง
+เริ่มรายการ
+จบรายการ
+ขยายรายการ ขึ้น
+ขยายรายการ ลง
+ขยายหน้า ขึ้น
+ขยายหน้า ลง
+เริ่มรายการขยาย
+จบรายการขยาย
+โฟกัส ขึ้น
+โฟกัส ลง
+โฟกัสเลื่อนหน้า ขึ้น
+โฟกัสเลื่อนหน้า ลง
+โฟกัสเริ่มต้น รายการ
+โฟกัสจบ รายการ
+โฟกัสขยายเพิ่ม ขึ้น
+โฟกัสขยายเพิ่ม ลง
+โฟกัสขยายหน้า ขึ้น
+โฟกัสขยายหน้า ลง
+โฟกัสเริ่มต้นรายการขยาย
+โฟกัสจบรายการขยาย
+โฟกัสค้นหาแก้ไข
+โฟกัสรายการผลลัพธ์
+&ขนาดคอลัมน์พอดีอัตโนมัติ
+เมนูคลิกขวา
+เลื่อนไปทางซ้าย
+เลื่อนไปทางขวา
+เลื่อนหน้าไปทางซ้าย
+เลื่อนหน้าไปทางขวา
+โฟกัส
+สลับโฟกัส
+ลบคำก่อนหน้า
+หน้าต่างถัดไป
+หน้าต่างก่อนหน้า
+เรียงตามชื่อ
+เรียงตามพาธ
+เรียงตามขนาด
+เรียงตามนามสกุล
+เรียงตามประเภท
+เรียงตามวันที่แก้ไข
+เรียงตามวันที่สร้าง
+เรียงตามคุณสมบัติ
+สลับพาธคอลัมน์
+สลับขนาดคอลัมน์
+สลับนามสกุลคอลัมน์
+สลับประเภทคอลัมน์
+สลับวันที่แก้ไขคอลัมน์
+สลับวันที่สร้างคอลัมน์
+สลับคุณสมบัติคอลัมน์
+รวมถึง&เท่านั้น:
+&เรียกดู...
+&บังคับสร้างใหม่
+สร้างฐานข้อมูลอีกครั้ง
+&ค่าเริ่มต้น
+คืนค่าการตั้งค่าในหน้านี้เป็นค่าเริ่มต้น.
+&ดาวน์โหลด...
+ส่วนติดต่อผู้ใช้
+8
+400
+0
+0
+MS Shell Dlg
+เครื่องมือแก้ไขรายการไฟล์
+&ไฟล์
+คำสั่งการทำงานกับรายการไฟล์.
+&แก้ไข
+คำสั่งจัดการรายการไฟล์.
+&ช่วยเหลือ
+คำสั่งขอความช่วยเหลือ.
+&ใหม่\tCtrl+N
+สร้างรายการไฟล์ที่ว่างใหม่.
+&เปิด...\tCtrl+O
+เปิดรายการไฟล์ที่มีอยู่.
+&บันทึก\tCtrl+S
+บันทึกรายการไฟล์ปัจจุบัน.
+บันทึก&เป็น...
+บันทึกรายการไฟล์ปัจจุบันไปที่ชื่อไฟล์ที่เฉพาะเจาะจง.
+&ปิด\tCtrl+W
+ปิดเครื่องมือแก้ไขรายการไฟล์.
+&ลบ\tDelete
+ลบการเลือกปัจจุบัน.
+เพิ่มโฟล&เดอร์...
+เพิ่มโฟลเดอร์รวมถึงโฟลเดอร์ย่อยและไฟล์ไปที่รายการไฟล์.
+เพิ่มไ&ฟล์(s)...
+เพิ่มไฟล์หลายไฟล์ลงในรายการไฟล์.
+ข้อมูล&เพิ่มเติม\tCtrl+E
+อ่านขนาดไฟล์, วันที่แก้ไข, วันที่สร้างและคุณลักษณะการเลือกปัจจุบัน.
+เลือก&\tCtrl+A
+เลือกไฟล์และโฟลเดอร์.
+&วิธีใช้\tF1
+แสดงหัวข้อวิธีใช้.
+&เกี่ยวกับ\tCtrl+F1
+เกี่ยวกับเครื่องมือแก้ไขรายการไฟล์.
+บันทึก...
+การบันทึกรายการไฟล์เออเร่อ.
+ไม่ได้ตั้งชื่อ
+รายการในไฟล์ %s ไฟล์มีการเปลี่ยนแปลง .\n\nคุณต้องการบันทึกการเปลี่ยนแปลง?
+เปิด...
+การเปิดรายการไฟล์เออเร่อ.
+สแกน...
+เลือกโฟลเดอร์เพื่อเพิ่มไปที่รายการไฟล์.
+เลือกไฟล์ที่จะเพิ่มลงในรายการไฟล์.
+เรียงลำดับ...
+ข้อมูลเพิ่มเติม...
+ชื่อไฟล์
+ขนาด
+นามสกุล
+ชนิด
+วันที่แก้ไข
+วันที่สร้าง
+คุณลักษณะ
+&เปิดรายการไฟล์...
+เปิดรายการไฟล์ที่มีอยู่.
+ปิดรายการไฟล์
+ปิดรายการไฟล์ที่เปิด.
+&แสดงหน้าต่างค้นหา
+&ค่าเริ่มต้น
+คืนค่าการตั้งค่าในหน้านี้เป็นค่าเริ่มต้น.
+&ค่าเริ่มต้น
+คืนค่าการตั้งค่าเป็นค่าเริ่มต้น.
+ไม่เลือก&นามสกุลเมื่อเปลี่ยนชื่อ
+เมื่อมีการเปลี่ยนชื่อไฟล์ เลือกเฉพาะชื่อไฟล์ที่จะเปลี่ยนไม่ต้องเลือกนามสกุลไฟล์.
+เรียงลำดับ&วันจากมากไปหาน้อย
+เรียงลำดับวันล่าสุดไปวันที่เก่าสุด.
+เรียง&ขนาดจากมากไปหาน้อย
+เรียงลำดับที่ใหญ่สุดไปหาน้อยสุด.
+จัดชิดที่ขอบ&เดสก์ท็อป
+เส้นขอบหน้าต่างทุกอย่างจะชิดขอบเดสก์ท็อปเมื่อย้ายหรือปรับขนาดภายในช่วงที่ระบุ.\nใช้ปุ่ม Shift เพื่อสลับตัวเลือกนี้ชั่วคราวขณะเลื่อนหรือปรับขนาดหน้าต่างค้นหา.
+พิกเซล
+จำนวนพิกเซลก่อนที่หน้าต่างค้นหาจะจัดชิดกับขอบเดสก์ท็อป.
+มุ่งเน้น&รายการผลลัพธ์:
+เข้าด้วยกัน: โฟกัสไม่สามารถย้ายเหนือรายการแรก, หรือต่ำกว่ารายการสุดท้าย.\nการทำซ้ำ: โฟกัสการย้ายด้านบนของรายการแรก, โฟกัสจะตัดไปที่รายการด้านล่างการเลื่อนที่ด้านล่างของรายการสุดท้ายจะถูกตัดไปที่รายการด้านบน.\nทำซ้ำด้วยค้นหา: โฟกัสการย้ายเหนือรายการแรก, หรือด้านล่างของรายการสุดท้ายจะเป็นการเน้นแก้ไขค้นหา.
+เข้าด้วยกัน
+ทำซ้ำ
+ค้นหากับทำซ้ำ
+อนุญาต&ดำเนินการตามตัวอักษร
+อนุญาตให้ใช้ AND, OR และ NOT เพื่อใช้เป็นตัวดำเนินการ.
+&ค่าเริ่มต้น
+คืนค่าการตั้งค่าเป็นค่าเริ่มต้น.
+&เปิดใช้งานบัฟเฟอร์คู่
+เปิดใช้งานบัฟเฟอร์หน้าจอปิดเมื่อแสดงรายการผลลัพธ์เพื่อหลีกเลี่ยงการกะพริบ.
+&แสดงสีแถวกับพื้นหลังที่แตกต่างกัน
+แสดงสีพื้นหลังที่แตกต่างกันแต่ละแถวที่สลับกัน.
+&เพิ่ม...
+เพิ่มโฟลเดอร์ลงในรายการ.
+&ลบ
+ลบโฟลเดอร์ที่เลือกออกจากรายการ.
+&อัปเดต
+อัปเดตโฟลเดอร์.
+&อัปเดตทั้งหมด
+อัปเดตโฟลเดอร์ทั้งหมด.
+&รายการ:
+รายการโฟลเดอร์ที่จะรวมในดัชนี.
+&ติดตามการเปลี่ยนแปลง
+ตรวจสอบการเปลี่ยนแปลงที่เกิดขึ้นกับโฟลเดอร์นี้.\nคอยตรวจสอบการเปลี่ยนแปลงที่เกิดขึ้นกับโฟลเดอร์นี้.
+&อัปเดต
+อัปเดตโฟลเดอร์ตามเวลาที่กำหนด.
+&อัปเดต
+อัปเดตโฟลเดอร์นี้ตามวันที่กำหนด.
+&เวลา
+ระบุเวลาอัปเดต.
+ทุกวัน
+ทุกวันอาทิตย์
+ทุกวันจันทร์
+ทุกวันอังคาร
+ทุกวันพุธ
+ทุกวันพฤหัสบดี
+ทุกวันศุกร์
+ทุกวันเสาร์
+ระบุวันอัปเดต.
+ระบุช่วงเวลาอัปเดต.
+นาที
+ชั่วโมง
+ระบุค่าช่วงเวลาอัปเดตเป็นนาทีหรือชั่วโมง.
+ไม่&อัปเดต
+ไม่ต้องอัปเดตโฟลเดอร์.
+ตั้งค่า %s
+ตั้งค่าโฟลเดอร์ที่เลือก
+เลือกโฟลเดอร์
+รายการไฟล์
+ส่งออก...
+โหลด %s...
+สแกน %s...
+อนุญาตจัดกลุ่มแบบวงเล็บ &
+อนุญาตวงเล็บซ้าย '(' และวงเล็บขวา ')' การจัดกลุ่ม.
+กำหนดกริยาเอง 1
+กำหนดกริยาเอง 2
+กำหนดกริยาเอง 3
+กำหนดกริยาเอง 4
+กำหนดกริยาเอง 5
+กำหนดกริยาเอง 6
+กำหนดกริยาเอง 7
+กำหนดกริยาเอง 8
+กำหนดกริยาเอง 9
+กำหนดกริยาเอง 10
+กำหนดกริยาเอง 11
+กำหนดกริยาเอง 12
+สร้าง&ทางลัด
+สร้างทางลัดไปที่รายการที่เลือก.
+&รายการรูปแบบที่กำหนดหรือกลุ่มคำ
+แสดงวิธีใช้ไวยากรณ์รูปแบบที่กำหนดหรือกลุ่มคำ.
+รายการรูปแบบที่กำหนดหรือกลุ่มคำ
+\r\nRegex Syntax:\r\n\r\na|b\tMatches a or b\r\ngr(a|e)y\tMatches gray or grey\r\n.\tMatches any single character\r\n[abc]\tMatches a single character a, b or c\r\n[^abc]\tMatches any single character except a, b or c\r\n[a-z]\tMatches a single charactor in the range a to z\r\n[a-zA-Z]\tMatches a single charactor in the range a to z or A to Z\r\n^\tMatches the start of the filename\r\n$\tMatches the end of the filename\r\n( )\tDefines a marked subexpression\r\n\\n\tMatches what the nth marked subexpression matched, where n is a digit from 1 to 9\r\n\\b\tMatch word boundaries\r\n*\tMatches the preceding element zero or more times\r\n?\tMatches the preceding element zero or one times\r\n+\tMatches the preceding element one or more times\r\n*?\tLazily matches the preceding element zero or more times\r\n+?\tLazily matches the preceding element one or more times\r\n{x}\tMatches the preceding element x times\r\n{x,}\tMatches the preceding element x or more times\r\n{x,y}\tMatches the preceding element between x and y times\r\n\\\tEscape special character\r\n
+รายการไวยากรณ์
+\r\nOperators:\r\n\tspace\tAND\r\n\t|\tOR\r\n\t!\tNOT\r\n\t< >\tGrouping\r\n\t" "\tSearch for an exact phrase.\r\n\r\nWildcards:\r\n\t*\tMatches zero or more characters.\r\n\t?\tMatches one character.\r\n\r\nMacros:\r\n\tquot:\tLiteral double quote (")\r\n\tapos:\tLiteral apostrophe (')\r\n\tamp:\tLiteral ampersand (&)\r\n\tlt:\tLiteral less than (<)\r\n\tgt:\tLiteral greater than (>)\r\n\t#<n>:\tLiteral unicode character <n> in decimal.\r\n\t#x<n>:\tLiteral unicode character <n> in hexadecimal.\r\n\taudio:\tSearch for audio files.\r\n\tzip:\tSearch for compressed files.\r\n\tdoc:\tSearch for document files.\r\n\texe:\tSearch for executable files.\r\n\tpic:\tSearch for picture files.\r\n\tvideo:\tSearch for video files.\r\n\r\nModifiers:\r\n\tascii:\tEnable fast ASCII case comparisons.\r\n\tcase:\tMatch case.\r\n\tdiacritics:\tMatch diacritical marks.\r\n\tfile:\tMatch files only.\r\n\tfolder:\tMatch folders only.\r\n\tnoascii:\tDisable fast ASCII case comparisons.\r\n\tnocase:\tDo not match case.\r\n\tnodiacritics:\tDo not match diacritical marks.\r\n\tnofileonly:\tDo not allow files only.\r\n\tnofolderonly:\tDo not allow folders only.\r\n\tnopath:\tDo not match path.\r\n\tnoregex:\tDisable regex.\r\n\tnowfn:\tDo not match the whole filename.\r\n\tnowholefilename:\tDo not match the whole filename.\r\n\tnowholeword:\tDo not match whole words only.\r\n\tnowildcards:\tDisable wildcards.\r\n\tnoww:\tDo not match whole words only.\r\n\tpath:\tMatch path and file name.\r\n\tregex:\tEnable regex.\r\n\tutf8:\tDisable fast ASCII case comparisons.\r\n\twfn:\tMatch the whole filename.\r\n\twholefilename:\tMatch the whole filename.\r\n\twholeword:\tMatch whole words only.\r\n\twildcards:\tEnable wildcards.\r\n\tww:\tMatch whole words only.\r\n\r\nFunctions:\r\n\talbum:<text>\tSearch media for album meta data.\r\n\tansicontent:<text>\tSearch ANSI file content for text.\r\n\tartist:<text>\tSearch media for artist meta data.\r\n\tattrib:<attributes>\tSearch for files and folders with the specified file attributes.\r\n\tattribdupe:\tFind files and folders with the same attributes.\r\n\tattributes:<attributes>\tSearch for files and folders with the specified file attributes.\r\n\tbitdepth:<bitdepth>\tFind images with the specified bits per pixel.\r\n\tchild:<filename>\tSearch for folders that contain a child with a matching filename.\r\n\tchildcount:<count>\tSearch for folders that contain the specified number of subfolders and files.\r\n\tchildfilecount:<count>\tSearch for folders that contain the specified number of files.\r\n\tchildfoldercount:<n>\tSearch for folders that contain the specified number of subfolders.\r\n\tcomment:<text>\tSearch media for comment meta data.\r\n\tcontent:<text>\tSearch file content for text.\r\n\tcount:<max>\tLimit the number of results to max.\r\n\tdateaccessed:<date>\tSearch for files and folders with the specified date accessed.\r\n\tdatecreated:<date>\tSearch for files and folders with the specified date created.\r\n\tdatemodified:<date>\tSearch for files and folders with the specified date modified.\r\n\tdaterun:<date>\tSearch for files and folders with the specified date run.\r\n\tda:<date>\tSearch for files and folders with the specified date accessed.\r\n\tdadupe:\tFind files and folders with the same date accessed.\r\n\tdc:<date>\tSearch for files and folders with the specified date created.\r\n\tdcdupe:\tFind files and folders with the same date created.\r\n\tdimensions:<w>X<h>\tFind images with the specified width and height.\r\n\tdm:<date>\tSearch for files and folders with the specified date modified.\r\n\tdmdupe:\tFind files and folders with the same date modified.\r\n\tdr:<date>\tSearch for files and folders with the specified date run.\r\n\tdupe:\tSearch for duplicated filenames.\r\n\tempty:\tSearch for empty folders.\r\n\tendwith:<text>\tFilenames (including extension) ending with text.\r\n\text:<ext1;ext2;...>\tSearch for files with a matching extension in the specified semicolon delimited extension list.\r\n\tfilelist:<fn1|fn2|...>\tSearch for a list of file names in the specified pipe (|) delimited file list.\r\n\tfilelistfilename:<name>\tSearch for files and folders belonging to the file list filename.\r\n\tfrn:<frn>\tSearch for files and folders with the specified File Reference Number.\r\n\tfsi:<index>\tSearch for files and folders in the specified zero based internal file system index.\r\n\tgenre:<text>\tSearch media for genre meta data.\r\n\theight:<height>\tFind images with the specified height in pixels.\r\n\tinfolder:<path>\tSearch for files and folders in the specified path, excluding subfolders.\r\n\tlen:<length>\tSearch for files and folders that match the specified filename length.\r\n\tnamepartdupe:\tSearch for files and folders with the same name part.\r\n\torientation:<type>\tSearch for images with the specified orientation (landscape or portrait).\r\n\tparent:<path>\tSearch for files and folders in the specified path, excluding subfolders.\r\n\tparents:<count>\tSearch for files and folders with the specified number of parent folders.\r\n\trc:<date>\tSearch for files and folders with the specified recently changed date.\r\n\trecentchange:<date>\tSearch for files and folders with the specified recently changed date.\r\n\troot:\tSearch for files and folders with no parent folders.\r\n\truncount:<count>\tSearch for files and folders with the specified run count.\r\n\tshell:<name>\tSearch for a known shell folder name, including subfolders and files.\r\n\tsize:<size>\tSearch for files with the specified size in bytes.\r\n\tsizedupe:\tSearch for duplicated sizes.\r\n\tstartwith:<text>\tSearch for filenames starting with text.\r\n\ttitle:<text>\tSearch media for title meta data.\r\n\ttrack:<number>\tFind media files with the specified track number.\r\n\ttype:<type>\tSearch for files and folders with the specified type.\r\n\tutf16content:<text>\tSearch UTF-16 file content for text.\r\n\tutf16becontent:<text>\tSearch UTF-16 Big Endian file content for text.\r\n\tutf8content:<text>\tSearch UTF-8 file content for text.\r\n\twidth:<width>\tFind images with the specified width in pixels.\r\n\r\nFunction Syntax:\r\n\tfunction:value\tEqual to value.\r\n\tfunction:<=value\tLess than or equal to value.\r\n\tfunction:<value\tLess than value.\r\n\tfunction:=value\tEqual to value.\r\n\tfunction:>value\tGreater than value.\r\n\tfunction:>=value\tGreater than or equal to value.\r\n\tfunction:start..end\tIs in the range of values from start to end.\r\n\tfunction:start-end\tIs in the range of values from start to end.\r\n\r\nSize Syntax:\r\n\tsize[kb|mb|gb]\r\n\r\nSize Constants:\r\n\tempty\r\n\ttiny\t0 KB < size <= 10 KB\r\n\tsmall\t10 KB < size <= 100 KB\r\n\tmedium\t100 KB < size <= 1 MB\r\n\tlarge\t1 MB < size <= 16 MB\r\n\thuge\t16 MB < size <= 128 MB\r\n\tgigantic\tsize > 128 MB\r\n\tunknown\r\n\r\nDate Syntax:\r\n\tyear\r\n\tmonth/year or year/month depending on locale settings\r\n\tday/month/year, month/day/year or year/month/day depending on locale settings\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMM[DD[Thh[mm[ss[.sss]]]]]\r\n\r\nDate Constants:\r\n\ttoday\r\n\tyesterday\r\n\ttomorrow\r\n\t<last|past|prev|current|this|coming|next><year|month|week>\r\n\t<last|past|prev|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tunknown\r\n\r\nAttribute Constants:\r\n\tA\tArchive\r\n\tC\tCompressed\r\n\tD\tDirectory\r\n\tE\tEncrypted\r\n\tH\tHidden\r\n\tI\tNot content indexed\r\n\tL\tReparse point\r\n\tN\tNormal\r\n\tO\tOffline\r\n\tP\tSparse file\r\n\tR\tRead only\r\n\tS\tSystem\r\n\tT\tTemporary\r\n\tV\tDevice
+รายการคำสั่งตัวเลือกบรรทัด
+\r\nEverything.exe [filename] [-options]\r\n\r\nfilename\tOpen the specified file list.\r\n\r\n-?\tShow this help.\r\n-admin\tRun "Everything" as Administrator.\r\n-admin-server-share-links\tUse \\\\Server\\C$ links for ETP connections.\r\n-app-data\tStore data in application data.\r\n-bookmark <name>\tOpen a bookmark.\r\n-case\tEnable case matching.\r\n-choose-language\tShow the language selection page.\r\n-choose-volumes\tDo not automatically index volumes.\r\n-close\tClose the current search window.\r\n-config <filename>\tThe filename of the ini file.\r\n-connect <user:pass@host:port>\tConnect to an ETP server.\r\n-console\tShow the debugging console.\r\n-copyto <filename1> <...>\tShow the multi-file renamer with the specified filenames.\r\n-create-file-list <filename> <path>\tCreate a file list of a path.\r\n-create-file-list-exclude-files <list>\texclude the semicolon delimited wildcard filter for files.\r\n-create-file-list-exclude-folders <list>\texclude the semicolon delimited wildcard filter for folders.\r\n-create-file-list-include-only-files <list>\tinclude only the semicolon delimited wildcard filter for files.\r\n-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\r\n-db <filename>\tThe filename of the database.\r\n-debug\tShow the debugging console.\r\n-debug-log\tLog debugging information to disk\r\n-delete-usn-journal <volume>\tDelete a USN Journal.\r\n-details\tShow results in detail view.\r\n-diacritics\tEnable diacritics matching.\r\n-disable-run-as-admin\tDisable run as administrator.\r\n-disable-update-notification\tDisable update notification on startup.\r\n-drive-links\tUse C: links for ETP connections.\r\n-edit <filename>\tOpen a file list with the file list editor.\r\n-enable-run-as-admin\tEnable run as administrator.\r\n-enable-update-notification\tEnable update notification on startup.\r\n-exit\tExit "Everything".\r\n-first-instance\tOnly run if this is the first instance of "Everything".\r\n-filelist <filename>\tOpen a file list.\r\n-filename <filename>\tSearch for a file or folder by filename.\r\n-filter <name>\tSelect a search filter.\r\n-focus-bottom-result\tFocus the bottom result.\r\n-focus-last-run-result\tFocus the last run result.\r\n-focus-most-run-result\tFocus the most run result.\r\n-focus-results\tFocus the result list.\r\n-focus-top-result\tFocus the top result.\r\n-ftp-links\tUse ftp://host/C: links for ETP connections.\r\n-fullscreen\tShow the search window fullscreen.\r\n-h\tShow this help.\r\n-help\tShow this help.\r\n-home\tOpen the home search.\r\n-install <location>\tInstall "Everything" to a new location.\r\n-install-client-service\tInstall the "Everything" client as a service.\r\n-install-config <filename>\tInstall the specified ini file.\r\n-install-desktop-shortcut\tInstall desktop shortcut.\r\n-install-efu-association\tInstall EFU file association.\r\n-install-folder-context-menu\tInstall folder context menus.\r\n-install-quick-launch-shortcut\tInstall Quick Launch shortcut.\r\n-install-run-on-system-startup\tInstall "Everything" from the system startup.\r\n-install-service\tInstall and start the "Everything" service.\r\n-install-service-pipe-name <name>\tUse the specified name for the "Everything" service pipe name.\r\n-install-service-security-descriptor\tSpecify the pipe security descriptor.\r\n-install-start-menu-shortcuts\tInstall "Everything" shortcuts from the Start menu.\r\n-install-url-protocol\tInstall URL Protocol.\r\n-instance <name>\tThe name of the "Everything" instance.\r\n-l\tLoad the local database.\r\n-language <langID>\tSet the language to the specified language ID.\r\n-load-delay <milliseconds>\tThe delay in milliseconds before loading the database.\r\n-local\tLoad the local database.\r\n-matchpath\tEnable full path matching.\r\n-maximized\tMaximize the search window.\r\n-minimized\tMinimize the search window.\r\n-moveto <filename1> <...>\tShow the multi-file renamer with the specified filenames.\r\n-name-part <filename>\tSearch for the name part of a filename.\r\n-newwindow\tCreate a new search window.\r\n-noapp-data\tStore data in executable location.\r\n-nocase\tDisable case matching.\r\n-nodb\tDo not save to or load from the "Everything" database file.\r\n-nodiacritics\tDisable diacritics matching.\r\n-nofullscreen\tShow the search window in a window.\r\n-nomatchpath\tDisable full path matching.\r\n-nomaximized\tUnmaximize the search window.\r\n-nominimized\tUnminimize the search window.\r\n-nonewwindow\tShow an existing search window.\r\n-noontop\tDisable always ontop.\r\n-noregex\tDisable Regex.\r\n-noverbose\tDisplay only basic debug messages.\r\n-nowholeword\tDisable match whole word.\r\n-noww\tDisable match whole word.\r\n-ontop\tEnable always ontop.\r\n-p <path>\tSearch for a path.\r\n-parent <path>\tSearch for files and folders in the specified folder.\r\n-parentpath <path>\tSearch for the parent of a path.\r\n-path <path>\tSearch for a path.\r\n-quit\tExit "Everything".\r\n-read-only\tLoads the database in read-only mode.\r\n-regex\tEnable Regex.\r\n-reindex\tForce database rebuild.\r\n-rename <filename1> <...>\tShow the multi-file renamer with the specified filenames.\r\n-s <text>\tSet the search.\r\n-search <text>\tSet the search.\r\n-search-file-list <filename>\tSearch the specified text file for a list of file names.\r\n-select <filename>\tFocus and select the specified result.\r\n-server-share-links\tUse \\\\Server\\C: links for ETP connections.\r\n-service-pipe-name <name>\tconnect to the service pipe with the specified name.\r\n-sort <name>\tSet the sort to the specified name.\r\n-sort-ascending\tSort ascending.\r\n-sort-descending\tSort descending.\r\n-start-client-service\tStart the "Everything" client service.\r\n-start-service\tStart the "Everything" service.\r\n-startup\tRun "Everything" in the background.\r\n-stop-client-service\tStop the "Everything" client service.\r\n-stop-service\tStop the "Everything" service.\r\n-svc\tRun "Everything" as a service.\r\n-svc-pipe-name <name>\tHost the pipe server with the specified name.\r\n-svc-security-descriptor <sd>\tHost the pipe server with the security descriptor.\r\n-thumbnail-size <size>\tSpecify the size of thumbnails in pixels.\r\n-thumbnails\tShow results in thumbnail view.\r\n-toggle-window\tHides the current foreground search window or shows the search window.\r\n-uninstall [path]\tUninstall "Everything" from the specified path.\r\n-uninstall-client-service\tUninstall the "Everything" client service.\r\n-uninstall-desktop-shortcut\tUninstall desktop shortcut.\r\n-uninstall-efu-association\tUninstall EFU file association.\r\n-uninstall-folder-context-menu\tUninstall folder context menus.\r\n-uninstall-quick-launch-shortcut\tUninstall Quick Launch shortcut.\r\n-uninstall-run-on-system-startup\tRemove "Everything" from the system startup.\r\n-uninstall-service\tUninstall the "Everything" service.\r\n-uninstall-start-menu-shortcuts\tUninstall "Everything" shortcuts from the Start menu.\r\n-uninstall-url-protocol\tUninstall URL Protocol.\r\n-uninstall-user\tUninstall user files.\r\n-update\tSave the database to disk.\r\n-url <[es:]search>\tSet the search from an ES: URL.\r\n-verbose\tDisplay all debug messages.\r\n-wholeword\tEnable match whole word.\r\n-ww\tEnable match whole word.
+&สลับหน้าต่าง:
+คีย์ลัดสลับหน้าต่าง.\nหากไม่มีหน้าต่างหน้าต่างจะถูกสร้างใหม่.\nลบกด Backspace.
+&ตัวกรอง
+แสดงหรือซ่อนแถบตัวกรอง.
+เรียง&ตาม
+คำสั่งเรียงลำดับรายการผลลัพธ์.
+&น้อยไปหามาก
+&มากไปหาน้อย
+ช่อง&ค้นหา:
+พิมพ์ที่ช่องเพื่อค้นหารายการ.
+&ตัวกรอง
+คำสั่งการทำงานกับตัวกรอง.
+&เพิ่มตัวกรอง...
+เพิ่มตัวกรองปัจจุบันในค้นหา.
+&จัดระเบียบตัวกรอง...
+เปิดตัวจัดการตัวกรอง.
+ตัวกรองใหม่
+แก้ไขตัวกรอง
+&ชื่อ:
+ตรงกับ&กรณี
+ตรงกับ&ทั้งคำ
+ตรงกับ&พาธ
+ตรงกับ&เครื่องหมายการออกเสีย
+&รูปแบบที่กำหนดหรือกลุ่มคำ
+&ค้นหา:
+&ใหม่...
+&แก้ไข...
+&ลบ
+ย้าย &ขึ้น
+ย้าย &ลง
+จัดระเบียบตัวกรอง
+&นำเข้า...
+&ส่งออก...
+นำเข้าไฟล์ตัวกรอง
+ส่งออกไฟล์ตัวกรอง
+&มาโคร:
+&ปุ่มคีย์ลัด:
+ชื่อของตัวกรองนี้
+ตรงกับหรือละเว้นกรณี.
+ตรงกับหรือเพิกเฉยทั้งคำ.
+ตรงกับหรือละเว้นพาธ.
+ตรงกับหรือเพิกเฉยเครื่องหมายการออกเสีย.
+เปิดใช้งานหรือการปิดใช้งานรูปแบบที่กำหนดหรือกลุ่มคำ.
+ค้นหาข้อความนี้เมื่อใช้งานตัวกรอง.
+เมื่อพิมพ์วลีนี้ในการแก้ไขค้นหาตามด้วยเครื่องหมายโคลอน (:) วลีจะถูกแทนที่ด้วยค้นหาของตัวกรองนี้.\nผนวกมาโครด้วย <ชื่อ> เพื่อแทนที่การเกิดขึ้นของชื่อทั้งหมด: ในค้นหาด้วยพารามิเตอร์ที่ส่งผ่านไปที่การเรียกแมโคร.\nว่าง = ไม่มีมาโคร.
+กดปุ่มคีย์ลัดใหม่ตัวกรองนี้.\nกด Backspace เพื่อล้าง.
+รายการตัวกรอง.\nด F2 หรือดับเบิ้ลคลิกเพื่อแก้ไขตัวกรองที่มีอยู่.\nกด Delete เพื่อลบตัวกรองที่มีอยู่.
+สร้างตัวกรองใหม่.
+แก้ไขตัวกรองที่เลือก.
+ลบตัวกรองที่เลือก.
+ย้ายตัวกรองที่เลือกขึ้นหนึ่งตำแหน่ง.
+ย้ายตัวกรองที่เลือกลงหนึ่งตำแหน่ง.
+นำเข้าตัวกรองไปที่ไฟล์ค่าที่คั่นด้วยเครื่องหมายจุลภาค (CSV).
+ส่งออกตัวกรองไปที่ไฟล์ค่าที่คั่นด้วยเครื่องหมายจุลภาค (CSV).
+&รีเซ็ต
+คืนค่าตัวกรองค่าเริ่มต้น.
+ทั้งหมด
+เสียง
+บีบอัด
+เอกสาร
+ระบบปฏิบัติการ
+โฟลเดอร์
+ภาพ
+วีดีโอ
+บันทึก&ตัวกรอง:
+บันทึกการตั้งค่าตัวกรองกับบุ๊คมาร์คนี้. การเปิดใช้งานเพื่อระบุการตั้งค่าตัวกรองกับบุ๊คมาร์คนี้. ปิดใช้งานตัวกรองกับบุ๊คมาร์คนี้.
+ระบุตัวกรองที่จะใช้เมื่อเปิดบุ๊กมาร์กนี้.
+แถบ&สถานะ
+แสดงหรือซ่อนแถบสถานะ.
+ค้นหาอัตโนมัติเสร็จสมบูรณ์
+ประวัติ
+&ค้นหาตามคำที่พิมพ์ทันที
+เมื่อเปิดใช้งานผลลัพธ์ค้นหาจะถูกอัปเดตทุกครั้ง.
+&ใช้ฐานข้อมูลชื่อผู้ใช้หลายคน
+ใช้ชื่อไฟล์ฐานข้อมูล: "Everything.Computer.User.db".
+แสดงประวัติค้นหา
+แสดงประวัติค้นหาทั้งหมด
+&ไปที่
+คำสั่งการสืบค้นประวัติค้นหา.
+&กลับ
+ไปที่ค้นหาก่อนหน้า.
+&ข้างหน้า
+ไปที่ค้นหาถัดไป.
+ขนาดรายการผลลัพธ์พอดี
+&ขนาดคอลัมน์พอดี
+ประวัติค้นหา
+&เปิดใช้งานประวัติค้นหา
+เปิดใช้งานหรือการปิดใช้งานประวัติค้นหา.
+&เก็บประวัติค้นหา
+วัน
+เก็บประวัติค้นหาตามจำนวนวันที่ระบุก่อนที่จะถูกลบ.
+&ลบ
+ลบประวัติค้นหาทั้งหมดบนดิสก์และในหน่วยความจำ.
+คุณแน่ใจหรือไม่ว่าต้องการลบประวัติค้นหาทั้งหมด?\n\nการกระทำนี้ไม่สามารถเลิกทำได้.
+&ค่าเริ่มต้น
+คืนค่าการตั้งค่าเป็นค่าเริ่มต้น.
+&แสดงคำแนะนำ
+แสดงรายการค้นหาที่แนะนำเมื่อพิมพ์ในค้นหา.\nคำแนะนำค้นหาจะแสดงเสมอหากค้นหาขณะที่คุณพิมพ์ถูกการปิดใช้งาน.\nคุณยังสามารถแสดงคำแนะนำค้นหาด้วยค้นหาอัตโนมัติสมบูรณ์ (Ctrl+Space).
+&บีบอัดฐานข้อมูล
+บีบอัดฐานข้อมูลเมื่อบันทึกลงดิสก์.\nการเปิดใช้งานการบีบอัดเพื่อปรับปรุงการโหลดและการบันทึกประสิทธิภาพบนฮาร์ดไดรฟ์ช้า.
+ยกเลิกการสืบค้นปัจจุบัน?
+เมนูคลิกขวา
+ไม่สามารถเปิดเซอร์วิส: %d
+ไม่สามารถสร้างเซอร์วิส: %d
+ไม่สามารถเปิดเซอร์วิส Control Manager: %d
+ไม่สามารถเริ่มเซอร์วิส: %d
+ไม่สามารถหยุดเซอร์วิส: %d
+ไม่สามารถลบเซอร์วิส: %d
+แทนที่&เครื่องหมายสแลช (/) ด้วยแบ็กสแลช (\\)
+เครื่องหมายทับซ้าย (/) ถูกแทนที่ด้วยแบ็กสแลช (\\).
+เรียกใช้&เซอร์วิส
+ติดตั้งหรือถอนการติดตั้งเซอร์วิส.\nเซอร์วิสจะต้องทำดัชนีไดรฟ์ข้อมูล NTFS ด้วยบัญชีผู้ใช้มาตรฐาน.\nการเปิดใช้งานบริการจะอนุญาตให้บัญชีผู้ใช้ท้องถิ่นทั้งหมดสร้างดัชนีไฟล์ทั้งหมดในไดรฟ์ข้อมูล NTFS.
+เซอร์วิส&พอร์ต:
+ระบุพอร์ตเครือข่ายเซอร์วิสเชื่อมต่อโฮสต์.
+ตั้งค่า %s
+เปิด (โฟลเดอร์)
+เปิด (ไฟล์)
+&รายการ:
+&ค่าเริ่มต้น
+คืนค่าการตั้งค่าเป็นค่าเริ่มต้น.
+&แสดงรายการ
+แสดงรายการในเมนูคลิกขวา.
+แสดงรายการเมื่อกดปุ่ม Shift &
+แสดงรายการในเมนูคลิกขวาเมื่อกดปุ่ม Shift ค้างไว้.
+ไม่แสดง&รายการ
+ไม่แสดงรายการในเมนูคลิกขวา.
+&คำสั่ง:
+คำสั่งรายการเมนูบริบทนี้.\n$exec(พารามิเตอร์แอปพลิเคชัน) ดำเนินการแอปพลิเคชันด้วยพารามิเตอร์.\n$openpath(ชื่อไฟล์) เปิดโฟลเดอร์ที่มีชื่อไฟล์และเลือกชื่อไฟล์.\n$parent(ชื่อไฟล์) จะส่งคืนโฟลเดอร์หลักของ ไฟล์หรือโฟลเดอร์ที่ระบุ.\n$pathpart(ชื่อไฟล์) rจะส่งคืนโฟลเดอร์หลักของไฟล์หรือโฟลเดอร์ที่ระบุ.\n$namepart(ชื่อไฟล์) จะส่งคืนส่วนชื่อของไฟล์หรือโฟลเดอร์ที่ระบุ.\n%1 = ชื่อไฟล์ที่เลือก.\n$$ = $\n$( = (\n$) = )
+ผลลัพธ์
+&ค่าเริ่มต้น
+คืนค่าการตั้งค่าเป็นค่าเริ่มต้น.
+บันทึกข้อมูลการตั้งค่าไปที่ %APPDATA%\\Everything
+บันทึกข้อมูลการตั้งค่าไปที่ %APPDATA%\\Everything
+ดัชนีของ 
+ขึ้นหนึ่งไดเรกทอรี...
+%s ผลลัพธ์
+%s ผลลัพธ์
+%s ไปที่ %s ของ %s ผลลัพธ์
+< ก่อน
+ต่อไป >
+ผูกข้อมูล&อินเตอร์เฟส:
+ผูกข้อมูลรายการอินเทอร์เฟซที่คั่นด้วยเครื่องหมายอัฒภาคที่ระบุ.\nว่าง = ผูกข้อมูลอินเทอร์เฟซทั้งหมด.
+$s?{$s - }$t
+&เลือก...
+&หน้าเพจ:
+ตั้งค่าโฟลเดอร์ให้โหลดไฟล์ http.\nไฟล์เหล่านี้ไม่จำเป็นต้องอยู่ในฐานข้อมูล.\nว่าง = ไฟล์เซิร์ฟเวอร์จากโฟลเดอร์ย่อย HTTP ในตำแหน่งข้อมูลแอปพลิเคชันเริ่มต้น.
+&เรียกดู...
+เรียกดูโฟลเดอร์รูทเซิร์ฟเวอร์ HTTP.
+&หน้าเพจเริ่มต้น:
+ตั้งค่าหน้าเริ่มต้น.\nว่าง = แสดงรายการไดรฟ์ข้อมูล.
+&เลือก...
+เลือกหน้าเพจเริ่มต้น.
+ขนาด&สูงสุด:
+&ค่าเริ่มต้น
+คืนค่าการตั้งค่าเป็นค่าเริ่มต้น.
+เลือกโฟลเดอร์รูทเซิร์ฟเวอร์ HTTP
+เลือกหน้าเพจเริ่มต้น
+ผูกข้อมูล&อินเตอร์เฟส:
+ผูกข้อมูลรายการอินเทอร์เฟซที่คั่นด้วยเครื่องหมายอัฒภาคที่ระบุ.\nว่าง = คอยฟังบนอินเทอร์เฟซทั้งหมด.
+ขนาด&สูงสุด:
+เลือ&ก...
+&ค่าเริ่มต้น
+คืนค่าการตั้งค่าเป็นค่าเริ่มต้น.
+ไม่สามารถเริ่มเซิร์ฟเวอร์ ETP: %s
+ไม่สามารถเริ่มเซิร์ฟเวอร์ HTTP: %s
+ไม่สามารถเชื่อมต่อเซิร์ฟเวอร์ ETP: %s
+ตัดการเชื่อมต่อเซิร์ฟเวอร์ ETP: %s
+IP หรือชื่อโฮสต์ของเซิร์ฟเวอร์ ETP
+หมายเลขพอร์ตเซิร์ฟเวอร์ ETP
+ชื่อของผู้ใช้ ETP.\nว่าง = ไม่ระบุชื่อ
+รหัสผ่าน ETP.
+&ลิงก์:
+เลือกการจัดรูปแบบพาธ.
+C:
+\\\\Server\\C
+\\\\Server\\C$
+ftp://host/C:
+คอยฟังล้มเหลว %d
+ผูกข้อมูลล้มเหลว %d
+เชื่อมต่อล้มเหลว %d
+getaddrinfo ล้มเหลว %d
+เซิร์ฟเวอร์ปิดการเชื่อมต่อ
+ซ็อกเก็ตล้มเหลว %d
+WSAStartup ล้มเหลว %d
+ไม่รองรับ WSADATA %d %d
+Recv ล้มเหลว %d
+การส่งล้มเหลว %d
+ไม่สามารถสร้างการเชื่อมต่อ.
+ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง.
+ชื่อไฟล์รายการไฟล์
+สลับชื่อไฟล์รายการไฟล์คอลัมน์
+คัดลอกเป็น &CSV
+ยกเลิกเรียงลำดับปัจจุบัน?
+ยกเลิกข้อมูลที่อ่านเพิ่มเติมในปัจจุบัน?
+อยู่ด้าน&บน
+คำสั่งทำให้หน้าต่างนี้อยู่ด้านบนของหน้าต่างอื่นๆ.
+&ปิดใช้งาน
+อนุญาตให้หน้าต่างอื่นทับซ้อนหน้าต่างนี้.
+&เปิดใช้งาน
+วางหน้าต่างนี้ไว้ที่ด้านบนของหน้าต่างอื่นเสมอ.
+ขณะ&ใช้งาน
+วางหน้าต่างนี้ไว้ที่ด้านบนของหน้าต่างอื่นในขณะที่ใช้งาน.
+ไม่สามารถเปิดรายการไฟล์: %s
+%s ไม่พบ.
+%s ไม่ใช่รายการไฟล์ที่ถูกต้อง.
+บันทึก&ดัชนี:
+บันทึกดัชนีบุ๊คมาร์คนี้. การเปิดใช้งานเพื่อระบุดัชนีบุ๊คมาร์คนี้. การปิดใช้งานการปล่อยให้ดัชนีที่ไม่เปลี่ยนแปลง.
+&ฐานข้อมูล
+โหลดฐานข้อมูลเมื่อเปิดบุ๊กมาร์กนี้.
+รายการ&ไฟล์:
+เปิดรายการไฟล์ที่ระบุเมื่อเปิดบุ๊คมาร์คนี้.
+เรียกดู...
+เลือกรายการไฟล์.
+เซิร์ฟ&เวอร์ ETP:
+เชื่อมต่อเซิร์ฟเวอร์ ETP ที่ระบุเมื่อเปิดบุ๊กมาร์กนี้.\nชื่อของผู้ใช้:รหัสผ่าน@โฮสต์:พอร์ต
+ลิงก์:
+เลือกการจัดรูปแบบพาธ.
+ล้&างผลลัพธ์การค้นหา
+โฟกัสล้างการเลือกผลลัพธ์และเมื่อพารามิเตอร์ค้นหาเปลี่ยนแปลง.
+&เปิดใช้งานเซิร์ฟเวอร์ ETP/FTP
+อนุญาตให้ผู้ใช้รีโมตค้นหาและเข้าถึงโฟลเดอร์และไฟล์ของคุณด้วยไคลเอนต์ ETP/FTP.
+&เปิดใช้งานเซิร์ฟเวอร์  HTTP
+อนุญาตให้ผู้ใช้รีโมตค้นหาและเข้าถึงโฟลเดอร์และไฟล์ของคุณด้วยเว็บเบราว์เซอร์.
+ปุ่มทางลัด&ที่ใช้ในปัจจุบัน:
+คำสั่งรายการที่กำหนดให้กับคีย์ลัดแล้ว.\nการเพิ่มคีย์ลัดใหม่จะลบคีย์ลัดใดๆที่มีอยู่ด้วยขอบเขตและคีย์เดียวกัน.
+ไม่สามารถเรียกใช้ในฐานะผู้ดูแลระบบ
+ไม่สามารถอัปเดตเซอร์วิส: %d
+การนับ
+วันที่เปลี่ยนแปลง
+สลับการนับคอลัมน์
+สลับวันที่เปลี่ยนแปลคอลัมน์
+สืบค้น...
+โหลด&การเปลี่ยนแปลงล่าสุดวารสาร USN
+โหลดไฟล์และโฟลเดอร์ทั้งหมดจากสมุดรายวันการเปลี่ยนแปลง USN ลงในฐานข้อมูลการเปลี่ยนแปลงล่าสุด.\nการเปิดใช้งานอาจลดประสิทธิภาพการเริ่มต้น "Everything" ประสิทธิภาพการเริ่มต้น.\nจะต้องการเปิดใช้งานการเปลี่ยนแปลงล่าสุดของดัชนี.
+ไบต์
+ประวัติเรียกใช้
+เปิดใช้งาน&ประวัติเรียกใช้
+เปิดใช้งานประวัติเรียกใช้
+&บันทึกประวัติเรียกใช้
+วัน
+เก็บประวัติการเรียกใช้ตามจำนวนวันที่ระบุก่อนที่จะถูกลบ.
+&ลบ
+ลบ
+คุณแน่ใจหรือไม่ว่าต้องการลบประวัติการใช้งานทั้งหมด?\n\nการกระทำนี้ไม่สามารถเลิกทำได้.
+ตั้งค่าการนับ
+การนับ:
+ตั้งค่าจำนวนครั้งที่ไอเท็มนี้ถูกนับ.\nตั้งค่าเป็น 0 เพื่อลบจำนวนนับ.
+ตั้งค่าการตรวจนับ...
+กำหนดจำนวนการนับรายการที่เลือก.
+สลับวันที่เข้าถึงคอลัมน์
+บ้าน
+ใช้งานล่าสุด
+เปิดใช้งาน
+ปิดใช้งาน
+ตรงกับ&กรณี:
+ตรงกับตัวพิมพ์ใหญ่เมื่อเปิดหน้าต่างใหม่.
+ตรงกับ&ทั้งคำ:
+ตรงกับทั้งคำเมื่อเปิดหน้าต่างใหม่.
+ตรงกับ&พาธ:
+ตรงกับพาธเมื่อเปิดหน้าต่างใหม่.
+ตรงกับ&เครื่องหมายการออกเสีย:
+ตรงกับเครื่องหมายการออกเสียเมื่อเปิดหน้าต่างใหม่.
+ตรงกับ&รูปแบบที่กำหนดหรือกลุ่มคำ:
+ตรงกับรูปแบบที่กำหนดหรือกลุ่มคำเมื่อเปิดหน้าต่างใหม่.
+&ค้นหา:
+ตั้งค่าค้นหาที่กำหนดเอง.
+ใช้ค้นหานี้เมื่อเปิดหน้าต่างใหม่.
+&ตัวกรอง:
+ใช้ตัวกรองนี้เมื่อเปิดหน้าต่างใหม่.
+ประ&เภท:
+ใช้เรียงลำดับนี้เมื่อเปิดหน้าต่างใหม่.\nจะใช้เรียงลำดับอย่างรวดเร็วเท่านั้นค่าล่าสุด.
+&ดัชนี:
+ระบุดัชนีที่ใช้เมื่อเปิดหน้าต่างใหม่.
+รายการ&ไฟล์:
+ระบุรายการไฟล์ที่จะใช้เมื่อเปิดหน้าต่างใหม่.
+&เรียกดู...
+เรียกดูรายการไฟล์.
+&เซิร์ฟเวอร์ ETP:
+เชื่อมต่อเซิร์ฟเวอร์ ETP เมื่อเปิดหน้าต่างใหม่.\nชื่อของผู้ใช้:รหัสผ่าน@โฮสต์:พอร์ต
+ประเภท&ลิงก์:
+ระบุลิงก์.
+กำหนดเอง
+ฐานข้อมูล
+รายการไฟล์
+เซิร์ฟเวอร์ ETP
+&ค่าเริ่มต้น
+คืนค่าการตั้งค่าเป็นค่าเริ่มต้น.
+&บ้าน
+เปิดค้นหาบ้าน.
+ตรงกับ&ชื่อไฟล์ทั้งหมดเมื่อใช้อักขระแทน
+หากปิดใช้งาน, ตรงกับไวด์การ์ดสามารถเกิดขึ้นได้ทุกที่ในชื่อไฟล์. ใช้ชื่อไฟล์ทั้งหมด: หรือไม่มีชื่อไฟล์ทั้งหมด: เพื่อแทนที่.
+วันที่เรียกใช้
+สลับวันที่เรียกใช้คอลัมน์
+เรียกใช้&ในฐานะผู้ดูแลระบบ
+ตรวจสอบให้แน่ใจว่าทำงานในฐานะผู้ดูแลระบบ.\n "Everything" ไม่จำเป็นต้องใช้เซอร์วิส เมื่อทำงานในฐานะผู้ดูแลระบบ.\nคำเตือน: เมื่อเปิดใช้งาน, แอปพลิเคชันที่เรียกใช้จาก "Everything" จะถูกเรียกใช้ในฐานะผู้ดูแลระบบ.\nต้องรีสตาร์ท.
+สลับทิศทาง LTR/RTL
+สลับเค้าโครงทิศทางข้อความ.
+ปฏิเสธการเข้าถึง: ติดตั้งเซอร์วิส หรือเรียกใช้ในฐานะผู้ดูแลระบบเพื่อจัดทำดัชนีไดรฟ์ข้อมูล.
+"Everything" ต้องการสิทธิ์การดูแลระบบเพื่อจัดทำดัชนีไดรฟ์ข้อมูล NTFS. เรียกใช้ในฐานะผู้ดูแลระบบหรือติดตั้งเซอร์วิส เพื่อทำดัชนีไดรฟ์ข้อมูล NTFS.
+เลือกตัวเลือก:
+เรียกใช้&ในฐานะผู้ดูแลระบบ
+ติดตั้ง "Everything" &เซอร์วิส
+&ห้ามจัดทำดัชนีไดรฟ์ข้อมูล NTFS
+&รายละเอียด
+แสดงข้อมูลเกี่ยวกับแต่ละรายการในหน้าต่าง.
+&รูปย่อขนาดกลาง
+แสดงรายการโดยใช้รูปย่อขนาดกลาง.
+&รูปย่อขนาดใหญ่
+แสดงรายการโดยใช้รูปย่อขนาดใหญ่.
+รูปย่อ&ขนาดใหญ่พิเศษ
+แสดงรายการโดยใช้รูปย่อขนาดใหญ่พิเศษ.
+&ลำดับความสำคัญรูปย่อ:
+ระดับความสำคัญของเธรดเพื่อโหลดรูปย่อ.
+ขยายไปทางซ้าย
+ขยายไปทางขวา
+โฟกัสขยายไปทางซ้าย
+โฟกัสขยายไปทางขวา
+ยอดนิยม
+ยอดนิยม (ไฮไลต์)
+คัดสรรยอดนิยม
+คัดสรรยอดนิยม (ไฮไลต์)
+&ลบ
+ลบไดรฟ์ข้อมูลแบบออฟไลน์ NTFS ที่เลือกออกจากรายการ.
+เทราไบต์
+เพตะไบต์
+&ความแม่นยำ:
+สูงกว่าหรือมีความสำคัญกว่า: A B | C D = A (B | C) D\nสูงกว่าและมีความสำคัญกว่า: A B | C D = (A B) | (C D)
+OR > AND
+AND > OR
+รูปย่อวางเมาส์ไว้
+รูปย่อวางเมาส์ไว้ (ไฮไลต์)
+คลิกครั้งเดียว&เปิด:
+เปิดรายการด้วยการคลิกครั้งเดียวหรือสองครั้ง.
+ค่าเริ่มต้น
+คลิกครั้งเดียว
+ดับเบิ้ลคลิก
+&ขีดเส้นใต้ชื่อไอคอน:
+ระบุเวลาที่จะขีดเส้นใต้ชื่อไอคอน. ต้องการเปิดใช้งานการคลิกเพียงครั้งเดียว.
+ค่าเริ่มต้น
+เสมอ
+ไม่ต้อง
+บรรทัดล่าง
+&เลือกทั้งแถว
+ขอบเขตการเลือกไอเท็มขยายทั้งแถว.
+จัดทำดัชนี %s...
+คุณแน่ใจหรือว่าต้องการลบไฟล์นี้อย่างถาวร?\n\n%s
+เออเร่อ %d: ไม่สามารถลบอย่างถาวร:\n%s\n\nลองใหม่อีกครั้ง?
+ReFS
+&ลบ
+ลบไดรฟ์ข้อมูล ReFS ออฟไลน์ออกจากรายการที่เลือก.
+&รายการ ReFS:
+เลือกไดรฟ์ข้อมูลเพื่อปรับเปลี่ยน.
+รวมถึง&เท่านั้น:
+รายการคั่นด้วยเครื่องหมายอัฒภาคของโฟลเดอร์บนไดรฟ์ข้อมูลนี้เพื่อรวม.\nว่าง = รวมโฟลเดอร์ทั้งหมด.
+ตั้งค่า
+ตั้งค่า %s
+รวมไดรฟ์ข้อมูลแบบถอดได้ใหม่&โดยอัตโนมัติ
+สร้างฐานข้อมูลใหม่เพื่อรวมไดรฟ์ข้อมูลที่ถอดออกได้ใหม่.
+รวมไดรฟ์ข้อมูลแบบคงที่ใหม่&โดยอัตโนมัติ
+สร้างฐานข้อมูลใหม่เพื่อรวมไดรฟ์ข้อมูลแบบคงที่ใหม่.
+เปิดใช้งาน&วารสาร USN
+เปิดใช้งานหรือการปิดใช้งานอัปเดตหมายเลขลำดับวารสาร (USN) ในไดรฟ์ข้อมูล.
+ขนาด&สูงสุด:
+ขนาดเป้าหมายสูงสุดของวารสารการเปลี่ยนแปลงในหน่วยกิโลไบต์.
+จัดสรร&เดลต้า:
+ขนาดของการจัดสรรหน่วยความจำที่เพิ่มไปที่จุดสิ้นสุดและลบออกจากจุดเริ่มต้นของการเปลี่ยนแปลงวารสารในหน่วยกิโลไบต์.
+&รวมอยู่ในฐานข้อมูล
+รวมไดรฟ์ข้อมูลนี้ในฐานข้อมูล.
+&ตรวจสอบการเปลี่ยนแปลง
+ตรวจสอบการเปลี่ยนแปลงชื่อไฟล์ในไดรฟ์ข้อมูล.
+ปฏิเสธการเข้าถึง: ติดตั้งเซอร์วิส หรือเรียกใช้ในฐานะผู้ดูแลระบบเพื่อจัดทำดัชนีไดรฟ์ข้อมูลนี้.
+โหลด&การเปลี่ยนแปลงล่าสุดวารสาร USN
+โหลดไฟล์และโฟลเดอร์ทั้งหมดในวารสาร USN บนไดรฟ์ข้อมูลนี้ในการเปลี่ยนแปลงล่าสุด.\nการเปิดใช้งานอาจลด "Everything" ประสิทธิภาพการเริ่มต้น.\nต้องการเปิดใช้งานการเปลี่ยนแปลงดัชนีล่าสุด.
+&แสดงตัวอย่าง
+แสดงหรือซ่อนบานหน้าต่างแสดงตัวอย่าง.
+แสดงตัวอย่าง
+แสดงขนาด&ในแถบสถานะ
+แสดงขนาดการเลือกไฟล์ทั้งหมดในแถบสถานะ. ต้องการเปิดใช้งานการจัดทำดัชนีขนาด. การเปิดใช้งานจะลดประสิทธิภาพ.
+โฟกัสการนับสูงสุด
+โฟกัสผลการเรียกใช้ล่าสุด
+เรียงตามชื่อ.
+เรียงตามพาธ.
+เรียงตามขนาด.
+เรียงตามนามสกุล.
+เรียงตามประเภท.
+เรียงตามวันที่แก้ไข.
+เรียงตามวันที่สร้าง.
+เรียงตามคุณสมบัติ.
+เรียงตามชื่อรายการไฟล์.
+เรียงตามจำนวนที่ต้องการ.
+เรียงตามวันที่ที่เปลี่ยนแปลงล่าสุด.
+เรียงตามวันที่เข้าถึง.
+เรียงตามวันที่เรียกใช้.
+เรียงตามลำดับน้อยไปหามาก.
+เรียงตามลำดับมากไปหาน้อย.
+&แจ้งเตือนอัปเดตไดเรกทอรี
+อัปเดตโฟลเดอร์โฟลเดอร์ย่อยและไฟล์อีกครั้งหลังจากได้รับการแจ้งเตือนอัปเดตไดเรกทอรี.\nการอัปเดตไดเรกทอรีจะเกิดขึ้นหลังจากทำการเปลี่ยนแปลงมากเกินไป.\nการเปิดใช้งานอาจลดประสิทธิภาพการจัดทำดัชนีโฟลเดอร์.
+&ตรวจสอบการเปลี่ยนแปลง
+ตรวจสอบการโหลดชื่อไฟล์ใหม่หากมีการเปลี่ยนแปลง.
+ตั้งค่า %s
+ตั้งค่า
+จัดระเบียบประวัติค้นหา
+ค้นหา:
+ตัวกรองรายการค้นหา.
+รายการของค้นหาก่อนหน้าทั้งหมด.
+&เปิด
+เปิดการเลือกปัจจุบัน.
+&ลบ
+ลบการเลือกปัจจุบัน.
+ลบ&ทั้งหมด
+ลบค้นหาทั้งหมด.
+&นำเข้า...
+นำเข้าค้นหาจากไฟล์ csv. ค้นหาที่มีอยู่จะได้รับการอัปเดต.
+&ส่งออก...
+ส่งออกค้นหาทั้งหมดไปที่ไฟล์ csv.
+ค้นหา
+จำนวนค้นหา
+วันที่ค้นหาล่าสุด
+นำเข้าประวัติค้นหา
+ส่งออกประวัติค้นหา
+แสดงประวัติ&ทั้งหมด
+เปิดตัวจัดการประวัติค้นหา.
+&ขนาดไฟล์
+จัดเก็บและบำรุงรักษาข้อมูลขนาดไฟล์ในดัชนี. ต้องการหน่วยความจำเพิ่มเติม %d ไบต์แต่ละไฟล์.
+&ขนาดโฟลเดอร์
+จัดเก็บและบำรุงรักษาข้อมูลขนาดโฟลเดอร์ในดัชนี. การเปิดใช้งานสามารถลดประสิทธิภาพ. ต้องการหน่วยความจำเพิ่มเติม %d ไบต์แต่ละโฟลเดอร์.
+&วันที่
+จัดเก็บและบำรุงรักษาข้อมูลที่สร้างวันที่ไฟล์และโฟลเดอร์ในดัชนี. ต้องการหน่วยความจำเพิ่มเติม %d ไบต์แต่ละไฟล์และโฟลเดอร์.
+&วันที่แก้ไข
+จัดเก็บและบำรุงรักษาข้อมูลที่แก้ไขวันที่ไฟล์และโฟลเดอร์ในดัชนี. ต้องการหน่วยความจำเพิ่มเติม %d ไบต์แต่ละไฟล์และโฟลเดอร์.
+&วันที่เข้าถึง
+จัดเก็บและบำรุงรักษาข้อมูลที่เข้าถึงวันที่ไฟล์และโฟลเดอร์ในดัชนี. ต้องการหน่วยความจำเพิ่มเติม %d ไบต์แต่ละไฟล์และโฟลเดอร์.
+&คุณสมบัติ
+จัดเก็บและบำรุงรักษาข้อมูลคุณลักษณะไฟล์และโฟลเดอร์ในดัชนี. ต้องการหน่วยความจำเพิ่มเติม %d ไบต์แต่ละไฟล์และโฟลเดอร์.
+เรียงขนาด&ทันที
+อนุญาตให้เรียงลำดับตามขนาด. ได้ทันที ต้องการหน่วยความจำเพิ่มเติม %d ไบต์แต่ละไฟล์และโฟลเดอร์.\nประสิทธิภาพค้นหาจะลดลงเมื่อเรียงตามขนาด.
+เรียงวันที่สร้างทันที
+อนุญาตให้สร้างเรียงลำดับตามวันที่ได้ทันที. ต้องการหน่วยความจำเพิ่มเติม %d ไบต์แต่ละไฟล์และโฟลเดอร์.\nประสิทธิภาพค้นหาจะลดลงเมื่อเรียงลำดับตามวันที่สร้าง.
+เรียงวันที่แก้ไข&ทันที
+อนุญาตให้เรียงลำดับตามวันที่แก้ไขทันที. ต้องการหน่วยความจำเพิ่มเติม %d ไบต์แต่ละไฟล์และโฟลเดอร์.\nประสิทธิภาพค้นหาจะลดลงเมื่อเรียงลำดับตามวันที่แก้ไข.
+เรียงวันที่เข้าถึงทันที
+อนุญาตให้เรียงลำดับตามวันที่เข้าถึงได้ทันที. ต้องการหน่วยความจำเพิ่มเติม %d ไบต์แต่ละไฟล์และโฟลเดอร์\nประสิทธิภาพค้นหาจะลดลงเมื่อเรียงลำดับตามวันที่เข้าถึง.
+เรียงคุณลักษณะ&ทันที
+อนุญาตให้เรียงลำดับตามคุณลักษณะได้ทันที. ต้องการหน่วยความจำเพิ่มเติม %d ไบต์แต่ละไฟล์และโฟลเดอร์.\nประสิทธิภาพค้นหาจะลดลงเมื่อเรียงลำดับตามคุณลักษณะ.
+เรียงพาธ&ทันที
+อนุญาตให้เรียงลำดับแบบทันทีตามพาธ. ต้องการหน่วยความจำเพิ่มเติม %d ไบต์แต่ละไฟล์และโฟลเดอร์.\nประสิทธิภาพค้นหาจะลดลงเมื่อเรียงลำดับตามพาธ.
+เรียงนามสกุล&ทันที
+อนุญาตให้เรียงลำดับแบบทันทีตามนามสกุล. ต้องการหน่วยความจำเพิ่มเติม %d ไบต์แต่ละไฟล์และโฟลเดอร์.\nประสิทธิภาพค้นหาจะลดลงเมื่อเรียงตามนามสกุล.
+เปลี่ยนชื่อ
+ชื่อที่&จะเปลี่ยน:
+จัดรูปแบบเพื่อให้ตรงกับชื่อไฟล์เก่า.\nชื่อไฟล์ทั้งหมดตรงกับ
+ชื่อใหม่&ที่เปลี่ยน:
+จัดรูปแบบชื่อไฟล์ใหม่.\nชื่อไฟล์ที่ไม่ตรงกับรูปแบบเก่าจะไม่ได้รับผลกระทบจากรูปแบบใหม่.\nการเปลี่ยนรูปแบบใหม่จะสร้างชื่อไฟล์ใหม่.
+ชื่อไฟล์&ที่จะเปลี่ยน:
+รายการชื่อไฟล์เดิม.
+ชื่อไฟล์&ที่เปลี่ยนใหม่:
+รายการชื่อไฟล์ใหม่ที่สร้างจากรูปแบบใหม่.
+เออเร่อ %d: ไม่สามารถเปลี่ยนชื่อ:\n%s\nto:\n%s\n\nลองใหม่อีกครั้ง?
+<ชื่อไฟล์เก่าไม่ตรงกับรูปแบบเก่า>
+<ชื่อไฟล์ใหม่ซ้ำกัน>
+&ค้นหาขั้นสูง...
+ค้นหาที่ซับซ้อนมากขึ้น, เช่นค้นหาเนื้อหาไฟล์, ขนาด, วันที่และประเภท.
+ค้นหาขั้นสูง
+ตรงกับกรณี
+ตรงกับกรณี.
+ตรงกับทั้งคำ
+ตรงกับทั้งคำ.
+ตรงกับเครื่องหมายการออกเสีย
+ตรงกับเครื่องหมายการออกเสีย.
+ไปที่
+ชื่อ:
+&คำเหล่านี้ทั้งหมด:
+ใช้ช่องว่างเพื่อคั่นคำ.\nใช้ * เพื่อให้ตรงกับอักขระศูนย์หรือมากกว่า\nใช้ ? เพื่อตรงกับอักขระเดี่ยว.
+วลี&ที่แน่นอนนี้:
+ใช้ช่องว่างรวมอยู่ในค้นหาวลี.
+คำใดๆ&เหล่านี้:
+ใช้ช่องว่างเพื่อแยกคำใดๆ.
+&ไม่มีคำเหล่านี้:
+ใช้ช่องว่างเพื่อแยกคำไม่มี.
+คำหรือวลี&:
+ค้นหาเนื้อหาไฟล์คำหรือวลี.
+เนื้อหาไฟล์ไม่ได้รับการจัดทำดัชนี. ใช้ร่วมกับตัวกรองอื่นๆเพื่อประสิทธิภาพที่ดีสุด.
+ชนิดของเนื้อหา:
+อัตโนมัติ
+ANSI
+UTF-8
+UTF-16
+UTF-16 big endian
+ตรวจหาอัตโนมัติจะพยายามอ่านเนื้อหาไฟล์ด้วย IFilter ที่เกี่ยวข้อง.\nUTF-8 จะถูกใช้หากไม่มี IFilter ที่เกี่ยวข้อง.
+&พาธ:
+จำกัดผลลัพธ์ให้เฉพาะพาธ.
+เรียก&ดู...
+เลือกพาธ...
+พาธ
+โฟลเดอร์ย่อย
+รวมโฟลเดอร์ย่อยในค้นหา.
+&วันที่แก้ไข:
+วันที่เริ่มต้นและวันที่สิ้นสุดของช่วงวันที่แก้ไข.\nปล่อยให้ทั้งสองไม่ได้ตรวจสอบเพื่อค้นหาไฟล์ทั้งหมด.\nตั้งค่าเฉพาะวันที่เริ่มต้นเพื่อค้นหาไฟล์ที่แก้ไขในหรือหลังวันที่ระบุ.\nตั้งค่าเฉพาะวันที่สิ้นสุดเพื่อค้นหาไฟล์ที่แก้ไข หรือก่อนวันที่ระบุ.\nตั้งค่าทั้งวันที่เริ่มต้นและวันที่สิ้นสุดเพื่อค้นหาช่วงวันที่.
+วันที่แก้ไขไม่ได้จัดทำดัชนี. ใช้ร่วมกับตัวกรองอื่นๆเพื่อประสิทธิภาพที่ดีสุดหรือเปิดใช้งานการจัดทำดัชนีที่แก้ไข.
+วันที่สร้าง:
+วันที่เริ่มต้นและวันที่สิ้นสุดช่วงวันที่ที่สร้าง.\nปล่อยให้ทั้งสองไม่ได้ตรวจสอบเพื่อค้นหาไฟล์ทั้งหมด.\nตั้งค่าเฉพาะวันที่เริ่มต้นเพื่อค้นหาไฟล์ที่สร้างในหรือหลังวันที่ระบุ.\nตั้งค่าเฉพาะวันที่สิ้นสุด หรือก่อนวันที่ระบุ.\nตั้งค่าทั้งวันที่เริ่มต้นและวันที่สิ้นสุดเพื่อค้นหาช่วงวันที่.
+วันที่สร้างไม่ได้จัดทำดัชนี. ใช้ร่วมกับตัวกรองอื่นๆเพื่อประสิทธิภาพที่ดีสุดหรือเปิดใช้งานการสร้างดัชนีวันที่.
+วันที่เข้าถึงล่าสุด:
+วันที่เริ่มต้นและวันที่สิ้นสุดของช่วงวันที่ที่เข้าถึง.\nปล่อยให้ทั้งสองไม่ได้ตรวจสอบเพื่อค้นหาไฟล์ทั้งหมด.\nตั้งค่าเฉพาะวันที่เริ่มต้นเพื่อค้นหาไฟล์ที่เข้าถึงได้ในหรือหลังวันที่ระบุ.\nตั้งค่าเฉพาะวันที่สิ้นสุด หรือก่อนวันที่ระบุ.\nตั้งค่าทั้งวันที่เริ่มต้นและวันที่สิ้นสุดเพื่อค้นหาช่วงวันที่.
+วันที่เข้าถึงไม่ได้จัดทำดัชนี. ใช้ร่วมกับตัวกรองอื่นๆเพื่อประสิทธิภาพที่ดีสุดหรือเปิดใช้งานการจัดทำดัชนีที่เข้าถึงได้.
+วันที่เปลี่ยนแปลง:
+วันที่เริ่มต้นและวันที่สิ้นสุดของช่วงวันที่ที่เพิ่งเปลี่ยนช่วง.\nปล่อยให้ทั้งสองไม่ได้ตรวจสอบเพื่อค้นหาไฟล์ทั้งหมด.\nตั้งค่าเฉพาะวันที่เริ่มต้นเพื่อค้นหาไฟล์ที่เพิ่งเปลี่ยนในหรือหลังวันที่ระบุเมื่อเร็วๆนี้มีการเปลี่ยนแปลงในหรือก่อนวันที่ที่ระบุ.\nตั้งค่าเฉพาะวันที่สิ้นสุดเพื่อค้นหาไฟล์ที่เพิ่งเปลี่ยนในหรือก่อนวันที่กำหนด.\nตั้งค่าทั้งวันที่เริ่มต้นและวันที่สิ้นสุดเพื่อค้นหาช่วงวัน.
+&ตัวกรอง:
+ค้นหาด้วยตัวกรองที่กำหนดไว้ล่วงหน้า.
+&ชนิด:
+ค้นหาประเภทไฟล์หรือ จำกัด ค้นหาเฉพาะโฟลเดอร์.
+(ไฟล์และโฟลเดอร์ทั้งหมด)
+ประเภทไฟล์ทั้งหมด
+ไฟล์ที่ไม่มีนามสกุล
+โฟลเดอร์
+โฟลเดอร์ว่าง
+ราก
+ส่วน&ขยาย:
+ค้นหารายการนามสกุล.\nแยกนามสกุล (ไม่รวมจุด) ด้วยเครื่องหมายอัฒภาค (;).
+&ขนาด:
+ขนาดต่ำสุดและสูงสุด.\nปล่อยว่างทั้งสองเพื่อค้นหาไฟล์ทั้งหมด.\nตั้งค่าเฉพาะขนาดต่ำสุดเพื่อค้นหาไฟล์ที่มีขนาดที่แน่นอนหรือใหญ่กว่า.\nตั้งค่าเฉพาะขนาดสูงสุดเพื่อค้นหาไฟล์ที่มีขนาดที่แน่นอน.\nตั้งค่าทั้งขนาดต่ำสุดและสูงสุดเพื่อค้นหาช่วงของขนาด.
+ขนาดไม่ได้จัดทำดัชนี. ใช้ร่วมกับตัวกรองอื่นเพื่อประสิทธิภาพที่ดีสุดหรือเปิดใช้งานการจัดทำดัชนีขนาด.
+ไบต์
+กิโลไบต์
+เมกะไบต์
+กิกะไบต์
+เลือกรูปแบบขนาด.\nกิโลไบต์ = 1024 ไบต์.\nเมกะไบต์ = 1024 กิโลไบต์.\nกิกะไบต์ = 1024 เมกะไบต์.\n
+คุณ&ลักษณะ:
+ไฟล์ถาวร
+ไฟล์บีบอัด
+ไดเรกทอรี
+ไฟล์ที่เข้ารหัส
+ไฟล์ที่ซ่อน
+ไม่ได้จัดทำดัชนีเนื้อหา
+ไฟล์ที่เสียหาย
+ปกติ
+ออฟไลน์
+ไฟล์กระจัดกระจาย
+อ่านเท่านั้น
+ไฟล์ระบบ
+ไฟล์ชั่วคราว
+อุปกรณ์
+ตรวจสอบคุณลักษณะที่ต้องการ.\nปล่อยให้คุณลักษณะทั้งหมดไม่ถูกเลือกเพื่อค้นหาไฟล์ทั้งหมด.\n
+ข้อมูลนี้ไม่ได้จัดทำดัชนีและอาจจะใช้เวลาในการรวบรวมกับตัวกรองอื่นๆ, เพื่อประสิทธิภาพที่ดีสุดหรือเปิดใช้งานการทำดัชนีของข้อมูล.
+ตรงกับ&การแสดงออกปกตินี้:
+ค้นหานิพจน์ปกติพื้นฐาน.\n
+ความยาว&ชื่อไฟล์:
+ใช้ความยาวของชื่อไฟล์เป็นตัวอักษร.
+รวมพาธ
+ใช้ความยาวของพาธเต็มและชื่อไฟล์.
+ความลึก&ของโฟลเดอร์:
+ใช้จำนวนโฟลเดอร์ที่ลึกจากโฟลเดอร์รูท.
+การ&นับ:
+ใช้จำนวนครั้งที่เปิดไฟล์หรือโฟลเดอร์ "Everything".
+วันที่เรียกใช้:
+ใช้วันที่เริ่มต้นและสิ้นสุดของช่วงวันที่เรียกใช้.\nปล่อยให้ทั้งสองไม่ได้ตรวจสอบเพื่อค้นหาไฟล์ทั้งหมด.\nตั้งค่าเฉพาะวันที่เริ่มต้นเพื่อค้นหาไฟล์ที่รันหรือหลังวันที่ระบุ.\nตั้งค่าเฉพาะวันที่สิ้นสุดเพื่อค้นหาไฟล์ที่ทำงาน หรือก่อนวันที่ระบุ.\nตั้งค่าทั้งวันที่เริ่มต้นและวันที่สิ้นสุดเพื่อค้นหาช่วงวันที่.
+โฟลเดอร์&ที่มีโฟลเดอร์ย่อยและไฟล์ชื่อ:
+ค้นหาโฟลเดอร์ที่มีโฟลเดอร์ย่อยและไฟล์ชื่อด้วยชื่อที่ระบุ.
+โฟลเดอร์ที่มีโฟลเดอร์ย่อยและไฟล์มากมาย:
+ค้นหาโฟลเดอร์ที่มีโฟลเดอร์ย่อยและไฟล์มากมายด้วยชื่อที่ระบุ.
+โฟลเดอร์ที่มีไฟล์จำนวนมาก:
+ค้นหาโฟลเดอร์ที่มีไฟล์จำนวนมากด้วยชื่อที่ระบุ.
+โฟลเดอร์ที่มีโฟลเดอร์ย่อยมากมาย:
+ค้นหาโฟลเดอร์ที่มีโฟลเดอร์ย่อยมากมายด้วยชื่อที่ระบุ.
+ซ้ำกัน:
+ชื่อ
+วันที่แก้ไข
+วันที่สร้าง
+วันที่เข้าถึงล่าสุด
+ขนาด
+คุณลักษณะ
+ค้นหาไฟล์และโฟลเดอร์ที่ซ้ำกัน.\nนี่เป็นค้นหาไฟล์และโฟลเดอร์ที่ซ้ำกันในดัชนีทั้งหมด (ไม่ใช่ผลลัพธ์ปัจจุบัน).\nผลลัพธ์ที่ดีสุดให้ใช้ตัวเลือกที่ซ้ำกันหนึ่งตัวเลือกพร้อมนามสกุลหรือประเภทค้นหา.
+ตัวเลือกที่ซ้ำกันจะทำงานเฉพาะกับข้อมูลที่ได้รับการจัดทำดัชนีและเปิดใช้งานเรียงลำดับอย่างรวดเร็ว.
+ชื่อไฟล์รายการไฟล์&ที่มี:
+ค้นหาไฟล์และโฟลเดอร์ที่อยู่ในรายการไฟล์ที่จัดทำดัชนีซึ่งชื่อไฟล์รายการไฟล์ตรงกับค้นหานี้.
+ค้นหา&รายชื่อไฟล์:
+ค้นหารายชื่อไฟล์.\nคั่นชื่อไฟล์ด้วยแถบแนวตั้ง (|).\nรวมแบ็กสแลช (\\) เพื่อให้ตรงกับพาธเต็มและชื่อไฟล์.
+เรียกดู...
+เลือกไฟล์เพื่อเติมรายการชื่อไฟล์.\nทุกบรรทัดในไฟล์ txt อธิบายชื่อไฟล์.\nทุกแถวใต้คอลัมน์ชื่อไฟล์ในไฟล์ efu หรือ csv อธิบายชื่อไฟล์.
+เรียกดูรายการไฟล์
+เพิ่มขนาดรูปย่อ
+ลดขนาดรูปย่อ
+&บริจาค
+ช่วยเหลือสนับสนุนการพัฒนา "Everything".
+https://www.voidtools.com/donate/
+ค้นหาโดย Everything...
+คัดลอกชื่อไปที่คลิปบอร์ด
+คัดลอกส่วนชื่อไฟล์ไปที่คลิปบอร์ดเท่านั้น.
+เปิดการเลือกและอย่าปิด
+ลบไดรฟ์ข้อมูล&ออฟไลน์โดยอัตโนมัติ
+ลบไดรฟ์ข้อมูลที่รวมอยู่ออกโดยอัตโนมัติจากดัชนีเมื่อออฟไลน์.
+ลบไดรฟ์ข้อมูล&ออฟไลน์โดยอัตโนมัติ
+ลบไดรฟ์ข้อมูลที่รวมอยู่ออกโดยอัตโนมัติจากดัชนีเมื่อออฟไลน์.
+เลือกใช้งานที่น่าสนใจ
+เลือกใช้งานที่น่าสนใจ (ไฮไลต์)
+บันทึก&มุมมอง:
+บันทึกมุมมองบุ๊กมาร์กนี้. การเปิดใช้งานสิ่งนี้เพื่อโหลดมุมมองปัจจุบันเมื่อเปิดบุ๊กมาร์ก. ปิดใช้งานมุมมองบุ๊กมาร์ก.
+ตั้งค่ามุมมองเมื่อเปิดบุ๊กมาร์กนี้.
+รายละเอียด
+รูปย่อ (%d x %d)
+รูปย่อ (%d x %d) (ขนาดกลาง)
+รูปย่อ (%d x %d) (ขนาดใหญ่)
+รูปย่อ (%d x %d) (ขนาดใหญ่พิเศษ)
+บันทึก&ค้นหา:
+บันทึกการจดจำค้นหาบุ๊กมาร์กนี้. การเปิดใช้งานเพื่อระบุค้นหาบุ๊คมาร์คนี้. เมื่อเปิดบุ๊กมาร์กนี้จะไม่สามารถเปลี่ยนแปลงค้นหาได้.
+แก้&ไข...
+แก้ไขโฟลเดอร์หรือตัวกรองการยกเว้นที่เลือก.
+เปิดใช้งานมากสุด
+ไม่สามารถบันทึกการตั้งค่า.\n\nการตั้งค่าและข้อมูลในที่เก็บ %APPDATA%\\Everything?
+เปิดใช้งานเพื่อเก็บประวัติค้นหาตามจำนวนวันที่ระบุ.\nปิดใช้งานเพื่อเก็บประวัติค้นหาตลอดไป.
+เปิดใช้งานเพื่อรักษาประวัติการใช้งานตามจำนวนวันที่ระบุ.\nปิดใช้งานประวัติการเรียกใช้งานตลอดไป.
+ดัชนี&เปลี่ยนแปลงล่าสุด
+เก็บรายการการเปลี่ยนแปลงในฐานข้อมูล.\nช่วยให้ค้นหาและเรียงลำดับตามวันที่มีการเปลี่ยนแปลงเมื่อเร็วๆนี้.\nการเปิดใช้งานอาจลดประสิทธิภาพ.\nการทำดัชนีการเปลี่ยนแปลงครั้งล่าสุดนั้นคล้ายกับการจัดทำดัชนี.\n
+ตัวเลือกค้นหาเพิ่มเติม:
+รวมตัวเลือกค้นหาเพิ่มเติมในตอนท้ายของค้นหาขั้นสูง.
+&เรียงตาม:
+เมื่อคลิกที่ปุ่มดรอปดาวน์ของการแก้ไขค้นหา, ให้แสดงผลค้นหาทั้งหมดตามประเภทที่เรียงนี้.
+วันที่ค้นหา
+จำนวนค้นหา
+ค้นหา
+แทนที่
+รายการชื่อไฟล์.\nแสดงถึงไฟล์หนึ่งแต่ละบรรทัด.\nจำนวนบรรทัดต้องตรงกับจำนวนไฟล์เริ่มต้น.
+&แทนที่...
+ค้นหาและแทนที่ข้อความ.
+คัดลอกไปที่&โฟลเดอร์...
+คัดลอกไฟล์ที่เลือกไปที่ตำแหน่งอื่น.
+ย้ายไปที่&โฟลเดอร์...
+ย้ายไฟล์ที่เลือกไปที่ตำแหน่งอื่น.
+คัดลอกไปที่
+ย้ายไปที่
+แสดงตัวอย่าง
+โฟกัสตัวอย่าง
+&ลิขสิทธิ์
+ลิขสิทธิ์
+\r\nEverything\r\n\r\n\tCopyright (c) 2005-2018 David Carpenter\r\n\t\r\n\tPermission is hereby granted, free of charge, to any person obtaining a copy of\r\n\tthis software and associated documentation files (the "Software"), to deal in \r\n\tthe Software without restriction, including without limitation the rights to \r\n\tuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\r\n\tof the Software, and to permit persons to whom the Software is furnished to do\r\n\tso, subject to the following conditions:\r\n\t\r\n\tThe above copyright notice and this permission notice shall be included in all\r\n\tcopies or substantial portions of the Software.\r\n\t\r\n\tTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR \r\n\tIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, \r\n\tFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE \r\n\tAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER \r\n\tLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, \r\n\tOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE \r\n\tSOFTWARE.\r\n\r\nPerl-Compatible Regular Expressions\r\n\r\n\tCopyright (c) 1997-2012 University of Cambridge\r\n\t\r\n\tRedistribution and use in source and binary forms, with or without\r\n\tmodification, are permitted provided that the following conditions are met:\r\n\t\r\n\t* Redistributions of source code must retain the above copyright notice,\r\n\t  this list of conditions and the following disclaimer.\r\n\t\r\n\t* Redistributions in binary form must reproduce the above copyright\r\n\t  notice, this list of conditions and the following disclaimer in the\r\n\t  documentation and/or other materials provided with the distribution.\r\n\t\r\n\t* Neither the name of the University of Cambridge nor the names of its\r\n\t  contributors may be used to endorse or promote products derived from\r\n\t  this software without specific prior written permission.\r\n\t\r\n\tTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"\r\n\tAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\r\n\tIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\r\n\tARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\r\n\tLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\r\n\tCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\r\n\tSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\r\n\tINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\r\n\tCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\r\n\tARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\r\n\tPOSSIBILITY OF SUCH DAMAGE.\r\n
+ตรงกับ&กรณี
+ต้องตรงกับตัวพิมพ์ใหญ่และตัวพิมพ์เล็ก.\nรูปแบบเก่าที่สร้างขึ้นจะต้องตรงตามตัวพิมพ์ใหญ่และตัวพิมพ์เล็ก.
+&รูปแบบที่กำหนดหรือกลุ่มคำ
+เปิดใช้งานนิพจน์ทั่วไป.\nเมื่อสลับรูปแบบเก่าจะถูกสร้างใหม่.
+นิพจน์ปกติเพื่อให้ตรงกับชื่อไฟล์เก่า.\nตรงกับในชื่อไฟล์จะถูกแทนที่ทั้งหมด.\n
+ชื่อไฟล์ที่ตรงกับนิพจน์ในรูปแบบเก่าจะถูกแทนที่ด้วยนิพจน์นี้.\nการเปลี่ยนรูปแบบใหม่จะสร้างชื่อไฟล์ใหม่.\n
+%s [Rescanning]
+&มุมมอง:
+ใช้มุมมองนี้เมื่อเปิดหน้าต่างใหม่.
+มุมมอง&ขั้นสูง
+คำสั่งขั้นสูง.
+คัดลอกไปที่&โฟลเดอร์...
+คัดลอกไฟล์ที่เลือกไปที่ตำแหน่งอื่น.
+ย้ายไปที่&โฟลเดอร์...
+ย้ายไฟล์ที่เลือกไปที่ตำแหน่งอื่น.
+ขนาด&บัฟเฟอร์:
+ขนาดของบัฟเฟอร์การจัดเก็บการเปลี่ยนแปลงที่เกิดขึ้นกับโฟลเดอร์, โฟลเดอร์ย่อยและไฟล์.\nการเปลี่ยนแปลงจะหายไปหากไม่สามารถประมวลผลบัฟเฟอร์เร็วพอ.\nเครือข่ายไดรฟ์จำกัดที่ 64 กิโลไบต์.
+เปิดใช้งาน&บัฟเฟอร์ทั้งหมด
+สแกนโฟลเดอร์ทั้งหมด, โฟลเดอร์ย่อยและไฟล์อีกครั้งหากบัฟเฟอร์การเปลี่ยนแปลงเต็มเนื่องจากการเปลี่ยนแปลงจำนวนมากเกินไปหรือเกิดขึ้นเร็วเกินไป.
+เรียกดูโฟลเดอร์
+เรียกดูโฟลเดอร์...
+(.*?) Match and save any number of characters (lazy)
+(.*)  Match and save any number of characters (greedy)
+.    Any single character
+*    Zero or more times
++    One or more times
+^    Beginning of filename
+$    End of filename
+\\b   Word boundary
+[ ]  Any one character in the set
+[^ ] Any one character not in the set
+|    Or
+\\    Escape special character
+( )  Save the subexpression match
+Help...\tF1
+\\0   Text matched in old format
+\\%d   Saved match %d
+Help...\tF1
+%%%d   Match any number of characters and save the match in variable %d
+%%   Match a single literal %
+%%%d   replace with saved match in variable %d
+$pathpart(x)   Path part of x
+$strippath(x)   Remove the path part of x
+$striproot(x)   Remove the root of x
+$uppercase(x)   Convert x to uppercase
+$lowercase(x)   Convert x to lowercase
+$titlecase(x)   Convert x to titlecase
+%%   A single literal %
+$$   A single literal $
+$(   A single literal (
+$)   A single literal )
+\0
+\0
+\0
+\0
+ใช้งานล่าสุด
+ดิสก์ออฟไลน์
+%S %S
+&ต้นทาง:
+ต้นทางที่คัดลอก
+&ปลายทาง:
+ปลายทางที่คัดลอก
+&พาธต้นทาง:
+พาธต้นทางที่คัดลอก.
+&พาธปลายทาง:
+พาธปลายทางที่คัดลอก.
+%S %S
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0
+\0

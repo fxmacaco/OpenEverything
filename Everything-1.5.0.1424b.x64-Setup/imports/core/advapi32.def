@@ -1,0 +1,8 @@
+LIBRARY advapi32.dll
+EXPORTS
+GetFileSecurityW
+GetSecurityDescriptorOwner
+GetTokenInformation
+IsTextUnicode
+LookupAccountSidW
+OpenProcessToken

@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<HTML>
+<HEAD>
+<meta name="GENERATOR" content="Microsoft&reg; HTML Help Workshop 4.1">
+<!-- Sitemap 1.0 -->
+</HEAD><BODY>
+<OBJECT type="text/site properties">
+<param name="ImageType" value="Folder">
+</OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything">
+<param name="Local" value="everything.htm">
+<param name="ImageNumber" value="1">
+</OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Installing Everything">
+<param name="Local" value="everything/installing_everything.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Using Everything">
+<param name="Local" value="everything/using_everything.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Command Line Interface">
+<param name="Local" value="everything/command_line_interface.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Command Line Options">
+<param name="Local" value="everything/command_line_options.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Customizing">
+<param name="Local" value="everything/customizing.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="ETP">
+<param name="Local" value="everything/etp.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything Service">
+<param name="Local" value="everything/everything_service.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="File Lists">
+<param name="Local" value="everything/file_lists.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Folder Indexing">
+<param name="Local" value="everything/folder_indexing.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="HTTP">
+<param name="Local" value="everything/http.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Indexes">
+<param name="Local" value="everything/indexes.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="INI">
+<param name="Local" value="everything/ini.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Keyboard Shortcuts">
+<param name="Local" value="everything/keyboard_shortcuts.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Multiple Instances">
+<param name="Local" value="everything/multiple_instances.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Options">
+<param name="Local" value="everything/options.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Previous Versions">
+<param name="Local" value="everything/previous_versions.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Recent Changes">
+<param name="Local" value="everything/recent_changes.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Results">
+<param name="Local" value="everything/results.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Run History">
+<param name="Local" value="everything/run_history.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="SDK">
+<param name="Local" value="everything/sdk.htm">
+<param name="ImageNumber" value="1">
+</OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="C">
+<param name="Local" value="everything/sdk/c.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Clarion">
+<param name="Local" value="everything/sdk/clarion.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="CSharp">
+<param name="Local" value="everything/sdk/csharp.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_CleanUp">
+<param name="Local" value="everything/sdk/everything_cleanup.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_DeleteRunHistory">
+<param name="Local" value="everything/sdk/everything_deleterunhistory.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_Exit">
+<param name="Local" value="everything/sdk/everything_exit.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetBuildNumber">
+<param name="Local" value="everything/sdk/everything_getbuildnumber.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetLastError">
+<param name="Local" value="everything/sdk/everything_getlasterror.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetMajorVersion">
+<param name="Local" value="everything/sdk/everything_getmajorversion.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetMatchCase">
+<param name="Local" value="everything/sdk/everything_getmatchcase.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetMatchPath">
+<param name="Local" value="everything/sdk/everything_getmatchpath.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetMatchWholeWord">
+<param name="Local" value="everything/sdk/everything_getmatchwholeword.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetMax">
+<param name="Local" value="everything/sdk/everything_getmax.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetMinorVersion">
+<param name="Local" value="everything/sdk/everything_getminorversion.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetNumFileResults">
+<param name="Local" value="everything/sdk/everything_getnumfileresults.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetNumFolderResults">
+<param name="Local" value="everything/sdk/everything_getnumfolderresults.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetNumResults">
+<param name="Local" value="everything/sdk/everything_getnumresults.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetOffset">
+<param name="Local" value="everything/sdk/everything_getoffset.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetRegex">
+<param name="Local" value="everything/sdk/everything_getregex.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetReplyID">
+<param name="Local" value="everything/sdk/everything_getreplyid.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetReplyWindow">
+<param name="Local" value="everything/sdk/everything_getreplywindow.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetRequestFlags">
+<param name="Local" value="everything/sdk/everything_getrequestflags.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultAttributes">
+<param name="Local" value="everything/sdk/everything_getresultattributes.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultDateAccessed">
+<param name="Local" value="everything/sdk/everything_getresultdateaccessed.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultDateCreated">
+<param name="Local" value="everything/sdk/everything_getresultdatecreated.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultDateModified">
+<param name="Local" value="everything/sdk/everything_getresultdatemodified.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultDateRecentlyChanged">
+<param name="Local" value="everything/sdk/everything_getresultdaterecentlychanged.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultDateRun">
+<param name="Local" value="everything/sdk/everything_getresultdaterun.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultExtension">
+<param name="Local" value="everything/sdk/everything_getresultextension.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultFileListFileName">
+<param name="Local" value="everything/sdk/everything_getresultfilelistfilename.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultFileName">
+<param name="Local" value="everything/sdk/everything_getresultfilename.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultFullPathName">
+<param name="Local" value="everything/sdk/everything_getresultfullpathname.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultHighlightedFileName">
+<param name="Local" value="everything/sdk/everything_getresulthighlightedfilename.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultHighlightedFullPathAndFileName">
+<param name="Local" value="everything/sdk/everything_getresulthighlightedfullpathandfilename.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultHighlightedPath">
+<param name="Local" value="everything/sdk/everything_getresulthighlightedpath.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultListRequestFlags">
+<param name="Local" value="everything/sdk/everything_getresultlistrequestflags.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultListSort">
+<param name="Local" value="everything/sdk/everything_getresultlistsort.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultPath">
+<param name="Local" value="everything/sdk/everything_getresultpath.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultRunCount">
+<param name="Local" value="everything/sdk/everything_getresultruncount.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetResultSize">
+<param name="Local" value="everything/sdk/everything_getresultsize.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetRevision">
+<param name="Local" value="everything/sdk/everything_getrevision.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetRunCountFromFileName">
+<param name="Local" value="everything/sdk/everything_getruncountfromfilename.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetSearch">
+<param name="Local" value="everything/sdk/everything_getsearch.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetSort">
+<param name="Local" value="everything/sdk/everything_getsort.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetTargetMachine">
+<param name="Local" value="everything/sdk/everything_gettargetmachine.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetTotFileResults">
+<param name="Local" value="everything/sdk/everything_gettotfileresults.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetTotFolderResults">
+<param name="Local" value="everything/sdk/everything_gettotfolderresults.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_GetTotResults">
+<param name="Local" value="everything/sdk/everything_gettotresults.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_IncRunCountFromFileName">
+<param name="Local" value="everything/sdk/everything_incruncountfromfilename.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_IsAdmin">
+<param name="Local" value="everything/sdk/everything_isadmin.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_IsAppData">
+<param name="Local" value="everything/sdk/everything_isappdata.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_IsDBLoaded">
+<param name="Local" value="everything/sdk/everything_isdbloaded.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_IsFastSort">
+<param name="Local" value="everything/sdk/everything_isfastsort.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_IsFileInfoIndexed">
+<param name="Local" value="everything/sdk/everything_isfileinfoindexed.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_IsFileResult">
+<param name="Local" value="everything/sdk/everything_isfileresult.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_IsFolderResult">
+<param name="Local" value="everything/sdk/everything_isfolderresult.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_IsQueryReply">
+<param name="Local" value="everything/sdk/everything_isqueryreply.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_IsVolumeResult">
+<param name="Local" value="everything/sdk/everything_isvolumeresult.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_Query">
+<param name="Local" value="everything/sdk/everything_query.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_RebuildDB">
+<param name="Local" value="everything/sdk/everything_rebuilddb.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_Reset">
+<param name="Local" value="everything/sdk/everything_reset.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_SaveDB">
+<param name="Local" value="everything/sdk/everything_savedb.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_SaveRunHistory">
+<param name="Local" value="everything/sdk/everything_saverunhistory.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_SetMatchCase">
+<param name="Local" value="everything/sdk/everything_setmatchcase.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_SetMatchPath">
+<param name="Local" value="everything/sdk/everything_setmatchpath.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_SetMatchWholeWord">
+<param name="Local" value="everything/sdk/everything_setmatchwholeword.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_SetMax">
+<param name="Local" value="everything/sdk/everything_setmax.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_SetOffset">
+<param name="Local" value="everything/sdk/everything_setoffset.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_SetRegex">
+<param name="Local" value="everything/sdk/everything_setregex.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_SetReplyID">
+<param name="Local" value="everything/sdk/everything_setreplyid.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_SetReplyWindow">
+<param name="Local" value="everything/sdk/everything_setreplywindow.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_SetRequestFlags">
+<param name="Local" value="everything/sdk/everything_setrequestflags.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_SetRunCountFromFileName">
+<param name="Local" value="everything/sdk/everything_setruncountfromfilename.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_SetSearch">
+<param name="Local" value="everything/sdk/everything_setsearch.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_SetSort">
+<param name="Local" value="everything/sdk/everything_setsort.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_SortResultsByPath">
+<param name="Local" value="everything/sdk/everything_sortresultsbypath.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Everything_UpdateAllFolderIndexes">
+<param name="Local" value="everything/sdk/everything_updateallfolderindexes.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="IPC C Example">
+<param name="Local" value="everything/sdk/ipc_c_example.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="IPC">
+<param name="Local" value="everything/sdk/ipc.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Python">
+<param name="Local" value="everything/sdk/python.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Visual Basic">
+<param name="Local" value="everything/sdk/visual_basic.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Search History">
+<param name="Local" value="everything/search_history.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Searching">
+<param name="Local" value="everything/searching.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Supported Languages">
+<param name="Local" value="everything/supported_languages.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Translating">
+<param name="Local" value="everything/translating.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Troubleshooting">
+<param name="Local" value="everything/troubleshooting.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="Uninstalling Everything">
+<param name="Local" value="everything/uninstalling_everything.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+<LI> <OBJECT type="text/sitemap">
+<param name="Name" value="What's New">
+<param name="Local" value="everything/whats_new.htm">
+<param name="ImageNumber" value="11">
+</OBJECT>
+</UL>
+</BODY></HTML>

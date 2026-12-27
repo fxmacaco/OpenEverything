@@ -1,0 +1,3 @@
+; Exported by the released Everything64.dll, but missing in the published Everything64.def.
+EXPORTS
+	Everything_MSIExitAndStopService

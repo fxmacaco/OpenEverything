@@ -1,0 +1,3 @@
+LIBRARY everything_server
+EXPORTS
+	everything_plugin_proc

@@ -1,0 +1,3777 @@
+1034	Español (España)	0	3776
+Everything
+Versión %s
+Copyright © 2026 David Carpenter
+David Carpenter
+Aceptar
+Acerca de %s
+¿Está seguro que desea clasificar los %d elementos?\nLa recolección y clasificación de estos datos puede llevar varios minutos.
+Confirmar la clasificación
+Incapaz de crear un Diario USN en el volumen \\\\.\\%c:
+Crear Diario USN
+Incapaz de eliminar el Diario USN en la partición \\\\.\\%c:
+Eliminar el Diario USN
+Incapaz de abrir el volumen \\\\.\\%c:
+Abrir Diario USN
+Se han realizado cambios al servidor ETP/FTP\n¿Desea reiniciar el servidor ETP/FTP?
+¿Reiniciar servidor ETP/FTP?
+Cargando...
+Actualizando...
+Consultando la base de datos...
+Error al cargar la base de datos creada: %s
+La ubicación de la base de datos no existe
+El archivo de base de datos no existe
+No se puede abrir la base de datos para lectura
+No se puede comprimir el flujo de la Base de datos
+Esta no es una base de datos válida de Everything
+Base de datos no soportada versión %08x
+No se puede leer la base de datos
+La base de datos está desactualizada
+La base de datos está corrupta
+Eliminando Diario USN...
+Indexando...
+Interrogando Diario de Cambio USN en %s (%c:)
+Creando Diario de Cambio USN en %s (%c:)
+Escaneando %s (%c:)
+Asignando índices de carpetas...
+Organizando índices FRN de carpetas...
+Convirtiendo carpeta padre FRNs en punteros de carpeta...
+Eliminando carpetas huérfanas...
+Buscando carpetas excluidas...
+Reconstruyendo índices de carpeta...
+Organizando nombres de carpeta...
+Estableciendo desplazamientos de nombres de carpeta...
+Asignando índices de archivos...
+Convirtiendo archivos FRNs en punteros de carpetas...
+Eliminando archivos huérfanos...
+Organizando nombres de archivos...
+Calculando tamaño de descifrado...
+Guardando en disco...
+Lista de archivos no encontrada
+Error al abrir la lista de archivos
+Error al descomprimir la lista de archivos
+Error al abrir el volumen \\\\.\\%c: para lectura
+Error al abrir %c:\\ para lectura
+Error al consultar o crear Diario USN en \\\\.\\%c
+Error al obtener información del volumen en %c:\\
+La ubicación %s de la base de datos no existe
+Error al crear Everything.db.tmp en %s para escritura
+Error al escribir Everything.db.tmp en %s
+Error al comprimir la base de datos
+Error al reemplazar Everything.db con Everything.db.tmp en %s
+Guardando en disco...
+Clasificando...
+Conectando al servidor ETP...
+Iniciando Winsock...
+Conectar al servidor ETP
+Error al conectar a %s.\n%s
+Error al iniciar Winsock.
+Obteniendo nombre del host...
+Error al obtener el nombre del host local.
+Creando socket...
+Error al crear el socket.
+Buscando %s...
+Error al buscar el host.
+Host no encontrado.
+Conexión denegada.
+Conectando a %s...
+Error al conectar.
+Conectado a %s, esperando respuesta...
+Conexión reseteada por el servidor.
+Solicitando nombre de sistema...
+Esperando respuesta...
+Error al solicitar nombre de sistema.
+Enviando usuario...
+Nombre de usuario no válido.
+Enviando contraseña...
+Contraseña no válida.
+Enviando solicitud...
+Consultar servidor ETP
+Error al consultar el servidor ETP %s.\n%s
+Creando hebra...
+Buscar actualizaciones
+Error al buscar actualizaciones.\n%s
+Error al crear hebra.
+Enviando solicitud de versión...
+Error al enviar solicitud de versión.
+Error al recibir la versión.
+Información de última versión no encontrada.
+Buscar con Everything
+Búsqueda
+Tamaño total
+Espacio Libre
+Nombre
+Ubicación
+Tamaño
+Fecha de Modificación
+No autorizado
+Error
+No Encontrado
+Se han realizado cambios al servidor HTTP\n¿Desea reiniciar el servidor HTTP?
+¿Reiniciar el servidor HTTP?
+Disco Local
+Disco Extraíble
+Archivos de Texto TXT
+Todos los Archivos
+KB
+&Nueva Ventana
+Iniciar servidor &HTTP
+Iniciar servidor &ETP/FTP
+&Conectar a servidor ETP...
+&Opciones
+&Salir
+&Archivo
+&Edición
+Bú&squeda
+Herramien&tas
+&Ayuda
+&Copiar Aquí
+&Mover Aquí
+Crear Acce&so directo aquí
+Cancelar
+1 elemento seleccionado
+%s elementos seleccionados
+1 elemento
+%s elementos
+Saltar a
+&Nueva Ventana
+&Cerrar Ventana
+Cor&tar
+&Copiar
+&Pegar
+Seleccion&ar Todo
+&Invertir la Selección
+&Tamaño de texto
+&Aumentar
+&Disminuir
+&Restablecer
+&Coincidir Mayúsculas/Minúsculas
+Coincidir &Palabras Completas
+Coincidir &Ubicación
+Expresiones &Regulares
+Iniciar el Servidor &HTTP
+Iniciar el Servidor &ETP/FTP
+&Conectar al Servidor ETP...
+&Desconectar del Servidor ETP
+&Opciones
+&Ayuda de Everything
+Sitio &Web de Everything
+B&uscar Actualizaciones...
+&Acerca de Everything
+Fecha de Modificación
+Fecha de Creación
+Fecha de Último Acceso
+Atributos
+Copiar Ubicación
+Copiar Ruta Completa
+Explorar la ubicación del archivo
+Explorar
+Abrir la ubicación del archivo
+&Abrir
+¿Está seguro de que quiere abrir los %d archivos?
+Confirmar la apertura
+Opciones de Everything
+Cancelar
+Aplicar
+General
+Vista
+NTFS
+Servidor ETP/FTP
+Servidor HTTP
+Ninguno
+%s\n(%s por defecto)
+Habilitado
+Deshabilitado
+Vacío
+&Idioma:
+Seleccione el idioma que Everything utilizará para mostrar el texto.
+Por defecto del usuario
+B&uscar actualizaciones al iniciar
+Notificarme cuando existan actualizaciones de Everything en %s.
+&Ejecutar en segundo plano
+Siempre en ejecución en el área de notificación, si deshabilita esta opción, Everything se cerrará completamente al cerrar todas sus ventanas abiertas.
+&Iniciar Everything al inicio del sistema
+Inicia "Everything" automáticamente al iniciar su sesión en Windows.
+Mostrar &menú contextual
+Añade la opción "Buscar con Everything..." al menú contextual de carpetas.
+Acceso direc&to en el Menú Inicio
+Crea accesos directos en el Menú Inicio.
+Acceso dir&ecto en el Escritorio
+Crea un acceso directo en el Escritorio.
+Acceso directo de Inicio &Rápido
+Crea un icono de Acceso Rápido.
+Coincidir la ubicación si la búsqueda contiene se&paradores
+Busca en ubicaciones completas cuando la búsqueda contenga una barra inversa (\\).
+Crear una &nueva ventana al ejecutar Everything
+Crea una nueva ventana o muestra una existente al ejecutar Everything.
+Permitir múltiples &instancias
+Permitir múltiples instancias crea un nuevo proceso de búsqueda cuando sea que se ejecute Everything.
+&Descargar la base de datos al estar inactiva
+La base de datos solo se cargará si existe alguna ventana de "Everything" abierta. El monitoreo solo ocurrirá cuando sea cargada la base de datos. La base de datos será actualizada al cargarse en algunos segundos.
+&Confirmar clasificaciones grandes
+Muestra un diálogo de confirmación antes de realizar una clasificación grande.
+&Teclas de Acceso Rápido a Nueva ventana:
+Crea una combinación de teclas de Acceso Rápido, puede ser una combinación de las siguientes teclas.\nTecla Windows\nControl\nAlt\nShift
+Tecla de Nueva Ventana:
+Código de Teclas virtual de acceso directo.
+Inactiva
+La más baja
+Debajo de lo normal
+Normal
+Arriba de lo normal
+La más alta
+Tiempo real
+Act&ualizar el contenido al avanzar
+Actualiza el contenido inmediatamente al avanzar. Habilitando esto puede disminuir el rendimiento del avance.
+&Vista de Autoavance
+Desplaza la ventana periódicamente cuando el cursor sea llevado fuera del área visible.
+Mos&trar Globos de ayuda
+Muestra estos Globos de ayuda.
+Resaltar la fila al pasar el &ratón
+Sombrea la fila en donde esté ubicado el cursor del ratón.
+Mostrar los términos de búsqueda resaltados
+Resalta en negrita el resultado de los términos de la búsqueda.
+Mostrar el elemento seleccionado en la &barra de estado
+Muestra el nombre completo del archivo o carpeta seleccionado en la barra de estado.
+Prioridad de Carga de &Iconos:
+La Prioridad de carga del hilo para cargar iconos.
+Tamaño máximo de la cache de icono&s:
+Tamaño máximo de índices caché de iconos de sistema, en KB. 0 = sin límite.
+Prioridad de Carga de In&formación Extendida:
+La Prioridad del hilo de carga para cargar el tamaño de archivo, fecha de modificación, atributos y tipo de archivo.
+Tamaño máximo de caché de información:
+Tamaño máximo de la caché del archivo de información, en KB. 0 = sin límite.
+Ubicación de &la base de datos:
+Especifica la ubicación del archivo de base de datos. Déjelo vacío para guardar el archivo de la base de datos en la ubicación por defecto de los datos de aplicación local.
+Buscar la ubicación de la Base de datos.
+&Volúmenes NTFS Locales:
+Seleccione aquí un volumen para modificar sus valores.
+Habilitar el Diario &USN
+Habilita o deshabilita el Diario de Número de Secuencia de Actualización (USN) en este volumen.\nEl Diario USN es administrado por el driver NTFS.\nEl Diario USN es necesario para monitorear los cambios en este volumen.
+Tamaño &máximo:
+Tamaño máximo objetivo del diario de cambios en KB.\n1 KB = 1024 bytes.\nRecomendado: 32768 KB o superior.\nEl cambio de este valor podría no ser inmediato.\nEl Diario USN crecerá o se reducirá eventualmente al tamaño asignado.
+Asignación &delta:
+Tamaño de asignación de memoria que es añadido al final y eliminado del principio del diario de cambios, en KB.\n1 KB = 1024 bytes.\nRecomendado: 4096 KB - 8192 KB.
+&Incluir en la base de datos
+Incluye este volumen en la base de datos de Everything.\nSi no está marcado, Everything no incluirá este volumen automáticamente.
+&Monitorear cambios
+Monitorea los cambios en este volumen para mantener actualizado el índice de Everything.\nRequire un Diario USN.
+Ajustes para el volumen NTFS seleccionado
+Ajustes para %s
+Seleccione la carpeta donde desea guardar la base de datos:
+Escuchar en el &puerto:
+Puerto de servidor ETP/FTP.
+&Contraseña:
+Contraseña del servidor ETP/FTP.\nVacío = sin contraseña
+Host del Firewall del servidor &ETP/FTP:
+Host firewall de servidor ETP/FTP.\nSi se habilita esto y el servidor ETP/FTP entra en modo pasivo, se usará el host:puerto para buscar conexiones.\n(vacío = activo)
+Puerto del Firewall de Servidor &ETP/FTP:
+Host firewall de servidor ETP/FTP.\nIgnorado si los datos del servidor host ETP/FTP no están establecidos.\n
+Habilitar registro
+Registra todas las conexiones ETP/FTP, solicitudes y respuestas.\n
+Archivo de &registro:
+Establece el nombre de archivo del registro de servidor ETP/FTP.\n(Vacío = Carpeta del ejecutable\\Logs\\ETP_Server_Log.txt)
+Iniciar el servidor ETP/FTP al inicio
+Inicia el servidor de ETP/FTP al iniciarse Everything.\n
+Selecciona el archivo de registro del servidor ETP/FTP.
+Tamaño máximo del registro del servidor ETP/FTP, en KB. \n(0 = sin límite)\n1 KB = 1024 bytes.
+Tamaño de asignación de memoria que es eliminado del principio del registro ETP/FTP, en kilobytes.\n
+Guardar registro del servidor ETP/FTP:
+Escuchar en el &puerto:
+Escucha por nuevas conexiones en el puerto especificado.
+Nombre de &Usuario:
+Nombre del usuario del servidor HTTP.\n(vacío = sin nombre)\n
+&Contraseña:
+Contraseña del servidor HTTP.\n(vacío = sin contraseña)\n
+Habilitar registro
+Registra todas las solicitudes y respuestas del servidor HTTP.
+&Archivo de registro:
+Nombra el archivo de registro del servidor HTTP.\n(Vacío = Carpeta del ejecutable\\Logs\\HTTP_Server_Log.txt)
+Iniciar el servidor HTTP al inicio
+Inicia el servidor HTTP al iniciar Everything.
+Seleccionar el archivo de registro del servidor HTTP.
+Tamaño máximo del archivo de registro del servidor HTTP, en KB.\n(0 = sin límite)\n1 KB = 1024 bytes.
+Tamaño de asignación de memoria que es eliminado del principio del registro del servidor HTTP, en kilobytes.
+Guardar registro de servidor HTTP:
+Cambio de Idioma
+Los cambios de idioma serán aplicados la próxima vez que se inicie Everything.
+Versión %d.%d.%d.%d disponible.\n\n%s\n\n¿Desea ir a la página de descarga ahora?
+Versión %d.%d.%d.%d disponible.\n\n¿Desea descargarla ahora?
+¡Everything está actualizado!
+Contiene comandos para trabajar con Everything.
+Contiene comandos de edición para trabajar con los resultados de búsqueda.
+Contiene comandos para trabajar con la búsqueda.
+Contiene comandos de herramientas.
+Contiene comandos de ayuda.
+Ver tópicos de ayuda.
+Seleccionar todo el texto.
+Selecciona Todos los elementos.
+Invierte la selección entre los elementos que ha seleccionado y los que no.
+Elimina el texto seleccionado y lo copia al Portapapeles.
+Copia el texto seleccionado al Portapapeles. Para ponerlo en una nueva ubicación, utilice la opción Pegar.
+Abre una Nueva Ventana de Búsqueda.
+Cierra esta ventana.
+Realiza la búsqueda haciendo coincidir mayúsculas y minúsculas tal y como se haya especificado en la búsqueda.
+Realiza la búsqueda haciendo coincidir solo palabras completas o permitir encontrar coincidencias dentro de las palabras.
+Conmuta la búsqueda para coincidir la ubicación completa o solo el nombre.
+Muestra información sobre el programa, número de versión, y copyright.
+Corta los elementos seleccionados al Portapapeles. Para ponerlos en una nueva ubicación, utilice la opción Pegar.
+Copia los elementos seleccionados al Portapapeles. Para ponerlos en una nueva ubicación, utilice la opción Pegar.
+Inserta los elementos que ha copiado o cortado en la ubicación seleccionada.
+Crear accesos directos de los elementos copiados o cortados en la ubicación seleccionada.
+Desconectarse del servidor ETP conectado.
+Inserta el texto que ha copiado o cortado en la ubicación seleccionada.
+Muestra las opciones de configuración de Everything.
+Inicia un servidor ETP/FTP, permitiendo a usuarios remotos a buscar y acceder a sus carpetas y archivos vía cliente ETP/FTP.
+Conectarse a un servidor ETP, permitiéndole buscar y acceder a carpetas y archivos.
+Inicia un servidor HTTP, permitiendo a usuarios remotos a buscar y acceder a sus carpetas y archivos vía navegador web.
+Abre el sitio web de Everything para buscar actualizaciones del programa.
+Abre el sitio web de Everything en su navegador web.
+Habilita las Expresiones Regulares Compatibles con Perl.
+Aumenta el tamaño de la fuente.
+Disminuye el tamaño de la fuente.
+Restaura el tamaño de fuente a su tamaño por defecto.
+Abre la página de descargas del paquete de idiomas
+&Host:
+&Puerto:
+Nombre de &usuario:
+&Contraseña:
+Usar enlaces FTP
+Exclusión
+Lista de ubicación
+Lista de ubicación
+Bus&car contenido
+Accede al contenido media de este volumen
+Seleccione una Carpeta para Excluir
+Eliminar Carpeta
+Elimina la ubicación seleccionada de la lista de exclusión.
+Añadir Carpeta
+Añade una carpeta a la lista de exclusión.
+Extensión
+Tipo
+Permitir la descarga de archivos
+Permite a clientes remotos descargar archivos por HTTP.\nSi se deshabilita solo se permitirá la búsqueda.
+Permitir la descarga de archivos
+Permite a clientes remotos descargar archivos por FTP.\nSi se deshabilita solo se permitirá la búsqueda.
+Buscando archivos excluidos...
+Reconstruyendo índices de archivo...
+&Exportar...
+Listo
+Nombre de &Usuario:
+Nombre de usuario del servidor ETP/FTP.\n(Vacío = cualquier nombre)
+Piotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nKarl Beneder\nSacher Collado Benitez (ScB)\nEric Binet\nPoul Bundgaard\nMateus Scherer Cardoso\nQasim Chireh\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nSonam Dawa\nde4dcod3\nDinoTechno\ndis1\nDownzen\nalyzeedus dwadeh\nImre Kristoffer Eilertsen\nÅke Engelbrektson\nEgyed Ferenc\ngeogeo.gr\nIrshat Ghalip\nshai horn\nhorst.epp\njeiea\njekovcar\nReza Jelodar\nJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nkoga\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nNotNull\nOdyssey\nozzii\nStefano Piccardi\nMarko Puskaric\nrexx\nRicardo A. Rivas\nIgor Rückert\nJadran Rudec\nSam\nJulian Seward\nZafar Shamsiddinov\nDenis Sjostrom\nHenry Spencer\nStamimail\nsuperjohn\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\nUniversity of Cambridge\nVeikkoM\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nXisterion\nBurak Yavuz (BouRock)\nDmitry Yerokhin\nCarl Yuan\nZubair Ibn Zamir\nZbigniew Zienko\nஅனிஷ் பிரபு தி.(Anish Prabu T.), Ashwin and Aarthi\nนิติกร คำภักดี\n\n\n\n\n\n¡Gracias por utilizar Everything!
+&Tipo
+&Valor
+&Aplicar A
+Incluir
+Incluye este elemento en la base de datos.\nPermite escoger que carpetas y archivos son incluidos.
+&Incluir
+Incluir este elemento en la base de datos
+Excluir
+Excluye este elemento de la base de datos.\nIncluye todos los archivos y carpetas excepto los que Yo excluya.
+&Excluir
+Excluye este elemento de la base de datos
+Es&te archivo
+Archivos y carpeta&s
+Aplicar a archivos y carpetas.
+S&olo Archivos
+Aplicar solo a archivos. (Por Defecto)
+Solo &Carpetas
+Aplicar solo a carpetas.
+Esta carpeta, &subcarpetas y archivos
+Aplicar a esta carpeta, subcarpetas y archivos. (Por Defecto)
+S&olo esta carpeta
+Aplicar solo a esta carpeta.
+Solo esta carpeta &y archivos de esta carpeta
+Aplicar solo a esta carpeta y a archivos en esta carpeta.
+Incluir arc&hivos y carpetas ocultos
+Incluye los arc&hivos y carpetas ocultos en la base de datos.
+Incluir archivos y carpetas de &sistema
+Incluye los archivos y carpeta de &sistema en la base de datos.
+Habilitar lista de &Exclusión
+Habilita la lista de exclusión.\nPuede ser necesario reconstruir manualmente la base de datos para encontrar archivos/carpetas movidos desde una carpeta excluida.
+Lista las reglas que definen que archivos o carpetas son incluidos o excluidos en la base de datos.\nSolo se pueden incluir o excluir archivos o carpetas contenidos normalmente en la base de datos.\nLas reglas son aplicadas en orden descendente.\n\nPara incluir solo los archivos y carpetas que Yo escoja, establecer la primera regla como tipo incluido.\n\nPara incluir todos los archivos y carpetas excepto los que Yo escoja, establecer la primera regla como tipo excluido.\n\n(Vacío = No se excluirán archivos o carpetas)
+Aña&dir Carpeta
+Incluye o excluye una carpeta
+Añadir &Archivo
+Incluye o excluye un archivo
+Añadir Filt&ro
+Incluye o excluye un filtro comodín para archivos o carpetas
+Mover A&rriva
+Mover A&bajo
+Eli&minar
+Incluir o Excluir Carpeta
+Incluir o Excluir Archivo
+Incluir o Excluir Filtro
+&Carpeta:
+&Archivo:
+Filt&ro:
+&Créditos
+Segundos
+<i>Everything</i>
+<b>%s</b> resultado para <b>
+<b>%s</b> resultados para <b>
+resultados <b>%s</b> - <b>%s</b> de <b>%s</b> para <b>
+Buscar un archivo
+Buscar una carpeta
+Especificar una carpeta.\nPueden usarse comodines.
+Especificar un archivo.\nPueden usarse comodines.
+Especificar un filtro comodín.\n* coincidir cero o más caracteres.\n? coincidir un carácter.\nIncluir separadores de dirección para coincidir con direcciones completas
+&Ocultar resultados si la búsqueda está vacía
+Muestra los resultados solo si se introduce un tema de búsqueda.
+Excluir archivos y carpetas &ocultos
+Excluye archivos y carpetas que tengan el atributo de oculto de la base de datos.\nPuede ser necesario reconstruir la base de datos para encontrar archivos/carpetas que tengan eliminado el atributo oculto.
+Excluir archivos y carpetas de &sistema
+Excluye archivos y carpetas que tengan el atributo de sistema de la base de datos.\nPuede ser necesario reconstruir la base de datos para encontrar archivos/carpetas que tengan eliminado el atributo sistema.
+Exportar la lista de resultados:
+Exporta los resultados a un archivo.
+Ayuda de Everything
+Desinstalar Everything
+Incapaz de renombrar la base de datos
+Renombrar la base de datos
+Abrir
+Abre la carpeta contenedora.
+Abrir en el navegador por defecto.
+Abre la carpeta contenedora en el explorador de archivos por defecto.
+Copia la ruta completa al portapapeles.
+Copia la ruta al portapapeles.
+Muestra opciones para ajustar el tamaño de fuente.
+MB
+GB
+Listas de Archivos
+MAYÚSCULAS/MINÚSCULAS
+PALABRA COMPLETA
+UBICACIÓN
+REGEX
+%s de %s elementos seleccionados
+1 de 1 elemento seleccionado
+Teclado
+&Comandos:
+Lista de comandos
+Acceso directo para %s
+Lista de teclas de accesos directos para el comando seleccionado.
+&Añadir...
+Añade una tecla de acceso directo al comando seleccionado.
+&Editar...
+Edita el acceso directo seleccionado.
+Elimina&r
+Elimina el acceso directo seleccionado
+&Restaurar por Defecto
+Restaura todas las opciones de esta página a sus valores por defecto.
+Añadir Tecla de Acceso directo
+Editar Acceso directo de Teclado
+&Usar acceso directo en:
+Especifica el enfoque requerido.\nGlobal = cualquier enfoque en la ventana de Everything.
+Global
+Lista de Resultados
+Edición de Búsqueda
+Editor
+Te&cla de acceso directo:
+Oprima una nueva tecla de acceso directo.
+&Vista
+Contiene comandos para manipular la vista.
+Sintaxis de búsqueda
+Muestra ayuda sobre la sintaxis de búsqueda.
+Un solo &clic en bandeja
+Abre Everything desde el icono de acceso rápido con un solo clic.
+Mostrar &icono de acceso rápido
+Muestra u oculta el icono de Everything en el área de notificación.
+Copiar la &ubicación entre comillas
+Incluye comillas dobles de inicio y cierre al copiar la ruta.
+Búsqueda &ASCII rápida
+Realiza comparaciones de un solo byte al buscar en texto ASCII.\nEl trazado de mayúsculas y minúsculas de no-ASCII a ASCII será ignorado.\nDesabilite esto para no diferenciar entre i e I .\nDeshabilitar esto puede disminuir el rendimiento de la búsqueda.
+&Cerrar la ventana al ejecutar
+Cierra la ventana tras ejecutar un resultado.
+&Formato de Tamaño:
+Muestra los tamaños en Bytes, KB o MB dependiendo del tamaño o muestra siempre los tamaños en Bytes o KB.
+Auto
+bytes
+KB
+Abrir la &ubicación con doble clic
+Abre la ubicación al hacer doble clic en la columna Ubicación.
+Ejecutar en un proceso separado
+Mostrar automáticamente coincidencias del historial de búsquedas
+Organizar primero de nuevo a viejo por fecha/hora
+Organizar primero por tamaño de mayor a menor
+Recordar la última bú&squeda
+Recordar la búsqueda entre sesiones de Everything.
+Autoinclui&r nuevos volúmenes extraíbles
+Everything incluirá automáticamente los nuevos volúmenes extraíbles en la base de datos.
+Autoincluir nuevos volúmenes &fijos
+Everything incluirá automáticamente los nuevos volúmenes fijos en la base de datos.
+Mostrar la &cuenta de resultados con la cuenta de selección
+Incluye el número de resultados al mostrar el número de elementos seleccionados.
+Seleccionar la &búsqueda al hacer clic
+Selecciona todo el texto de la barra de búsqueda al hacer clic en ella.
+Enfocar la búsqueda al acti&var
+Enfoca la barra de búsqueda cuando la ventana está activa.
+Rectángulo de &Selección:
+Muestra el rectángulo de selección translúcido o esbozo de selección XOR.
+Por defecto del sistema
+Translúcido
+Esbozo XOR
+&Restaurar por Defecto
+Restaura todas las opciones de esta página a sus valores por defecto.
+Consultando el Diario de Cambio en %s (%s)
+Escaneando %s (%s)
+Incapaz de crear el Diario USN en %s
+Incapaz de eliminar el Diario USN en %s
+Crear una nueva &ventana desde el área de notificación
+Crea una nueva ventana de búsqueda o muestra una existente al abrir Everything desde el área de notificación.
+Tecla de acceso directo a &Nueva ventana:
+Oprima una combinación de teclas para crear una nueva ventana de búsqueda.\nOprima Retroceso para limpiar.
+Tecla para Mo&strar ventana:
+Oprima una combinación de teclas para mostrar la ventana de búsqueda.\nSi no existe ninguna ventana de búsqueda se creará una nueva.\nOprima Retroceso para limpiar.
+&Listas de archivos:
+Lista las listas de archivos a incluir en el índice de Everything.
+&Añadir...
+Añade una lista de archivos a la lista.
+Elimina&r
+Elimina la lista de archivos seleccionada de la lista.
+&Editor de Lista de archivos
+Abre el Editor de listas de archivos de Everything para crear una nueva lista de archivos o modificar una existente.
+Seleccionar una lista de archivos de Everything
+Valores Separados por Coma (CSV)
+Lista de Archivos de Everything
+es: &protocolo URL
+Abre "Everything" desde es: URLs.
+&Expandir variables de entorno
+Expande las variables de entorno dentro de comillas %.
+Tamaño de &Ventana
+Muestra opciones para ajustar el tamaño de la ventana.
+&Autoajustar
+Ajusta automáticamente el ancho de las columnas y el tamaño de la ventana.
+&Pequeña
+Establece un tamaño de ventana pequeño.
+&Mediana
+Establece un tamaño de ventana medio.
+&Grande
+Establece un tamaño de ventana grande.
+Coincidir &Diacríticas
+Realiza la búsqueda haciendo coincidir o ignorando marcas diacríticas.
+DIACRITICAS
+Fuentes y Colores
+Índices
+Asociar los archivos E&FU
+Asocia las listas de archivo de "Everything" (archivos EFU) con "Everything"
+Abrir Con
+Carpetas
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+Demasiados errores de creación db
+Incapaz de crear %s
+Incapaz de escribir a %s
+Opciones de la Línea de Comandos
+Muestra la ayuda de opciones de la línea de comandos.
+Abriendo lista de archivos...
+Error al abrir la lista de archivos %s
+Normal
+Normal (Resaltado)
+Resultado Actual
+Resultado Actual (Resaltado)
+Objeto Arrastrado
+Objeto Arrastrado (Resaltado)
+Seleccionado
+Seleccionado (Resaltado)
+Seleccionado Inactivo
+Seleccionado Inactivo (Resaltado)
+Ratón sobre la fila
+Ratón sobre la fila (Resaltado)
+Ratón sobre la fila de Clasificación Actual
+Ratón sobre la fila de Clasificación Actual (Resaltado)
+Fila Alternada
+Fila Alternada (Resaltado)
+Fila Alternada del Resultado Actual
+Fila Alternada del Resultado Actual (Resaltado)
+&Fuente:
+Especifica el tipo de fuente a utilizar en la lista de resultados.
+&Tamaño:
+Especifica el tamaño de la fuente utilizada en la lista de resultados.
+(Por defecto)
+Estado de &elementos:
+Lista de estado de los elementos
+Ajustes para %s
+&Color de primer plano:
+Color de &fondo:
+Est&ilo de Fuente:
+Muestra:
+Por defecto
+Personalizar
+Negrita
+AaBbCcXxYyZz
+&Restaurar por defecto
+Restaura todas las opciones de esta página a sus valores por defecto.
+Usa el color de primer plano por defecto para el estado de este elemento.
+Usa el color de fondo por defecto para el estado de este elemento.
+Usa el estilo de fuente por defecto para el estado de este elemento.
+Usa el color de primer plano especificado para el estado de este elemento.
+Usa el color de fondo especificado para el estado de este elemento.
+Usa el estilo de fuente especificado para el estado de este elemento.
+Especifica el color de primer plano para el estado de este elemento.
+Especifica el color de fondo para el estado de este elemento.
+Especifica el estilo de fuente para el estado de este elemento.
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+support@voidtools.com
+www.voidtools.com
+http://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+http://support.voidtools.com/everything/Search_syntax
+http://support.voidtools.com/everything/Command_line_options
+http://support.voidtools.com/everything/Search_commands
+Leer &Información Extendida
+Lee el tamaño de archivo, fecha de modificación, fecha de creación y atributos para la selección actual.
+Leyendo Información Extendida...
+&Eliminar
+Elimina los elementos seleccionados.
+Reno&mbrar
+Renombra los elementos seleccionados.
+P&ropiedades
+Muestra las propiedades de los elementos seleccionados.
+Actualiza&r
+Actualiza toda la información extendida.
+Incapaz de abrir el volumen %s para lectura...
+Excluir &carpetas:
+&Incluir solo archivos:
+E&xcluir archivos:
+Añadir &Carpeta...
+Añade una carpeta a la lista de exclusión de carpetas.
+Añadir Fi&ltro...
+Introduce un filtro comodín de carpetas para añadir a la lista de exclusión de carpetas.
+Quita&r
+Quita los elementos seleccionados de la lista de exclusión de carpetas.
+Buscar carpeta
+Lista las carpetas a excluir.\nVacío = no se excluirán carpetas
+Lista de filtros comodines delimitada por punto y coma (;) para los archivos a incluir.\nVacío = Se incluyen todos los archivos.\nSe coincide con todo el nombre de archivo.\nIncluya un separador de ruta (\\) para coincidir con la ruta completa.\nregex: = Expresiones regulares.\nEjemplo: *.mp3;*.jpg
+Lista de filtros comodines delimitada por punto y coma (;) para los archivos a excluir.\nVacío = no hay archivos excluidos.\nSe coincide con todo el nombre de archivo.\nIncluya un separador de ruta (\\) para coincidir con la ruta completa.\nregex: = Expresiones regulares.\nEjemplo: *.lnk;*.tmp;c:\\pagefile.sys
+Añadir filtro comodín
+Editar filtro comodín
+&Filtro:
+Introduzca un filtro comodín\n** = coincide cualquier carácter cualquier número de veces.\n* = coincide cualquier carácter excepto \\ cualquier número de veces.\nSe coincide con todo el nombre de archivo.\nIncluya un separador de ruta (\\) para coincidir con la ruta completa.\nregex: = coincide con una expresión regular.
+Lista de carpetas delimitadas por punto y coma (;) en este volumen a incluir .\nVacío = Incluye todas las carpetas.\nEjemplo: C:\\Windows;C:\\Program Files
+&Marcadores
+Contiene comandos para trabajar con marcadores.
+Añadir a Marcadores...
+Añade la búsqueda actual a sus marcadores.
+Organizar Marcadores...
+Abre el Administrador de marcadores.
+Nuevo Marcador
+Editar Marcador
+&Nombre:
+Recordar &coincidir mayúsculas/minúsculas
+Coincidir letr&as
+Recordar coincidir &palabra completa
+Coincidir &palabra completa
+Recordar coincidir &ubicación
+Coincidir U&bicación
+Recordar coincidir &diacríticas
+Coincidir d&iacríticas
+Recordar &regex
+Rege&x
+Recordar &ordenamiento
+%s (Ascendente)
+%s (Descendente)
+Bu&scar:
+&Nuevo
+&Editar
+&Eliminar
+Mo&ver Arriba
+&Mover Abajo
+Organizar Marcadores
+&Importar...
+E&xportar...
+Importa un archivo Marcador
+Exporta un archivo Marcador
+&Macro:
+&Acceso directo de teclado:
+Nombre de este marcador
+Recuerda coincidir las mayúsculas y minúsculas para este marcador. Habilitar para especificar coincidir mayúsculas y minúsculas para este marcador. Deshabilitar para usar la configuración por defecto.
+Coincide o ignora mayúsculas o minúsculas al abrir este marcador.
+Recuerda coincidir la palabra completa para este marcador. Habilitar para especificar coincidir la palabra completa para este marcador. Deshabilitar para usar la configuración por defecto.
+Coincide o ignora palabras completas al abrir este marcador.
+Recuerda coincidir la ubicación para este marcador. Habilitar para especificar coincidir la ubicación para este marcador. Deshabilitar para usar la configuración por defecto.
+Coincide o ignora la ubicación al abrir este marcador.
+Recuerda coincidir diacríticas para este marcador. Habilitar para especificar coincidir diacríticas para este marcador. Deshabilitar para usar la configuración por defecto.
+Coincide o ignora diacríticas al abrir este marcador.
+Recuerda la configuración de regex para este marcador. Habilitar para especificar la configuración de regex para este marcador. Deshabilitar para usar la configuración por defecto.
+Habilita o deshabilita las expresiones regulares al abrir este marcador.
+Recuerda el orden para este marcador. Habilitar para organizar los resultados tras abrir el marcador. Deshabilitar para usar la configuración por defecto.
+Ordena los resultados por esta columna al abrir este marcador.
+Establece la búsqueda a este valor al abrir este marcador.
+Escriba esta frase en el cuadro de edición de búsqueda seguida de dos puntos (:) para remplazarla cor la búsqueda desde este marcador.\nVacío = Sin macro.
+Oprima un nuevo acceso directo de teclado para este marcador.\nOprima Retroceso para limpiar.
+Lista de marcadores.\nOprima F2 o haga doble clic para editar un marcador existente.\nOprima Suprimir para eliminar un marcador existente.
+Crea un nuevo marcador.
+Edita el marcador seleccionado.
+Elimina el marcador seleccionado.
+Mueve el marcador seleccionado una posición arriba.\n(Alt + Flecha Arriba)
+Mueve el marcador seleccionado una posición abajo.\n(Alt + Flecha Abajo)
+Importa marcadores desde un archivo Valores Separados por Coma (CSV).
+Exporta marcadores a un archivo Valores Separados por Coma (CSV).
+S&alir
+Cierra todas las ventanas de búsqueda y sale completamente de Everything.
+Eliminar (Permanentemente)
+Editar
+Abre la selección y cierra Everything
+Abrir Nuevo
+Abrir Con
+Abrir con el Programa Predeterminado
+Reproducir
+Vista Previa
+Imprimir
+Imprimir a
+Ejecutar como
+Pantalla completa
+&Consola
+&Editor de Listas de Archivos...
+Abre el editor de listas de archivos de Everything para crear o modificar listas de archivos.
+Elemento Arriba
+Elemento Abajo
+Página Arriba
+Página Abajo
+Inicio de Lista
+Final de Lista
+Elemento Arriba Extendido
+Elemento Abajo Extendido
+Página Arriba Extendido
+Página Abajo Extendido
+Inicio de Lista Extendido
+Final de Lista Extendido
+Enfocar Arriba
+Enfocar Abajo
+Enfocar Página Arriba
+Enfocar Página Abajo
+Enfocar Inicio de Lista
+Enfocar Final de Lista
+Enfocar Arriba Extendido
+Enfocar Abajo Extendido
+Enfocar Página Arriba Extendido
+Enfocar Página Abajo Extendido
+Enfocar Inicio de Lista Extendido
+Enfocar Final de Lista Extendido
+Enfocar Barra de Búsqueda
+Enfocar Lista de Resultados
+&Autoajustar todas las Columnas
+Menú Contextual
+Desplazar a la izquierda
+Desplazar a la derecha
+Desplazar página a la izquierda
+Desplazar página a la derecha
+Seleccionar Enfocado
+Intercambia la Selección del Foco
+Eliminar Palabra Anterior
+Ventana Siguiente
+Ventana Anterior
+Ordenar por Nombre
+Ordenar por Ubicación
+Ordenar por Tamaño
+Ordenar por Extensión
+Ordenar por Tipo
+Ordenar por Fecha de Modificación
+Ordenar por Fecha de Creación
+Ordenar por Atributos
+Alternar la Columna de Ubicación
+Alternar la Columna de Tamaño
+Alternar la Columna de Extensión
+Alternar la Columna de Tipo
+Alternar la Columna de Fecha de Modificación
+Alternar la Columna de Fecha de Creación
+Alternar la Columna de Atributos
+Incluir s&olo:
+&Buscar...
+&Forzar Reconstrucción
+Reconstruye la Base de Datos
+&Restaurar por defecto
+Restaura todas las opciones de esta página a sus valores por defecto.
+&Descargar...
+Interfaz de Usuario
+8
+400
+0
+0
+MS Shell Dlg
+Editor de Listas de Archivos Everything
+&Archivo
+Contiene comandos para trabajar con la lista de archivos.
+&Edición
+Contiene comandos para manipular la lista de archivos.
+&Ayuda
+Contiene comandos de ayuda.
+&Nuevo\tCtrl+N
+Crea una nueva lista de archivos vacía.
+&Abrir...\tCtrl+O
+Abre una lista de archivos existente.
+&Guardar\tCtrl+S
+Guarda la lista de archivos actual.
+Guardar &como...
+Guarda la lista de archivos actual con un nombre específico.
+&Cerrar\tCtrl+W
+Cierra el editor de listas de archivos.
+Elimina&r\tDelete
+Elimina la selección actual.
+Añadir &Carpeta...
+Añade una carpeta incluyendo las subcarpetas y archivos a la lista de archivos.
+Añadir Arch&ivo(s)...
+Añade multiples archivos a la lista de archivos.
+Leer &Información Extendida\tCtrl+E
+Lee el tamaño de archivo, fecha de modificación, fecha de creación y atributos de la selección actual.
+Seleccion&ar Todo\tCtrl+A
+Selecciona todos los archivos y carpetas.
+Tópicos de &Ayuda\tF1
+Muestra tópicos de ayuda.
+&Acerca del Editor de Listas de Archivos Everything\tCtrl+F1
+Acerca del Editor de Listas de Archivos Everything.
+Guardando...
+Error guardando la lista de archivos.
+Sin título
+La lista de archivos en  %s ha cambiado.\n\n¿Desea guardar los cambios?
+Abriendo...
+Error abriendo la lista de archivos.
+Buscando...
+Seleccionar una carpeta para añadir a la lista de archivos.
+Seleccionar archivos para añadir a la lista de archivos.
+Organizando...
+Leyendo Información Extendida...
+Nombre de archivo
+Tamaño
+Extensión
+Tipo
+Fecha de Modificación
+Fecha de Creación
+Atributos
+Abrir lista de archiv&os...
+Abre una lista de archivos existente.
+Cerrar lista de archivos
+Cierra una lista de archivos abierta.
+Mo&strar Ventana
+&Restaurar por defecto
+Restaura todas las opciones de esta página a sus valores por defecto.
+&Restaurar por defecto
+Restaura todas las opciones de esta página a sus valores por defecto.
+No seleccionar las &extensiones al renombrar
+No selecciona las extensiones de los archivos al renombrarlos, de otra forma se seleccionará el nombre de archivo completo.
+Or&denar primero por fecha descendente
+Muestra primero las fechas de más nuevas a más viejas.
+Ordenar primero por tamaño de&scendente
+Muestra primero los tamaños de mayores a menores.
+Ajustar a los &bordes del escritorio en
+Los bordes de la ventana de Everything se ajustarán a los bordes del escritorio al ser movidos o redimensionados dentro de un rango específico.\nUse la tecla shift para deshabilitar temporalmente esta opción al mover o redimensionar la ventana de búsqueda.
+píxeles
+El número de píxeles antes de ajustar la ventana de búsqueda a los bordes del escritorio.
+Enfoque de la &lista de resultados:
+Fijar: El foco no puede ser movido por encima del primer elemento, o por debajo del último.\nRepetir: Moviendo el foco por encima del primer elemento lo ubicará al fondo, moviendo el foco por debajo del último elemento lo ubicará en el tope.\nRepetir con la búsqueda: Mover el foco por encima del primer elemento, o por debajo del último enfocará el cuadro de edición de búsqueda.
+Fijar
+Repetir
+Repetir con la búsqueda
+Permitir operadores &literales
+<espacio> = AND, | = OR and ! = NOT.\nHabilitarlo permite que AND, OR y NOT literales sean usados como operadores.
+&Restaurar por defecto
+Restaura todas las opciones de esta página a sus valores por defecto.
+&Doble búfer
+Usa un búfer doble al renderizar la lista de resultados para evitar el parpadeo.
+&Alternar color de hileras
+Muestra un color de fondo alternado para cada hilera alternada.
+&Añadir...
+Añade una carpeta a la lista.
+Elimina&r
+Elimina de la lista la carpeta seleccionada.
+Act&ualizar Ahora
+Actualiza la carpeta seleccionada ahora.
+Actualizar Todo &Ahora
+Actualiza todas las carpetas ahora.
+&Carpetas:
+Lista de carpetas a incluir en el índice de Everything.
+Intentar &monitorear cambios
+Intenta monitorear cambios locales hechos en esta carpeta.\nSe pueden perder cambios si ocurren en un corto espacio de tiempo.
+Actualizar &cada
+Actualiza esta carpeta periódicamente según el intervalo de tiempo especificado.
+Ac&tualizar
+Actualiza esta carpeta a una hora y día específicos.
+&a las
+Especifica la hora para actualizar.
+Cada día
+Cada Domingo
+Cada Lunes
+Cada Martes
+Cada Miércoles
+Cada Jueves
+Cada Viernes
+Cada Sábado
+Especifica el día para actualizar.
+Especifica el valor del intervalo de tiempo para actualizar.
+Minutos
+Horas
+Especifica el valor del intervalo de tiempo para actualizar en minutos o en horas.
+Nu&nca actualizar
+Nunca actualizar esta carpeta, haga clic en Actualizar Ahora para actualizar manualmente.
+Ajustes para %s
+Ajustes para la carpeta seleccionada
+Seleccionar carpeta
+Listas de Archivos Everything
+Exportando...
+Cargando %s...
+Buscando %s...
+Permitir agrupamiento con &paréntesis
+Permitir paréntesis izquierdo '(' y paréntesis derecho ')' para agrupar.
+Personalizado 1
+Personalizado 2
+Personalizado 3
+Personalizado 4
+Personalizado 5
+Personalizado 6
+Personalizado 7
+Personalizado 8
+Personalizado 9
+Personalizado 10
+Personalizado 11
+Personalizado 12
+Crear Acce&so directo
+Crea accesos directos a los elementos seleccionados.
+Sintaxis de Expresiones &Regulares
+Muestra ayuda sobre la sintaxis de expresiones regulares.
+Sintaxis de Regex - Everything
+\r\nSintaxis de Expresiones Regulares:\r\n\r\na|b\tCoincide a o b\r\ngr(a|e)y\tCoincide gray o grey\r\n.\tCoincide cualquier carácter\r\n[abc]\tCoincide un solo carácter a, b o c\r\n[^abc]\tCoincide cualquier carácter exepto a, b o c\r\n[a-z]\tCoincide un solo carácter en el rango de la a a la z\r\n[a-zA-Z]\tCoincide un solo carácter en el rango de la a a la z ó de la A a la Z\r\n^\tCoincide el inicio del nombre de archivo\r\n$\tCoincide el final del nombre de archivo\r\n( )\tDefine una subexpresión marcada\r\n\\1 - \\9\tCoincide lo que la n subexpresión marcada coincida\r\n*\tCoincide el elemento anterior cero o más veces\r\n?\tCoincide el elemento anterior cero o una vez\r\n+\tCoincide el elemento anterior una o más veces\r\n*?\tCoincide vagamente el elemento anterior cero o una vez\r\n+?\tCoincide vagamente el elemento anterior una o más veces\r\n{x}\tCoincide el elemento anterior x veces\r\n{x,}\tCoincide el elemento anterior x o más veces\r\n{x,y}\tCoincide el elemento anterior entre x y y veces\r\n\\\tEscapa un carácter especial\r\n\\Q...\\E\tSecuencia literal ...\r\n\\a\tAlarma, que es, el carácter CAMPANA (hex 07)\r\n\\cx\t"Control-x", donde x es cualquier carácter ASCII\r\n\\e\tEscapa (hex 1B)\r\n\\f\tSalto de página (hex 0C)\r\n\\n\tSalto de línea (hex 0A)\r\n\\r\tRetorno de carro (hex 0D)\r\n\\t\tTabulación (hex 09)\r\n\\0dd\tCarácter con código octal 0dd\r\n\\ddd\tCarácter con código octal ddd, o referencia hacia atras\r\n\\o{ddd..}\tCarácter con código octal ddd..\r\n\\xhh\tCarácter con código hex hh\r\n\\x{hhh..}\tCarácter con código hex hhh..\r\n\\d\tCualquier dígito decimal\r\n\\D\tCualquier carácter que no sea un dígito decimal\r\n\\h\tCualquier carácter de espacio en blanco horizontal\r\n\\H\tCualquier carácter que no sea un espacio en blanco horizontal\r\n\\s\tCualquier carácter de espacio en blanco\r\n\\S\tCualquier carácter que no sea un espacio en blanco\r\n\\v\tCualquier carácter de espacio en blanco vertical\r\n\\V\tCualquier carácter que no sea un espacio en blanco vertical\r\n\\w\tCualquier carácter "palabra"\r\n\\W\tCualquier carácter "no-palabra"\r\n\\p{xx}\tUn carácter con la propiedad xx\r\n\\P{xx}\tUn carácter sin la propiedad xx\r\n\\X\tUn clúster grafemo extendido Unicode\r\n\\b\tCoincide en un límite de palabra\r\n\\B\tCoincide cuando no esté en un límite de palabra\r\n\\A\tCoincide al inicio del sujeto\r\n\\Z\tCoincide al final del sujeto también antes de una nueva línea al final del sujeto\r\n\\z\tCoincide solo al final del sujeto\r\n\\G\tCoincide con la primera posición de coincidencia en el sujeto\r\n
+Sintaxis de búsqueda - Everything
+\r\nOperadores:\r\n\tspace\tAND\r\n\t|\tOR\r\n\t!\tNOT\r\n\t< >\tAgrupación\r\n\t" "\tBusca una frase exacta.\r\n\r\nComodines:\r\n\t*\tCoincide cero o más caracteres.\r\n\t?\tCoincide un carácter.\r\n\r\nMacros:\r\n\tquot:\tDoble comillas literal (")\r\n\tapos:\tApóstrofo literal (')\r\n\tamp:\tAmpersand literal (&)\r\n\tlt:\tMenor que literal (<)\r\n\tgt:\tMayor que literal (>)\r\n\t#<n>:\tCarácter literal <n> unicode en decimal.\r\n\t#x<n>:\tCarácter literal <n> unicode en hexadecimal.\r\n\taudio:\tBusca archivos de audio.\r\n\tzip:\tBusca archivos comprimidos.\r\n\tdoc:\tBusca documentos.\r\n\texe:\tBusca archivos ejecutables.\r\n\tpic:\tBusca archivos de imagen.\r\n\tvideo:\tBusca archivos de video.\r\n\r\nModificadores:\r\n\tascii:\tHabilita las comparaciones ASCII rápidas.\r\n\tcase:\tCoincide mayúsculas y minúsculas.\r\n\tdiacritics:\tCoincide marcas diacríticas.\r\n\tfile:\tCoincide solo archivos.\r\n\tfolder:\tCoincide solo carpetas.\r\n\tnoascii:\tDeshabilita las comparaciones ASCII rápidas.\r\n\tnocase:\tNo coincide mayúsculas y minúsculas.\r\n\tnodiacritics:\tNo coincide marcas diacríticas.\r\n\tnofileonly:\tNo permite solo archivos.\r\n\tnofolderonly:\tNo permite solo carpetas.\r\n\tnopath:\tNo coincide la ubicación.\r\n\tnoregex:\tDeshabilita regex.\r\n\tnowfn:\tNo coincide el nombre de archivo completo.\r\n\tnowholefilename:\tNo coincide el nombre de archivo completo.\r\n\tnowholeword:\tNo coincide solo palabras completas.\r\n\tnowildcards:\tDeshabilita los comodines.\r\n\tnoww:\tNo coincide solo palabras completas.\r\n\tpath:\tCoincide ubicación y nombre de archivo.\r\n\tregex:\tHabilita las expresiones regulares.\r\n\tutf8:\tDeshabilita las comparaciones ASCII rápidas.\r\n\twfn:\tCoincide todo el nombre de archivo.\r\n\twholefilename:\tCoincide todo el nombre de archivo.\r\n\twholeword:\tCoincide solo palabras completas.\r\n\twildcards:\tHabilita los comodines.\r\n\tww:\tCoincide solo palabras completas.\r\n\r\nFunciones:\r\n\talbum:<texto>\tBusca álbum por metadatos de media.\r\n\tansicontent:<texto>\tBusca contenido ANSI de archivo por texto.\r\n\tartist:<texto>\tBusca artista por metadatos de media.\r\n\tattrib:<atributos>\tBusca archivos o carpetas con los atributos especificados.\r\n\tattribdupe:\tEncuentra archivos y carpetas con los mismos atributos.\r\n\tattributes:<atributos>\tBusca archivos o carpetas con los atributos especificados.\r\n\tbitdepth:<profundidad de color>\tEncuentra imágenes con los bits por píxeles especificados.\r\n\tchild:<nombre de archivo>\tBusca carpetas que contengan una carpeta secundaria con un nombre coincidente.\r\n\tchildcount:<conteo>\tBusca carpetas que contengan el número especificado de subcarpetas y archivos.\r\n\tchildfilecount:<conteo>\tBusca carpetas que contengan el número especificado de archivos.\r\n\tchildfoldercount:<n>\tBusca carpetas que contengan el n número especificado de subcarpetas.\r\n\tcomment:<texto>\tBusca comentarios por metadatos de media.\r\n\tcontent:<texto>\tBusca contenido en el archivo por texto.\r\n\tcount:<máx>\tLimita el número de resultados a máx.\r\n\tdateaccessed:<fecha>\tBusca archivos y carpetas con la fecha de acceso especificada.\r\n\tdatecreated:<fecha>\tBusca archivos y carpetas con la fecha de creación especificada.\r\n\tdatemodified:<fecha>\tBusca archivos y carpetas con la fecha de modificación especificada.\r\n\tdaterun:<fecha>\tBusca archivos y carpetas con la fecha de ejecución especificada.\r\n\tda:<fecha>\tBusca archivos y carpetas con la fecha de acceso especificada.\r\n\tdadupe:\tBusca archivos y carpetas con la misma fecha de acceso.\r\n\tdc:<fecha>\tBusca archivos y carpetas con la fecha de creación especificada.\r\n\tdcdupe:\tBusca archivos y carpetas con la  misma fecha de creación.\r\n\tdimensions:<w>X<h>\tEncuentra imágenes con el  ancho y alto especificados.\r\n\tdm:<fecha>\tBusca archivos y carpetas con la fecha de modificación especificada.\r\n\tdmdupe:\tBusca archivos y carpetas con la misma fecha de modificación.\r\n\tdr:<fecha>\tBusca archivos o carpetas con la fecha de ejecución especificada.\r\n\tdupe:\tBusca nombres de archivo duplicados.\r\n\tempty:\tBusca carpetas vacías.\r\n\tendwith:<texto>\tNombres de archivo (incluyendo la extensión) que terminen en texto.\r\n\text:<ext1;ext2;...>\tBusca archivos con una extensión coincidente en la lista especificada de extensiones delimitadas por punto y coma.\r\n\tfilelist:<fn1|fn2|...>\tBusca una lista de nombres de archivos en la lista de archivos delimitadas por barras (|).\r\n\tfilelistfilename:<nombre>\tBusca archivos y carpetas pertenecientes al nombre de archivo de la lista de archivos.\r\n\tfrn:<frn>\tBusca archivos y carpetas con los Números de Referencia de Archivos (frn) delimitados por punto y coma especificado.\r\n\tfsi:<índice>\tBusca archivos y carpetas en el índice interno del sistema de archivos basado en cero especificado.\r\n\tgenre:<texto>\tBusca género por metadatos de media.\r\n\theight:<altura>\tEncuentra imágenes con la altura en píxeles especificada.\r\n\tinfolder:<ubicación>\tBusca archivos y carpetas en la ubicación especificada, excluyendo subcarpetas.\r\n\tlen:<longitud>\tBusca archivos y carpetas que coincidan con la longitud de nombre especificada.\r\n\tnamepartdupe:\tBusca archivos y carpetas con el mismo nombre.\r\n\torientation:<type>\tBusca imágenes con la orientación especificada (landscape o portrait) (paisaje o retrato).\r\n\tparent:<ubicación>\tBusca archivos y carpetas en la ubicación especificada, excluyendo subcarpetas.\r\n\tparents:<conteo>\tBusca archivos y carpetas con el número de carpetas parientes.\r\n\trc:<fecha>\tBusca archivos y carpetas con la fecha de cambios recientes especificada.\r\n\trecentchange:<fecha>\tBusca archivos y carpetas con la fecha de cambios recientes especificada.\r\n\troot:\tBusca archivos y carpetas sin carpetas parientes.\r\n\truncount:<conteo>\tBusca archivos y carpetas con el conteo de ejecución especificado.\r\n\tshell:<nombre>\tBusca un nombre de carpeta shell conocida, incluyendo subcarpetas y archivos.\r\n\tsize:<tamaño>\tBusca archivos con el tamaño especificado en bytes.\r\n\tsizedupe:\tBusca tamaños duplicados.\r\n\tstartwith:<texto>\tBusca nombres de archivo que comiencen por texto.\r\n\ttitle:<texto>\tBusca título por metadatos de media.\r\n\ttrack:<número>\tEncuentra archivos media con el número de pista especificado.\r\n\ttype:<tipo>\tBusca archivos y carpetas con el tipo especificado.\r\n\tutf16content:<texto>\tBusca texto contenido en archivos UTF-16.\r\n\tutf16becontent:<texto>\tBusca texto contenido en archivos UTF-16 Big Endian.\r\n\tutf8content:<texto>\tBusca texto contenido en archivos UTF-8.\r\n\twidth:<width>\tBusca imágenes con el ancho en píxeles especificado.\r\n\r\nSintaxis de Función:\r\n\tfunction:valor\tIgual al valor.\r\n\tfunction:<=valor\tMenor que o igual al valor.\r\n\tfunction:<valor\tMenor que el valor.\r\n\tfunction:=valor\tIgual al valor.\r\n\tfunction:>valor\tMayor que el valor.\r\n\tfunction:>=valor\tMayor que o igual al valor.\r\n\tfunction:inicio..fin\tEstá en el rango de valores de inicio a fin.\r\n\tfunction:inicio-fin\tEstá en el rango de valores de inicio a fin.\r\n\r\nSintaxis de Tamaño:\r\n\tsize[kb|mb|gb]\r\n\r\nConstantes de Tamaño:\r\n\tempty\r\n\ttiny\t0 KB < tamaño <= 10 KB\r\n\tsmall\t10 KB < tamaño <= 100 KB\r\n\tmedium\t100 KB < tamaño <= 1 MB\r\n\tlarge\t1 MB < tamaño <= 16 MB\r\n\thuge\t16 MB < tamaño <= 128 MB\r\n\tgigantic\ttamaño > 128 MB\r\n\tunknown\r\n\r\nSintaxis de Fecha:\r\n\tyear\r\n\tmonth/year o year/month dependiendo de la configuración local\r\n\tday/month/year, month/day/year o year/month/day dependiendo de la configuración local\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMM[DD[Thh[mm[ss[.sss]]]]]\r\n\r\nConstantes de Fecha:\r\n\ttoday\r\n\tyesterday\r\n\ttomorrow\r\n\t<last|past|prev|current|this|coming|next><year|month|week>\r\n\t<last|past|prev|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tunknown\r\n\r\nConstantes de Atributos:\r\n\tA\tArchivo\r\n\tC\tComprimido\r\n\tD\tDirectorio\r\n\tE\tEncriptado\r\n\tH\tOculto\r\n\tI\tContenido no indexado\r\n\tL\tPunto de Reanálisis\r\n\tN\tNormal\r\n\tO\tSin conexión\r\n\tP\tArchivo esporádico\r\n\tR\tSolo lectura\r\n\tS\tSistema\r\n\tT\tTemporal\r\n\tV\tDispositivo
+Opciones de Línea de Comandos - Everything
+\r\nEverything.exe [filename] [-opciones]\r\n\r\nfilename\tAbre la lista de archivos especificada.\r\n\r\n-?\tMuestra esta ayuda.\r\n-admin\tEjecuta Everything como Administrador.\r\n-admin-server-share-links\tUtiliza accesos \\\\Servidor\\C$ para conexiones ETP.\r\n-app-data\tGuarda los datos en los datos de aplicación.\r\n-bookmark <nombre>\tAbre un marcador.\r\n-case\tHabilita la coincidencia de mayúsculas o minúsculas.\r\n-choose-language\tMuestra la página de selección de idioma.\r\n-choose-volumes\tNo indexa los volúmenes automáticamente.\r\n-close\tCierra la ventana de búsqueda en ejecución.\r\n-config <nombre de archivo>\tEl nombre del archivo .ini.\r\n-connect <user:pass@host:port>\tConecta a un servidor ETP.\r\n-console\tMuestra la consola de depuración.\r\n-copyto <nombre de archivo1> <...>\tMuestra el renombrador multi-archivos con los nombres de archivos especificados.\r\n-create-filelist <nombre de archivo> <ruta>\tCrea una lista de archivos de la ubicación.\r\n-create-file-list-exclude-files <lista>\tExcluye el filtro comodín delimitado por punto y coma para archivos.\r\n-create-file-list-exclude-folders <lista>\tExcluye el filtro comodín delimitado por punto y coma para carpetas.\r\n-create-file-list-include-only-files <lista>\tincluye solo el filtro comodín delimitado por punto y coma para archivos.\r\n-create-usn-journal <volumen> <max-size-bytes> <allocation-delta-bytes>\r\n-db <nombre de archivo>\tEl nombre de la base de datos.\r\n-debug\tMuestra la consola de depuración.\r\n-debug-log\tGuarda en disco la información de depuración.\r\n-delete-usn-journal <volumen>\tElimina un Diario USN.\r\n-details\tMuestra los resultados en vista de detalles.\r\n-diacritics\tHabilita la coincidencia de diacríticas.\r\n-disable-run-as-admin\tDeshabilita la ejecución como administrador.\r\n-disable-update-notification\tDeshabilita la notificación de actualizaciones al inicio.\r\n-drive-links\tUtiliza accesos C: para conexiones ETP.\r\n-edit <nombre de archivo>\tAbre la lista de archivos con el editor de lista de archivos.\r\n-enable-run-as-admin\tHabilita la ejecución como administrador.\r\n-enable-update-notification\tHabilita la notificación de actualizaciones al inicio.\r\n-exit\tsale de "Everything".\r\n-filelist <nombre de archivo>\tAbre una lista de archivos.\r\n-filename <nombre de archivo>\tBusca archivos o carpetas por nombre.\r\n-filter <nombre>\tSelecciona un filtro de búsqueda.\r\n-focus-bottom-result\tEnfoca el resultado del fondo.\r\n-focus-last-run-result\tEnfoca el resultado de última ejecución.\r\n-focus-most-run-result\tEnfoca el resultado más ejecutado.\r\n-focus-results\tEnfoca la lista de resultados.\r\n-focus-top-result\tEnfoca el resultado del tope.\r\n-ftp-links\tUtiliza accesos ftp://host/C: para conexiones ETP.\r\n-fullscreen\tMuestra la ventana de búsqueda en pantalla completa.\r\n-fullscreen\tMuestra la ventana de búsqueda en pantalla completa.\r\n-h\tMuestra esta ayuda.\r\n-help\tMuestra esta ayuda.\r\n-home\tAbre la búsqueda de inicio.\r\n-install <ubicación>\tInstala "Everything" en una nueva ubicación.\r\n-install-client-service\tInstala el cliente de "Everything" como servicio.\r\n-install-config <nombre de archivo>\tInstala el archivo ini especificado.\r\n-install-desktop-shortcut\tInstala un acceso directo en el escritorio.\r\n-install-efu-association\tInstala la asociación de archivos EFU.\r\n-install-folder-context-menu\tInstala el menú contextual de carpetas.\r\n-install-quick-launch-shortcut\tInstala un acceso de Inicio Rápido.\r\n-install-run-on-system-startup\tInstala abrir "Everything" al iniciar el sistema.\r\n-install-service\tInstala e inicia el servicio de "Everything".\r\n-install-service-pipe-name <nombre>\tUsa el nombre especificado for the "Everything" service pipe name.\r\n-install-service-security-descriptor\tEspecifíca el descriptor de seguridad de tubería.\r\n-install-start-menu-shortcuts\tInstala accesos directos de "Everything" en el Menú Inicio.\r\n-install-url-protocol\tInstala el protocolo de URL.\r\n-instance <nombre>\tEspecifíca el nombre de la instancia de Everything.\r\n-l\tCarga la base de datos local.\r\n-language <ID de idioma>\tEstablece el idioma al ID de idioma especificado.\r\n-load-delay <milisegundos>\tEspecifíca el retardo en milisegundos antes de cargar la base de datos.\r\n-local\tCarga la base de datos local.\r\n-matchpath\tHabilita coincidir la ubicación completa.\r\n-maximized\tMaximiza la ventana de búsqueda.\r\n-minimized\tMinimiza la ventana de búsqueda.\r\n-moveto <nombre de archivo1> <...>\tMuestra el renombrador multi-archivos con los nombres de archivos especificados.\r\n-name-part <nombre de archivo>\tBusca la parte de nombre del nombre de archivo.\r\n-newwindow\tCrea una nueva ventana de búsqueda.\r\n-noapp-data\tGuarda los datos en la ubicación del ejecutable.\r\n-nocase\tDeshabilita coincidir mayúsculas o minúsculas.\r\n-nodb\tNo guardar a ó cargar del archivo de base de datos de "Everything".\r\n-nodiacritics\tDeshabilita coincidir diacríticas.\r\n-nofullscreen\tMuestra la ventana de búsqueda en una ventana.\r\n-nomatchpath\tDeshabilita coincidir la ubicación completa.\r\n-nomaximized\tDesmaximiza la ventana de búsqueda.\r\n-nominimized\tDesminimiza la ventana de búsqueda.\r\n-nonewwindow\tMuestra una ventana de búsqueda existente.\r\n-noontop\tDeshabilita siempre visible.\r\n-noregex\tDeshabilita Regex.\r\n-noverbose\tMuestra solo mensajes de depuración básicos.\r\n-nowholeword\tDeshabilita coincidir palabra completa.\r\n-noww\tDeshabilita coincidir palabra completa.\r\n-ontop\tHabilita la vista siempre visible.\r\n-p <ruta>\tBusca la ubicación especificada.\r\n-parent <ruta>\tBusca archivos y carpetas en la carpeta especificada.\r\n-parentpath <ruta>\tBusca por parientes en la ubicación especificada.\r\n-path <ruta>\tBusca la ubicación especificada.\r\n-quit\tSale de "Everything".\r\n-read-only\tAbre la base de datos en modo de solo-lectura.\r\n-regex\tHabilita Regex.\r\n-reindex\tFuerza la reconstrucción de la base de datos\r\n-rename <Nombre de archivo1> <...>\tMuestra el renombrador multi-archivos con los nombres de archivos especificados.\r\n-s <texto>\tEstablece la búsqueda al texto especificado.\r\n-search <texto>\tEstablece la búsqueda al texto especificado.\r\n-search-file-list <nombre de archivo>\tBusca en el archivo de texto especificado por una lista de nombres de archivo.\r\n-select <nombre de archivo>\tEnfoca y selecciona el resultado especificado.\r\n-server-share-links\tUtiliza accesos \\\\Server\\C: para conexiones ETP.\r\n-service-pipe-name <nombre>\tconecta al servicio  service pipe con el nombre especificado.\r\n-sort <nombre>\tEstablece el orden del nombre especificado.\r\n-sort-ascending\tOrdena en modo ascendente.\r\n-sort-descending\tOrdena en modo descendente.\r\n-start-client-service\tInicia el cliente de servicio de "Everything".\r\n-start-service\tInicia el servicio de "Everything".\r\n-startup\tEjecuta "Everything" en segundo plano.\r\n-stop-client-service\tDetiene el cliente de servicio de "Everything".\r\n-stop-service\tDetiene el servicio de "Everything".\r\n-svc\tEjecuta "Everything" como un servicio.\r\n-svc-pipe-name <nombre>\tHospeda el servidor de tubería con el nombre especificado.\r\n-svc-security-descriptor <sd>\tHospeda el servidor de tubería con el descriptor de seguridad.\r\n-thumbnail-size <tamaño>\tEspecifíca el tamaño de las miniaturas en píxeles.\r\n-thumbnails\tMuestra los resultados en vista de miniaturas.\r\n-toggle-window\tOculta la ventana activa en primer plano o la muestra.\r\n-uninstall <ruta>\tDesinstala "Everything" desde la ubicación especificada.\r\n-uninstall-client-service\tDesinstala el cliente de servicio de "Everything".\r\n-uninstall-desktop-shortcut\tDesinstala el acceso directo de escritorio.\r\n-uninstall-efu-association\tDesinstala la asociación de archivos EFU.\r\n-uninstall-folder-context-menu\tDesinstala el menú contextual de carpetas.\r\n-uninstall-quick-launch-shortcut\tDesinstala el acceso de Inicio Rápido.\r\n-uninstall-run-on-system-startup\tDesinstala "Everything" del inicio del sistema.\r\n-uninstall-service\tDesinstala el servicio de "Everything".\r\n-uninstall-start-menu-shortcuts\tDesinstala los accesos directos de "Everything" del Menú Inicio.\r\n-uninstall-url-protocol\tDesinstala el Protocolo URL.\r\n-uninstall-user\tDesinstala los archivos de usuario.\r\n-update\tGuarda la base de datos al disco.\r\n-url <[es:]search>\tEstablece la búsqueda desde ES: URL.\r\n-verbose\tMuestra todos los mensajes de depuración.\r\n-wholeword\tHabilita coincidir palabra completa.\r\n-ww\tHabilita coincidir palabra completa.
+Tecla de Acceso directo de In&tercambio:
+Oprima una combinación de teclas para intercambiar la ventana de búsqueda.\nSi no existe una ventana de búsqueda se creará una nueva.\nOprima Retroceso para limpiar.
+&Filtros
+Muestra u oculta la barra de filtros.
+&Ordenar Por
+Muestra opciones para organizar la lista de resultados.
+&Ascendente
+&Descendente
+Mostrar comandos que contengan:
+Busca comandos que contengan este texto.
+&Filtros
+Contiene comandos para trabajar con filtros.
+Añadir a Filtros...
+Añade la búsqueda actual a sus filtros.
+Organizar Filtros...
+Abre el administrador de filtros.
+Nuevo Filtro
+Editar Filtro
+&Nombre:
+&Coincidir mayúsculas/minúsculas
+Coincidir &palabras completas
+Coincidir &ubicación
+Coincidir &diacríticas
+Expresiones &Regulares
+Bu&scar:
+&Nuevo
+&Editar
+&Eliminar
+Mo&ver Arriba
+&Mover Abajo
+Organizar Filtros
+&Importar...
+E&xportar...
+Importar Archivo de Filtros
+Exportar Archivo de Filtros
+&Macro:
+Acceso directo de &Teclado:
+Nombre de este filtro
+Coincide o ignora entre mayúsculas y minúsculas.
+Coincide o ignora palabras completas.
+Coincide o ignora la ubicación.
+Coincide o ignora diacríticas
+Habilita o deshabilita las expresiones regulares.
+Buscar este texto al estar activo el filtro.
+Escriba esta frase en la edición de búsqueda seguida de dos puntos(:) para remplazarla con la búsqueda desde este filtro.\nVacío = Sin macro.
+Oprima un nuevo acceso directo de teclado para este filtro.\nOprima Retroceso para limpiar.
+Lista de filtros.\nOprima F2 o haga doble clic para editar un filtro existente.\nOprima Suprimir para eliminar un filtro existente.
+Crea un nuevo filtro.
+Edita el filtro seleccionado.
+Elimina el filtro seleccionado.
+Mueve el filtro seleccionado una posición arriba.\n(Alt + Flecha Arriba)
+Mueve el filtro seleccionado una posición abajo.\n(Alt + Flecha Abajo)
+Importa filtros desde un archivo Valores Separados por Coma (CSV).
+Exporta filtros a un archivo Valores Separados por Coma (CSV).
+&Restaurar por defecto
+Restaura los filtros por defecto.
+Buscar Todos los archivos y carpetas
+Buscar solo Audio
+Buscar solo Comprimidos
+Buscar solo Documentos
+Buscar solo Ejecutables
+Buscar solo Carpetas
+Buscar solo Imágenes
+Buscar solo Videos
+Recordar &filtro:
+Recuerda las configuraciones de filtro para este marcador. Habilitar para especificar la configuración de este marcador. Deshabilitar para usar la configuración de filtro por defecto.
+Especifica el filtro a utilizar al abrir este marcador.
+Barra de estado
+Muestra u oculta la barra de estado.
+Autocompletar la Búsqueda
+Historiales
+Buscar mientras se escribe
+Actualiza los resultados de la búsqueda automáticamente si cambian los parámetros de búsqueda, de otra forma solo se actualizará al oprimir Intro.
+Crear Base de datos &Multiusuario
+Crea una Base de datos por cada usuario con el siguiente nombre: "Everything.Computer.User.db".
+Mostrar Historial de Búsqueda
+Muestra Todo el Historial de Búsqueda
+&Ir a
+Muestra opciones para buscar dentro del historial de búsqueda.
+Atras
+Va a la búsqueda anterior.
+Adelante
+Va a la búsqueda siguiente.
+Ajustar Todas las Columnas a la Ventana
+&Ajustar la columna
+Historial de búsqueda
+Habilitar el Historial de búsqueda
+Habilita o deshabilita el Historial de búsqueda.
+Mantener el &Historial de búsqueda por
+días
+Mantiene el Historial de búsqueda por la cantidad de días especificados antes de ser eliminado.
+&Limpiar ahora
+Elimina Todo el Historial de Búsqueda.
+¿Está seguro de que quire eliminar todo el historial de búsqueda?\n\nEsta acción no se puede deshacer.
+&Restaurar por defecto
+Restaura todas las opciones de esta página a sus valores por defecto.
+Mostr&ar siempre sugerencias de búsqueda
+Muestra una lista de sugerencias al escribir una búsqueda.\nLas sugerencias serán mostradas siempre si está deshabilitada la opción Buscar mientras se escribe.\nTambién se pueden mostrar las sugerencias de búsqueda habilitando Autocompletar Búsqueda (Ctrl+Space).
+&Comprimir la base de datos
+Comprime la Base de Datos al guardarla en el disco. Habilítelo para mejorar la carga de la Base de Datos en discos duros lentos.
+¿Desea cancelar la consulta actual?
+Menú Contextual
+Incapaz de abrir el servicio de Everything: %d
+Incapaz de crear el servicio de Everything: %d
+Incapaz de abrir el Administrador de Control de Servicios: %d
+Incapaz de iniciar el servicio de Everything: %d
+Incapaz de detener el servicio de Everything: %d
+Incapaz de eliminar el servicio de Everything: %d
+Remplazar barras &diagonales con barras invertidas
+Las barras diagonales (/) son remplazadas con barras diagonales invertidas(\\).
+Ser&vicio de Everything
+Instala o desinstala el Servicio de "Everything".\nEl servicio de  Everything es necesario para indexar volúmenes NTFS en una cuenta de usuario estándar.
+Puert&o de Servicio:
+Especifica el puerto de servicio de red para conexiones locales.
+Ajustes para el menú contextual %s
+Abrir (Carpetas)
+Abrir (Archivos)
+Elementos del menú contextual:
+&Restaurar por defecto
+Restaura todas las opciones de esta página a sus valores por defecto.
+Mo&strar este elemento
+Muestra este elemento en el menú contextual.
+Mostrar este elemento al presionar la tecla Shift
+Muestra este elemento en el menú contextual al mantener presionada la tecla Shift.
+&No mostrar este elemento
+No muestra este elemento en el menú contextual.
+&Comando:
+Comando para este elemento del menú contextual.\n$exec(parámetros de aplicación) ejecuta la aplicación con estos parámetros.\n$parent(nombre de archivo) devuelve la carpeta principal del archivo o carpeta especificada.\n$pathpart(nombre de archivo) devuelve la carpeta principal del archivo o carpeta especificada.\n$namepart(nombre de archivo) devuelve la parte del nombre del archivo o carpeta especificada.\n%1 = nombre de archivo seleccionado.\n$$ = $\n$( = (\n$) = )
+Resultados
+&Restaurar por defecto
+Restaura todas las opciones de esta página a sus valores por defecto.
+Guardar configuraciones y datos en %APPDATA%\\Everything
+Guarda las configuraciones y datos de Everything en %APPDATA%\\Everything. Deshabilite esta opción para guardar en la misma ubicación de Everything.exe.
+Indice de 
+Subir un directorio...
+%s resultado
+%s resultados
+%s a %s de %s resultados
+< Anterior
+Siguiente >
+Unirse a &interfaces:
+Escucha por nuevas conexiones en las listas de interfaces especificadas delimitadas por punto y coma.\nVacío = Escuchar en todas las interfaces.
+$s?{$s - }$t
+Selec&cionar...
+&Servir páginas desde:
+Establece la carpeta desde donde se cargarán los archivos http.\nEstos archivos no son requeridos en la base de datos.\nVacío = Archivos de servidor desde la subcarpeta del Servidor HTTP en la ubicación por defecto de datos de la aplicación.
+&Buscar...
+Busca por la carpeta raíz del servidor HTTP.
+Página por &defecto:
+Establece la página por defecto.\nVacío = Muestra la lista de volumen
+Sele&ccionar...
+Selecciona la página por defecto.
+Tamaño má&ximo:
+&Restaurar por defecto
+Restaura todas las opciones de esta página a sus valores por defecto.
+Selecciona la carpeta raíz del servidor HTTP
+Selecciona la página por defecto
+Unirse a &interfaces:
+Escuchar por nuevas conexiones en las listas de interfaces especificadas delimitadas por punto y coma.\nVacío = Escuchar en todas las interfaces.
+Tamaño &máximo:
+S&eleccionar...
+&Restaurar por defecto
+Restaura todas las opciones de esta página a sus valores por defecto.
+Incapaz de iniciar el servidor ETP: %s
+Incapaz de iniciar el servidor HTTP: %s
+Incapaz de conectar al servidor ETP: %s
+Desconectado del servidor ETP: %s
+IP o nombre del host del servidor ETP
+Número de puerto de Servidor ETP
+Nombre de Usuario del ETP.\nVacío = anónimo
+Contraseña del ETP.
+Tipo de En&lace:
+Seleccione el formato de ubicación.
+C:
+\\\\Servidor\\C
+\\\\Servidor\\C$
+ftp://host/C:
+escucha fallida %d
+unión fallida %d
+conexión fallida %d
+obtención de dirección fallida %d
+Conexión cerrada por el servidor
+socket fallido %d
+WSAStartup fallido %d
+WSADATA %d %d No soportado
+recepción fallida %d
+envío fallido %d
+No se pudo establecer una conexión.
+Nombre de usuario o contraseña no válido.
+Nombre de la Lista de Archivos
+Alterna la Columna de Lista de Archivos
+Copiar como &CSV
+¿Desea cancelar el ordenamiento actual?
+¿Desea cancelar la lectura de información extendida actual?
+Siempre &Visible
+Muestra opciones para mantener esta ventana por encima de otras.
+&Nunca
+Permite a otras ventanas solapar la ventana de Everything.
+&Siempre
+Mantiene esta ventana siempre visible por encima de otras.
+Al Bu&scar
+Mantiene esta ventana siempre visible mientras que se ejecute una búsqueda.
+Incapaz de abrir la lista de archivos: %s
+%s no encontrado.
+%s no es una lista de archivos válida.
+Recor&dar índice:
+Recuerda el índice para este marcador. Habilitar para especificar el índice para este marcador. Deshabilitar para dejar el índice sin cambios.
+Base de Datos &Local
+Carga la base de datos al abrir este marcador.
+Lista d&e archivos:
+Abre la lista de archivos especificada al abrir este marcador.
+&Buscar...
+Seleccione una lista de archivos.
+Ser&vidor ETP:
+Conectar al servidor ETP especificado al abrir este marcador.
+T&ipo de enlace:
+Seleccione el formato de ruta.
+Limpiar la selecció&n al buscar
+Limpia la selección del resultado y el enfoque si cambian los parámetros de búsqueda.
+Habilitar servidor &ETP/FTP
+Permite a usuarios remotos buscar y acceder a sus carpetas y archivos a través de un cliente ETP/FTP.
+Habilitar s&ervidor HTTP
+Permite a usuarios remotos buscar y acceder a sus carpetas y archivos a través de un navegador web.
+Teclas de acceso directo a&ctualmente usada por:
+Estas teclas ya tienen asignada una lista de comandos.\nAñadir una nueva tecla de acceso directo eliminará cualquier acceso directo existente con la misma tecla.
+Ha fallado la ejecución como administrador
+Incapaz de actualizar el servicio de Everything: %d
+Conteo de Ejecución
+Fecha de Cambios Recientes
+Alterna la Columna de Conteo de Ejecución
+Alterna la Columna de Cambios Recientes
+Organizando...
+Cargar el Diario USN en la base de datos de &Cambios Recientes
+Carga todos los archivos y carpetas desde el diario de cambios USN a la base de datos de cambios recientes.\nHabilitarlo puede disminuir el rendimiento de inicio de "Everything".\nEl indexado de cambios recientes debe estar habilitado.\nRequire un Diario USN.
+B
+Historial de Ejecución
+Habilitar &el Historial de ejecución
+Habilita o deshabilita el historial de ejecución.
+&Mantener el Historial de ejecución por
+días
+Mantiene el Historial de ejecución por el número de días especificados antes de ser eliminado.
+&Limpiar ahora
+Eliminar todo el historial de ejecución.
+¿Está seguro de que quiere eliminar todo el historial de ejecución?\n\nEsta acción no se puede deshacer.
+Establecer Conteo de Ejecución
+Conteo de Ejecución:
+Establece el número de veces que este elemento ha sido ejecutado.\nEstablecer a 0 para eliminar el conteo de ejecución.
+Establecer Conteo de Ejecución...
+Establece el número de veces que este elemento ha sido ejecutado.
+Alterna la Columna de Fecha de Acceso
+Inicio
+(Usar el último valor)
+Habilitado
+Deshabilitado
+&Coincidir mayúsculas/minúsculas:
+Coincide las mayúsculas y minúsculas al abrir una nueva ventana de búsqueda.
+Coincidir &palabras completas:
+Coincide palabras completas al abrir una nueva ventana de búsqueda.
+Coincidir &ubicación:
+Coincide la ubicación al abrir una nueva ventana de búsqueda.
+Coincidir &diacríticas:
+Coincide las diacríticas al abrir una nueva ventana de búsqueda.
+E&xpresiones regulares:
+Habilita o deshabilita las expresiones regulares al abrir una nueva ventana de búsqueda.
+Bú&squeda:
+Establece una búsqueda personalizada.
+Usar esta búsqueda al abrir una nueva ventana de búsqueda.
+&Filtro:
+Usa este filtro al abrir una nueva ventana de búsqueda.
+Or&den:
+Utiliza este orden al abrir una nueva ventana de búsqueda.\nSolo se utilizarán ordenados rápidos como último valor.\nLos ordenados rápidos pueden habilitarse desde la página de opciones de Índices.
+&Índice:
+Especifica el índice a usar al abrir una nueva ventana de búsqueda.
+&Lista de Archivos:
+Especifica la lista de archivos a usar al abrir una nueva ventana de búsqueda.
+&Buscar...
+Busca por una lista de archivos.
+Servidor &ETP:
+Conecta a un servidor ETP al abrir una nueva ventana de búsqueda.
+Tipo de En&lace:
+Especifica el tipo de enlace.
+Personalizado
+Base de Datos Local
+Lista de Archivos
+Servidor ETP
+&Restaurar por Defecto
+Restaura todas las opciones de esta página a sus valores por defecto.
+Inicio
+Abre la búsqueda de Inicio.
+Coincidir el nombre de archivo &completo al utilizar comodines
+Si está deshabilitado, las coincidencias de comodines pueden ocurrir en cualquier parte del nombre de archivo. Use wholefilename: o nowholefilename: para anular.
+Fecha de ejecución
+Alterna la Columna Fecha de Ejecución
+Ejecutar como admi&nistrador
+Everything se se ejecuta como administrador al iniciarlo.\nAl habilitarlo podría mostrarse la ventana de control de cuentas de usuario al iniciar Everything.\nEl servicio de "Everything" no es necesario si se ejecuta como administrador.\nAdvertencia: Al habilitarlo, las aplicaciones ejecutadas desde "Everything" serán ejecutadas también como administrador.\nRequiere reiniciar.\nDesmarcado = ejecutar como usuario estándar.\nMarcado = ejecutar como administrador.\nIndeterminado = se ejecuta como usuario estándar. (corriendo actualmente como administrador porque "Everything" fue iniciado con privilegios elevados.)
+Cambiar &LTR/RTL
+Cambia la dirección del texto de la lista resultados entre izquierda a derecha o derecha aizquierda.
+Acceso denegado: Instale el servicio de Everything o ejecútelo como administrador para indexar este volumen.
+"Everything" requiere privilegios administrativos para indexar los volúmenes NTFS de sistema.\n\nInstale el servicio de Everything o ejecútelo como administrador para indexar los volúmenes NTFS.
+Escoja una opción:
+Ejecutar como &administrador
+Instalar el &servicio de "Everything"
+&No indexar los volúmenes NTFS de sistema
+&Detalles
+Muestra la información de cada elemento en la ventana.
+Iconos &Medianos
+Muestra los elementos utilizando una vista de miniaturas medianas.
+Iconos &Grandes
+Muestra los elementos utilizando una vista de miniaturas grandes.
+Iconos muy G&randes
+Muestra los elementos utilizando una vista de miniaturas extragrandes.
+Prioridad de carga de las &miniaturas:
+Establece la prioridad del hilo de carga de las miniaturas.
+Extendido Izquierda
+Extendido Derecha
+Enfocar Extendido Izquierda
+Enfocar Extendido Derecha
+Activo
+Activo (Resaltado)
+Activo Seleccionado
+Activo Seleccionado (Resaltado)
+Elimina&r
+Elimina el volumen NTFS de la lista.
+TB
+PB
+Precendencia de &Operador:
+Mayor precedencia OR: A B | C D = A (B | C) D\nMayor precedencia AND: A B | C D = (A B) | (C D)
+OR > AND
+AND > OR
+Ratón sobre la miniatura
+Ratón sobre la miniatura (Resaltado)
+Abrir con un clic:
+Abre un elemento con un clic o con un doble clic.
+Usar configuración del sistema
+Un solo clic
+Doble clic
+Subrayar títulos de iconos:
+Especifica cuando subrayar los títulos de los iconos.\nDebe estar habilitado abrir con un solo clic.
+Usar configuración del sistema
+Siempre
+Nunca
+Al detenerme encima
+Selección de fila completa
+La selección de los elementos se extiende a toda la fila.
+Indexando %s...
+¿Está seguro que desea eliminar este archivo permanentemente?\n\n%s
+Error %d: incapaz de eliminar permanentemente:\n%s\n\n¿Desea reintentarlo nuevamente?
+ReFS
+Elimina&r
+Elimina el volumen ReFS de la lista.
+Volúmenes ReFS &Locales:
+Seleccione aquí un volumen para modificar sus valores.
+Incluir s&olo:
+Lista de carpetas delimitada por punto y coma (;) a incluir en este volumen.\nVacío = Incluye todas las carpetas.\nEjemplo: C:\\Windows;C:\\Program Files
+Ajustes para el volumen ReFS seleccionado
+Ajustes para %s
+Autoincluir nuevos volúmenes ext&raíbles
+Everything incluirá automáticamente en la base de datos los nuevos volúmenes extraíbles.
+Autoincluir nuevos volúmenes &fijos
+Everything incluirá automáticamente en la base de datos los nuevos volúmenes fijos.
+Habilitar el Diario &USN
+Habilita o deshabilita el Diario de Número de Secuencia de Actualización (USN) en este volumen.\nEl Diario USN es administrado por el driver NTFS.\nEl Diario USN es necesario para monitorear los cambos en este volumen.
+Tamaño &máximo:
+Tamaño máximo que ReFS asigna para el Diario de Cambio en KB.\n1 KB = 1024 bytes.\nRecomendado: 32768 KB o superior.\nEl cambio de este valor puede no ser inmediato.\nEl Diario USN crecerá o disminuirá eventualmente al tamaño asignado.
+Asignación &delta:
+Tamaño de asignación de memoria que es añadido al final y eliminado del principio del Diario de Cambio en KB.\nRecomendado: 4096 KB - 8192 KB.
+&Incluir en la base de datos
+Incluye este volumen en la base de datos de Everything.\nSi no está marcado, Everything no incluirá automáticamente este volumen.
+&Monitorear cambios
+Monitorea los cambios en este volumen para mantener actualizado el índice de Everything.\nRequire un Diario USN.
+Acceso denegado: Instale el servicio de Everything o ejecútelo como administrador para indexar este volumen.
+Cargar el Diario USN en la base de datos de &Cambios Recientes
+Carga todos los archivos y carpetas desde el diario de cambios USN a la base de datos de cambios recientes.\nHabilitarlo puede disminuir el rendimiento de inicio de "Everything".\nEl indexado de cambios recientes de estar habilitado.\nRequire un Diario USN.
+Barra Lateral de Vista &Previa
+Muestra u oculta el panel de vista previa.
+Vista Previa
+Mostrar tama&ño total en la barra de estado
+Muestra el tamaño total de la selección en la barra de estado. Debe estar habilitado el indexado de tamaño. Habilitarlo reducirá el rendimiento de búsqueda de Everything.
+Enfocar Resultados de Mayor Conteo de Ejecución
+Enfocar Resultados de Última Ejecución
+Ordena por nombre.
+Ordena por ubicación.
+Ordena por tamaño.
+Ordena por extensión.
+Ordena por tipo.
+Ordena por Fecha de modificación.
+Ordena por Fecha de creación.
+Ordena por atributos.
+Ordena por nombre de lista de archivos.
+Ordena por Conteo de ejecución.
+Ordena por Fecha de cambios recientes.
+Ordena por Fecha de acceso.
+Ordena por Fecha de ejecución.
+Ordena en orden ascendente.
+Ordena en orden descendente.
+Notificaciones de &Proceso de actualización de directorios
+Reescanea la carpeta, subcarpetas y archivos tras recibir una notificación de actualización de directorio.\nLa notificación de actualización de directorio ocurrirá tras haberse hecho varios cambios.\nHabilitar esto puede reducir el rendimiento de indexado de carpetas.
+&Monitorear cambios
+Recarga la lista de archivos si ha sido modificada.
+Configuración para %s
+Configuraciones de la Lista de archivos seleccionada
+Organizar historial de Búsqueda
+Bu&scar:
+Filtar la lista por la búsqueda.
+Muestra una lista de todas las búsquedas anteriores.
+&Abrir
+Abre la selección actual.
+&Eliminar
+Elimina la selección actual.
+Elimin&ar Todo
+Elimina todos los resultados.
+&Importar...
+Importa búsquedas desde un archivo Valores Separados por Coma (CSV). Las búsquedas existentes serán actualizadas.
+E&xportar...
+Exporta todas las búsquedas a un archivo Valores Separados por Coma (CSV).
+Búsqueda
+Conteo de búsqueda
+Fecha de Última Búsqueda
+Importar un historial de Búsqueda
+Exporta el historial de Búsqueda
+Organizar el Historial de Búsqueda
+Abre el administrador de historial de búsqueda.
+Indexar tamaño de archivo
+Almacena y mantiene información de tamaño de archivos. Requiere %d bytes adicionales de memoria por cada archivo.
+Indexar tamaño de carpeta
+Almacena y mantiene información de tamaño de carpetas. Habilitarlo puede reducir el rendimiento de Everything. Requiere %d bytes adicionales de memoria por cada carpeta.
+Indexar fecha de creación
+Almacena en el índice información sobre la fecha de creación de archivos y carpetas. Requiere %d bytes adicionales de memoria por cada archivo y carpeta.
+Indexar fecha de modificación
+Almacena en el índice información sobre la fecha de modificación de archivos y carpetas. Requiere %d bytes adicionales de memoria por cada archivo y carpeta.
+Indexar fecha de acceso
+Almacena en el índice información sobre la fecha de acceso de archivos y carpetas. Requiere %d bytes adicionales de memoria por cada archivo y carpeta.
+Indexar &atributos
+Almacena en el índice información sobre los atributos de archivos y carpetas. Requiere %d bytes adicionales de memoria por cada archivo y carpeta.
+Ordenar ráp&ido Tamaño
+Permite ordenar al instante por tamaño. Requiere %d bytes adicionales de memoria por cada archivo y carpeta.
+Ordenar rápido Fecha de creación
+Permite ordenar al instante por fecha de creación. Requiere %d bytes adicionales de memoria por cada archivo y carpeta.
+Ordenar rápido Fecha de modificación
+Permite ordenar al instante por fecha de modificación. Requiere %d bytes adicionales de memoria por cada archivo y carpeta.
+Ordenar rápido Fecha de acceso
+Permite ordenar al instante por fecha de acceso. Requiere %d bytes adicionales de memoria por cada archivo y carpeta.
+Ordenar rápido Atributos
+Permite ordenar al instante por atributos. Requiere %d bytes adicionales de memoria por cada archivo y carpeta.
+Ordenar rápido Ubicación
+Permite ordenar al instante por ubicación. Requiere %d bytes adicionales de memoria por cada archivo y carpeta.\nEl rendimiento de búsqueda Everything es reducido al ordenar por ubicación.
+Ordenar rápido Extensión
+Permite ordenar al instante por extensión. Requiere %d bytes adicionales de memoria por cada archivo y carpeta.
+Renombrar
+&Formato viejo:
+Formato para coincidir con nombres de archivos antiguos.\nSe coincide con todo el nombre de archivo
+Nuevo for&mato:
+Formato para los nuevos nombres de archivos.\nSolamente los nombres de archivo que coincidan con el formato viejo son afectados por el nuevo formato.\nCambiar el nuevo formato generará nuevos nombres de archivo.
+Nombres de archivos viej&os:
+Lista de los nombres de archivos originales.
+&Nuevos nombres de archivos:
+Lista de los nuevos nombres de archivos generados por el nuevo formato.
+Error %d: incapaz de renombrar:\n%s\nto:\n%s\n\n¿Desea reintentarlo?
+<El nombre de archivo viejo no coincide con el formato viejo>
+<Nuevo nombre de archivo duplicado>
+Bú&squeda Avanzada...
+Realiza búsquedas más complejas, como buscar contenido en el archivo, tamaños, fechas y tipo.
+Búsqueda Avanzada
+Coincidir mayúsculas/minúsculas
+Coincide o ignora entre mayúsculas o minúsculas.
+Coincidir palabras completas
+Coincide palabras donde sea o solo coincide palabras completas.
+Coincidir diacríticas
+Coincide o ignora marcas diacríticas (acentos).
+a
+Nombres de archivos que contengan...
+tod&as estas palabras:
+Use espacios para separar las palabras.\nUse * para coincidir con cero o más caracteres\nUse ? para coincidir un solo carácter.
+esta frase &exacta:
+Los espacios son incluidos en la búsqueda.
+cualquiera de estas &palabras:
+Use espacios para separar las palabras.
+&ninguna de estas palabras:
+Use espacios para separar las palabras.
+Una palabra o frase en el arch&ivo:
+Busca en el contenido del archivo por una palabra o frase.\nEl contenido de archivo no es indexado.\nCombínelo con otros filtros para un mejor rendimiento.
+El contenido de archivo no es indexado.\nCombínelo con otros filtros para un mejor rendimiento.
+Contenido tipo:
+Autodetectar
+ANSI
+UTF-8
+Unicode
+Unicode big endian
+Autodetectar intentará leer el contenido de archivo con el IFilter asociado.\nSe utilizará UTF-8 si no hay asociado un IFilter.
+&Ubicado en:
+Limita los resultados a una carpeta específica.
+Bus&car...
+Buscar una carpeta...
+Ubicado en
+Incluir subcarpetas
+Incluye las subcarpetas en la ubicación de búsqueda.
+Fecha &de modificación:
+Las fechas de inicio y fin del rango de fecha de modificación.\nDeje ambas sin establecer para buscar todos los archivos.\nEstablezca solo la fecha de inicio para buscar archivos modificados en o después de esa fecha.\nEstablezca solo la fecha de fin para buscar archivos modificados en o antes de esa fecha.\nEstablezca ambas fechas para buscar solo en ese rango.
+La fecha de modificación no es indexada.\nCombínelo con otros filtros para un mejor rendimiento o habilite el indexado por fecha de modificación.
+Fecha de creación:
+Las fechas de inicio y fin del rango de fecha de creación.\nDeje ambas sin establecer para buscar todos los archivos.\nEstablezca solo la fecha de inicio para buscar archivos creados en o después de esa fecha.\nEstablezca solo la fecha de fin para buscar archivos creados en o antes de esa fecha.\nEstablezca ambas fechas para buscar solo en ese rango.
+La Fecha de creación no está indexada. Combine con otros filtros para un mejor rendimiento o habilite el indexado por fecha de creación.
+Fecha de último acceso:
+Las fechas de inicio y fin del rango de fecha de acceso.\nDeje ambas sin establecer para buscar todos los archivos.\nEstablezca solo la fecha de inicio para buscar archivos accedidos en o después de esa fecha.\nEstablezca solo la fecha de fin para buscar archivos accedidos en o antes de esa fecha.\nEstablezca ambas fechas para buscar solo en ese rango.
+La fecha de acceso no es indexada.\nCombínelo con otros filtros para un mejor rendimiento o habilite el indexado por fecha de acceso.
+Fecha de cambios recientes:
+Las fechas de inicio y fin del rango de fecha de cambio reciente.\nDeje ambas sin establecer para buscar todos los archivos.\nEstablezca solo la fecha de inicio para buscar archivos con cambios recientes en o después de esa fecha.\nEstablezca solo la fecha de fin para buscar archivos con cambios recientes en o antes de esa fecha.\nEstablezca ambas fechas para buscar solo en ese rango.
+&Filtro:
+Buscar con un filtro predeterminado.
+&Tipo:
+Busca por un tipo de archivo o limita la búsqueda solo a carpetas.
+(Todos los Archivos y Carpetas)
+Todos los Tipos de archivo
+Archivos sin extensión
+Carpetas
+Carpetas Vacías
+Raices
+E&xtensión:
+Busca por una lista delimitada por punto y coma (;) de extensiones sin el punto.
+&Tamaño:
+Los tamaños de inicio y fin.\nDeje ambos vacíos para buscar todos los archivos\nEstablezca solo el tamaño de inicio para buscar archivos con ese tamaño o mayores.\nEstablezca solo el tamaño de fin para buscar archivos con ese tamaño o menores.\nEstablezca ambos tamaños para buscar solo en ese rango.
+El tamaño no es indexado.\nCombínelo con otros filtros para un mejor rendimiento o habilite el indexado por tamaño.
+bytes
+KB
+MB
+GB
+Seleccione el formato de tamaño.\nKB = 1024 bytes.\nMB = 1024 KB.\nGB = 1024 MB.
+Atri&butos:
+Archivo
+Comprimido
+Directorio
+Encriptado
+Oculto
+Contentenido no Indexado
+Punto de Reanálisis
+Normal
+Sin conexión
+Archivo esporádico
+Solo lectura
+Sistema
+Temporal
+Dispositivo
+Marque los atributos deseados.\nDeje las casillas sin marcar para buscar por todos los archivos.
+Esta información no está indexada y tomará algún tiempo obtenerla.\nCombínelo con otros filtros para un mejor rendimiento o habilite el indexado de esta información.
+Coincidir con esta expresión &regular:
+Busca por una expresión regular.
+Longitud del no&mbre de archivo:
+La longitud en caracteres del nombre de archivo.
+Incluir ubicación
+Busca la longitud de la ruta completa.
+&Profundidad de carpetas:
+El número de carpetas desde la carpeta raíz.
+Conteo de ejec&ución:
+El número de veces que se ha abierto el archivo o carpeta en "Everything".
+Fecha de ejecución:
+Las fechas de inicio y fin del rango de fecha de ejecución.\nDeje ambas sin establecer para buscar todos los archivos.\nEstablezca solo la fecha de inicio para buscar archivos ejecutados en o después de esa fecha.\nEstablezca solo la fecha de fin para buscar archivos ejecutados en o antes de esa fecha.\nEstablezca ambas fechas para buscar solo en ese rango.
+Carpetas donde el nombre de sub&carpetas hijas o archivos contenga:
+Busca carpetas que solo contengan un archivo o carpeta con el nombre especificado.
+Carpetas con esta cantidad de subcarpetas y archivos:
+Busca carpetas con el número especificado de subcarpetas y archivos.
+Carpetas con esta cantidad de archivos:
+Busca carpetas con el número especificado de archivos.
+Carpetas con esta cantidad de subcarpetas:
+Busca carpetas con el número especificado de subcarpetas.
+Duplicado:
+Nombre
+Fecha de modificación
+Fecha de creación
+Fecha de último acceso
+Tamaño
+Atributos
+Busca archivos y carpetas duplicados.\nEsta opción buscará archivos y carpetas duplicados en el índice completo (no en los resultados actuales).\nPara obtener mejores resultados realize la búsqueda de duplicados por extensión o por tipo.
+La opción de Duplicados solo funcionará para información ya indexada y que posea habilitado el ordenamiento rápido.
+Nombre de archivo de Lista de archivos contenien&do:
+Busca archivos o carpetas que están indexados en una lista de archivos donde el nombre de archivo de lista de archivos coincida con esta búsqueda.
+Busc&ar una lista de archivos:
+Busca por una lista de nombres de archivos desde el archivo especificado.
+Buscar...
+Explora por una lista de archivos.
+Seleccionar Lista de Archivos
+Aumentar el Tamaño de las miniaturas
+Disminuir el Tamaño de las miniaturas
+Donar
+Ayude al soporte del futuro desarrollo de "Everything".
+https://www.voidtools.com/donate/
+Buscar con Everything...
+Copiar Nombre
+Copia el nombre al portapapeles.
+Abrir la Selección y no cerrar Everything
+Quitar automáticamente los &volúmenes sin conexión
+Quita automáticamente del índice los volúmenes incluidos al desconectarlos.
+Quitar automáticamente los &volúmenes sin conexión
+Quita automáticamente del índice los volúmenes incluidos al desconectarlos.
+Buscado Inactivo Seleccionado
+Buscado Inactivo Seleccionado (Resaltado)
+Recordar &vista:
+Recuerda la vista para este marcador. Habilite esto para cargar la vista actual al abrir el marcador. Deshabilítelo para usar la vista por defecto.
+Establece esta vista cuando se abra este marcador.
+Detalles
+Miniaturas (%d x %d)
+Miniaturas (%d x %d) (Medianas)
+Miniaturas (%d x %d) (Grandes)
+Miniaturas (%d x %d) (Extra Grandes)
+Recordar bú&squeda:
+Recuerda la búsqueda para este marcador. Habilite esto para especificar la búsqueda para este marcador. Deshabilítelo para dejar la búsqueda sin cambios al abrir este marcador.
+E&ditar...
+Modifica la carpeta de exclusión o el filtro seleccionado.
+Abrir el Más Ejecutado
+Incapaz de guardar las configuraciones.\n\n¿Desea guardar las configuraciones y datos en %APPDATA%\\Everything?
+Habilítelo para mantener el historial de búsqueda por el número de días especificado.\nDesabilitelo para mantener siempre el historial de búsqueda.
+Habilítelo para mantener el historial de ejecución por el número de días especificado.\nDesabilitelo para mantener siempre el historial de ejecución.
+Indexar cambios recientes
+Mantiene una lista de cambios de la base de datos de Everything.\nPermite el buscar y ordenar por Fecha de cambios recientes.\nHabilitarlo puede reducir el rendimiento de Everything.\nEl indexado de Cambios recientes es similar al indexado de Fecha de Modificación excepto que solo son indexados los archivos modificados recientemente.
+Opciones adicionales de búsqueda:
+Incluye opciones adicionales de búsqueda al final de la búsqueda avanzada.
+Ordenar los resultados históricos por:
+Al hacer clic en el botón desplegable de la edición de búsqueda, mostrará todos los resultados de búsqueda ordenados de esta forma.
+Fecha de búsqueda
+Conteo de búsqueda
+Búsqueda
+Remplazar
+Una lista de nombres de archivos.\nCada línea representa un archivo.\nEl número de líneas debe coincidir con el número inicial de archivos.
+&Remplazar...
+Busca y remplaza el texto.
+Copiar a la &Carpeta...
+Copia los archivos seleccionados en otra ubicación.
+Mo&ver a la Carpeta...
+Mueve los archivos seleccionados a otra ubicación.
+Copiar a:
+Mover a:
+Vista Previa
+Enfocar la Vista previa
+&Licencia
+Licencia - Everything
+\r\nEverything\r\n\r\n\tCopyright (c) 2005-2026 David Carpenter\r\n\t\r\n\tLos permisos concedidos en lo adelante, libres de costo, permiten a cualquier persona\r\n\tque obtenga una copia de este software y archivos de documentación asociados (el "Software"),\r\n\ta manejar el Software sin restricciones, incluyendo sin limitaciones los derechos de usar,\r\n\tcopiar, modificar, compartir, publicar, distribuir, sublicenciar, y/o vender copias del Software,\r\n\ty permitir a quienes les ha sido suministrado el Software a hacerlo,\r\n\tsujetos a las siguientes condiciones:\r\n\t\r\n\tLos anteriores derechos de autor y este permiso SERÁN INCLUIDOS\r\n\ten todas las copias o porciones substanciales del Software.\r\n\t\r\n\tEL SOFTWARE ESTÁ PROVISTO "TAL CUAL" SIN GARANTÍAS DE NINGÚN TIPO, EXPRESA \r\n\t O IMPLICADA, INCLUYENDO PERO NO LIMITADA A LAS GARANTÍAS DE COMERCIABILIDAD, \r\n\tIDONEIDAD PARA UN PROPÓSITO PARTICULAR Y NO INFRACCIÓN. EN NINGÚN CASO \r\n\tLOS AUTORES O AMPARADOS POR EL COPYRIGHT SERÁN RESPONSABLES POR NINGUNA RECLAMACIÓN, \r\n\tDAÑOS U OTRA RESPONSABILIDAD, YA SEA EN UNA ACCIÓN CONTRATO, AGRAVIO \r\n\tO DE OTRO TIPO, QUE SURJA DE O EN CONEXIÓN CON EL SOFTWARE O \r\n\tPOR EL USO U OTRAS TRANSACCIONES CON EL SOFTWARE.\r\n\r\nExpresiones Regulares Compatibles con Perl\r\n\r\n\tCopyright (c) 1997-2012 Universidad de Cambridge\r\n\t\r\n\tLa redistribución y uso en forma fuente y binaria, con o sin\r\n\tmodificaciones, son permitidas siempre que se cumplan las siguientes condiciones:\r\n\t\r\n\t* Las redistribuciones del código fuente deben conservar el aviso de copyright arriba mencionado,\r\n\t  esta lista de condiciones y el siguiente Aviso legal.\r\n\t\r\n\t* Las redistribuciones  en forma binaria deben reproducir el aviso de copyright\r\n\t  arriba mencionado, esta lista de condiciones y el siguiente Aviso legal en la\r\n\t  documentación y/u otros materiales provistos con la distribución.\r\n\t\r\n\t* Ni el nombre de la Universidad de Cambridge ni los nombres de sus\r\n\t  colaboradores pueden ser utilizados para endosar o promover productos derivados de este\r\n\t  software sin el previo permiso específico escrito.\r\n\t\r\n\tESTE SOFTWARE ESTÁ PROVISTO POR LOS POSEEDORES DEL COPYRIGHT Y CONTRIBUIDORES "TAL CUAL"\r\n\tY CUALQUIER GARANTÍA EXPRESA O IMPLICADA, INCLUYENDO, PERO NO LIMITADA A, GARANTÍAS\r\n\tDE COMERCIABILIDAD IMPLICADAS E IDONEIDAD PARA UN PROPÓSITO PARTICULAR\r\n\tSERÁ NEGADA. EN NINGÚN CASO EL DUEÑO DEL COPYRIGHT O CONTRIBUIDORES SERÁN \r\n\tRESPONSABLES POR NINGÚN DAÑO DIRECTO, INDIRECTO, INCIDENTAL, ESPECIAL, EJEMPLAR, O\r\n\tDAÑOS CONSECUENTES (INCLUYENDO, PERO NO LIMITADO A, OBTENCIÓN DE \r\n\tBIENES SUSTITUTOS O SERVICIOS; PERDIDA DE USO, DATOS, O BENEFICIOS; O INTERRUPCIÓN\r\n\t DE NEGOCIOS) CAUSADOS EN CUALQUIER FORMA Y EN CUALQUIER TEORÍA DE RESPONSABILIDAD, SEA EN\r\n\tUNA ACCIÓN CONTRATO, ESTRICTA RESPONSABILIDAD, O AGRAVIO (INCLUYENDO NEGLIGENCIA O LO CONTRARIO)\r\n\tQUE SURJA DE CUALQUIER FORMA POR EL USO DE ESTE SOFTWARE, INCLUSO SIENDO ADVERTIDO\r\n\tDE LA POSIBILIDAD DE TAL DAÑO.\r\n
+&Coincidir mayúsculas/minúsculas
+Coincide o ignora las mayúsculas y minúsculas en el viejo formato.\nEl viejo formato generado es siempre sensible a mayúsculas y minúsculas.
+&Regex
+Habilita las expresiones regulares.\nSe regenerará el viejo formato al alternar.
+Expresión regular para coincidir los viejos nombres de archivos.\nSerán remplazadas todas las coincidencias en el nombre de archivo.
+Los nombres de archivos que coincidan con la expresión en el viejo formato son remplazados con esta expresión.\nCambiando el nuevo formato generará nuevos nombres de archivos
+%s [Actualizando]
+&Vista
+Usa esta vista al abrir una nueva ventana de búsqueda.
+Avanz&ado
+Contiene comandos avanzados.
+Copiar a la &Carpeta Avanzado...
+Copia los archivos seleccionados en otra ubicación.
+Mo&ver a la Carpeta Avanzado...
+Mueve los archivos seleccionados a otra ubicación.
+Tamaño de Bú&fer:
+Tamaño del búfer para guardar los cambios hechos en esta carpeta, subcarpetas y archivos.\nSe pueden perder algunos cambios si Everything es incapaz de procesar este búfer lo suficientemente rápido.\nLas unidades de red son limitadas a 64 KB.\n1 KB = 1024 bytes.
+Rescanear en &búfer lleno
+Rescanea la carpeta completa, subcarpetas y archivos si el búfer de cambios está lleno.
+Buscar una carpeta
+Buscar una carpeta...
+(.*?) Coincidir y guardar cualquier número de caracteres (inactivo)
+(.*)  Coincidir y guardar cualquier número de caracteres (ávido)
+.    Cualquier carácter
+*    Cero o más veces
++    Una o más veces
+^    Inicio del nombre de archivo
+$    Final del nombre de archivo
+\\b   Límite de palabra
+[ ]  Cualquier carácter en el conjunto
+[^ ] Cualquier carácter no en el conjunto
+|    O
+\\    Caracter especial Escape
+( )  Guarda la coincidencia de sub expresión
+Ayuda...\tF1
+\\0   Texto coincidente en el formato viejo
+\\%d   Coincidencia guardada %d
+Ayuda...\tF1
+%%%d   Coincidir con cualquier número de caracteres y guardar el resultado en la variable %d
+%%   Coincide un solo % literal
+%%%d   reemplazar con la coincidencia guardada en la variable %d
+$pathpart(x)   Parte de la ubicación de x
+$strippath(x)   Quitar la parte de la ubicación de x
+$striproot(x)   Quitar la raíz de x
+$uppercase(x)   Convertir x a mayúsculas
+$lowercase(x)   Convertir x a minúsculas
+$titlecase(x)   Convertir x a título
+%%   Un solo % literal
+$$   Un solo $ literal
+$(   Un solo ( literal
+$)   Un solo ) literal
+\0
+\0
+\0
+\0
+Abrir Última Ejecución
+Disco desconectado
+%S %S
+&Formato viejo:
+Formato para coincidir viejos nombres de archivos.\n Se coincide con todo el nombre de archivo al utilizar una variable.
+For&mato nuevo:
+Formato para los nuevos nombres de archivo.\nSolo los nombres de archivo que coincidan con el formato viejo son movidos o copiados.\nCambiando el nuevo formato generará nuevos nombres de archivo.
+Viej&os nombres de archivo:
+Lista de ubicaciones completas y nombres de archivos.
+&Nuevas ubicaciones completas y nombres de archivos:
+Lista de las nuevas ubicaciones y nombres de archivos generados por el nuevo formato.
+%S %S
+Organizar Colu&mnas...
+Organizar Columnas
+&Añadir...
+Seleccione un nuevo tipo de columna para añadir a la lista.
+Elimin&ar
+Elimina de la lista el tipo de columna seleccionada.
+Mover &Arriba
+Mueve el tipo de columna seleccionada una posición arriba.
+&Mover Abajo
+Mueve el tipo de columna seleccionada una posición abajo.
+Añadir &Columnas...
+Bu&scar:
+Type in the partial property name to filter results.
+Nombre
+Tipo
+Nombre Canónico
+Seleccionar Propiedad
+Ordenar por {{NAME}}.
+Flujo de Integridad
+No Recabar Datos
+Coi&ncidir Prefijo
+Coincide solo con el inicio de las palabras.
+PREFIJO
+Coincidir Sufi&jo
+Coincide solo con el final de las palabras.
+SUFIJO
+I&gnorar Puntuación
+Conmuta la búsqueda para coincidir o ignorar puntuaciones y símbolos en los nombres de archivo.
+!PUNT
+Ign&orar Espacio en blanco
+Conmuta la búsqueda para coincidir o ignorar caracteres de espacio en los nombres de archivo.
+!ESPACIO
+Guardando la base de datos de Everything en disco.
+Rescaneando: {{PATH}}
+Cargando cambios recientes...
+Carhgando historial de ejecución...
+Pegar &Sin Puntuación
+Hist&orial
+Contiene comandos para navegar el historial de búsqueda.
+Aleato&rizar
+Aleatoriza la lista de resultados.
+Se Abre Con
+Ancho
+Alto
+Dimenciones
+Relación de Aspecto
+Profundidad de Bit
+Longitud
+Frecuencia de Muestreo de Audio
+Canales de Audio
+Bits Por Muestra de Audio
+Tasa de Bits de Audio
+Formato de Audio
+Firma de Archivo
+Título
+Artista
+Album
+Año
+Comentario
+Pista
+Genero
+Frecuencia de Fotogramas
+Formato de Vídeo
+Tasa de Bits de Vídeo
+Clasificación
+Etiquetas
+MD5
+SHA-1
+SHA-256
+CRC-32
+Tamaño en Disco
+Descripción
+Versión
+Nombre del Producto
+Versión del Producto
+Compañia
+Tipo
+Lóngitud del Nombre
+Lóngitud de Ruta Completa
+Asunto
+Autores
+Fecha de Captura
+Software
+Fecha de Adquisición
+Copyright
+ID de Imagen
+Resolución Horizontal
+Resolución Vertical
+Compresión
+Unidad de Resolucion
+Representación de Color
+Bits Comprimidos Por Píxel
+Fabricante de Cámara
+Modelo de Cámara
+F-Stop
+Tiempo de Exposición
+Velocidad ISO
+Compensación de Exposición
+Longitud Focal
+Apertura Máxima
+Apertura
+Modo de Medición
+Distancia al Sujeto
+Modo de Flash
+Energía del Flash
+Lóngitud Focal 35mm
+Fabricante de la Lente
+Modelo de la Lente
+Fabricante del Flash
+Modelo del Flash
+Número de Serie de la Cámara
+Contraste
+Brillo
+Fuente de Luz
+Programa de Exposición
+Saturación
+Nitidez
+Balance de Blanco
+Interpretación Fotométrica
+Zoom Digital
+Versión Exif
+Latitud
+Longitud
+Altitud
+Subtítulo
+Tasa de Bits Total
+Director
+Productor
+Escritor
+Editor
+Proveedor de Contenido
+Fecha de Codificación
+Codificado Por
+URL del Autor
+URL de Promoción
+Disponibilidad Sin Conexión
+Estado Sin Conexión
+Compartido Con
+Propietario
+Computadora
+Artista de Album
+Motivo de Clasificación Parental
+Compositor
+Conductor
+Descripción del Grupo
+Estado de Ánimo
+Parte del Conjunto
+Tono Inicial
+Pulsos Por Minutos
+Protegido
+Parte de una Compilación
+Clasificación Parental
+Periodo
+Gente
+Categoría
+Estado del Contenido
+Tipo de Contenido de Documento
+Cantidad de Páginas
+Cantidad de Palabras
+Cantidad de Carácteres
+Cantidad de Líneas
+Conteo De Líneas En Texto Plano
+Cantidad de Párrafos
+Plantilla
+Escala
+Enlaces Modificados
+Idioma
+Último Autor
+Número de Revisión
+Número de Versión
+Gestor
+Fecha de Creación del Contenido
+Fecha de Guardado
+Fecha de Impresión
+Tiempo Total de Edición
+Nombre de Archivo Original
+Fecha de Lanzamiento
+Cantidad de Diapositivas
+Conteo de Notas
+Cantidad de Diapositivas Ocultas
+Formato de Presentación
+Marcas Registradas
+Nombre para Mostrar
+Lóngitud del Nombre en Bytes UTF-8
+Lóngitud de Ruta Completa en Bytes UTF-8
+Conteo de Hijos
+Conteo de Carpetas Hijas
+Conteo de Archivos Hijos
+Cantidad de Hijos Desde el Disco
+Cantidad de Carpetas Hijas Desde el Disco
+Cantidad de Archivos Hijos Desde el Disco
+Profundidad de Carpeta
+Tamaño Total
+Tamaño Total En Disco
+Fecha de Modificación
+Conteo de Enlaces Duros
+Eliminación Pendiente
+Es Directorio
+Conteo de Flujo de Datos Altenativo
+Nombres de Flujo de Datos Altenativo
+Tamaño Total De Flujo De Datos Alternativos
+Tamaño Total En Disco De Flujo De Datos Alternativos
+Tamaño Comprimido
+Formato de Compresión
+Desplazamiento De La Unidad de Compresión
+Desplazamiento Del Bloque de Compresión
+Desplazamiento Del Clúster de Compresión
+Razón De Compresión
+Etiqueta De Reanálisis
+Protocolo Remoto
+Versión De Protocolo Remoto
+Banderas De Protocolo Remoto
+Bytes Lógicos Por Sector
+Bytes Físicos Por Sector Para Atomicidad
+Bytes Físicos Por Sector Para Rendimiento
+Bytes Físicos Efectivos Por Sector Para Atomicidad
+Banderas De Información De Almacenamiento de Archivo
+Desplazamiento En Bytes Para La Alineación de Sectores
+Desplazamiento En Bytes Para La Alineación de Partición
+Requisito De Alineación
+Número De Serie Del Volúmen
+ID de Archivo
+Número de Fotogramas
+Tamaño De Clúster
+Tamaño De Sector
+Espacio Libre Disponible en Disco
+Espacio Libre en Disco
+Tamaño Total de Disco
+\0
+Longitud Máxima De Componente
+Banderas Del Sistema De Archivos
+Sistema de Archivo
+Orientación
+Final del Archivo
+Nombre Corto
+Ruta Completa Corta
+Estado de Encriptación
+Nombres de Enlaces Duros
+Tipo de Índice
+Tipo de Unidad
+Tipo Binario
+Coincidencia de Expresión Regular 0
+Coincidencia de Expresión Regular 1
+Coincidencia de Expresión Regular 2
+Coincidencia de Expresión Regular 3
+Coincidencia de Expresión Regular 4
+Coincidencia de Expresión Regular 5
+Coincidencia de Expresión Regular 6
+Coincidencia de Expresión Regular 7
+Coincidencia de Expresión Regular 8
+Coincidencia de Expresión Regular 9
+Cantidad De Hermanos
+Cantidad De Carpetas Hermanas
+Cantidad de Archivos Hermanos
+Número de Índice
+Destino del Acceso Directo
+Desactualizado
+Incurrir En Penalización Por Búsqueda
+Nota del Fabricante
+Archivo de Sonido Relacionado
+Velocidad del Obturador
+Transcodificado Para Sincronización
+Directorio Sensible A Mayúsculas/Minúsculas
+Fecha de Indexado
+Frecuencia De Nombre
+Frecuencia De Tamaño
+Frecuencia De Extension
+Coincidencia de Expresiones Regulares 1-9
+URL
+Ruta Completa
+ID de Padre de Archivo
+SHA-512
+SHA-384
+CRC-64
+Primer Byte
+Primeros 2 Bytes
+Primeros 4 Bytes
+Primeros 8 Bytes
+Primeros 16 Bytes
+Primeros 32 Bytes
+Primeros 64 Bytes
+Primeros 128 Bytes
+Último Byte
+Últimos 2 Bytes
+Últimos 4 Bytes
+Últimos 8 Bytes
+Últimos 16 Bytes
+Últimos 32 Bytes
+Últimos 64 Bytes
+Últimos 128 Bytes
+Marca De Órden De Bytes
+Etiqueta del Volumen
+Ruta Completa De Lista De Archivos
+Mostrar Ruta Completa
+Nombre Analizado
+Ruta Completa Analizada
+Stem
+Atributos del Shell
+Es Carpeta
+UTF-8 Válido
+Longitud Del Nombre Base
+Longitud De Extensión
+Longitud De Ruta
+Hora De Fecha De Modificación
+Hora De Fecha De Creación
+Hora De Fecha De Acceso
+Fecha De Modificación
+Fecha De Creación
+Fecha De Acceso
+Nombre Del Padre
+Destino Del Punto De Reanálisis
+Cantidad De Descendientes
+Cantidad De Carpetas Descendientes
+Cantidad De Archivos Descendientes
+Icono
+Miniatura
+Contenido
+-
+E&stadísticas
+Muestra estadísticas de índice.
+Estadísticas
+Pegar con saltos de línea OR
+Elimina&r Columna
+&Encontrar...
+Encuentra texto en nombres de archivo.
+Encontrar Anterior
+&Aplicar
+Encontrar Siguie&nte
+Encuentra el próximo archivo o carpeta que coincida con los criterios de búsqueda.
+Valor de Columna de Búsqueda
+Utiliza los ajustes de mostrar por defecto.
+&Ir A...
+Va a un número de archivo o carpeta específico.
+Ordenado &Avanzado...
+Muestra un diálogo para ordenamiento avanzado donde puede seleccionar un tipo de ordenado primario, secundario y terciario.
+Propiedades
+Abre "Everything" desde es: URLs.\nIndeterminado = parcialmente instalado.
+Barra de Menu
+Muestra u oculta la barra de menú principal. Si se oculta la barra de menu, puede restaurarla nuevamente haciendo clic derecho en la barra de título o en la barra de estado.
+Copiar como &TSV
+Valores Separados por Tabulaciones TXT
+T&ema
+Contiene comandos para cambiar el tema de esta ventana.
+Por Defecto del &Usuario
+Utiliza el tema predeterminado del sistema.
+E&stándar
+Utiliza el tema estándar.
+&Oscuro
+Utiliza el tema oscuro.
+Índ&ices
+Contiene comandos para trabajar con índices.
+Buscar Filtro...
+Filtro Siguiente
+Filtro Anterior
+FAT
+Unidades de Red
+¿Está seguro de que desea eliminar  esta carpeta permanentemente?\n\n{{FILENAME}}
+Everything Properties
+Audio
+Contenido
+Documento
+Exif
+Archivo
+ID3
+Índice
+IPTC
+Imagen
+Programa
+Búsqueda
+Acceso Directo
+Vídeo
+Volumen
+Comentario Vorbis
+XMP
+Sistema de Propiedades de Windows
+Establecer &Tiempo de archivo...
+Establece la información de fecha de modificación, fecha de creación y/o la fecha de acceso para el/los archivo(s) seleccionado(s).
+Pegar espacio literal
+Índices de Red
+&Deshacer
+&Deshacer Mover
+&Deshacer Copiar
+&Deshacer Eliminar
+&Deshacer Renombrar
+Deshace la acción anterior de archivo.
+Deshace mover de {{OLD_FILENAME}} a {{NEW_PATH}}
+Deshace copiar de {{OLD_FILENAME}} a {{NEW_PATH}}
+Deshace eliminar de {{FILENAME}}
+Deshace renombrar de {{OLD_FILENAME}} a {{NEW_FILENAME}}
+&Rehacer
+&Rehacer Mover
+&Rehacer Copiar
+&Rehacer Eliminar
+&Rehacer Renombrar
+Rehace la acción anterior de archivo.
+Rehace mover de {{NEW_FILENAME}} a {{OLD_PATH}}
+Rehace copiar de {{NEW_FILENAME}} a {{OLD_PATH}}
+Rehace eliminar de {{FILENAME}}
+Rehace renombrar de {{NEW_FILENAME}} a {{OLD_FILENAME}}
+Hist&orial de Deshacer...
+Muestra todo el historial de deshacer y opcionalmente deshace múltiples acciones.
+Copyright © {{YEAR}} voidtools
+&Diario de Índices...
+Muestra todos los cambios en el índice.
+Habilitar &Omisión de Resultados
+Oculta archivos y carpetas omitidos de los resultados de búsqueda.
+Limpiar Omisio&nes de Resultados
+Aleatorizar
+Contenido
+Cerrar Panel
+Act&ualizar Índices
+Monitorea los cambios en los índices y actualiza los resultados.
+&Pausar las Actualizaciones
+Mantiene el monitoreo cambios en los índices y solo actualiza los resultados al quitar la pausa.
+&Detener la Actualización
+Detiene el monitoreo de cambios en los índices. Mientras esté detenido pueden perderse cambios en volúmenes FAT, unidades de red y carpetas.
+Actualizar Propie&dades Indexadas
+Lee propiedades desde el disco.
+Pausar Inde&xado de Propiedades
+Detiene la lectura de propiedades desde el disco.
+&Otro...
+Seleccione una propiedad para ordenar.
+&Mezclar Archivos y Carpetas
+Ordena juntos archivos y carpetas.
+Encontrar &Duplicados de {{NAME}}
+Complementos
+Color de Ace&nto:
+Defina un color de acento para resaltar este elemento.
+B
+Fecha de Cambio de Origen
+Contenido ANSI
+Contenido UTF-8
+Contenido UTF-16
+Contenido UTF-16BE
+Contenido Texto/Plano
+E&scalar:
+El tamaño de ventanas, controles y fuentes.\nRequire reiniciar.
+%
+(Utilizar mostrar por &defecto)
+Omitir
+Añade la selección actual a la lista de omisión.
+Omitir Extensión
+Añade la extensión del archivo actual seleccionado a la lista de omisión de resultados.
+Eliminar Omisión de Resultado
+Elimina la selección actual de la lista de omisión de resultados.
+Metadatos
+Archivo
+Índice
+Contenido
+Volumen
+Organizar O&misión de Resultados...
+Administra la lista de omisión de resultados.
+Búsqueda
+Sistema de Propiedades
+&Rescanear
+Contiene comandos para rescanear volúmenes FAT, unidades de red e índices de carpetas.
+Rescanear Todo
+Rescanea todos los volúmenes FAT, unidades de red e índices de carpetas.
+Vista Previa
+Inicia "Everything" automáticamente al iniciar su sesión en Windows.\nDesmarcado = deshabilitado.\nMarcado = habilitado.\nIndeterminado = parcialmente instalado.
+Elemento Activo
+Padre del Elemento Activo
+Seleccionar
+Selecciona el elemento: {{FILENAME}}
+Conmutar Selección
+Deseleccionar
+Copiar Valor de Columna
+Copiar la {{PROPERTY}} desde: {{FILENAME}}
+Abre: {{FILENAME}}
+Busca por el {{NAME}}.
+Explora: {{FILENAME}}
+Busca por el {{NAME}} desde: {{FILENAME}}
+Copia el nombre: {{FILENAME}}
+Copia la ruta: {{FILENAME}}
+Copia la ruta completa: {{FILENAME}}
+Omite: {{FILENAME}}
+Omite la extensión: {{EXTENSION}}
+Corta el elemento: {{FILENAME}}
+Copia el elemento: {{FILENAME}}
+Pega dentro de: {{FILENAME}}
+Elimina: {{FILENAME}}
+Renombra: {{FILENAME}}
+Muestra las propiedades para: {{FILENAME}}
+Unidad De Red
+Reno&mbrado Avanzado...
+Renamombra múltiples archivos.
+Listas de Archivos Recientes
+Abre una lista de archivos abierta recientemente.
+Mover la Barra de Fi&ltros a la Izquierda
+Mover la Barra de Filtros a la De&recha
+Importar y Exportar Configuracione&s...
+Respalda, restaura o resetea las configuraciones.
+Encontrar Historial de Búsqueda...
+Encuentra y restaura una búsqueda anterior.
+Encontrar Marcador...
+Marcador Siguiente
+Marcador Anterior
+Enfocar Columna Siguiente
+Enfocar Columna Anterior
+ID
+Fecha
+Acción
+Nombre
+Ubicación
+Nuevo Nombre
+Nueva Ubicación
+Tamaño
+Fecha de Modificación
+Fecha de Creación
+Fecha de Acceso
+Atributos
+Fecha de Modificación del Padre
+Nueva Fecha de Modificación del Padre
+Histo&rial de Ejecución...
+Organiza el historial de archivos y carpetas abiertos en Everything.
+Cambiar a las nuevas pestañas de búsquedas in&mediatamente
+Al abrir una búsqueda en una nueva pestaña, va a ella inmediatamente.
+Menú
+Barra de Herramientas
+Edición de Búsqueda
+Barra de Filtros
+Encabezado
+Lista de Resultados
+Barra de Estado
+Vista Previa
+&Depurar
+Contiene comandos para depurar Everything.
+Copiar Valor de Columna Activa
+Copia {{PROPERTY}} al portapapeles.
+Muestra u oculta la consola de depuración.
+Elemento Anterior
+Elemento Siguiente
+Enfocar Elemento Siguiente
+Enfocar Elemento Anterior
+Elemento Anterior Extendido
+Elemento Siguiente Extendido
+Enfocar Elemento Anterior Extendido
+Enfocar Elemento Siguiente Extendido
+Copiar Ruta con Comillas
+Copiar Ruta Completa Con Comillas
+De
+Para
+Fecha de Recibido
+Fecha de Enviado
+Container Filenames
+Container File Count
+Asocia las listas de archivo de "Everything" (archivos EFU) con "Everything".\nDesmarcado = no instalado.\nMarcado = instalado.\nIndeterminado = parcialmente instalado.
+Nulo
+Barra Lateral de &Carpetas
+Muestra u oculta la barra lateral de carpetas.
+Propiedad Personalizada 0
+Propiedad Personalizada 1
+Propiedad Personalizada 2
+Propiedad Personalizada 3
+Propiedad Personalizada 4
+Propiedad Personalizada 5
+Propiedad Personalizada 6
+Propiedad Personalizada 7
+Propiedad Personalizada 8
+Propiedad Personalizada 9
+Tamaño de Asignación
+SFV CRC-32
+Archivo Auxiliar MD5
+Archivo Auxiliar SHA-1
+Archivo Auxiliar SHA-256
+SFV Aprobado
+Archivo Auxiliar MD5 Aprobado
+Archivo Auxiliar SHA-1 Aprobado
+Archivo Auxiliar SHA-256 Aprobado
+Flujo De Datos Alternativos ANSI
+Flujo De Datos Alternativos UTF-8
+Flujo De Datos Alternativos UTF-16
+Flujo De Datos Alternativos UTF-16BE
+Flujo De Datos Alternativos Texto/Plano
+Flujo De Datos Alternativos Hexadecimal
+Tipo Percibido
+Tipo de Contenido
+Abierto Por
+Equipo De Destino
+Incapaz de crear el Diario USN en {{VOLUME}}\n\nError {{ERROR}}
+Incapaz de eliminar el Diario USN en {{VOLUME}}\n\nError {{ERROR}}
+Buscar en Everything
+Buscar Ruta en Everything
+Barra lateral de Carpetas
+Barra lateral de Filtros
+Barra lateral de Marcadores
+&Ventana
+Cuadro Siguiente
+Cuadro Anterior
+Copiar Ruta Completa Con Barras Diagonales
+Barra de Filt&ros
+Barra Lateral de Filtro&s
+Muestra u oculta la barra lateral de filtros.
+Archivo Auxiliar SHA-512
+Archivo Auxiliar SHA-512 Aprobado
+(Por Defecto)
+Padre
+Vista Previa
+Ruta Padre
+Primeros 256 Bytes
+Primeros 512 Bytes
+Últimos 256 Bytes
+Últimos 512 Bytes
+Panel
+En Línea
+Exp&andir
+Contr&aer
+Expande o contrae la carpeta seleccionada.
+Dezplazar Arriba
+Dezplazar Abajo
+Dezplazar a la Izquierda
+Dezplazar a la Derecha
+Dezplazar Página Arriba
+Dezplazar Página Abajo
+Dezplazar Página a la Izquierda
+Dezplazar Página a la Derecha
+Buscar con {{NAME}}...
+Aumentar Conteo de Ejecución
+Disminuir Conteo de Ejecución
+Limpiar Conteo de Ejecución
+Columna 0
+Columna 1
+Columna 2
+Columna 3
+Columna 4
+Columna 5
+Columna 6
+Columna 7
+Columna 8
+Columna 9
+Explorar en Everything
+Explora la carpeta seleccionada en la barra lateral de carpetas.
+Explorar Ruta en Everything
+Explora en Everything: {{FILENAME}}
+aplicación/zip
+audio/flac
+audio/midi
+audio/mpeg
+audio/ogg
+audio/wav
+audio/x-ape
+imagen/bmp
+imagen/gif
+imagen/jpeg
+imagen/png
+imagen/tiff
+imagen/vnd.adobe.photoshop
+imagen/webp
+imagen/x-icon
+imagen/x-pcx
+imagen/x-tga
+texto/plano
+vídeo/avi
+vídeo/x-flv
+vídeo/mp4
+vídeo/x-matroska
+aplicación/x-msdownload
+aplicación/pdf
+Omitir Temporalmente
+Omite temporalmente los resultados seleccionados hasta que sea cerrada la ventana de búsqueda.
+Omite temporalmente: {{FILENAME}}
+Busca en Everything por: {{FILENAME}}
+Abrir Con Verbo de Apertura
+Omitir Extensión Temporalmente
+Omite temporalmente la extensión del elemento seleccionado hasta que sea cerrada la ventana de búsqueda.
+Carpetas Padre
+Contiene comandos para trabajar con carpetas padre.
+Encontrar Nombres Duplicados
+Encontrar Tamaños Duplicados
+Cerrar Panel
+ID de Zona
+Referrer URL
+Host URL
+Codificación de Carácteres
+&Importar...
+Importa nombres de archivo desde un archivo.
+&Exportar...
+Exporta la lista de archivos actual a un archivo.
+&Abrir\tEnter
+Abre el elemento seleccionado.
+Abrir Ubicación\tCtrl+Enter
+Abre la carpeta que contiene el elemento seleccionado.
+Cor&tar\tCtrl+X
+Corta los nombres de archivo seleccionados al portapapeles.
+&Copiar\tCtrl+C
+Copia los nombres de archivo seleccionados al portapapeles.
+&Pegar\tCtrl+V
+Pega los nombres de archivo desde el portapapeles a la lista de archivos.
+Reno&mbrar Entrada\tF2
+Modifica la ruta de la entrada seleccionada.
+Herramien&tas
+Contiene comandos de herramientas.
+Act&ualizar
+Rescanea carpetas raíces en la lista de archivos.
+Calcular Tamaño de &Carpeta
+Calcula el tamaño de cada carpeta desde los archivos en la lista de archivos.
+Eliminar &Duplicados
+Elimina nombres de archivo duplicados de la lista de archivos.
+Encabezado
+Nombre Raíz
+Espacio de Disco Utilizado
+Ruta Del Volumen
+aplicación/x-ole-storage
+Limpiar
+Borrar Palabra Siguiente
+Establecer Ranura de Lista de Archivo 0
+Establecer Ranura de Lista de Archivo 1
+Establecer Ranura de Lista de Archivo 2
+Establecer Ranura de Lista de Archivo 3
+Establecer Ranura de Lista de Archivo 4
+Establecer Ranura de Lista de Archivo 5
+Establecer Ranura de Lista de Archivo 6
+Establecer Ranura de Lista de Archivo 7
+Establecer Ranura de Lista de Archivo 8
+Establecer Ranura de Lista de Archivo 9
+Epecifíque el nombre de fuente a utilizar por el elemento seleccionado.
+Epecifíque el tamaño de fuente a utilizar por el elemento seleccionado.
+Actualiza la búsqueda, toda la información extendida, iconos y miniaturas.
+Establece la búsqueda a este valor cuando esté abierto este marcador.\nUtilice $param: para referenciar el parámetro pasado al macro.\nUtilice Shift + Enter para añadir una nueva línea.
+Sintaxis de Expresión Regular
+Sintaxis de Búsqueda
+\r\nOperadores:\r\n\r\n\tspace\tAND\r\n\t|\tOR\r\n\t!\tNOT\r\n\t< >\tAgrupación\r\n\t" "\tEscapar caracteres de operador.\r\n\r\nCoincidencia de Comodines:\r\n\r\n\t*\tCoincide cualquier carácter (excepto \\) cero o más veces veces.\r\n\t**\tCoincide cualquier carácter cero o más veces veces.\r\n\t?\tCoincide con cualquier carácter (excepto \\).\r\n\tSe coincide todo el nombre de archivo completo al utilizar un comodín.\r\n\r\nEntidades de Carácter:\r\n\r\n\t&sp:\tEspacio literal ( )\r\n\t&vert:\tLínea vertical literal (|)\r\n\t&excl:\tMarca de exclamación literal (!)\r\n\t&lt:\tMenor que literal (<)\r\n\t&gt:\tMayor que literal (>)\r\n\t&quot:\tDoble comillas literal (")\r\n\t&#<n>:\tCarácter literal <n> unicode en decimal.\r\n\t&#x<n>:\tCarácter literal <n> unicode en hexadecimal.\r\n\r\nMacros:\r\n\r\n\taudio:\tBusca archivos de audio.\r\n\tzip:\tBusca archivos comprimidos.\r\n\tdoc:\tBusca documentos.\r\n\texe:\tBusca archivos ejecutables.\r\n\timage:\tusca archivos de imagen.\r\n\tvideo:\tBusca archivos de video.\r\n\r\nModificadores:\r\n\r\n\tbinary:\tCoincide como un flujo de bytes, \\\\ = \\ \\xff = hex byte.\r\n\tcase:\tCoincide mayúsculas y minúsculas.\r\n\tdiacritics:\tCoincide marcas diacríticas.\r\n\tendwith:\tCoincide el final del nombre de archivo o propiedad.\r\n\tfile:\tCoincide solo archivos.\r\n\tfolder:\tCoincide solo carpetas.\r\n\thex:\tConvierte pares de caracteres hexadecimales a bytes.\r\n\thighlight:\tResalta el término de búsqueda.\r\n\tignorepunc:\tIgnora la punctuacion en el nombre de archivo o propiedad.\r\n\tignorews:\tIgnora la espacios en blanco en el nombre de archivo o propiedad.\r\n\tlen:\tCoincide la longitud del nombre de archivo o propiedad en caracteres UTF-16.\r\n\tfromdisk:\tBusca por propiedades y contenido desde el disco.\r\n\ttonumber:\tConvierte texto a un número para comparaciones.\r\n\tpath:\tCoincide la ubicación completa.\r\n\tprefix:\tCoincide el inicio de una palabra.\r\n\tregex:\tHabilita las expresiones regulares.\r\n\tstartwith:\tCoincide el inicio de un nombre de archivo o propiedad.\r\n\tsuffix:\tCoincide el final de una palabra.\r\n\ttostring:\tConvierte la propiedad en una cadena de visualización para comparación.\r\n\twhole:\tCoincide todo el nombre de archivo o propiedad.\r\n\tww:\tCoincide solo palabras completas.\r\n\twildcards:\tHabilita los comodines de contenido.\r\n\tDeshabilita un modificador con el prefijo no .\r\n\tLos modificadores pueden combinarse y utilizarse con las funciones de búsqueda.\r\n\tPrefije un modificador con ? para habilitarlo globalmente.\r\n\r\nComodines: Sintaxis de modificador de búsqueda:\r\n\r\n\t*\tCoincide cualquier carácter cero o más veces.\r\n\t?\tCoincide con cualquier carácter.\r\n\t#\tCoincide con cualquier dígito (0-9).\r\n\t[ ]\tCoincide cualquiera de los caracteres especificados en el set.\r\n\t[! ]\tCoincide cualquiera de los caracteres no especificados en el set.\r\n\t\\\tEscapa el carácter siguiente.\r\n\r\nFunciones:\r\n\r\n\talbum:\tBusca archivos multimedia en los que la propiedad álbum contenga el texto especificado.\r\n\tartist:\tBusca archivos multimedia en los que la propiedad artista contenga el texto especificado.\r\n\tattrib:\tBusca archivos y carpetas en los que los atributos incluyan todas las banderas especificadas.\r\n\tbitdepth:\tBusca archivos multimedia en los que la propiedad profundidad de bit coincida el número especificado.\r\n\tchild:\tBusca carpetas en las que el nombre de archivo de un hijo contenga el texto especificado.\r\n\tchild-count:\tBusca carpetas en las que el número de subcarpetas y archivos coincida con la cantidad especificada.\r\n\tchild-file-count:\tBusca carpetas en las que el número de archivos coincida con la cantidad especificada.\r\n\tchild-folder-count:\tBusca carpetas en las que el número de subcarpetas coincida con la cantidad especificada.\r\n\tcomment:\tBusca archivos multimedia en los que la propiedad comentarios contenga el texto especificado.\r\n\tcontent:\tBusca archivos en los que el contenido contenga el texto especificado.\r\n\tcount:\tLimita el número de resultados a la cantidad especificada.\r\n\tdc:\tBusca archivos y carpetas en los que la fecha de creación coincida con la fecha especificada.\r\n\tdepth:\tBusca archivos y carpetas en los que el número de padres coincida con la cantidad especificada.\r\n\tdm:\tBusca archivos y carpetas en los que la fecha de modificación coincida con la fecha especificada.\r\n\tdupe:\tBusca archivos y carpetas en los que los valores del tipo de propiedad especificados estén duplicados.\r\n\tempty:\tBusca carpetas en las que el número de subcarpetas y archivos sea cero.\r\n\text:\tBusca archivos en los que la extensión esté en la lista delimitada por punto y coma especificada.\r\n\tfilelist:\tBusca archivos y carpetas en los que el nombre de archivo esté en la lista delimitada por punto y coma especificada.\r\n\tfilelist-filename:\tBusca archivos y carpetas en los que el nombre de archivo propietario de la lista de archivos contenga el texto especificado.\r\n\tfrn:\tBusca archivos y carpetas en los que el Número de Referencia de Archivo coincida con el número especificado.\r\n\tgenre:\tBusca archivos multimedia en los que la propiedad género contenga el texto especificado.\r\n\theight:\tBusca archivos multimedia en los que la propiedad altura coincida con el número de píxeles especificados.\r\n\tindex-type:\tBusca archivos y carpetas en los que la propiedad tipo de índice contenga el texto especificado.\r\n\tlength:\tBusca archivos multimedia en los que la propiedad longitud coincida con la duración especificada.\r\n\tname:\tBusca archivos y carpetas en los que la parte del nombre contenga el texto especificado.\r\n\torientation:\tBusca archivos multimedia en los que la propiedad relación de aspecto sea paisaje o retrato.\r\n\tparent:\tBusca archivos y carpetas en los que el padre coincida con la ruta especificada.\r\n\tpath-part:\tBusca archivos y carpetas en los que la parte de ruta contenga el texto especificado.\r\n\troot:\tBusca archivos y carpetas sin carpeta padre.\r\n\truncount:\tBusca archivos y carpetas en los que la propiedad conteo de ejecución coincida con el número especificado.\r\n\tsi:\tBusca el índice de sistema con la sintaxis de consulta avanzada especificada.\r\n\tsize:\tBusca archivos y carpetas en los que el tamaño coincida con el número de bytes especificado.\r\n\tstar-rating:\tBusca archivos multimedia en los que la propiedad calificación coincida el valor especificado (1-5).\r\n\tstem:\tBusca archivos y carpetas en los que el nombre sin extensión contenga el texto especificado.\r\n\ttag:\tBusca archivos multimedia en los que la propiedad etiqueta contenga el texto especificado.\r\n\ttitle:\tBusca archivos multimedia en los que la propiedad título contenga el texto especificado.\r\n\ttrack:\tBusca archivos multimedia en los que la propiedad pista coincida con el número especificado.\r\n\ttype:\tBusca archivos y carpetas en los que el tipo coincida el texto especificado.\r\n\twidth:\tBusca archivos multimedia en los que propiedad ancho coincida con el número de píxeles especificados.\r\n\r\nSintaxis de Función:\r\n\r\n\tfunction:valor\tIgual al valor dentro de la granularidad especificada.\r\n\tfunction:<=valor\tMenor que o igual al valor.\r\n\tfunction:<valor\tMenor que el valor.\r\n\tfunction:=valor\tExactamente igual al valor.\r\n\tfunction:==valor\tExactamente igual al valor.\r\n\tfunction:>valor\tMayor que el valor.\r\n\tfunction:>=valor\tMayor que o igual al valor.\r\n\tfunction:!=valor\tNo igual al valor.\r\n\tfunction:!valor\tNot igual al valor con la granularidad especificada.\r\n\tfunction:inicio..fin\tEstá en el rango de valores de inicio a fin (inclusivo).\r\n\tfunction:inicio-fin\tEstá en el rango de valores de inicio a fin (inclusivo).\r\n\tfunction:<val1 val2>\tCoincide val1 Y (AND) val2\r\n\tfunction:<val1 | val2>\tCoincide val1 O (OR) val2\r\n\tfunction:val1;val2\tCoincide val1 O (OR) val2\r\n\r\nSintaxis de Tamaño:\r\n\r\n\tsize[kb|mb|gb]\r\n\r\nConstantes de Tamaño:\r\n\r\n\tempty\t0 bytes\r\n\ttiny\t0 KB < tamaño <= 10 KB\r\n\tsmall\t10 KB < tamaño <= 100 KB\r\n\tmedium\t100 KB < tamaño <= 1 MB\r\n\tlarge\t1 MB < tamaño <= 16 MB\r\n\thuge\t16 MB < tamaño <= 128 MB\r\n\tgigantic\ttamaño > 128 MB\r\n\tunknown\r\n\r\nSintaxis de Duración:\r\n\r\n\t[[[DD:]HH:]MM:]SS[.sss]\r\n\t[<n><d|day|days>][<n><h|hour|hours>][<n><m|min|mins|minute|minutes>][<n><s|sec|secs|second|seconds>]\r\n\tP[n]Y[n]M[n]DT[n]H[n]M[n]S\r\n\tP[n]W\r\n\tPYYYYMMDDThhmmss\r\n\tP[YYYY]-[MM]-[DD]T[hh]:[mm]:[ss]\r\n\r\nConstantes de Duración :\r\n\r\n\tvery-short\tMenos de 1 minuto.\r\n\tshort\t1 - 5 minutos.\r\n\tmedium\t5 - 30 minutos.\r\n\tlong\t30 - 60 minutos.\r\n\tvery-long\tMás de 60 minutos.\r\n\tunknown\r\n\r\nSintaxis de Fecha:\r\n\r\n\tyear\r\n\tmonth/year or year/month dependiendo de la configuración local\r\n\tday/month/year, month/day/year or year/month/day dependiendo de la configuración local\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMMDD[Thh[mm[ss[.sss]]]]]\r\n\tYYMMDD\r\n\tFILETIME (>99999999)\r\n\r\nConstantes de Fecha:\r\n\r\n\ttoday\r\n\tyesterday\r\n\t<last|current|this|coming|next><year|month|week>\r\n\t<last|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tpast[x]<year[s]|month[s]|week[s]|day[s]|hour[s]|minute[s]|min[s]|second[s]|sec[s]>\r\n\t<prev|previous>[x]<year[s]|month[s]|week[s]>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tmtd|ytd\r\n\tunknown\r\n\r\nConstantes de Atributos:\r\n\r\n\tA\tArchivo\r\n\tC\tComprimido\r\n\tD\tDirectorio\r\n\tE\tEncriptado\r\n\tH\tOculto\r\n\tI\tContenido no indexado\r\n\tL\tPunto de Reanálisis\r\n\tM\tRecuperación en Acceso a Datos\r\n\tN\tNormal\r\n\tO\tSin conexión\r\n\tP\tFijado\r\n\tR\tSolo lectura\r\n\tS\tSistema\r\n\tT\tTemporal\r\n\tU\tDesfijado\r\n\tV\tFlujo de integridad\r\n\tX\tNo recabar datos\r\n\r\nPartes del nombre de archivo:\r\n\r\n\tRuta Completa\tC:\\folder\\file.txt\r\n\tNombre\tfile.txt\r\n\tRuta\tC:\\folder\r\n\tNombre base\tfile\r\n\tExtensión\ttxt\r\n\r\nEjemplos:\r\n\r\n\tc:\tBusca archivos y carpetas en la unidad C: .\r\n\td:|e:\tBusca archivos y carpetas en la unidad D: ó E: .\r\n\t!f:\tBusca archivos y carpetas que NO están en la unidad F: .\r\n\t\\downloads\tBusca archivos y carpetas en la carpeta Descargas.\r\n\t!\\appdata\tBusca archivos y carpetas que NO están en la carpeta appdata.\r\n\tc:\\windows\\\tBusca archivos y carpetas en C:\\Windows.\r\n\t"c:\\Program Files\\"\tBusca archivos y carpetas en C:\\Program Files.\r\n\tsize:>50mb\tBusca archivos y carpetas cuyo tamaño es mayor que 50 MB.\r\n\tsize:10mb..50mb\tBusca archivos y carpetas cuyo tamaño está entre 10 MB y 50 MB.\r\n\tsize:<1mb\tBusca archivos y carpetas cuyo tamaño es menor que 1 MB.\r\n\tdm:today\tBusca archivos y carpetas cuya fecha de modificación es hoy.\r\n\tdm:>2022\tBusca archivos y carpetas cuya fecha de modificación es después de 2022.\r\n\tdm:2021-07..2022-06\tBusca archivos y carpetas cuya fecha de modificación está entre Julio de 2021 y Junio de 2022.\r\n\tdm:<2020\tBusca archivos y carpetas cuya fecha de modificación es antes de 2020.\r\n\t*.mp3\tBusca por archivos mp3.\r\n\text:jpg;png\tBusca archivos en los que la extensión coincida con jpg o png.\r\n\tattrib:h\tBusca archivos y carpetas cuyo atributo contenga la bandera de oculto.\r\n\tlength:>1hour\tBusca archivos multimedia en los que la longitud es mayor que 1 hora.\r\n\tlength:10mins..30mins\tBusca archivos multimedia en los que la longitud está entre 10 y 30 minutos.\r\n\tlength:<1min\tBusca archivos multimedia en los que la longitud es menor que 1 minuto.\r\n\tcontent:abc\tBusca archivos en los que el contenido contenga abc.\r\n\tcontent:<abc 123>\tBusca archivos en los que el contenido contenga abc AND 123.\r\n\tregex:content:^foo\tBusca archivos en los que el contenido comience con foo.\r\n
+Opciones de Línea de Comandos
+\r\nSintáxis:\r\n\tEverything.exe [nombre-de-archivo] [-opciones]\r\n\r\nfilename:\r\n\tBusca por el archivo o carpeta especificado.\r\n\r\n\r\n\r\nBúsqueda:\r\n\r\n\t-basename <ruta>\r\n\t\tBusca por el nombre base (incluida la extensión) en la ruta especificada.\r\n\r\n\t-bookmark <nombre>\r\n\t\tAbre un marcador.\r\n\r\n\t-case\r\n\t-no-case\r\n\t\tHabilita o deshabilita coincidir mayúsculas/minúsculas.\r\n\r\n\t-diacritics\r\n\t-no-diacritics\r\n\t\tHabilita o deshabilita coincidir diacríticas.\r\n\r\n\t-explore <lista-de-rutas>\r\n\t\tEstablece la selección de la barra lateral de carpetas a la lista de rutas delimitada por punto y coma (;) seleccionada.\r\n\r\n\t-explore-expand\r\n\t\tCombínelo con: -explore o -explore-path\r\n\t\tExpande el elemento explorado en la barra lateral de carpetas.\r\n\r\n\t-explore-sub-folders\r\n\t-no-explore-sub-folders\r\n\t\tCombínelo con: -explore o -explore-path\r\n\t\tHabilita o deshabilita la búsqueda de subcarpetas en la barra lateral de carpetas.\r\n\r\n\t-extension <nombre-de-archivo>\r\n\t\tBusca archivos con la misma extensión desde el nombre de archivo especificado.\r\n\r\n\t-filename <nombre-de-archivo>\r\n\t\tBusca un archivo o carpeta.\r\n\r\n\t-filter <nombre>\r\n\t\tSelecciona un filtro.\r\n\r\n\t-home\r\n\t\tAbre la búsqueda de inicio.\r\n\r\n\t-ignore-punctuation\r\n\t-no-ignore-punctuation\r\n\t\tCoincide o ignora la puntuación en los nombres de archivo.\r\n\r\n\t-ignore-white-space\r\n\t-no-ignore-white-space\r\n\t\tCoincide o ignora espacios en blanco en los nombres de archivo.\r\n\r\n\t-local\r\n\t\tCarga la base de datos local.\r\n\r\n\t-match-path\r\n\t-no-match-path\r\n\t\tCoincide la ruta completa o solo el nombre.\r\n\r\n\t-omit-results\r\n\t-no-omit-results\r\n\t\tHabilita o deshabilita la omisión de resultados.\r\n\r\n\t-path <ruta>\r\n\t-p <ruta>\r\n\t\tBusca por una ruta.\r\n\r\n\t-path-part <nombre-de-archivo>\r\n\t\tBusca por la parte de la ruta desde el nombre de archivo especificado.\r\n\r\n\t-parent <ruta>\r\n\t\tBusca archivos y carpetas directamente en la carpeta especificada.\r\n\r\n\t-prefix\r\n\t-no-prefix\r\n\t\tCoincide el inicio de las palabras.\r\n\r\n\t-regex\r\n\t-no-regex\r\n\t\tHabilita las Expresiones Regulares.\r\n\r\n\t-search <texto>\r\n\t-s <texto>\r\n\t\tEstablece la búsqueda.\r\n\r\n\t-search* ...\r\n\t-s* ...\r\n\t\tEstablece el resto de la línea de comando como búsqueda.\r\n\t\tEl resto de la línea de comando es tratado como literal.\r\n\r\n\t-search-file-list <nombre-de-archivo>\r\n\t\tBusca en el archivo de texto especificado por una lista de nombres de archivo.\r\n\r\n\t-stem <nombre-de-archivo>\r\n\t\tBusca por el nombre base desde el nombre de archivo especificado.\r\n\r\n\t-suffix\r\n\t-no-suffix\r\n\t\tCoincide el final de las palabras.\r\n\r\n\t-temp-omit-results\r\n\t-no-temp-omit-results\r\n\t\tHabilita o deshabilita la omisión temporal de resultados.\r\n\r\n\t-whole-words\r\n\t-ww\r\n\t-no-whole-words\r\n\t-no-ww\r\n\t\tHabilita o deshabilita coincidir palabras completas.\r\n\r\n\t-url <[es:]búsqueda>\r\n\t\tEstablece la búsqueda desde es: URL.\r\n\r\n\r\n\r\nResultados:\r\n\r\n\t-columns <lista-de-propiedades>\r\n\t-add-columns <lista-de-propiedades>\r\n\t-remove-columns <lista-de-propiedades>\r\n\t\tEstablece, añade o elimina la lista delimitada por punto y coma (;) de columnas especificada.\r\n\r\n\t-details\r\n\t\tMuestra los resultados en vista de detalles.\r\n\r\n\t-select <nombre-de-archivo>\r\n\t\tEnfoca y selecciona el resultado especificado.\r\n\r\n\t-select-bottom-result\r\n\t-select-last-run-result\r\n\t-select-most-run-result\r\n\t-select-top-result\r\n\t\tEnfoca y selecciona el resultado especificado.\r\n\r\n\t-sort <nombre>\r\n\t\tEstablece el orden al nombre de propiedad especificado.\r\n\r\n\t-sort-ascending\r\n\t-sort-descending\r\n\t\tOrdena en modo ascendente o descendente.\r\n\r\n\t-secondary-sort <nombre>\r\n\t\tEstablece el ordenamiento secundario al nombre de propiedad especificado.\r\n\r\n\t-secondary-sort-ascending\r\n\t-secondary-sort-descending\r\n\t\tEstablece el orden de ordenamiento secundario.\r\n\r\n\t-tertiary-sort <nombre>\r\n\t\tEstablece el ordenamiento terciario al nombre de propiedad especificado.\r\n\r\n\t-tertiary-sort-ascending\r\n\t-tertiary-sort-descending\r\n\t\tEstablece el orden de ordenamiento terciario.\r\n\r\n\t-thumbnails\r\n\t\tMuestra los resultados en vista de miniaturas.\r\n\r\n\t-thumbnail-size <tamaño>\r\n\t\tEspecifíca el tamaño de las miniaturas en píxeles.\r\n\r\n\r\n\r\nVentana:\r\n\r\n\t-bookmarks-sidebar\r\n\t-folders-sidebar\r\n\t-preview\r\n\t-filters-sidebar\r\n\t-no-bookmarks-sidebar\r\n\t-no-folders-sidebar\r\n\t-no-preview\r\n\t-no-filters-sidebar\r\n\t\tMuestra u oculta la barra lateral especificada.\r\n\r\n\t-close\r\n\t\tCierra la ventana de búsqueda actual.\r\n\r\n\t-close-all\r\n\t\tCierra todas las ventanas de búsqueda.\r\n\r\n\t-filters-bar\r\n\t-no-filters-bar\r\n\t\tMuestra u oculta la barra de filtros.\r\n\r\n\t-filter-bar-right-align\r\n\t-no-filter-bar-right-align\r\n\t\tMuestra la barra de filtros a la izquierda o a la derecha del cuadro de edición de búsqueda.\r\n\r\n\t-filters-sidebar\r\n\t-no-filters-sidebar\r\n\t\tMuestra u oculta la barra lateral de filtros.\r\n\r\n\t-focus-folders-sidebar\r\n\t-focus-result-list\r\n\t-focus-search-edit\r\n\t\tEnfoca el control especificado.\r\n\r\n\t-fullscreen\r\n\t-no-fullscreen\r\n\t\tMuestra la ventana de búsqueda a pantalla completa o como ventana normal.\r\n\r\n\t-invert-layout\r\n\t-no-invert-layout\r\n\t\tInvierte el orden de lectura.\r\n\r\n\t-maximize\r\n\t-no-maximize\r\n\t\tMaximiza o restaura la ventana de búsqueda.\r\n\r\n\t-menu\r\n\t-fullscreen-menu\r\n\t-no-menu\r\n\t-no-fullscreen-menu\r\n\t\tMuestra u oculta el menú.\r\n\r\n\t-minimize\r\n\t-unminimize\r\n\t\tMinimiza o restaura la ventana de búsqueda.\r\n\r\n\t-minimize-all\r\n\t-unminimize-all\r\n\t\tMinimiza o restaura todas las ventanas de búsqueda.\r\n\r\n\t-new-window\r\n\t-no-new-window\r\n\t\tCrea una nueva ventana de búsqueda o reutiliza una existente.\r\n\r\n\t-new-tab\r\n\t-no-new-tab\r\n\t\tCrea una nueva pestaña de búsqueda o reutiliza una ventana existente.\r\n\r\n\t-ontop\r\n\t-no-ontop\r\n\t\tHabilita o deshabilita siempre visible.\r\n\r\n\t-standard-theme\r\n\t-dark-theme\r\n\t\tEstablece el tema estándar u oscuro.\r\n\r\n\t-status-bar\r\n\t-no-status-bar\r\n\t\tMuestra u oculta la barra de estado.\r\n\r\n\t-toggle-window\r\n\t\tOculta la ventana de búsqueda activa en primer plano o la muestra.\r\n\r\n\t-x <x>\r\n\t-y <y>\r\n\t-width <ancho>\r\n\t-height <alto>\r\n\t\tEstablece la posición y tamaño de la ventana en cordenadas de pantalla.\r\n\r\n\t-zoom <porciento>\r\n\t\tEstablece el escalado de la ventana al porcentaje especificado.\r\n\r\n\r\n\r\nBase de Datos:\r\n\r\n\t-add-exclude-folders <lista-de-rutas-de-carpeta>\r\n\t-exclude-folders <lista-de-rutas-de-carpeta>\r\n\t\tAñade o establece la lista delimitada por punto y coma (;) especificada de rutas de carpeta para excluir del índice.\r\n\r\n\t-add-filelists <lista-de-listas-de-nombres-de-archivo>\r\n\t-filelists <lista-de-listas-de-nombres-de-archivo>\r\n\t\tAñade o establece la lista delimitada por punto y coma (;) especificada de listas de archivos a indexar.\r\n\r\n\t-add-folders <lista-de-rutas-de-carpeta>\r\n\t-folders <lista-de-carpetas>\r\n\t\tAñade o establece la lista delimitada por punto y coma (;) especificada de carpetas a indexar.\r\n\r\n\t-add-network-indexes <lista-de-anfitriones>\r\n\t-network-indexes <lista-de-anfitriones>\r\n\t\tAñade o establece la lista delimitada por punto y coma (;) especificada de índices de red a indexar.\r\n\r\n\t-add-properties <lista>\r\n\t-properties <lista>\r\n\t\tAñade o establece la lista delimitada por punto y coma (;) especificada de propiedades a indexar.\r\n\r\n\t-add-volumes <lista-de-volúmenes>\r\n\t-volumes <lista-de-volúmenes>\r\n\t\tAñade o establece la lista delimitada por punto y coma (;) especificada de volúmenes a indexar.\r\n\r\n\t-db <nombre-de-archivo>\r\n\t\tEl nombre de archivo de la base de datos.\r\n\r\n\t-load-delay <milisegundos>\r\n\t\tEl retardo en milisegundos antes de cargar la base de datos.\r\n\r\n\t-monitor-pause\r\n\t-monitor-resume\r\n\t\tMonitorea los índices por cambios, pero no actualiza los resultados.\r\n\t\tMientras esté pausado, Everything continuará monitoreando los cambios en los volúmenes.\r\n\r\n\t-monitor-start\r\n\t-monitor-stop\r\n\t\tInicia o deteniene el monitoreo de cambios en los índices.\r\n\t\tAl detenerlo, se perderán cambios hechos en algunos índices.\r\n\r\n\t-no-auto-include\r\n\t\tNo incluir los volúmenes automáticamente.\r\n\r\n\t-no-db\r\n\t\tNo guardar o cargar desde el archivo de base de datos de "Everything".\r\n\r\n\t-read-only\r\n\t\tCarga la base de datos en modo de solo-lectura.\r\n\r\n\t-reindex\r\n\t\tFuerza la reconstrucción de la base de datos.\r\n\r\n\t-rescan <ruta>\r\n\t\tRescanea volúmenes FAT, unidades de red o índices de carpeta desde la ruta especificada.\r\n\r\n\t-rescan-all\r\n\t\tRescanea todos los volúmenes FAT, unidades de red o índices de carpeta.\r\n\r\n\t-save-db\r\n\t-save-db-now\r\n\t\tGuarda la base de datos en disco.\r\n\t\tUtilice -save-db-now para bloquear hasta que la base de datos sea guardada en disco.\r\n\r\n\r\n\r\nLista de Archivos:\r\n\r\n\t-create-file-list <filename> <lista-de-rutas>\r\n\t\tCrea una lista de archivos desde la lista de rutas delimitada por punto y coma (;) especificada en el disco.\r\n\r\n\t-create-file-list-exclude-files <lista>\r\n\t\tExcluye archivos que coincidan con cualquiera de los filtros comodines delimitados por punto y coma (;).\r\n\r\n\t-create-file-list-exclude-folders <lista>\r\n\t\tExcluye carpetas que coincidan con cualquiera de los filtros comodines delimitados por punto y coma (;).\r\n\r\n\t-create-file-list-include-only-files <lista>\r\n\t\tIncluye solo archivos que coincidan con cualquiera de los filtros comodines delimitados por punto y coma (;).\r\n\r\n\t-create-file-list-include-only-folders <lista>\r\n\t\tIncluye solo carpetas que coincidan con cualquiera de los filtros comodines delimitados por punto y coma (;).\r\n\r\n\t-create-file-list-no-files\r\n\t\tNo incluye archivos.\r\n\r\n\t-create-file-list-no-folders\r\n\t\tNo incluye carpetas.\r\n\r\n\t-create-file-list-no-subfolders\r\n\t\tDo not traverse subfolders.\r\n\r\n\t-edit <nombre-de-archivo>\r\n\t\tAbre una lista de archivos con el editor de lista de archivos.\r\n\r\n\t-filelist <nombre-de-archivo>\r\n\t\tAbre una lista de archivos.\r\n\r\n\t-filelist-editor\r\n\t\tMuestra el editor de lista de archivos.\r\n\r\n\r\n\r\nETP:\r\n\r\n\t-admin-server-share-links\r\n\t\tUtiliza enlaces \\\\Servidor\\C$ para conexiones ETP.\r\n\r\n\t-connect <usuario:contraseña@host:puerto>\r\n\t\tConecta a un servidor ETP.\r\n\r\n\t-drive-links\r\n\t\tUtiliza enlaces C: para conexiones ETP.\r\n\r\n\t-ftp-links\r\n\t\tUtiliza enlaces ftp://host/C: para conexiones FTP.\r\n\r\n\t-server-share-links\r\n\t\tUtiliza enlaces \\\\Servidor\\C: para conexiones ETP.\r\n\r\n\r\n\r\nInstalación:\r\n\r\n\t-app-data\r\n\t-no-app-data\r\n\t\tGuarda los datos en %APPDATA%\\Everything o en la misma ubicación que su Everything.exe.\r\n\r\n\t-create-usn-journal <volumen> <tamaño-máx-bytes> <asignación-delta-bytes>\r\n\t\tCrea el Diario USN en el volumen especificado.\r\n\t\tEspecifique los tamaños máximo y delta en bytes.\r\n\r\n\t-delete-usn-journal <volumen>\r\n\t\tElimina un Diario USN.\r\n\r\n\t-enable-run-as-admin\r\n\t-disable-run-as-admin\r\n\t\tHabilita o deshabilita la ejecución como administrador.\r\n\r\n\t-enable-index-as-admin\r\n\t-disable-index-as-admin\r\n\t\tHabilita o deshabilita indexar como administrador.\r\n\r\n\t-enable-update-notification\r\n\t-disable-update-notification\r\n\t\tHabilita o deshabilita la notificación de actualizaciones al inicio.\r\n\r\n\t-install-client-service\r\n\t-uninstall-client-service\r\n\t\tInstala o desinstala el cliente de "Everything" como servicio.\r\n\r\n\t-install-config <nombre-de-archivo>\r\n\t\tInstala el archivo ini especificado.\r\n\r\n\t-install-desktop-shortcut\r\n\t-uninstall-desktop-shortcut\r\n\t\tInstala o desinstala el acceso directo en el Escritorio.\r\n\r\n\t-install-efu-association\r\n\t-uninstall-efu-association\r\n\t\tInstala o desinstala la asociación de archivos EFU.\r\n\r\n\t-install-folder-context-menu\r\n\t-uninstall-folder-context-menu\r\n\t\tInstala o desinstala el menú contextual de carpetas.\r\n\r\n\t-install-language <id-idioma>\r\n\t\tSelecciona el idioma especificado.\r\n\r\n\t-install-quick-launch-shortcut\r\n\t-uninstall-quick-launch-shortcut\r\n\t\tInstala o desinstala el acceso directo de Inicio Rápido.\r\n\r\n\t-install-run-on-system-startup\r\n\t-uninstall-run-on-system-startup\r\n\t\tInicia "Everything" al inicio del sistema.\r\n\r\n\t-install-service\r\n\t-uninstall-service\r\n\t\tInstala o desinstala el servicio de "Everything".\r\n\r\n\t-install-service-pipe-name <name>\r\n\t\tUse the specified name for the "Everything" service pipe name.\r\n\r\n\t-install-service-security-descriptor\r\n\t\tSpecify the pipe security descriptor.\r\n\r\n\t-install-start-menu-shortcuts\r\n\t-uninstall-start-menu-shortcuts\r\n\t\tInstala o desinstala los accesos directos de "Everything" del menú Inicio.\r\n\r\n\t-install-url-protocol\r\n\t-uninstall-url-protocol\r\n\t\tInstala o desinstala el Protocolo URL.\r\n\r\n\t-setup\r\n\t\tEjecuta el instalador de Everything.\r\n\r\n\t-start-client-service\r\n\t-stop-client-service\r\n\t\tInicia o detiene el servicio de cliente de "Everything".\r\n\r\n\t-start-service\r\n\t-stop-service\r\n\t\tInicia o detiene el servicio de "Everything".\r\n\r\n\t-unsetup\r\n\t\tEjecuta el desinstalador de Everything.\r\n\r\n\tLos comandos de instalación retornan inmediatamente.\r\n\r\n\r\n\r\nGeneral:\r\n\r\n\t-?\r\n\t-help\r\n\t-h\r\n\t\tMuestra esta ayuda.\r\n\r\n\t-add-config\r\n\t\tCarga un archivo de configuración.\r\n\t\tPuede ser necesario reiniciar "Everything" para aplicar algunos ajustes.\r\n\r\n\t-admin\r\n\t\tEjecuta "Everything" como administrador.\r\n\r\n\t-config <nombre-de-archivo>\r\n\t\tEl nombre de archivo del archivo .ini.\r\n\r\n\t-debug\r\n\t\tMuestra la consola de depuración.\r\n\r\n\t-debug-log\r\n\t\tRegistra información de depuración al disco.\r\n\r\n\t-exit\r\n\t\tSale de "Everything".\r\n\r\n\t-index-as-admin\r\n\t\tEjecuta un proceso de indexado adicional como administrador.\r\n\r\n\t-instance <nombre>\r\n\t\tEl nombre de la instancia de "Everything".\r\n\r\n\t-language <id-de-idioma>\r\n\t\tSelecciona el idioma especificado.\r\n\r\n\t-rename <nombre-de-archivo1> <...>\r\n\t-copy-to <nombre-de-archivo1> <...>\r\n\t-move-to <nombre-de-archivo1> <...>\r\n\t\tMuestra el renombrador multi-archivos con los nombres de archivo especificados.\r\n\r\n\t-rename-list <lista-de-archivos.txt>\r\n\t-copy-to-list <lista-de-archivos.txt>\r\n\t-move-to-list <lista-de-archivos.txt>\r\n\t\tMuestra el renombrador multi-archivos con una lista de nombres de archivo desde la lista de archivos texto/plano especificada.\r\n\r\n\t-restart\r\n\t\tReinicia Everything.\r\n\r\n\t-restore-previous-session\r\n\t\tRestaura la sesión anterior.\r\n\r\n\t-restore-session <sesión.json>\r\n\t\tRestaura una sesión desde el archivo JSON de sesión especificado.\r\n\r\n\t-safemode\r\n\t\tInicia "Everything" con los complementos deshabilitados.\r\n\r\n\t-startup\r\n\t\tEjecuta "Everything" en segundo plano.\r\n\r\n\t-svc\r\n\t\tEntrada de Servicio de "Everything".\r\n\r\n\t-verbose\r\n\t-no-verbose\r\n\t\tMuestra todos o solo mensajes básicos de depuración.\r\n\r\n\t-wait\r\n\t\tEspera por la salida de un proceso existente de Everything antes de devolver.\r\n\t\tCombínelo con -exit\r\n\r\nLos guiones largos (-) en las opciones de línea de comandos pueden ser omitidos.\r\n
+Busca por este texto cuando el filtro esté activo.\nUtilice $param: para referenciar el parámetro pasado al macro.
+Instala o desinstala el Servicio de "Everything".\nEl servicio de  Everything o bien ejecutar el proceso de indexado como administrador es necesario para indexar volúmenes NTFS en una cuenta de usuario estándar.\nNo es necesario ejecutar el proceso de indexado como administrador si instala el servivio de Everything.\nSi instala el Servicio de Everything no es necesario ejecutarlo como administrador.\nHabilitando el servicio permitirá a TODAS las cuentas de usuario locales el indexar todos los nombres de archivo en volúmenes NTFS.\nDesmarcado = no instalado.\nMarcado = instalado y en ejecución.\nIndeterminado = instalado pero sin ejecutar.
+Comando para este elemento del menú contextual.\n<pathpart:filename> devuelve la parte de la ruta.\n<basename:filename> devuelve el nombre con su extensión.\n%1 = nombre de archivo seleccionado.
+Formato para coincidir los viejos nombres de archivo.\nSe coincide todo el nombre de archivo completo al utilizar una variable.
+Autodetectar intentará leer el contenido de archivo con el IFilter asociado.\nLos archivos serán tratados como texto/plano si no hay un IFilter asociado.
+Contenido iFilter
+Profundidad Máxima de Hijos
+Barra de Encontrar
+Información de &Resolución de Problemas
+Muestra información técnica que podría ser útil para resolver un problema.
+Nue&va carpeta
+Subir Un Directorio
+Tamaño Total de Hijos
+Fila
+Conteo de Ocurrencia de Hijos
+Reindexar Propiedades
+Copiar {{NAME}}
+Nombre de Volumen
+Columna A
+Columna B
+Columna C
+Columna D
+Columna E
+Columna F
+Encontrar y &Seleccionar...
+Enfocar Anterior Seleccionado
+Enfocar Siguiente Seleccionado
+$s?{$s - }$t$i?{ ($i)}
+Limpiar Encontrar Duplicados
+Avanzado
+Nueva Pes&taña
+Crea una nueva pestaña.
+&Cerrar pestaña
+Cierra esta pestaña.
+Pestañas
+Permite a usuarios el buscar y acceder a sus archivos desde un navegador web
+Permite a usuarios buscar y acceder a sus archivos con un cliente ETP/FTP
+Servidor de Everything
+Permite a los usuarios a acceder a su índice con "Everything"
+https://www.voidtools.com/everything/plugins/
+Conteo de Ocurrencia de Descendientes
+Barra Lateral de M&arcadores
+Muestra u oculta la barra lateral de marcadores.
+Conmutar Ascendente
+Opciones
+ID de Objeto
+ID de Nacimiento del Volumen
+ID de Nacimiento del Objeto
+ID de Dominio
+Añade la opción "Buscar con Everything..." al menú contextual de carpetas.\nDesmarcado = no instalado.\nMarcado = instalado.\nIndeterminado = parcialmente instalado.
+Encuentra y activa un filtro.
+Encuentra y abre un marcador.
+Columnas Recientes
+Restaurar Columna Eliminada Más Recientemente
+Abrir Personalizado 1
+Abrir Personalizado 2
+Abrir Personalizado 3
+Abrir Personalizado 4
+Abrir Personalizado 5
+Abrir Personalizado 6
+Abrir Personalizado 7
+Abrir Personalizado 8
+Abrir Personalizado 9
+Abrir Personalizado 10
+Abrir Personalizado 11
+Abrir Personalizado 12
+aplicación/vnd.rar
+aplicación/x-7z-compressed
+Copiar Valor de Columna
+Mostrar Carpetas
+Mostrar Marcadores
+Mostrar Filtros
+Mostar Vista Previa
+Omite temporalmente la extensión: {{EXTENSION}}
+Limpiar la Selección
+&Limpiar Omisión Temporal de Resultados
+Mostrar Barra de Filtros
+Datos de Carpeta CRC-32
+Datos de Carpeta CRC-64
+Datos de Carpeta MD5
+Datos de Carpeta SHA-1
+Datos de Carpeta SHA-256
+Datos de Carpeta SHA-512
+Datos de Carpeta y Nombres CRC-32
+Datos de Carpeta y Nombres CRC-64
+Datos de Carpeta y Nombres MD5
+Datos de Carpeta y Nombres SHA-1
+Datos de Carpeta y Nombres SHA-256
+Datos de Carpeta y Nombres SHA-512
+Nombres de Carpetas CRC-32
+Nombres de Carpetas CRC-64
+Nombres de Carpetas MD5
+Nombres de Carpetas SHA-1
+Nombres de Carpetas SHA-256
+Nombres de Carpetas SHA-512
+Datos de Carpeta CRC-32 Desde El Disco
+Datos de Carpeta CRC-64 Desde El Disco
+Datos de Carpeta MD5 Desde El Disco
+Datos de Carpeta SHA-1 Desde El Disco
+Datos de Carpeta SHA-256 Desde El Disco
+Datos de Carpeta SHA-512 Desde El Disco
+Datos de Carpeta y Nombres CRC-32 Desde El Disco
+Datos de Carpeta y Nombres CRC-64 Desde El Disco
+Datos de Carpeta y Nombres MD5 Desde El Disco
+Datos de Carpeta y Nombres SHA-1 Desde El Disco
+Datos de Carpeta y Nombres SHA-256 Desde El Disco
+Datos de Carpeta y Nombres SHA-512 Desde El Disco
+Nombres de Carpetas CRC-32 Desde El Disco
+Nombres de Carpetas CRC-64 Desde El Disco
+Nombres de Carpetas MD5 Desde El Disco
+Nombres de Carpetas SHA-1 Desde El Disco
+Nombres de Carpetas SHA-256 Desde El Disco
+Nombres de Carpetas SHA-512 Desde El Disco
+Nombre Largo
+Ruta Completa Larga
+Nombre de la Firma Digital
+Sello de Tiempo de la Firma Digital
+Conmutar Subcarpetas
+Número de Pistas de Audio
+Número de Pistas de Vídeo
+Número de Pistas de Subtítulos
+Host del Índice de Red
+Reporte de &Errores...
+Envía a voidtools un reporte de error anónimo desde su navegador web.
+Copiar Propiedad
+Copia los valores de propiedad especificados de la selección actual al portapapeles.
+Ubicación Original
+Fecha De Eliminación
+Pestaña Siguiente
+Pestaña Anterior
+Base de Datos de Everything DB
+Copia todas las propiedades como Valores Separados por Tabulaciones
+Editar...
+¿Está seguro de que desea pegar en las {{COUNT}} carpetas?
+Estado
+Busca archivos y carpetas en la ubicación seleccionada.
+<TEXTJOIN:" - ",TRUE,$s,$a,$d,$f>
+&Abrir las búsquedas en pestañas
+Crea una nueva pestaña al lanzar Everything.exe con una búsqueda, URL o lista de archivos.\nLas búsquedas se abren en una nueva pestaña en vez de en ventanas nuevas.
+Lista de Reproducción de Winamp M3U
+Lista de Reproducción de Winamp M3U8 (UTF-8)
+mensaje/rfc822
+Habilitar Omisión &Temporal de Resultados
+Oculta temporalmente archivos y carpetas omitidos de los resultados de búsqueda hasta que sea cerrada la ventana de búsqueda.
+Comentario Vorbis
+Metadatos de QuickTime
+Metadatos QuickTime
+Restablecer Columnas
+Restaurar Sesión Anterior
+Reabre las mismas ventanas y pestañas que en la última sesión.
+Pestañas Cerradas Recientemente
+Contiene comandos para restaurar pestañas cerradas recientemente.
+Ventanas Cerradas Recientemente
+Contiene comandos para restaurar ventanas cerradas recientemente.
+Restaurar Pestaña Cerrada Recientemente
+Restaurar Ventana Cerrada Recientemente
+Limpiar Listas de Archivo recientes
+Elimina todos los nombres de archivos del historial de listas de archivo recientes.
+Elimina todos los archivos y carpeta de la lista de omisión temporal de resultados.
+&Verbose
+Muestra toda la salida de depuración o solo salida de depuración básica.
+Iniciar &Registro de Depuración
+Escribe la salida de depuración en %TEMP%\\Everything Debug Log.txt
+De&tener Registro de Depuración
+Detiene la escritura de salida de depuración en %TEMP%\\Everything Debug Log.txt y abre este archivo en su editor de texto.
+Conf&iguración
+Abre su archivo de configuraciones de Everything en su editor de texto.
+Deseleccionar Todo
+Crea una nueva carpeta, vacía.
+Reabrir Todas las Pestañas
+Reabre todas las pestañas cerradas recientemente.
+Reabrir Todas las Ventanas
+Reabre todas las ventanas cerradas recientemente.
+Seleccionar Pestaña 1
+Seleccionar Pestaña 2
+Seleccionar Pestaña 3
+Seleccionar Pestaña 4
+Seleccionar Pestaña 5
+Seleccionar Pestaña 6
+Seleccionar Pestaña 7
+Seleccionar Pestaña 8
+Seleccionar Pestaña 9
+Seleccionar Pestaña 10
+Buscar solo Imágenes
+Re&abrir Pestañas Cerradas
+Buscar en Everything (Nueva Ventana)
+Buscar en Everything (Nueva Pestaña)
+Buscar Ruta en Everything (Nueva Ventana)
+Buscar Ruta en Everything (Nueva Pestaña)
+Explorar en (Nueva Ventana)
+Explorar en (Nueva Pestaña)
+Explorar Ruta en Everything (Nueva Ventana)
+Explorar Ruta en Everything (Nueva Pestaña)
+Tamaño Del Padre
+Tamaño Raíz
+JavaScript Object Notation JSON
+Página Web HTML
+Desfijado
+Fijado
+Recuperación en Acceso a Datos
+Seleccionar Enfocado Extendido
+Conmutar Selección de Enfocado Extendido
+Buscar por {{PROPERTY}}
+Palabra Completa
+&Duplicar Pestaña
+(Vacío)
+Seleccionar Resultado Aleatorio
+Ejecutar el proceso de inde&xado como administrador
+Ejecuta como administrador un proceso adicional de indexado de Everything para indexar y monitorear los volúmenes NTFS.\nNo es necesario el Servicio de Everything si ejecuta el proceso de indexado como administrador.\nNo es necesario ejecutar Everything como administrador si ejecuta el proceso de indexado como administrador.
+Ninguno
+Tamaño máximo:
+Mantiene el diario más pequeño que este tamaño en KB.\nLos elementos previos son borrados para hacer espacio a nuevos elementos.\n1 KB = 1024 bytes.
+Habilitar diario
+Habilita el registro de cambios en la base de datos de Everything.
+&Tema:
+Escoja entre un tema oscuro o estándar.
+Ele&mento:
+Seleccione un elemento para ver sus ajustes.\nTodos los elementos heredan los ajustes (Por Defecto).
+E&stándar de Tamaño:
+Muestra los tamaños con prefijos binarios o decimales.\nEste ajuste también afectará las búsquedas de tamaño.\nJEDEC: 1 KB = 1024 bytes.\nIEC: 1 KiB = 1024 bytes.\nMétrico: 1 kB = 1000 bytes.
+JEDEC
+IEC
+Métrico
+MB
+ 
+Retar&do de Búsqueda:
+Especifíca los milisegundos a esperar antes de iniciar su búsqueda.\n0 = Sin retardo.
+milisegundos
+Coi&ncidir prefijo:
+Coincide el prefijo al abrir una nueva ventana de búsqueda.
+Coincidi&r sufijo:
+Coincide el sufijo al abrir una nueva ventana de búsqueda.
+I&gnorar puntuación:
+Ignora la puntuación en los nombres de archivo al abrir una nueva ventana de búsqueda.
+Ign&orar espacios en blanco:
+Ignora espacios en blanco en los nombres de archivo al abrir una nueva ventana de búsqueda.
+Col&umnas:
+Escoja que columnas serán visibles y en que orden apareceran.
+Seleccionar columnas...
+Seleccionar...
+Ordenado Avanzado
+Ordenar por
+Entonces por
+(ninguno)
+Otro...
+Ascendente
+Descendente
+Establece el tipo de ordenamiento primario.
+Establece el tipo de ordenamiento secundario.
+Establece el tipo de ordenamiento terciario.
+Ordena en modo ascendente o descendente.
+Historial de Ejecución
+&Deshacer
+Deshace los elementos seleccionados.
+Bu&scar:
+&Acción:
+Todas las acciones
+Eliminar
+Renombrar
+Mover
+Copiar
+Fecha
+Acción
+Nombre
+Ubicación
+Nuevo Nombre
+Nueva Ubicación
+&Abrir Nueva Ubicación
+Abrir U&bicación
+&Copiar Nueva Ubicación Completa
+Cop&iar Ubicación Completa
+&Eliminar
+Reno&mbrar
+Diario de Índices
+&Abrir Ubicación
+Abre la ubicación del elemento seleccionado actualmente.\nSerá abierta la nueva ruta para archivos/carpetas movidos.
+&Deshacer
+Deshace esta acción.\nLa eliminación de archivos/carpetas no se puede deshacer.
+&Eliminar
+Elimina los elementos seleccionados.\nMantenga presionado Shift para eliminar permanentemente.
+E&xportar...
+Exporta los cambios a un archivo Valores Separados por Coma (CSV).
+Bu&scar:
+&Acción:
+Todas las acciones
+Carpeta Creada
+Carpeta Eliminada
+Carpeta Renombrada
+Carpeta Movida
+Carpeta Modificada
+Archivo Creado
+Archivo Eliminado
+Archivo Renombrado
+Archivo Movido
+Archivo Modificado
+Exportar Historial de Índices
+&Abrir Nueva Ruta
+Abrir &Ruta
+&Copiar Nueva Ruta Completa
+Cop&iar Vieja Ruta Completa
+&Copiar Ruta Completa
+Reno&mbrar
+Diario de Índices
+Acerca de
+Iniciar el  &servicio de "Everything"
+{{NAME}} (recomendado)
+Ejecutar el proceso de inde&xado como administrador
+Ejecuta un proceso de indexado adicional de Everything como administrador.\nEl proceso principal de la Interfaz  de Usuario de Everythingse mantendrá corriendo como usuario estándar.
+Instala e inicia el servicio de Everything.
+Ejecuta Everything como administrador.
+Deshabilita el indexado automático de volúmenes NTFS.\nIndexe manualmente los volúmenes NTFS desde las opciones de Everything.
+Coincidir ubicación
+Coincide la ruta completa o solo el nombre.
+Coincide con esta &consulta avanzada en el índice de sistema:
+Busca el índice de sistema con la sintaxis de consulta avanzada especificada.
+Encuentra archivos y carpetas duplicados con la propiedad especificada.
+Combínelo con otros filtros para un mejor rendimiento.
+Seleccionar...
+Haga clic para seleccionar un nuevo icono.
+Seleccionar...
+Haga clic para seleccionar columnas.
+&Coincidir mayúsculas y minúsculas:
+Coincidir &diacríticas:
+Coincidir &palabra completa:
+Coincidir &ruta:
+C&oincidir prefijo:
+Coincidir solo el inicio de las palabras.
+Coincidi&r sufijo:
+Coincidir solo el final de las palabras.
+I&gnorar puntuación:
+Ignora o coincide las puntuaciones.
+Ign&orar espacio en blanco:
+Ignora o coincide espacios en blanco.
+E&xpresiones Regulares:
+Icono:
+Bu&scar:
+&Filtro:
+Col&umnas:
+Muestra solo estas columnas cuando se haya abierto el marcador.
+Or&denar:
+Ordena en orden ascendente o descendente.
+&Vista:
+Índ&ice:
+Abre este índice cuando sea seleccionado este marcador.
+&Lista de Archivo:
+Servidor &ETP:
+(Sin cambio)
+Habilitado
+Deshabilitado
+Personalizado
+Base de Datos Local
+Lista de Archivo
+Servidor ETP
+Seleccionar columnas...
+Nuevo Marcador
+Acceso directo de teclado utilizado actualmente por:\n{{NAME}}
+Macro utilizado actualmente por:\n{{NAME}}
+Bu&scar:
+Nombre
+Búsqueda
+Macro
+Clave
+(Separador)
+Marcadores
+Nueva Carpeta
+Marcadores
+&Abrir
+Abrir Todos &los Marcadores
+Abrir T&odos los Marcadores
+Abrir en una Nue&va Pestaña
+Abrir en una &Nueva Ventana
+&Anexar a la Búsqueda
+Cor&tar
+&Copiar
+&Pegar
+&Renombrar
+Nuevo &Marcador...
+Nueva &Carpeta...
+Nuevo &Separador
+Contr&aer
+Exp&andir
+Incapaz de renombrar la carpeta marcador.\n\nEl nombre de carpeta marcador especificado ya existe.
+Ordenar por &Nombre
+Seleccionar Marcador
+&Buscar:
+&Abrir
+Abrir Todos &los Marcadores
+Abrir en una Nue&va Pestaña
+Abrir en una &Nueva Ventana
+&Anexar a la Búsqueda
+&Copiar Búsqueda
+Contr&aer
+Exp&andir
+Marcador | {{NAME}}
+Eliminar Marcador
+¿Está seguro de que quiere eliminar este marcador?\n\n{{NAME}}
+{{NAME}} ({{NUMBER}})
+Marcadores
+Buscar Marcadores
+Exp&andir
+Contr&aer
+Expandir Todo
+Contraer Todo
+&Abrir
+Abrir en una Nue&va Pestaña
+Abrir en una &Nueva Ventana
+&Anexar a la Búsqueda
+&Editar...
+&Copiar
+&Eliminar
+Limpiar
+Búsqueda
+Columna
+&Editar...
+Cambia la columna seleccionada.
+&Restablecer
+Restaura las columnas por defecto.
+Seleccionar Columnas
+Cor&tar
+&Copiar
+&Pegar
+Abrir Lista de Archivos
+Importar Lista de Archivos
+Consola de Depuración
+Buscar {{NAME}}
+Copiar {{NAME}}
+Nueva Pestaña
+Establecer Búsqueda en esta Pestaña
+Explorar en una Nueva Pes&taña
+Explorar &Anexado
+&Explorar
+Abrir &Lista de Archivos
+&Anexar Nombre de archivo
+Buscar &Todo el Nombre de archivo
+Buscar Nombre de Archivo en una Nueva Pes&taña
+Buscar Nombre de Archivo en una Nueva Ventana
+Bu&scar Nombre de Archivo
+Cancelar
+Buscar &Nombre
+Bus&car T&odo el Nombre
+Bu&scar Texto
+Buscar &Texto en Nueva Pestaña
+Buscar Texto sin &Puntuación
+&Anexar Texto
+Editar Lista de Archivos {{NUMBER}}
+Añadir &Carpeta...
+Examina por una carpeta para añadir a la lista de archivos.
+Aña&dir Archivo(s)...
+Examina por archivos para añadir a la lista de archivos.
+&Nuevo...
+Crea una nueva entrada de nombre de archivo en la lista de archivos.
+&Editar...
+Edita el nombre de archivo seleccionado.
+Elimin&ar
+Elimina de la lista de archivos los nombres de archivos seleccionados.
+&Importar...
+Importa nombres de archivos desde un archivo Valores Separados por Coma (CSV).
+E&xportar...
+Exporta todos los nombres de archivos a un archivo Valores Separados por Coma (CSV).
+Elimina&r Todo
+Elimina todos los nombres de archivos de la lista de archivos.
+Nombre de archivo
+Nuevo Nombre de archivo
+Importar Lista de archivos
+Exportar Lista de archivos
+Cor&tar
+&Copiar
+&Pegar
+Añadir Carpeta
+Añadir Archivos
+Nombre de archivo:
+Ruta completa y nombre de archivo o nombre de base.\nSon soportados los Comodines.
+Filtro | {{NAME}}
+{{NAME}} ({{NUMBER}})
+Seleccionar...
+Col&umnas:
+Añade temporalmente estas columnas mientras esté activo este filtro.
+Ór&den:
+Establece temporalmente el tipo de ordenamiento mientras esté activo este filtro.
+&Vista:
+Establece temporalmente el tipo de vista mientras esté activo este filtro.
+C&oincidir prefijo
+Coincide solo con el inicio de los nombres de archivo.
+Coincidi&r sufijo
+Coincide solo con el final de los nombres de archivo.
+I&gnorar puntuación
+Ingora los caracteres de puntuación en los nombres de archivo.
+Ign&orar espacio en blanco
+Ingora los caracteres de espacio en los nombres de archivo.
+(Sin cambio)
+Añadir columnas...
+Nombre
+Búsqueda
+Macro
+Clave
+Filtros
+Cor&tar
+&Copiar
+&Pegar
+&Renombrar
+Seleccionar Filtro
+Bu&scar:
+&Activar
+&Copiar Búsqueda
+Eliminar Filtro
+¿Está seguro de que quiere eliminar este filtro?\n\n{{NAME}}
+Filtros
+&Activar
+Conmu&tar
+&Editar...
+&Copiar
+&Eliminar
+Cerrar la barra de búsqueda
+Anterior
+Encuentra una coincidencia anterior
+Siguiente
+Encuentra una coincidencia siguiente
+Res&altar Todo
+&Coincidir Mayúsculas/Minúsculas
+Coi&ncidir Diacríticas
+Coincidir &Palabras Completas
+Alcanzado el inicio de los resultados, continuado desde el final.
+Alcanzado el final de los resultados, continuado desde el inicio.
+No se encontró el texto especificado siguiente: {{TEXT}}
+Encontrar Rápido
+Encontrar en los resultados
+Carpetas
+Subcarpetas
+Everything
+Contraer Todo
+Expandir Todo
+Crea un icono de Acceso Rápido.\nDesmarcado = no instalado.\nMarcado = instalado.\nIndeterminado = parcialmente instalado.
+Nueva carpeta ({{NUMBER}})
+Nueva carpeta
+Subcarpetas
+Explorar Carpeta desde el Portapapeles
+{{LABEL}} ({{PATH}})
+Ir a Resultado
+I&r a qué:
+Archivo o carpeta
+Carpeta
+Archivo
+Establece el nuevo índice de resultado.\nPuede ser una expresión ej: 1 + 2\nUtilice +/- para especificar un offset ej: +5
+Número de resultado
+Número de resultado de carpeta
+Número de resultado de archivo
+{{WHAT}} (1 - {{END}}):
+{{WHAT}} (0):
+Buscar &por {{NAME}}
+Encontrar &Duplicados (Incluyendo el Primero)
+Encontrar Duplicados (&Excepto el Primero)
+Encontrar Único (&Incluyendo el Primer Duplicado)
+Encontrar &Único (No Duplicado)
+Regmatch0
+Regmatch1
+Regmatch2
+Regmatch3
+Regmatch4
+Regmatch5
+Regmatch6
+Regmatch7
+Regmatch8
+Regmatch9
+BPM
+BPP
+&Copiar
+&Encontrar...
+Encontrar Siguie&nte
+Seleccion&ar Todo
+información de Solución de Problemas
+https://www.voidtools.com/bugreport/
+Edit List
+Añadir &Carpeta...
+Explora por una carpeta para añadir a la lista.
+Aña&dir Archivos...
+Explora por archivos para añadir a la lista.
+Añadir Fi&ltro...
+Crea un nuevo filtro.
+&Editar...
+Edita el elemento seleccionado.
+Elimin&ar
+Elimina de la lista los elementos seleccionados.
+&Importar...
+Importa elementos desde un archivo de texto.
+E&xportar...
+Exporta los elementos a un archivo de texto.
+Elimina&r Todo
+Elimina todos los elementos de la lista.
+Elemento
+Nuevo Filtro
+Seleccionar Archivo
+Seleccionar Carpeta
+Añadir Carpeta
+Añadir Archivos
+Editar Filtro
+Importar Lista
+Exportar Lista
+Cor&tar
+&Copiar
+&Pegar
+Filtro:
+Escriba un filtro comodín.\n** = coincide cualquier carácter cualquier número de veces.\n* = coincide cualquier carácter excepto \\ cualquier número de veces.\nSe coincide con el nombre de archivo completo.\nIncluya un separador de ruta (\\) para coincidir rutas completas y nombres de archivos.\nregex: = coincide una expresión regular.
+Licencia
+Nue&va Carpeta
+Buscar {{NAME}}
+Carácter
+Un nombre de macro no puede contener un cólon (:)
+ - 
+(Vacío)
+Organizar Omisión de Resultados
+Nombre de archivo
+Tipo
+Fecha de Añadido
+Añadir &Carpeta...
+Explora por carpetas para añadir a lista de resultados omitidos.\nTambién son omitidos subcarpetas y archivos.
+Aña&dir Archivo(s)...
+Explora por archivos para añadir a lista de resultados omitidos.
+Añadir Fi&ltro...
+Añade un filtro personalizado a lista de resultados omitidos.
+&Editar...
+Edita la omisión de resultado seleccionado.
+Elimin&ar
+Elimina los elementos seleccionados de la lista de resultados omitidos.
+&Importar...
+Importa nombres de archivos desde un archivo Valores Separados por Coma (CSV).
+E&xportar...
+Exporta las omisiones de resultados a un archivo Valores Separados por Coma (CSV).
+Elimina&r Todo
+Elimina todos los archivos, carpetas y filtros de la lista de resultados omitidos.
+Bu&scar:
+Ha&bilitar
+Deshab&ilitar
+Abrir Ubicación
+Cor&tar
+&Copiar
+&Pegar
+Exportar Resultados Omitidos
+Importar Resultados Omitidos
+Omitir Resultados
+Editar Filtro de Omisión de Resultados
+Añadir Filtro de Omisión de Resultados
+&Filtro:
+Escriba un filtro comodín.\n** = coincide cualquier carácter cualquier número de veces.\n* = coincide cualquier carácter excepto \\ cualquier número de veces.\nSe coincide con el nombre de archivo completo.\nIncluya un separador de ruta (\\) para coincidir rutas completas y nombres de archivos.\nregex: = Habilita las expresiones regulares.
+Omitir &achivos y carpetas
+Coincide archivos y carpetas con este filtro.
+&Omitir carpetas
+Coincide solo carpetas con este filtro.
+Omitir archiv&os
+Coincide solo archivos con este filtro.
+Nombre de Carpeta
+Filtro de Carpeta
+Nombre de Archivo
+Filtro de Archivo
+Filtro de Archivo y Carpeta
+¿Está seguro de que quiere limpiar todas las omisiones de resultados?
+Todos los archivos, carpetas y  filtros serán eliminados de la lista de omisión de resultados.\n\nEsta acción no se puede deshacer.
+&Editar...
+Re&indexar
+Rescanear Ah&ora
+A&vanzado
+&Hilos
+(&Utilizar por defecto)
+&Multiples hilos
+Separar hilo de &dispositivo
+Un &solo hilo
+Elimina&r
+&Añadir...
+Añadir &Carpeta...
+Añadir Fi&ltro...
+Añadir Pe&rsonalizado...
+{{NAME}} ({{FILENAME}})
+{{LABEL}} ({{PATH}})
+{{NAME}} (Personalizado)
+{{NAME}} (Sin Conexión)
+{{NAME}} ({{DEFAULT}})
+...
+Abre el Editor de Lista.
+Manual Restart
+¿Salir de Everything?
+Haga clic en Sí para salir de Everything.\nPor favor reinicie Everything para ejecutarlo como usuario estándar.
+{{NAME}} (Por Defecto del Usuario)
+{{CATEGORY}} | {{COMMAND}}
+{{PARENT}} | {{CATEGORY}} | {{COMMAND}}
+Incapaz de escribir en la ubicación de la base de datos:\n\n{{PATH}}\n\nPor favor, escoja otra ubicación para la base de datos.
+Accesos directos para el comando seleccionado
+{{COMMAND}} ({{USE_IN}})
+Autoincluir nuevos volúmenes &fijos
+Everything reconstruirá la base de datos para incluir los nuevos volúmenes fijos.
+Autoincluir nuevos volúmenes ext&raíbles
+Everything reconstruirá la base de datos para incluir los nuevos volúmenes extraíbles.
+Quitar automáticamente los &volúmenes sin conexión
+Quita automáticamente del índice los volúmenes incluidos al desconectarlos.
+Volúmenes FAT/FAT32/exFAT &Locales:
+Elimina&r
+Quita de la lista el volumen FAT sin conexión seleccionado.
+Actualizar Ah&ora
+Rescanea ahora el volumen FAT seleccionado.
+Actualiza&r Todo Ahora
+Rescanea ahora todos los volúmenes FAT.
+&Incluir en la base de datos
+Incluye este volumen en la base de datos de Everything.\nSi no está marcado, Everything no incluirá automáticamente este volumen.
+Inclu&ir solo:
+Lista delimitada por punto y coma (;) de carpetas en este volumen a incluir.\nVacío = Incluye todas las carpetas.\nEjemplo: C:\\Windows;C:\\Program Files
+Intentar &monitorear cambios
+Intenta monitorear cambios hechos en este volumen FAT.\nSe pueden perder cambios si ocurren en un corto espacio de tiempo.
+Tamaño de &búfer:
+Tamaño del búfer para guardar los cambios hechos en este volumen fat.\nSe pueden perder algunos cambios si Everything es incapaz de procesar este búfer lo suficientemente rápido.\n1 KB = 1024 bytes.
+Rescanear en &búfer lleno
+Rescanea el volumen fat completo si el búfer de cambios está lleno.
+Ac&tualizar
+Rescanea este volumen fat a una hora y día específicos.
+Especifíque el día para rescanear.
+a &las
+Especifíque la hora para rescanear.
+Actualizar &cada
+Rescanea periódicamente el volumen fat según el intervalo de tiempo especificado.
+Especifíque el valor del intervalo de tiempo para actualizar en minutos o en horas.
+Especifica el valor del intervalo de tiempo para rescanear.
+Nu&nca actualizar
+Nunca actualizar este volumen fat, haga clic en Actualizar Ahora para actualizar manualmente.
+Ajustes para {{NAME}}
+Ajustes para el volumen FAT seleccionado
+Autoinclui&r nuevas unidades de red asignadas
+Everything reconstruirá la base de datos para incluir las nuevas unidades de red asignadas.
+Quitar automáticamente las &unidades de red asignadas sin conexión
+Quita automáticamente del índice las unidades de red asignadas incluidos al desconectarse.
+Unidades de re&d asignadas:
+Elimina&r
+Quita de la lista la unidad de red asignada sin conexión seleccionada.
+Actualizar Ah&ora
+Rescanea ahora la unidad de red seleccionada.
+Actualizar &Todo Ahora
+Rescanea ahora todas las unidades de red.
+&Incluir en la base de datos
+Incluye esta unidad de red en la base de datos de Everything.
+Inclu&ir solo:
+Lista delimitada por punto y coma (;) de carpetas en esta unidad de red a incluir.\nVacío = Incluye todas las carpetas.\nEjemplo: C:\\Windows;C:\\Program Files
+Intentar &monitorear cambios
+Intenta monitorear cambios hechos en esta unidad de red.\nSe pueden perder múltiples cambios si ocurren en un corto espacio de tiempo.
+Tamaño &de Búfer:
+Tamaño del búfer para guardar los cambios hechos en esta unidad de red.\nSe pueden perder algunos cambios si Everything es incapaz de procesar este búfer lo suficientemente rápido.\n1 KB = 1024 bytes.
+Rescanear en &búfer lleno
+Rescanea la unidad de red completa si el búfer de cambios está lleno.
+Rescaneo Ráp&ido
+Solo rescanea las carpetas que han sido modificadas desde el último rescaneo.\nEl recurso compartido del servidor objetivo DEBE estar en un volumen NTFS o volumen compatible.\nRequiere el indexado de Fecha de Modificación.
+A&ctualizar
+Rescanea periódicamente esta unidad de red según el intervalo de tiempo especificado.
+Especifíque el día para rescanear.
+a &las
+Especifíque la hora para rescanear.
+Actualiza&r cada
+Rescanea periódicamente esta unidad de red según el intervalo de tiempo especificado.
+Especifíque el valor del intervalo de tiempo para actualizar en minutos o en horas.
+Especifica el valor del intervalo de tiempo para rescanear.
+Nu&nca actualizar
+Nunca actualizar esta unidad de red, haga clic en Actualizar Ahora para actualizar manualmente.
+Ajustes para {{NAME}}
+Ajustes para la unidad de red seleccionada
+Añadir P&ersonalizado...
+Añade una carpeta virtual o una ruta con una variable de entorno.
+&Indexar subcarpetas
+Recurse subfolders.
+Rescaneo Ráp&ido
+Solo rescanea las carpetas que han sido modificadas desde el último rescaneo.\nLos volúmenes FAT volumes no están soportados.\nRequiere el indexado de Fecha de Modificación.
+Añadir carpeta
+¿Añadir carpeta NTFS?
+Esta carpeta ya está indexada en la pestaña NTFS.
+Escaneando: {{PATH}}
+Añadir Ruta Personalizada
+Editar Ruta Personalizada
+&Ruta:
+Una ruta completa, por ejemplo:\nD:\\\n\\\\Server\nControl Panel\nftp://server/share\n%TEMP%
+Ex&plorar...
+Explora por una carpeta.
+Índi&ces Remotos de Everything :
+Aña&dir...
+Añade un índice remoto de Everything.
+Elimina&r
+Elimina el índice remoto de Everything seleccionado.
+&Contraseña:
+Establece la contraseña de inicio de sesión.\nLas contraseñas son sensibles a mayúsculas y minúsculas.
+&Inclur solo:
+Una lista de carpetas a incluir.\nLas carpetas incluidas pueden asignarse a otra ubicación.\nPor ejemplo, map D:\\media to \\\\server\\media\nDéjelo en blanco para indexar todas los archivos y carpetas.
+Añadir &Carpeta...
+Añada una carpeta a incluir.\nOpcionalmente reasignela a una nueva ubicación.
+&Editar...
+Edita la carpeta incluida seleccionada.
+Elimin&ar
+Elimina la carpeta seleccionada de la lista de inclusión.
+&Monitorear cambios
+Monitorea los cambios en el índice remoto de Everything.
+Ajustes para {{NAME}}
+Ajustes para el índice remoto de Everything seleccionado
+{{NAME}} (Inicio de Sesión Fallido)
+{{PATH}} ({{MOUNT}})
+Añadir índice remoto de Everything
+Editar índice remoto de Everything
+&Host:
+El host y puerto del servidor de Everything.\nSintáxis: host:port\nhost: Nombre de host o dirección IP.\nport: Puerto del servidor (opcional).\nEl puerto por defecto es 14630
+Nombre de &Usuario:
+El nombre de usuario de inicio de sesión.
+C&ontraseña:
+La contraseña de inicio de sesión.\nLas contraseñas son sensibles a mayúsculas y minúsculas.
+Incapaz de {{ACTION}} el índice de red
+editar
+añadir
+Añadir incluir solo
+Editar incluir solo
+&Ruta:
+Ruta en el servidor de la carpeta que será incluida.\nPor ejemplo: D:\\Media
+&Montar como:
+Establezca la ubicación de montaje de Everything para esta ruta.\nDéjelo en blanco para montar en la misma ubicación de la ruta.\nPor ejemplo: \\\\Server\\Media
+&Propiedades
+Aña&dir...
+Añade una propiedad para indexar.
+Elimina&r
+Elimina del índice la propiedad seleccionada.
+Incluir &carpetas
+Indexa las propiedades seleccionadas para carpetas.
+Inc&luir archivos
+Indexa las propiedades seleccionadas para archivos.
+Incluir s&olo carpetas:
+Lista de filtros comodines delimitados por punto y coma para carpetas a incluir.\n** = coincide cualquier carácter cualquier número de veces.\n* = coincide cualquier carácter excepto \\ cualquier número de veces.\nSon incluidas las subcarpetas.\nIncluya una barra invertida (\\) para coincidir rutas completas y nombres de archivos. De otra forma, se coincide solo el nombre.\nVacío = Incluir todas las carpetas.\nregex: = Expresiones regulares. \nEjemplo: C:\\Downloads;D:\\My Documents;E:\\
+&Excluir carpetas:
+Lista de filtros comodines delimitados por punto y coma  para carpetas a excluir.\n** = coincide cualquier carácter cualquier número de veces.\n* = coincide cualquier carácter excepto \\ cualquier número de veces.\nIncluya una barra invertida (\\) para coincidir rutas completas y nombres de archivos. De otra forma, se coincide solo el nombre.\nVacío = Sin carpetas a excluir.\nregex: = Expresiones regulares. \nEjemplo: C:\\Windows;D:\\Temp;E:\\
+&Incluir solo archivos:
+Lista de filtros comodines delimitados por punto y coma para archivos a incluir.\n** = coincide cualquier carácter cualquier número de veces.\n* = coincide cualquier carácter excepto \\ cualquier número de veces.\nIncluya una barra invertida (\\) para coincidir rutas completas y nombres de archivos. De otra forma, se coincide solo el nombre.\nVacío = Incluir todos los archivos.\nregex: = Expresiones regulares. \nEjemplo: *.jpg;*.png;D:\\**.gif
+E&xcluir archivos:
+Lista de filtros comodines delimitados por punto y coma para archivos a excluir.\n** = coincide cualquier carácter cualquier número de veces.\n* = coincide cualquier carácter excepto \\ cualquier número de veces.\nIncluya una barra invertida (\\) para coincidir rutas completas y nombres de archivos. De otra forma, se coincide solo el nombre.\nVacío = Sin archivos a excluir.\nregex: = Expresiones regulares. \nEjemplo: *.tmp;*.db;D:\\Images\\**(BAD)*.gif
+Excluir contenido &no indexado
+Excluye archivos y carpetas con el atributo de contenido no indexado.
+Excluir re&cuperación de datos al acceder
+Excluye archivos y carpetas con el atributo de recuperación de datos al acceder.\nHabilítelo para evitar descargar contenido desde la nube.
+Tamaño má&ximo:
+Las propiedades serán ignoradas para archivos con un tamaño mayor que el especificado.\n0 = Incluir todo.\n1 KB = 1024 bytes.\n1 MB = 1024 KB.\n1 GB = 1024 MB.
+Ordenación &rápida
+Conmuta la ordenación rápida para este tipo de propiedad.\nSi se habilita, el ordenado por esta propiedad será instanstáneo y persistente.
+Ajustes para {{NAME}}
+Ajustes para la propiedad seleccionada
+Indexando: {{FILENAME}}
+Incapaz de añadir propiedad
+Las propiedades nombre y ruta son siempre indexados.
+El tamaño, la fecha de creación, fecha de modificación, fecha de acceso y atributos pueden ser indexados en la pestaña Índices.
+Indexa&r contenido de archivo
+Indexa contenido de archivo para los archivos especificados.\nEverything guardará el contenido en memoria.\nPara un mejor rendimiento, por favor, utilice filtros de exclusión de contenido para limitar el número de archivos para indexar contenido.
+Incluir s&olo carpetas:
+Lista de filtros comodines delimitados por punto y coma para carpetas a incluir.\n** = coincide cualquier carácter cualquier número de veces.\n* = coincide cualquier carácter excepto \\ cualquier número de veces.\nSubfolders are included.\nIncluya una barra invertida (\\) para coincidir rutas completas y nombres de archivos. De otra forma, se coincide solo el nombre.\nVacío = Incluir todas las carpetas.\nregex: = Expresiones regulares. \nEjemplo: C:\\Downloads;D:\\My Documents;E:\\
+&Excluir carpetas:
+Lista de filtros comodines delimitados por punto y coma para carpetas a excluir.\n** = coincide cualquier carácter cualquier número de veces.\n* = coincide cualquier carácter excepto \\ cualquier número de veces.\nIncluya una barra invertida (\\) para coincidir rutas completas y nombres de archivos. De otra forma, se coincide solo el nombre.\nVacío = Sin carpetas a excluir.\nregex: = Expresiones regulares. \nEjemplo: C:\\Windows;D:\\Temp;E:\\
+&Incluir solo archivos:
+Lista de filtros comodines delimitados por punto y coma para archivos a incluir.\n** = coincide cualquier carácter cualquier número de veces.\n* = coincide cualquier carácter excepto \\ cualquier número de veces.\nIncluya una barra invertida (\\) para coincidir rutas completas y nombres de archivos. De otra forma, se coincide solo el nombre.\nVacío = Incluir todos los archivos.\nregex: = Expresiones regulares. \nEjemplo: *.docx;*.pdf;D:\\**.txt
+E&xcluir archivos:
+Lista de filtros comodines delimitados por punto y coma para archivos a excluir.\n** = coincide cualquier carácter cualquier número de veces.\n* = coincide cualquier carácter excepto \\ cualquier número de veces.\nIncluya una barra invertida (\\) para coincidir rutas completas y nombres de archivos. De otra forma, se coincide solo el nombre.\nVacío = Sin archivos a excluir.\nregex: = Expresiones regulares. \nEjemplo: *.tmp;*.db;D:\\Docs\\**(BAD)*.txt
+Excluir contenido &no indexado
+Excluye archivos y carpetas con el atributo de contenido no indexado.
+Excluir re&cuperación de datos al acceder
+Excluye archivos y carpetas con el atributo de recuperación de datos al acceder.\nHabilítelo para evitar descargar contenido desde la nube.
+Tamaño má&ximo:
+El contenido será ignorado para archivos con un tamaño mayor que el especificado.\n0 = Incluir todo.\n1 KB = 1024 bytes.\n1 MB = 1024 KB.\n1 GB = 1024 MB.
+El contenido de texto es guardado en memoria.
+Establezca filtros de exclusión de contenido para un mejor rendimiento.
+&Habilitar complementos
+Habilita o deshabilita la carga de complementos.\nRequiere reiniciar.
+Com&plementos:
+{{NAME}} ({{FILENAME}})
+Elimina&r
+Elimina el complemento seleccionado.\nRequiere reiniciar.
+&Descripción:
+Aut&or:
+&Versión:
+En&lace:
+Habilitar compleme&nto
+Habilita o deshabilita el complemento seleccionado.\nRequiere reiniciar.
+&Buscar más complementos...
+Abre la página de complementos de voidtools en su navegador web.
+Ajustes para {{NAME}}
+Ajustes para el complemento seleccionado
+(habilitar para mostrar)
+Eliminar Complemento
+¿Está seguro de que desea eliminar el complemento siguiente?\n\n{{NAME}}\n\nEl complemento será eliminado permanentemente.\nEverything reiniciará para eliminar el complemento.
+Mostrar solo ajustes &modificados
+Muetra todos los ajustes o solo los modificados.
+Mo&strar ajustes que contengan:
+Busca por ajustes que contengan este texto.
+&verdadero
+&falso
+E&ditar...
+R&establecer
+Restablece el ajuste seleccionado a su valor por defecto.
+Nombre
+Valor
+&Restaurar por Defecto
+Restaura todas las opciones de esta página a sus valores por defecto.
+Seleccione un color.
+Conmu&tar
+&Copiar
+Valor para {{NAME}}
+Valor para el ajuste seleccionado
+https://www.voidtools.com/everything/options/advanced/
+Añadir Volumen NTFS
+Editar Volumen NTFS
+Añadir Volumen ReFS
+Editar Volumen ReFS
+Añadir Volumen FAT
+Editar Volumen FAT
+Añadir Unidad de Red
+Editar Unidad de Red
+Ruta &UNC:
+La ruta al compartido de red.\nPor ejemplo: \\\\server\\share
+Nombre de &Volumen:
+El nombre del volumen o nombre de imagen.\nPor ejemplo: \\\\?\\Volume{GUID}\nHaga clic en Seleccionar... para escoger un nombre de volumen existente por letra de unidad.
+Ruta de &Montaje:
+La ruta de montaje en el índice de Everything.\nPor ejemplo: C:
+&Raíz:
+La carpeta raíz a indexar en este volumen, relativa a la raíz del volumen.\nDéjelo en blanco para indexar todos los archivos y carpetas.\nPor ejemplo: Program Files\\Everything
+&Seleccionar...
+&Explorar...
+El volumen NTFS ya existe.
+El volumen ReFS ya existe.
+El volumen FAT ya existe.
+La Unidad de red ya existe.
+Seleccionar Volúmen
+&Volúmenes:
+{{NAME}} ({{PATH}})
+Mostar propiedades &avanzadas
+{{VALUE}} kbps
+{{VALUE}} kHz
+{{VALUE}} fps
+{{VALUE}} dpi
+{{VALUE}} m
+{{VALUE}} bcps
+{{VALUE}} paso
+f/{{VALUE}}
+1/{{VALUE}} seg
+{{VALUE}} seg
+{{VALUE}} mm
+mm:ss
+hh:mm:ss
+d:hh:mm:ss
+{{WIDTH}} x {{HEIGHT}}
+Sí
+No
+Renombrar
+&Ubicación:
+&Nuevo Nombre:
+Escriba el nuevo nombre de archivo.
+&Prestablecidos
+Carga o guarda una operación predefinida.
+Coincidir &diacríticas
+Coincide o ignora diacríticas en el vijo formato.
+Ignorar &extensión
+Ignora las extensiones de archivos.\nEl viejo formato será regenerado al conmutarlo.
+Inserte una expresión en el viejo formato. (Ctrl+Espacio)
+Inserte una expresión en el nuevo formato. (Ctrl+Espacio)
+El siguiente nombre de archivo no es válido o es demasiado largo:\n\n{{FILENAME}}\n\nPor favor escoja un nombre de archivo diferente.
+{{NAME}}   El número de orden del nombre de archivo
+{{NAME}}   El número total de nombres de archivo
+{{NAME}}   Obtener la parte de la ruta
+{{NAME}}   Obtener el nombre de base
+{{NAME}}   Obtener la ruta relativa desde la raíz
+{{NAME}}   Convertir a mayúsculas
+{{NAME}}   Convertir a minúsculas
+{{NAME}}   Convertir a título
+Insertar Propiedad...
+Añadir a Prestablecidos...
+Organizar Prestablecidos...
+El nombre de archivo no es válido o es muy largo.
+Un nombre de archivo no puede contener más de 255 caracteres.
+Un nombre de archivo no puede contener los siguientes caracteres:\n\t \\ / : * ? " < > |
+Organizar Prestablecidos
+Nombre
+Viejo Formato
+Nuevo Formato
+&Nuevo
+Crea un nuevo prestablecido.
+&Editar...
+Edita el prestablecido seleccionado.
+Mo&ver Arriba
+Mueve el prestablecido seleccionado una posición arriba.\n(Alt + Flecha Arriba)
+&Mover Abajo
+Mueve el prestablecido seleccionado una posición abajo.\n(Alt + Flecha Abajo)
+&Eliminar
+Elimina el prestablecido seleccionado.
+&Importar
+Importa prestablecidos desde un archivo Valores Separados por Coma (CSV).
+E&xportar
+Exporta prestablecidos a un archivo Valores Separados por Coma (CSV).
+Cor&tar
+&Copiar
+&Pegar
+&Renombrar
+Importar Prestablecidos
+Exportar Prestablecidos
+Renombrar Prestablecidos
+Editar Prestablecido
+Nuevo Prestablecido
+&Nombre:
+Un nombre de descripción de este prestablecido.
+Viejo &Formato:
+Nuevo For&mato:
+Coincidir  mayús&culas y minúsculas
+Coincidir &diacríticas
+Expresiones &Regulares
+Ignorar &extensión
+Historial de Ejecución
+Bu&scar:
+&Abrir
+Abre los elementos seleccionados
+Abrir &Ubicación
+Abre la ubicación del elemento seleccionado.
+Elimina&r
+Elimina del historial de ejecución los elementos seleccionados
+&Importar...
+Importa un historial de ejecución desde un archivo Valores Separados por Coma (CSV).
+E&xportar...
+Exporta el historial de ejecución desde un archivo Valores Separados por Coma (CSV).
+Elimin&ar Todo
+Elimina del historial de ejecución todos los resultados de elementos
+Importar Historial de Ejecución
+Exportar Historial de Ejecución
+Historial de Ejecución
+Nombre
+Ubicación
+Conteo de Ejecución
+Fecha de Ejecución
+&Copiar
+Search
+Editar Ranura de Lista de Archivos...
+Editar Lista de Archivos...
+Seleccionar Archivo a Incluir...
+Seleccionar Lista de Archivos a Incluir...
+Seleccionar Lista de Rutas...
+Des&hacer
+Cor&tar
+&Copiar
+&Pegar
+Pegar y Acceder
+&Eliminar
+Seleccion&ar Todo
+Modo de lectura de de&recha a izquierda
+Operador de Búsqueda
+AND (Y)\tspace
+OR (O)\t|
+NOT (NEGADO)\t!
+Agrupar\t< >
+Comillas\t" "
+Modificador de Búsqueda
+Coincidir Mayúsculas/Minúsculas \tcase:
+Coincidir Diacríticas\tdiacritics:
+Coincidir Palabras Completas\tww:
+Coincidir Ubicación\tpath:
+Coincidir Prefijo\tprefix:
+Coincidir Sufijo\tsuffix:
+Ignorar Puntuación\tnopunc:
+Ignorar Espacios en blanco\tnows:
+Expresiones Regulares\tregex:
+Función de Búsqueda
+Búsqueda de Contenido\tcontent:
+Ubicado en...
+Fecha de Modificación Antes de\tdm:<
+Fecha de Modificación Después de\tdm:>
+Tamaño Menor Que\tsize:<
+Tamaño Mayor Que\tsize:>
+Buscar Propiedad...
+Historial de Búsqueda
+Abrir en una Nue&va Pestaña
+Abrir en una &Nueva Ventana
+&Copiar
+Seleccionar Historial de Búsqueda
+Bus&car:
+Búsqueda
+Conteo de Búsqueda
+Última Fecha de Búsqueda
+&Abrir
+Abrir en una Nue&va Pestaña
+Abrir en una &Nueva Ventana
+&Copiar
+Establecer Tiempo de Archivo
+Establecer fecha de creación
+P&ersonalizado:
+Sin &cambios
+Fecha &de modificación
+Fecha de &acceso
+&Ahora
+Establecer fecha de modificación
+Per&sonalizado:
+Sin c&ambios
+Fecha de c&reación
+Fecha de acce&so
+Ah&ora
+Establecer fecha de acceso
+Perso&nalizado:
+Sin cam&bios
+Fecha de cr&eación
+Fecha de mod&ificación
+Aho&ra
+Escriba una fecha en formato ISO 8601:\nYYYY-MM-DDThh:mm:ss\nThe earliest time is used for omitted information.\nPor ejemplo: {{NOW}}\nUtilice $property-name: to access property values from the current file.\nPor ejemplo: $date-taken:
+Incapaz de establecer el tiempo de archivo para:\n\n{{FILENAME}}\n\nError {{ERROR}}
+El archivo está abierto en otro programa y el nombre de archivo no es válido o es muy largo.
+El nombre de archivo no es válido o es muy largo.
+Archivo no encontrado.
+Ruta no encontrada.
+El archivo ya existe.
+Acceso denegado.
+¿Desea sobrescribir "{{FILENAME}}"?
+¿Desea renombrar "{{OLD_FILENAME}}" a "{{NEW_FILENAME}}"?
+Ya existe un archivo con el mismo nombre en esta ubicación.
+Incapaz de sobrescribir el archivo existente.
+No se encontró el archivo o el nombre de archivo no es válido o es muy largo.
+Eliminar
+El nombre de archivo es muy largo.\n\nMantenga presionado Shift mientras lo elimina para eliminar permanentemente este archivo o carpeta.
+El nombre de archivo termina en punto (.)\n\nMantenga presionado Shift mientras lo elimina para eliminar permanentemente este archivo o carpeta.
+¿Está seguro de que quiere eliminar permanentemente estos {{COUNT}} elementos?
+Copiar
+Mover
+¿Sobrescribir el archivo existente?
+El siguiente archivo ya existe:\n\n{{NEW_FILENAME}}\n\nDesea remplazarlo con:\n\n{{OLD_FILENAME}}
+Incapaz de {{ACTION}}:\n\n{{OLD_FILENAME}}\n\na:\n\n{{NEW_FILENAME}}\n\nError {{ERROR}}
+Incapaz de {{ACTION}}:\n\n{{OLD_FILENAME}}\n\na:\n\n{{NEW_FILENAME}}\n\nError {{ERROR}}: {{MESSAGE}}
+Incapaz de {{ACTION}}:\n\n{{FILENAME}}\n\nError {{ERROR}}: {{MESSAGE}}
+Incapaz de {{ACTION}}:\n\n{{FILENAME}}\n\nError {{ERROR}}
+Incapaz de {{ACTION}}\n\nError {{ERROR}}: {{MESSAGE}}
+copiar
+mover
+renombrar
+eliminar
+eliminar permanentemente
+Error de Operación de Archivo: {{ERROR}}
+{{STEM}} ({{NUMBER}}){{EXTENSION}}
+OMITIR
+Los resultados pueden ser omitidos.\nHaga doble clic para deshabilitar la omisión de resultados.\nPresione Alt + doble clic para editar las omisiones.
+OMITIR TEMPORALMENTE
+Los resultados pueden ser omitidos temporalmente.\nHaga doble clic para deshabilitar la omisión temporal de resultados.
+DUPLICADO
+ÚNICO
+DISTINTO
+!DISTINTO
+PAUSADO
+DETENIDO
+{{ACTION}}:
+Indexando propiedades
+Indexando propiedades (PAUSADO)
+Indexando
+Buscando contenido
+Buscando propiedades
+Buscando propiedades
+Ordenando
+Leyendo información extendida de archivo
+Esperando por el Servicio de Everything...
+Zoom: {{PERCENT}}%
+Construyendo lista de elementos...
+Índice cancelado.
+Cancelar Índice
+Pausar Indexado de Propiedades
+Resumir Indexado de Propiedades
+Cancelar Búsqueda de Contenido
+Cancelar Búsqueda de Propiedades
+Cancelar Búsqueda de Propiedades
+Cancelar Ordenación
+Cancelar Lectura de Información Extendida de Archivo
+Cancelar Rescaneo
+{{ACTION}}: {{PERCENT}}%
+{{ACTION}}: {{PERCENT}}%\n{{DETAIL}}
+RAÍZ
+   |   
+{{KEY}}: {{VALUE}}
+{{STATUS}} ({{JUMP_TO_LABEL}}: {{JUMP_TO_TEXT}})
+{{DB_STATUS}} {{STATUS}}
+Lista todas las pestañas
+Abre una nueva pestaña
+Cierra la pestaña
+Cerrar &Múltiples Pestañas
+Cerrar Pestañas A &La Izquierda
+Cerrar Pestañas A La D&erecha
+Cerrar &Otras Pestañas
+Nueva Pestaña
+{{COMMAND}} ({{KEY}})
+Editar Tabla
+Aña&dir Elemento...
+Crea un nuevo elemento.
+&Editar...
+Edita el elemento seleccionado.
+Elimin&ar
+Elimina los elementos seleccionados.
+&Importar...
+Importa elementos desde un archivo de texto.
+E&xportar...
+Exporta los elementos a un archivo de texto.
+Elimina&r Todo
+Elimina todos los elementos.
+Importar Tabla
+Exportar Tabla
+Cor&tar
+&Copiar
+&Pegar
+Nuevo Elemento
+Editar Elemento
+&Reintentar
+&Saltar
+S&altar Todo
+&Sí
+&No
+&Esperar
+&Terminar
+Ir una búsqueda atras
+Ir una búsqueda adelante
+Siguie&nte
+&Atrás
+Seleccione el idioma
+Acuerdo de Licencia
+Estoy de &Acuerdo
+Ubicación de Instalación
+Opciones de Instalación
+Opciones de Instalación
+&Instalar
+&Terminar
+Instalando
+Instalación Completa
+Des&instalar
+Desinstalar
+Desinstalando
+Desinstalación Completa
+Seleccionar Acción de Configuraciones
+Exportar Configuraciones
+&Exportar
+Exportación Completa
+Importar Configuraciones
+&Importar
+Importación Completa
+Restablecer Configuraciones
+&Restablecer
+Restablecimiento Completo
+¿Está seguro?\n\nLos ajustes actuales se perderán.
+&Añadir
+Añadir Complemento
+Asistente de Everything {{VERSION}}
+Configuración de Everything {{VERSION}}
+Incapaz de añadir el complemento\n\nError {{ERROR}}
+Incapaz de ejecutar el comando añadir complemento:\n\n{{COMMAND}}\n\nError {{ERROR}}
+Idioma:
+Acuerdo de Licencia:
+Car&peta de Instalación:
+Explo&rar...
+La instalación necesitará al menos {{SIZE_IN_MB}} MB de espacio libre en disco.
+Ubicación de configuraciones y datos
+%&APPDATA%\\Everything
+Carpeta de &Instalación
+Por favor, asegúrese de que Everything tiene permisos de escritura en la carpeta de instalación antes de habilitarlo.
+{{NAME}} (recomendado)
+Indexado NTFS
+Instalar el &servicio de Everything
+Indexa y monitorea los volúmenes NTFS desde un servicio mientras el programa principal se ejecuta como un usuario estándar.
+Ejecutar el proceso de inde&xado como administrador
+Ejecuta un proceso separado para indexar y monitorear los volúmenes NTFS.
+Ejecuta&r como administrador
+Configuración &Manual
+Configure más tarde el indexado NTFS en Herramientas -> Opciones -> NTFS.
+Indexar automáticamente los volúmenes &NTFS
+Indexar automáticamente los &volúmenes
+Ejecuta "Everything" al iniciar el sistema para el usuario actual.
+Añade "Buscar con Everything..." al menú contextual de carpetas para el usuario actual.
+Crea un acceso directo en el Menú Inicio para todos los usuarios.
+Crea un acceso directo en el Escritorio para el usuario actual.
+Crea un acceso directo de Inicio Rápido en la barra de tareas para el usuario actual.
+Abre "Everything" desde es: URLs para el usuario actual.
+Asocia los archivos EFU (Listas de Archivo de Everything) con "Everything" para el usuario actual.
+Ejecutando &script de instalación:
+Everything ha sido instalado.
+Ejecuta&r Everything
+Desinstalar Everything &desde:
+Ejecutando &script de desinstalación:
+Everything ha sido desinstalado.
+&Exportar configuraciones
+&Importar configuraciones
+&Restablecer configuraciones
+El historial de búsqueda, el historial de ejecución, los filtros y marcadores no son incluidos en las configuraciones.
+Explo&rar...
+Exportar arch&ivo:
+Everything ha exportado satisfactoriamente sus configuraciones.
+Explo&rar...
+Importar arch&ivo:
+Everything ha importado satisfactoriamente sus configuraciones.
+&Reiniciar Everything
+Everything restablecerá sus configuraciones a los valores por defecto
+Everything ha restablecido sus configuraciones
+Nombre:
+Descripción:
+Autor:
+Versión:
+Enlace:
+&Reiniciar Everything
+{{NAME}} ({{FILENAME}})
+Asistente de Instalación
+Asistente de Desinstalación
+Incapaz de ejecutar el comando administrativo.\n\nError {{ERROR}}
+Incapaz de ejecutar el comando de usuario.\n\nError {{ERROR}}
+Seleccione la Carpeta de Instalación de Everything
+Importar y Exportar Configuraciones
+Asistente de Complementos
+Incapaz de leer desde:\n\n{{FILENAME}}\n\nError {{ERROR}}
+KiB
+MiB
+GiB
+TiB
+PiB
+kB
+MB
+GB
+TB
+PB
+Incapaz de conectar al índice de red. Error {{ERROR}}
+Incapaz de resolver el host del índice de red. Error {{ERROR}}
+Nombre de usuario o contraseña inválidos.
+Alcanzado el inicio de los resultados, continuando desde el final.
+Alcanzado el final de los resultados, continuando desde el inicio.
+No se ha encontrado el elemento seleccionado.
+Seleccionar Lista de Archivos
+Seleccionar Archivo de Texto
+¿Recargar el archivo de configuraciones?
+{{FILENAME}}\n\nEl archivo de configuraciones de Everything ha sido modificado fuera de Everything.\n¿Desea recargar las configuraciones desde el archivo modificado?\n\nEverything reiniciará para recargar el archivo de configuraciones modificado.
+¿Está seguro de que desea eliminar todo el historial de listas de archivo reciente?\n\nEsta acción no se puede deshacer.
+{{TITLE}} (and 1 other tab)
+{{TITLE}} (and {{NUMBER}} other tabs)
+{{NAME}} ({{CANONICAL_NAME}})
+Migrando...
+Cargando .metadata.efu...
+Cargando omisiones de resultado...
+La base de datos de Everything está corrupta. Haga clic en Aceptar para salir. Reinicie Everything para reconstruir la base de datos. Error {{MESSAGE}}
+Conectando a {{HOST}}...
+Construyendo lista de índices...
+Construyendo jerarquía de carpetas...
+¿Terminar la instancia existente de Everything?
+Everything aún se está cerrando.\nPodría tardar unos segundos en terminar.
+Fuera de tiempo al esperar que Everything.exe se cierre.
+Incapaz de asignar {{SIZE}} bytes
+Subcarpetas y archivos
+Exportar solo la selección
+{{LABEL}} ({{PATH}})
+{{NAME}} ({{PATH}})
+Provee servicios de indexado de NTFS y Diario USN al cliente de búsqueda de Everything.
+{{FILE}}({{LINE}}): {{FUNCTION}}(): Error Fatal: {{MESSAGE}}
+{{KEY}} ({{USE_IN}})
+...
+Archivos INI
+https://www.voidtools.com/everything/beta-update.ini
+{{TITLE}} [Administrador]
+{{TITLE}} [Solo-lectura]
+{{TITLE}} [Modo-seguro]
+$s?{$s - }$a?{$a - }$d?{$d - }$f?{$f - }$t$i?{ ($i)}
+Habilitar Servidor de Everything
+Habilita o deshabilita el Servidor de Everything
+&Unirse a interfaces:
+Escucha por nuevas conexiones en las listas de interfaces especificadas delimitadas por punto y coma.\nVacío = Escuchar en todas las interfaces.
+Puer&to:
+Número de puerto de Servidor de Everything
+Cuentas de &Usuario:
+Lista las cuentas de usuario.\nA los clientes les es requerido iniciar sesión con una de estas credenciales de cuenta de usuario.
+Aña&dir...
+Crea una nueva cuenta de usuario con acceso específico a archivos.
+Elimina&r
+Elimina la cuenta de usuario seleccionada.
+Ajustes para la cuenta de usuario seleccionada
+&Contraseña:
+Establece la contraseña para la cuenta de usuario seleccionada.
+&Incluir solo:
+Lista de rutas para incluir (y opcionalmente reasignar)\nVacío = incluir todo.
+Añadir &Carpeta...
+Crea una nueva incluir solo y reasignado opcional.
+&Editar...
+Edita la incluir solo seleccionada.
+Elimin&ar
+Elimina la incluir solo seleccionada.
+¿Habilitar el Diario de Índices?
+El Diario de Índices es necesario para mantener los índices cliente actualizados.
+¿Aumentar el tamaño del Diario de Índices a {{SIZE_IN_MB}} MB?
+Es recomendado un tamaño de Diario de Índices de al menos {{SIZE_IN_MB}} MB.
+¿Deshabilitar Autoincluir nuevos volúmenes?
+Deshabilítelo para prevenir que clientes tengan acceso indeseado a nuevos volúmenes.
+Incapaz de iniciar el Servidor de Everything
+(vacío)
+{{PATH}} ({{MOUNT}})
+Sin licenciar
+Licenciado a: {{NAME}}
+Válida hasta: {{DATE}}
+Licencia expirada: {{DATE}}
+Registrar...
+Introducir información de licencia.
+Cambiar...
+Renovar...
+Añadir Usuario
+Editar Usuario
+Nombre:
+El nombre de usuario para dar acceso.\nPuede estar vacío.
+Añadir Incluir Solo
+Editar Incluir Solo
+&Ruta:
+La ruta local de la carpeta indexada a incluir.\nPor ejemplo: D:\\Media
+Re&asignar a:
+Reasigna la ruta local a esta nueva ubicación remota.\nPor ejemplo: \\\\Server\\Media\nDéjelo en blanco para no reasignar.
+Licencia de Registro de Servidor de Everything
+&Organizacion:
+Introduzca el nombre de la compañía, empresa u organización sin ánimo de lucro.
+&Clave:
+Introduzca la clave de licencia.
+Comprar Licencia de Sitio
+Abre el sitio de voidtools para comprar una Licencia de Sitio de Everything
+Crea accesos directos en el Menú Inicio.\nDesmarcado = no instalado.\nMarcado = instalado.\nIndeterminado = parcialmente instalado.
+Crea un acceso directo en el Escritorio.\nDesmarcado = no instalado.\nMarcado = instalado.\nIndeterminado = parcialmente instalado.
+{{NAME}} (Sin licenciar)
+Incluye automáticamente los volúmenes NTFS en su índice.
+Incluye automáticamente los volúmenes FAT en su índice.
+Copiar configuraciones y datos de Everything 1.5a
+Marque esta casilla si está actualizando desde Everything 1.5a por primera vez.

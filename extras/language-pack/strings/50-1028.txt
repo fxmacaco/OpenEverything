@@ -1,0 +1,3777 @@
+1028	繁體中文	0	3776
+Everything
+版本 %s
+Copyright © 2026 David Carpenter
+David Carpenter
+確定
+關於 %s
+您確定要排序 %d 個項目嗎？\n收集資料與排序可能需要幾分鐘。
+確認排序
+無法建立 USN 日誌於磁碟區 \\\\.\\%c:
+建立 USN 日誌
+無法刪除 USN 日誌於磁碟區 \\\\.\\%c:
+刪除 USN 日誌
+無法開啟磁碟區 \\\\.\\%c:
+開啟 USN 日誌
+已變更 ETP/FTP 伺服器，\n您想要重新啟動 ETP/FTP 伺服器嗎？
+重新啟動 ETP/FTP 伺服器？
+載入資料庫中...
+更新資料庫中...
+查詢資料庫...
+無法載入建立的資料庫：%s
+該資料庫路徑不存在
+該資料庫檔案不存在
+無法開啟資料庫檔案進行讀取
+無法壓縮資料庫資源
+該資料庫並非有效的 Everything 資料庫
+未支援的資料庫版本 %08x
+無法讀取資料庫檔案
+資料庫已過期
+資料庫已損壞
+刪除 USN 日誌中...
+建立資料庫中...
+查詢 USN 更改日誌於 %s (%c:)
+建立 USN 更改日誌於 %s (%c:)
+搜尋 %s (%c:) 中...
+調配資料夾的索引中...
+排序資料夾 FRN 索引...
+轉換上層資料夾 FRN 至資料夾指標...
+移除孤立的資料夾中...
+尋找排除的資料夾中...
+重新建立資料夾索引中...
+資料夾名稱排序中...
+設定資料夾名稱偏移...
+調配檔案索引中...
+轉換檔案 FRN 至資料夾指標...
+移除孤立的檔案中...
+檔案名稱排序中...
+計算解碼大小中...
+儲存到磁碟...
+未找到檔案清單
+開啟檔案清單失敗
+解壓縮檔案清單失敗
+無法開啟磁碟區 \\\\.\\%c: 以供讀取
+無法開啟 %c:\\ 以供讀取
+無法查詢或建立 USN 日誌於 \\\\.\\%c
+無法取得磁碟區資訊於 %c:\\
+資料庫位置 %s 並不存在
+無法建立 Everything.db.tmp 於 %s 以供寫入
+寫入 Everything.db.tmp 於 %s 失敗
+壓縮資料庫失敗
+無法於 %s 使用 Everything.db.tmp 替換 Everything.db
+儲存至磁碟中...
+排序中...
+連線至 ETP 伺服器中...
+啟動 Winsock 中...
+連線到 ETP 伺服器
+無法連線到 %s。\n%s
+無法啟動 Winsock。
+取得主機名稱...
+無法取得本機主機名稱。
+建立 Socket 中...
+無法建立 Socket。
+查詢 %s...
+查詢主機失敗。
+主機未找到。
+連線被拒。
+連線至 %s 中...
+連線失敗。
+連線到 %s 等待回應...
+伺服器重設連結。
+請求電腦名稱...
+等待回應...
+請求電腦名稱失敗。
+傳送使用者中...
+使用者名稱無效。
+傳送密碼中...
+密碼無效。
+傳送查詢中...
+查詢 ETP 伺服器
+查詢 ETP 伺服器 %s 失敗。\n%s
+建立執行緒中...
+檢查更新
+無法檢查更新：%s
+建立執行緒失敗。
+傳送版本請求...
+傳送版本請求失敗。
+接收版本失敗。
+未找到最新版本資訊
+搜尋 Everything
+搜尋
+總計大小
+可用空間
+名稱
+路徑
+大小
+修改日期
+未經授權
+錯誤
+未找到
+HTTP 伺服器已有更動\n您想要重新啟動 HTTP 伺服器嗎？
+重新啟動 HTTP 伺服器？
+本機磁碟
+可攜式磁碟
+文字檔案
+所有檔案
+KB
+新增搜尋視窗(&N)
+啟動 HTTP 伺服器(&H)
+啟動 ETP/FTP 伺服器(&E)
+連線至 ETP 伺服器(&C)...
+選項(&O)...
+離開(&X)
+檔案(&F)
+編輯(&E)
+搜尋(&S)
+工具(&T)
+說明(&H)
+複製到這裡(&C)
+移動到這裡(&M)
+建立捷徑到此(&S)
+取消
+1 個物件已選取
+%s 個物件已選取
+1 個物件
+%s 個物件
+跳轉至
+開新搜尋視窗(&N)
+關閉搜尋視窗(&D)\tEscape
+剪下(&T)\tCtrl+X
+複製(&C)\tCtrl+C
+貼上(&P)\tCtrl+V
+全選(&A)\tCtrl+A
+反向選擇(&I)
+文字大小(&Z)
+增大(&I)\tCtrl++
+縮小(&O)\tCtrl+-
+重設(&R)\tCtrl+0
+區分大小寫(&C)
+全字相符(&W)
+路徑相符(&P)
+啟用正規表示式(&R)
+啟動 HTTP 伺服器(&H)
+啟動 ETP/FTP 伺服器(&E)
+連線至 ETP 伺服器(&C)...
+切斷 ETP 伺服器連線(&D)
+選項(&O)...
+Everything 說明(&H)\tF1
+Everything 網站(&W)
+檢查更新(&U)...
+關於 Everything(&A)...
+修改日期
+建立日期
+存取日期
+屬性
+複製路徑至剪貼簿
+複製完整名稱至剪貼簿
+瀏覽路徑
+瀏覽
+開啟路徑
+開啟(&O)
+您確定您要開啟 %d 個檔案？
+確認開啟
+Everything 選項
+取消
+套用
+一般
+檢視
+NTFS
+ETP/FTP 伺服器
+HTTP 伺服器
+無
+%s\n(%s 使用預設值)
+啟用
+關閉
+空白
+語言：
+設定 Everything 將用來顯示文字的語言。\n需要重新啟動。
+使用者預設
+啟動時檢查更新(&U)
+有來自 %s 可用更新時通知我。
+於背景執行(&B)
+始終執行，關閉此選項當無開啟視窗時將離開 Everything。
+於系統啟動時執行 Everything(&S)
+當我登入 Windows 時，自動執行 Everything。\n如果 Everything 不在系統啟動時執行，請務必以管理員身分執行。
+顯示 Everything 於系統右鍵選單(&M)
+新增「搜尋 Everything...」至資料夾右鍵選單。
+開始功能表捷徑(&T)
+顯示開始功能表捷徑。
+桌面捷徑(&E)
+顯示桌面捷徑。
+快速啟動捷徑(&Q)
+顯示快速啟動捷徑。
+搜尋字詞包含路徑相符分隔符號(&P)
+當搜尋字詞包含反斜線 (\\) 時，則搜尋完整路徑。
+當執行 Everything 時建立新的搜尋視窗(&N)
+當執行 Everything 時建立新的搜尋視窗或是顯示已存在的搜尋視窗。
+允許多個執行個體(&I)
+當您執行 Everything 時允許多個執行個體建立新的搜尋程序。
+無效時移除資料庫(&U)
+資料庫只有當任何 Everything 搜尋視窗開啟時被載入。只有在資料庫載入時才會進行監視。資料庫載入並更新時可能需要幾秒的時間。
+確認大規模排序(&C)
+當執行大規模排序時顯示一個確認對話。
+新增搜尋視窗快速鍵修改(&H)：
+快速鍵修改組合，快速鍵修改可以與以下的值作成組合。\nWindows 鍵\nControl\nAlt\nShift
+新增搜尋視窗快速鍵(&K)：
+快速鍵虛擬鍵的編碼。
+閒置
+最低
+在標準以下
+標準
+在標準以上
+最高
+即時
+在捲動後立即更新顯示(&U)
+在捲動後立即更新顯示。啟用此選項會降低滾動效能。
+自動捲動檢視(&V)
+當滑鼠拖動超過可視區域時，定期捲動搜尋視窗。
+顯示工具提示(&T)
+會顯示這些工具提示的說明資訊。
+顯示滑鼠游標行(&M)
+反白顯示游標停留的那一行。
+顯示搜尋條件標示(&H)
+在搜尋結果中用粗體字標示搜尋條件。
+顯示選擇的項目於狀態列(&B)
+在狀態列顯示所選取的檔案或資料夾的詳細資訊。
+載入圖示優先順序(&I)：
+載入圖示執行緒的優先順序。
+最大圖示快取大小(&S)：
+最大系統圖示索引的快取大小，以 KB 為單位，0 = 無限制。
+載入額外資訊優先順序(&F)
+載入額外資訊的執行緒的優先順序。
+最大檔案資訊快取大小(&S)：
+最大檔案資訊的快取大小，以 KB 為單位，0 = 無限制。
+資料庫位置(&L)：
+指定資料庫的檔案位置。\n留白 = 將資料庫檔案儲存在本機應用程式資料的預設位置。
+瀏覽資料庫位置。
+本機 NTFS 磁碟區(&L)：
+選擇一個磁碟區來修改其值。
+啟用 USN 日誌(&U)
+啟用或停用此磁碟區的 USN 日誌功能。
+最大值(&S)：
+變更日誌的佔用大小上限，單位為 KB。
+分配增量(&D)：
+以 KB 為單位分配記憶體大小，移除變更日誌開頭並增加到變更日誌結尾。
+包含到資料庫(&I)
+包含此磁碟區到 Everything 資料庫中。
+監視變更(&M)
+監視此磁碟區中檔案名稱的變化。
+設定選擇的本機 NTFS 磁碟區
+%s 的設定
+選擇您要存放資料庫的資料夾：
+接聽連接埠(&P)：
+接聽指定連接埠上的新連線。
+密碼(&W)：
+ETP/FTP 伺服器密碼。\n留白 = 忽略密碼
+ETP/FTP 伺服器防火牆主機(&E)：
+ETP/FTP 伺服器防火牆主機。\n如果此選項被設定並且 ETP/FTP 伺服器進入被動模式，將會使用 主機：連接埠 監聽資料連結。\n(留白 = 啟用)
+ETP/FTP 伺服器防火牆連接埠(&E)：
+ETP/FTP 伺服器防火牆連接埠。\n如果 ETP/FTP 伺服器資料主機未設定將忽略。\n
+啟用日誌(&L)
+記錄所有 ETP/FTP 伺服器連線、請求及回應。\n
+日誌檔(&F)：
+設定 ETP/FTP 伺服器日誌檔的檔案名稱。\n留白 = 記錄到 LogsETP_Server_Log.txt 在應用程式資料的預設位置。
+啟動時執行 ETP/FTP 伺服器
+於 Everything 啟動時執行 ETP/FTP 伺服器。\n
+選擇 ETP/FTP 伺服器的日誌檔。
+ETP 伺服器的日誌檔的最大值，以 KB 為單位。(0 = 無限制)
+以 KB 為單位分配記憶體大小，移除 ETP/FTP 伺服器日誌開頭。\n
+儲存 ETP/FTP 伺服器的日誌檔：
+接聽連接埠(&P)：
+接聽指定連接埠上的新連線。
+使用者名稱(&U)：
+基本存取身分驗證使用者名稱。\n留白 = 忽略使用者名稱。
+密碼(&W)：
+基本存取身分驗證密碼。\n留白 = 忽略密碼。
+啟用日誌(&L)
+記錄所有 HTTP 伺服器的請求及回應。
+日誌檔(&F)：
+設定 HTTP 伺服器日誌檔的檔案名稱。\n留白 = 記錄到 LogsHTTP_Server_Log.txt 在應用程式資料的預設位置。
+啟動時執行 HTTP 伺服器
+於 Everything 啟動時執行 HTTP 伺服器。
+選擇 HTTP 伺服器的日誌檔。
+HTTP 伺服器的日誌檔的最大值，以 KB 為單位。(0 = 無限制)
+以 KB 為單位分配記憶體大小，移除 HTTP 伺服器日誌開頭。
+選擇 HTTP 伺服器的日誌檔
+語言變更
+語言的變更將於下次 Everything 啟動時生效。
+Everything 版本 %d.%d.%d.%d 可用。\n\n%s\n\n您想要現在開啟下載頁面嗎？
+版本 V %d.%d.%d.%d 可用。\n\n您想要現在下載嗎？
+Everything 是最新的！
+包含 Everything 工作的命令。
+編輯搜尋結果中包含的命令。
+包含搜尋切換。
+包含工具命令。
+包含說明命令。
+檢視說明提示。
+選取所有文字。
+選取所有項目。
+反向選擇未被選取的，並不選擇已選取的。
+刪除選擇的文字，並將其複製到剪貼簿。
+複製選擇的文字到剪貼簿。要將其放置於新的位置，使用 貼上 命令。
+開啟新的搜尋視窗。
+關閉此視窗。
+開啟或關閉搜尋時符合大小寫，或忽略大小寫。
+開啟或關閉搜尋全字相符，或允許在單字內找到的符合的項目。
+開啟或關閉搜尋包括完整路徑與檔案名稱或是僅有檔案名稱。
+顯示程式資訊、版本與版權。
+刪除選取的項目，並將其複製到剪貼簿。
+複製選擇的項目到剪貼簿。要將其放置於新的位置，使用 貼上 命令。
+將項目複製或剪下到選取的位置。
+建立您已經複製或剪下的項目捷徑到選取的位置。
+從連線的 ETP 伺服器斷線。
+將文字複製或剪下到選取的位置。
+編輯選項。
+啟動 ETP/FTP 伺服器，允許遠端使用者可以通過 ETP/FTP 用戶端搜尋並存取您資料夾和檔案。
+連線到 ETP 伺服器，允許您搜尋並存取主機資料夾和檔案。
+啟動 HTTP 伺服器，允許遠端使用者透過網頁瀏覽器搜尋並存取您資料夾和檔案。
+連線到 Everything 網站並檢查程式更新。
+使用網頁瀏覽器開啟 Everything 官方網站。
+啟用正規表示式。
+放大字型及圖示大小。
+縮小字型及圖示大小。
+字型及圖示大小恢復到預設桌面字型及圖示大小。
+開啟語言套件的下載頁面
+主機(&H)：
+連接埠(&P)：
+使用者名稱(&U)：
+密碼(&W)：
+使用 FTP 連結
+排除
+路徑清單
+路徑清單
+檢查媒體(&C)
+存取此磁碟區媒體
+選擇要排除的資料夾
+移除資料夾
+從排除清單移除選擇的路徑。
+新增資料夾
+新增資料夾到排除清單。
+副檔名
+類型
+允許檔案下載(&A)
+允許 HTTP 用戶端下載檔案。
+允許檔案下載(&A)
+允許遠端 FTP 用戶端下載檔案。
+尋找排除的檔案...
+重建檔案索引...
+匯出(&E)...
+輸入即搜尋
+使用者名稱(&U)：
+ETP/FTP 伺服器使用者名稱。\n留白 = 忽略使用者名稱
+!靈感來自\nvoidtools\n\n!程式設計師\nDavid Carpenter\n\n!翻譯與測試\nPiotr J. Balwierz\nMichael Banz\nZsolt Péter Basák (Shiki)\nKarl Beneder\nSacher Collado Benitez (ScB)\nEric Binet\nPoul Bundgaard\nMateus Scherer Cardoso\nQasim Chireh\nColok and Pierre le Lidgeu\nCynikal\ndaspud\nLê Sỹ Đạt\nSonam Dawa\nde4dcod3\nDinoTechno\ndis1\nDownzen\nalyzeedus dwadeh\nImre Kristoffer Eilertsen\nÅke Engelbrektson\nAbdulhamid Fadavi\nEgyed Ferenc\ngeogeo.gr\nIrshat Ghalip\nshai horn\nhorst.epp\njeiea\njekovcar\nReza Jelodar\nJikoo\njvh\nSazan Kërçuku\nKoray KIRCAOGLU\nThomas Knoop\nTakuma Koga (koga2020)\nNedim Laletovic\nOlav Mägi\nmiyano\nAlexandru Bogdan Munteanu\nSamuel Murray\nnagan\nNotNull\nOdyssey\nozzii\nStefano Piccardi\nMarko Puskaric\nrexx\nRicardo A. Rivas\nIgor Rückert\nJadran Rudec\nSam\nJulian Seward\nZafar Shamsiddinov\nDenis Sjostrom\nHenry Spencer\nStamimail\nsuperjohn\nZoltán Szabó (Bird)\nTekLord\ntherube\nTom\nUniversity of Cambridge\nVeikkoM\n01 Vlatce\nWanderMax\nGT Wang\nJeroen Westera\nSepp Winkler\nxbeta\nXisterion\nBurak Yavuz (BouRock)\nDmitry Yerokhin\nCarl Yuan\nZubair Ibn Zamir\nZbigniew Zienko\nஅனிஷ் பிரபு தி.(Anish Prabu T.), Ashwin and Aarthi\nนิติกร คำภักดี\n\n\n\n\n\n感謝使用 Everything！
+類型(&T)
+數值(&V)
+套用至(&A)
+包含
+包含此項目於資料庫。\n讓我選擇要包含的資料夾和檔案。
+包含(&I)
+包含此項目於資料庫
+排除
+排除此項目於資料庫。\n包含除了我排除的檔案和資料夾的所有檔案和資料夾。
+排除(&E)
+從資料庫排除此項目
+此檔案(&T)
+檔案和資料夾(&S)
+套用至檔案和資料夾。
+僅有檔案(&O)
+僅套用至檔案。(預設)
+僅有資料夾(&Y)
+僅套用至資料夾。
+此資料夾、子資料夾和檔案
+套用至此資料夾、子資料夾和檔案。(預設)
+僅此資料夾(&O)
+僅套用至此資料夾。
+僅在此資料夾中的資料夾和檔案(&Y)
+套用至僅在此資料夾中的資料夾和檔案。
+包含隱藏檔案與資料夾(&H)
+資料庫中包含隱藏檔案與資料夾。
+包含系統檔案與資料夾(&S)
+資料庫中包含系統檔案與資料夾。
+啟用排除清單(&E)
+啟用排除清單。
+列出資料庫中哪些檔案或是資料夾是包含其中或是排除在外的定義規則。\n您可以只包含或排除通常會出現在資料庫中的檔案或資料夾。\n規則的套用順序從上至下。\n\n要包含只有我選擇的檔案與資料夾，設定第一條規則至包含類型。\n\n除了我選擇的檔案與資料夾外要包含所有檔案與資料夾，設定第一條規則至排除類型。\n\n(留白 = 無檔案或資料夾會被排除。)
+新增資料夾(&D)
+包含或排除資料夾
+新增檔案(&L)
+包含或排除檔案
+新增篩選器(&R)
+包含或排除使用萬用字元篩選的檔案或資料夾
+上移(&U)
+下移(&N)
+移除(&M)
+包含或排除資料夾
+包含或排除檔案
+包含或排除篩選器
+資料夾(&D)：
+檔案(&L)：
+篩選器(&R)：
+名單(&C)
+秒
+<i>Everything</i>
+<b>%s</b> 結果 <b>
+<b>%s</b> 結果 <b>
+結果 <b>%s</b> - <b>%s</b> of <b>%s</b> for <b>
+瀏覽檔案
+瀏覽資料夾
+指定資料夾。\n可以使用萬用字元。
+指定檔案。\n可以使用萬用字元。
+指定萬用字元篩選器。\n* 符合零個或更多字元。\n? 符合一個字元。\n包含路徑分隔符號時將符合完整路徑
+當搜尋關鍵字為空白時隱藏結果(&H)
+只有在搜尋關鍵字時才顯示結果。
+排除隱藏檔案與資料夾(&H)
+從資料庫排除隱藏檔案與資料夾。\n當取消隱藏資料夾時可能需要重建資料庫。
+排除系統檔案與資料夾(&S)
+從資料庫排除系統檔案與資料夾。\n從資料夾中移除系統屬性時，可能需要重建資料庫。
+匯出結果清單
+匯出目前結果清單至檔案中。
+Everything 說明
+移除 Everything
+無法重新命名資料庫
+重新命名資料庫
+開啟
+開啟包含的資料夾。
+在預設的檔案瀏覽器中開啟。
+在預設的檔案瀏覽器中開啟包含的資料夾。
+複製完整路徑與檔案名稱至剪貼簿。
+複製完整路徑至剪貼簿。
+包含調整字型及圖示大小命令。
+MB
+GB
+檔案清單
+大小寫
+全字
+路徑
+正規表示式
+%s 個物件已選取 (共 %s 個)
+1 個物件已選取 (共 1 個)
+快速鍵
+指令(&C)：
+指令清單
+%s 指令快速鍵
+選擇指令的鍵盤快速鍵清單。
+新增(&D)...
+新增鍵盤快速鍵至選擇的指令。
+編輯(&E)...
+編輯選擇的鍵盤快速鍵。
+移除(&V)
+移除選擇的鍵盤快速鍵
+還原預設值(&R)
+還原此頁面的所有設定到預設狀態。
+新增快速鍵
+編輯快速鍵
+使用快速鍵於(&U)：
+指定何處允許使用快速鍵。\n全域：任何地方。\n結果清單：快速鍵只能在結果清單中使用。\n搜尋編輯：快速鍵只能在搜尋編輯中使用。
+全域
+結果清單
+搜尋編輯
+編輯器
+快速鍵(&K)：
+按下新的快速鍵。
+檢視(&V)
+包含操作檢視的指令。
+搜尋語法(&S)
+顯示搜尋語法說明。
+按一下系統匣圖示開啟搜尋視窗(&T)
+只需按一下系統匣圖示開啟 Everything。
+顯示系統匣圖示(&I)
+顯示或隱藏 Everything 圖示於工作列通知區域。
+複製路徑時包含雙引號(&Q)
+複製路徑時在開頭與結尾加上雙引號。
+快速 ASCII 搜尋(&A)
+搜尋 ASCII 文字時使用單一位元對照。\n從非 ASCII 到 ASCII 的大小寫區分將會被忽略。\n關閉此選項將修正 i 與 I 加上點時不區分大小寫的符合。\n關閉此選項可能會造成搜尋時效能降低。
+執行檔案後關閉搜尋視窗(&C)
+開啟執行結果的檔案後關閉搜尋視窗。
+大小格式(&F)：
+自動取決於其大小顯示於 Bytes、KB 或是 MB，又或者是採用 Bytes 或 KB 顯示檔案大小。
+自動
+Bytes
+KB
+按兩下路徑資料行開啟目錄(&P)
+按兩下搜尋結果的路徑字段時，開啟該目錄。
+在單獨的執行緒中執行
+自動顯示搜尋歷史比對
+優先使用最新到最舊 日期/時間 排序
+優先使用最大到最小 大小排序
+記住上次搜尋(&S)
+在 Everything 對話之間記住搜尋結果。
+自動包含新增的抽取式磁碟區(&R)
+Everything 將在新增抽取式磁碟區時重建資料庫。
+自動包含新增固定磁碟區(&F)
+Everything 將在新增固定磁碟區時重建資料庫。
+對選擇的次數顯示結果數量(&C)
+當顯示選擇項目數量時包含結果數量。
+滑鼠點擊時選擇搜尋(&M)
+當聚焦於滑鼠點擊時，選擇搜尋編輯的所有文字。
+啟動時聚焦搜尋(&A)
+當搜尋視窗啟動時，聚焦於搜尋編輯。
+選取矩形(&S)：
+顯示 alpha 混合選取遮罩或 XOR 選取遮罩。
+使用系統預設值
+半透明遮罩
+XOR 遮罩
+還原預設值(&R)
+還原此頁面的所有設定到預設狀態。
+查詢 USN 變更日誌於 %s \t(%s)
+掃瞄 %s (%s) 中...
+無法建立 USN 日誌於 %s
+無法刪除 USN 日誌於 %s
+從系統列建立一個新的視窗(&W)
+從系統列開啟 Everything 時，建立一個新視窗或是顯示現有視窗。
+新視窗快速鍵(&N)：
+按下新的快速鍵，建立一個新的搜尋視窗。\n按下 Backspace 鍵清除。
+顯示視窗快速鍵(&S)：
+按下新的快速鍵，顯示搜尋視窗。\n如果不存在一個搜尋視窗，建立一個新視窗。\n按下 Backspace 鍵清除。
+檔案清單(&F)：
+包含於 Everything 索引中的檔案清單。
+新增(&D)...
+新增檔案清單到清單中。
+移除(&R)
+從清單中移除選擇的檔案清單。
+檔案清單編輯器(&E)
+開啟 Everything 檔案清單編輯器，建立新的檔案清單或是編輯現有檔案清單。
+選擇 Everything 檔案清單
+CSV 檔案
+EFU Everything 檔案清單
+URL 通訊協定(&P)
+從 ES: 網址中開啟 Everything。
+展開環境變數(&E)
+展開 % 引號內的環境變數。
+視窗大小(&W)
+包含用於調整視窗大小的指令。
+自動調整(&A)
+自動調整欄位寬度與視窗大小。
+小(&S)
+設定為小視窗。
+中(&N)
+設定為中視窗。
+大(&L)
+設定為大視窗。
+區分讀音符號(&D)
+開啟或關閉搜尋至相符或忽略讀音符號。
+讀音符號
+字型與色彩
+索引
+EFU 檔案關聯(&F)
+關聯 EFU 檔案至 Everything
+開啟使用
+資料夾
+$s?{$s - }$t$i?{ ($i)}
+$t$i?{ ($i)}
+太多資料庫建立錯誤
+建立 %s 失敗
+寫入 %s 失敗
+命令列選項(&C)
+顯示命令列選項的說明。
+開啟檔案清單中...
+開啟檔案清單 %s 失敗
+一般
+反白顯示
+目前排序
+目前排序 (反白顯示)
+拖放目標
+拖放目標 (反白顯示)
+選取的
+選取的 (反白顯示)
+非現用選取的
+非現用選取的 (反白顯示)
+滑鼠停留
+滑鼠停留 (反白顯示)
+目前排序滑鼠停留
+目前排序滑鼠停留 (反白顯示)
+替代列
+替代列 (反白顯示)
+目前排序替代列
+目前排序替代列 (反白顯示)
+字型(&F)：
+指定使用於結果清單的字型系列名稱。
+大小(&S)：
+指定結果清單字型的大小。
+(預設值)
+項目狀態(&I)：
+項目狀態清單
+%s 項目狀態設定
+前景顏色(&C)：
+背景顏色(&B)：
+字型樣式(&Y)：
+範例：
+預設
+自訂
+粗體
+AaBbCcXxYyZz
+還原預設值(&R)
+還原此頁面的所有設定到預設狀態。
+此項目的狀態，使用預設的前景色彩。
+此項目的狀態，使用預設的背景色彩。
+此項目的狀態，使用預設的字型樣式。
+此項目的狀態，使用指定的前景色彩。
+此項目的狀態，使用指定的背景色彩。
+此項目的狀態，使用指定的字型樣式。
+指定此項目狀態使用的前景色彩。
+指定此項目狀態使用的背景色彩。
+指定此項目狀態使用的字型樣式。
+https://www.voidtools.com/
+https://www.voidtools.com/downloads/#language
+https://www.voidtools.com/downloads/
+support@voidtools.com
+www.voidtools.com
+https://www.voidtools.com/everything/update.ini
+https://www.voidtools.com/support/everything/
+https://support.voidtools.com/everything/Search_syntax
+https://support.voidtools.com/everything/Command_line_options
+https://support.voidtools.com/everything/Search_commands
+讀取額外資訊(&I)
+讀取目前選擇的檔案大小、修改日期、建立日期與屬性。
+讀取額外資訊中...
+刪除(&D)
+刪除選擇的項目。
+重新命名(&M)
+重新命名選擇的項目。
+內容(&R)
+顯示所選項目的內容。
+重新整理(&R)
+重新整理所有額外資訊、圖示及縮圖快取。
+無法開啟磁碟區 %s 以供讀取...
+排除資料夾(&O)：
+僅包含檔案(&I)：
+排除檔案(&X)：
+新增資料夾(&F)...
+瀏覽一個資料夾新增至排除資料夾清單。
+新增篩選器(&L)...
+輸入資料夾萬用字元篩選器以新增至排除資料夾清單。
+移除(&R)
+從排除資料夾清單刪除所選項目。
+瀏覽資料夾
+排除的資料夾清單。\n留白 = 沒有排除的資料夾
+使用分號分隔的萬用字元篩選器決定包含的檔案。\n留白 = 包含所有檔案。
+使用分號分隔的萬用字元篩選器決定排除的檔案。\n留白 = 沒有檔案要排除。
+新增萬用字元篩選器
+新增萬用字元篩選器
+篩選器(&F)：
+在篩選器輸入\n* = 符合零個或多個字元\n? = 符合一個字元\n包含一個反斜線 (\\) 於您的篩選器將符合完整路徑。
+使用分號分隔在此磁碟區要包含的資料夾清單。\n留白 = 包含所有資料夾。
+書籤(&B)
+包含使用書籤的指令。
+新增至書籤(&A)...
+新增目前的搜尋至您的書籤。
+管理書籤(&O)...
+開啟書籤管理器。
+新增書籤
+編輯書籤
+名稱(&N)：
+記住符合大小寫(&C)：
+符合大小寫(&A)
+記住全字相符(&W)：
+全字相符(&H)
+記住路徑相符(&P)：
+路徑相符(&T)
+記住讀音符號相符(&D)：
+讀音符號相符(&I)
+記住正規表示式(&R)：
+正規表示式(&X)
+記住排序(&O)：
+%s (遞增)
+%s (遞減)
+搜尋(&S)：
+新增(&N)...
+編輯(&E)...
+刪除(&D)
+上移(&V)
+下移(&M)
+管理書籤
+匯入(&I)...
+匯出(&X)...
+匯入書籤檔案
+匯出書籤檔案
+巨集(&M)：
+快速鍵(&K)：
+此書籤名稱
+記住此書籤的符合大小寫設定。啟用則使用指定的符合大小寫設定於此書籤。停用則使用預設的符合大小寫設定。
+當此書籤開啟時符合或忽略大小寫。
+記住此書籤的全字相符設定。啟用則使用指定的全字相符設定於此書籤。停用則使用預設的全字相符設定。
+當此書籤開啟時符合或忽略全字拼寫。
+記住此書籤的路徑相符設定。啟用則使用指定的路徑相符設定於此書籤。停用則使用預設的符合路徑設定。
+當此書籤開啟時符合或忽略路徑。
+記住此書籤的讀音符號設定。啟用則使用指定的讀音符號相符設定於此書籤。停用則使用預設的讀音符號相符設定。
+當此書籤開啟時符合或忽略讀音符號。
+記住此書籤的正規表示式設定。啟用則使用指定的正規表示式設定於此書籤。停用則使用預設的正規表示式設定。
+當此書籤開啟時啟用或停用正規表示式。
+記住此書籤的排序。啟用則當開啟此書籤後排序結果。停用則使用預設排序。
+當此書籤開啟時使用此欄位排序結果
+當此書籤開啟時設定此數值用於搜尋。
+在搜尋編輯時用冒號 (:) 結尾鍵入此詞組時使用此替換書籤的搜尋。\n留白 = 無巨集。
+按下用於此書籤的新快速鍵。\n按下 Backspace 鍵清除。
+書籤清單。\n按下 F2 或是滑鼠點兩下來編輯現有書籤。\n按下 Delete 來刪除一個現有書籤。
+建立新書籤。
+編輯選擇的書籤。
+刪除選擇的書籤。
+移動選擇的書籤往上一個位置。
+移動選擇的書籤往下一個位置。
+匯入書籤從逗號分隔(CSV)檔案。
+匯出書籤至逗號分隔(CSV)檔案。
+離開(&X)
+結束 Everything。
+刪除 (永久)
+編輯
+開啟選擇並關閉 Everything
+新增檔案
+開啟使用
+使用預設動作開啟
+播放
+預覽
+列印
+列印至
+執行
+全螢幕
+主控台(&C)
+檔案清單編輯器(&E)...
+開啟 Everything 檔案清單編輯器建立或修改檔案清單。
+上一個項目
+下一個項目
+上一個頁面
+下一個頁面
+清單開頭
+清單結尾
+延伸至上一個項目
+延伸至下一個項目
+延伸至上一個頁面
+延伸至下一個頁面
+延伸至清單開頭
+延伸至清單結尾
+焦點往上
+焦點往下
+焦點往上一頁面
+焦點往下一頁面
+焦點清單開頭
+焦點清單結尾
+延伸焦點往上
+延伸焦點往下
+延伸焦點往上一頁面
+延伸焦點往下一頁面
+延伸焦點清單開頭
+延伸焦點清單結尾
+焦點於搜尋編輯
+焦點於結果清單
+自動調整所有欄位大小
+右鍵選單
+向左滾動或縮圖向左
+向右滾動或縮圖向右
+向左滾動頁面或縮圖焦點向左
+向右滾動頁面或縮圖焦點向右
+選擇焦點
+切換焦點選擇
+刪除前一個字
+下一視窗
+上一視窗
+按名稱排序
+按路徑排序
+按大小排序
+按副檔名排序
+按類型排序
+按修改日期排序
+按建立日期排序
+按屬性排序
+開啟或關閉路徑欄位
+開啟或關閉大小欄位
+開啟或關閉副檔名欄位
+開啟或關閉類型欄位
+開啟或關閉修改日期欄位
+開啟或關閉建立日期欄位
+開啟或關閉屬性欄位
+僅包含(&O)：
+瀏覽(&B)...
+強制重建(&F)
+重建資料庫
+還原預設值(&R)
+還原此頁面的所有設定到預設狀態。
+下載(&D)...
+介面
+9
+400
+0
+0
+Segoe UI
+Everything 檔案清單編輯器
+檔案(&F)
+包含作用於檔案清單的指令。
+編輯(&E)
+包含操作於檔案清單的指令。
+說明(&H)
+包含說明的指令。
+新增(&N)\tCtrl+N
+建立一份新的空白檔案清單。
+開啟(&O)...\tCtrl+O
+開啟現有檔案清單。
+儲存(&S)\tCtrl+S
+儲存目前檔案清單。
+另存檔案(&A)...
+儲存目前檔案清單至指定檔案名稱。
+關閉(&C)\tCtrl+W
+關閉檔案清單編輯器。
+移除(&R)\tDelete
+刪除目前選擇的。
+新增資料夾(&O)...
+新增一個包含子資料夾與檔案的資料夾至檔案清單。
+新增檔案(&I)...
+新增多個檔案至檔案清單。
+讀取擴充資訊(&I)\tCtrl+E
+讀取目前選擇的檔案大小、修改日期、建立日期以及屬性。
+全選(&A)\tCtrl+A
+選擇所有檔案與資料夾。
+說明提示(&H)\tF1
+顯示說明提示。
+關於 Everything 檔案清單編輯器(&A)\tCtrl+F1
+關於 Everything 檔案清單編輯器。
+儲存中...
+儲存檔案清單時發生錯誤。
+未命名
+檔案清單於 %s 檔案已經改變。\n\n您想儲存所做的變更嗎？
+開啟中...
+開啟檔案清單時發生錯誤。
+掃描中...
+選擇資料夾新增至檔案清單。
+選擇檔案新增至檔案清單。
+排序中...
+讀取額外資訊中...
+檔案名稱
+大小
+副檔名
+類型
+修改日期
+建立日期
+屬性
+開啟檔案清單(&O)...
+開啟現有檔案清單。
+關閉檔案清單
+關閉開啟的檔案清單。
+顯示搜尋視窗(&S)
+還原預設值(&R)
+還原此頁面的所有設定到預設狀態。
+還原預設值(&R)
+還原此頁面的所有設定到預設狀態。
+重新命名時不要選擇副檔名(&E)
+當重新命名一個檔案時不要選擇檔案名稱中的副檔名，反之將會選擇全部檔案名稱。
+排序以日期倒序為先(&D)
+排序日期由最新到最舊。
+排序以大小倒序為先(&S)
+排序大小由最大到最小。
+貼齊到桌面邊緣於(&G)
+當移動或是改變大小至指定的範圍，Everything 視窗邊框將會貼齊至桌面邊緣。\n當移動或是改變搜尋視窗大小時使用 shift 鍵可暫時切換至此選項。
+像素
+在搜尋視窗貼齊到桌面邊緣之前像素的數目。
+結果清單焦點(&L)：
+基本：焦點將不能移動高於第一個項目，或是低於最後一個項目。\n重複：焦點移動到第一個項目以上將自動換至最底部項目，反之亦然。\n重複搜尋：移動焦點高於第一個項目，或是低於最後一個項目，焦點將停留於搜尋編輯。
+基本
+重複
+重複搜尋
+允許文字運算符號(&L)
+允許 AND、OR 與 NOT 來作為運算符號。
+還原預設值(&R)
+此頁面上的所有設定還原至預設狀態。
+雙緩衝(&D)
+當渲染結果清單時關閉螢幕緩衝區，以避免閃爍。
+替代列顏色(&A)
+每個替代列顯示不同的背景顏色。
+新增(&D)...
+新增資料夾到此清單。
+移除(&R)
+從清單中刪除所選取的資料夾。
+立即重新掃描(&O)
+立即重新掃描所選取的資料夾。
+立即重新掃描全部(&N)
+立即重新掃描所有資料夾。
+資料夾(&F)：
+包含在 Everything 索引中的資料夾清單。
+嘗試監視變更(&M)
+嘗試監控此資料夾的本機更改。\n短時間內的多個變更可能會被錯過。
+重新掃描每(&E)
+定期在特定時間間隔，重新掃描此資料夾。
+重新掃描(&C)
+在某個的特定時間重新掃描此資料夾。
+於(&T)
+指定重新掃描的時間。
+每天
+每週日
+每週一
+每週二
+每週三
+每週四
+每週五
+每週六
+指定哪一天重新掃描。
+指定重新掃描間隔時間值。
+分鐘
+小時
+指定在幾分鐘或幾小時的重新掃描間隔時間值的含義。
+始終不重新掃描(&V)
+始終不重新掃描此資料夾，按一下 立即重新掃描 可手動掃描。
+%s 的設定
+已選資料夾的設定。
+選擇資料夾
+Everything 檔案清單
+匯出...
+載入 %s 中...
+掃描 %s 中...
+允許圓形括號(&B)
+括號使用允許左括號 '(' 與右括號 ')' 。
+自訂動作 1
+自訂動作 2
+自訂動作 3
+自訂動作 4
+自訂動作 5
+自訂動作 6
+自訂動作 7
+自訂動作 8
+自訂動作 9
+自訂動作 10
+自訂動作 11
+自訂動作 12
+建立捷徑(&S)
+建立所選項目的捷徑。
+正規表示式語法(&R)
+顯示正規表示式語法說明。
+正規表示式語法 - Everything
+\r\n正規表示式語法:\r\n\r\na|b\t 符合 a 或 b\r\ngr(a|e)y\t 符合 gray 或 grey\r\n.\t 符合任何單一字元\r\n[abc]\t 符合單一字元 a, b 或 c\r\n[^abc]\t 符合任何單一字元，除了 a, b 或 c\r\n[a-z]\t 符合從 a 到 z 之間的單一字元\r\n[a-zA-Z]\t 符合從 a 到 z 或從 A 到 Z 之間的單一字元\r\n^\t 符合檔案名稱的開頭\r\n$\t 符合檔案名稱的結尾\r\n( )\t 定義標記的子運算式\r\n\\n\t 符合第 n 個標記的子運算式符合的內容，其中 n 是從 1 到 9 的數字\r\n\\b\t 符合字詞邊界\r\n*\t 符合前面的元素 0 或多次\r\n?\t 符合前面的元素 0 或 1 次\r\n+\t 符合前面的元素 1 或多次\r\n*?\t 符合前面的元素 0 或多次 (懶人模式)\r\n+?\t 符合前面的元素 1 或多次 (懶人模式)\r\n{x}\t 符合前面的元素 x 次\r\n{x,}\t 符合前面的元素 x 或更多次\r\n{x,y}\t 符合前面的元素，介於 x 與 y 次\r\n\\\t 溢出特殊字元\r\n\t\\Q...\\E\t \t非逸出字元序列...\r\n\t\\a\t \t響鈴字元，BEL 字元(hex 07)。\r\n\t\\cx\t \t"Ctrl-x"，此處 x 代表任何 ASCII 字元。\r\n\t\\e\t \tESC 逸出字元(hex 1B)。\r\n\t\\f\t \tFF 換頁字元(hex 0C)。\r\n\t\\n\t \tLF 換行字元(hex 0A)。\r\n\t\\r\t \tCR 歸位字元(hex 0D)。\r\n\t\\t\t \tTab 定位字元(hex 09)。\r\n\t\\0dd\t \t八進位字元 0dd。\r\n\t\\ddd\t \t八進位字元 ddd，或反向參照。\r\n\t\\o{ddd..}\t \t八進位字元 ddd..。\r\n\t\\xhh\t \t十六進位字元 hh。\r\n\t\\x{hhh..}\t \t十六進位字元 hhh..。\r\n\t\\d\t \t任何十進位數字字元。\r\n\t\\D\t \t任何非十進位數字字元。\r\n\t\\h\t \t任何水平空白字元。\r\n\t\\H\t \t任何非水平空白字元。\r\n\t\\s\t \t任何空白字元。\r\n\t\\S\t \t任何非空白字元。\r\n\t\\v\t \t任何垂直空白字元。\r\n\t\\V\t \t任何非垂直空白字元。\r\n\t\\w\t \t任何單字字元。\r\n\t\\W\t \t任何非單字字元。\r\n\t\\p{xx}\t \t具有 xx 屬性的字元。\r\n\t\\P{xx}\t \t不具有 xx 屬性的字元。\r\n\t\\X\t \t一個 Unicode 擴充字素叢集。\r\n\t\\b\t \t比對單字邊界。\r\n\t\\B\t \t比對非單字邊界。\r\n\t\\A\t \t比對目標開頭。\r\n\t\\Z\t \t比對目標結尾，或結尾換行字元之前。\r\n\t\\z\t \t只比對目標結尾。\r\n\t\\G\t \t比對目標中第一個比對位置。\r\n
+搜尋語法 - Everything
+\r\n運算子：\r\n\t[ ]半形空白\t 及 (AND)\r\n\t|\t 或 (OR)\r\n\t!\t 非 (NOT)\r\n\t< >\t 群組\r\n\t" "\t 搜尋引號內的字詞。\r\n\r\n萬用字元：\r\n\t*\t 符合 0 個或多個字元。\r\n\t?\t 符合 1 個字元。\r\n\r\n巨集：\r\n\tquot:\t 雙引號 (")\r\n\tapos:\t 單引號 (')\r\n\tamp:\t and 符號 (&)\r\n\tlt:\t 小於 (<)\r\n\tgt:\t 大於 (>)\r\n\t#<n>:\t 十進位 <n> 萬用字元。\r\n\t#x<n>:\t 十六進位 <n> 萬用字元。\r\n\taudio:\t 搜尋音訊檔。\r\n\tzip:\t 搜尋壓縮檔。\r\n\tdoc:\t 搜尋文件檔。\r\n\texe:\t 搜尋執行檔。\r\n\tpic:\t 搜尋圖片檔。\r\n\tvideo:\t 搜尋影片檔。\r\n\r\n修飾元：\r\n\tascii:\t 啟用快速 ASCII 大小寫對比。\r\n\tcase:\t 區分大小寫。\r\n\tdiacritics:\t 符合變音符號。\r\n\tfile:\t 僅符合檔案。\r\n\tfolder:\t 僅符合資料夾。\r\n\tnoascii:\t 停用快速 ASCII 大小寫對比。\r\n\tnocase:\t 不區分大小寫。\r\n\tnodiacritics:\t 不符合變音符號。\r\n\tnofileonly:\t 僅不允許檔案。\r\n\tnofolderonly:\t 僅不允許資料夾。\r\n\tnopath:\t 不符合路徑。\r\n\tnoregex:\t 停用正規表示式。\r\n\tnowfn:\t 不符合完整檔案名稱。\r\n\tnowholefilename:\t 不符合完整檔案名稱。\r\n\tnowholeword:\t 僅停用全字相符。\r\n\tnowildcards:\t 停用萬用字元。\r\n\tnoww:\t 僅停用全字相符。\r\n\tpath:\t 符合路徑和檔案名稱。\r\n\tregex:\t 啟用正規表示式。\r\n\tutf8:\t 停用快速 ASCII 大小寫對比。\r\n\twfn:\t 符合完整檔案名稱。\r\n\twholefilename:\t 符合完整檔案名稱。\r\n\twholeword:\t 僅全字拼寫須相符。\r\n\twildcards:\t 啟用萬用字元。\r\n\tww:\t 僅全字拼寫須相符。\r\n\r\n函數：\r\n\talbum:<text>\t 搜尋媒體用於專輯的中繼資料。\r\n\tansicontent:<text>\t 搜尋 ANSI 檔案內容的文字。\r\n\tartist:<text>\t 搜尋媒體用於演出者的中繼資料。\r\n\tattrib:<attributes>\t 搜尋指定的檔案屬性的檔案和資料夾。\r\n\tattribdupe:\t 尋找具有相同屬性的檔案和資料夾。\r\n\tattributes:<attributes>\t 搜尋指定的檔案屬性的檔案和資料夾。\r\n\tbitdepth:<bitdepth>\t 尋找具有指定每一像素位元數的圖像。\r\n\tchild:<filename>\t 搜尋包含符合檔案名稱檔案的資料夾。\r\n\tchildcount:<count>\t 搜尋包含有指定數目子資料夾或檔案的資料夾。\r\n\tchildfilecount:<count>\t 搜尋包含有指定數目檔案的資料夾。\r\n\tchildfoldercount:<n>\t 搜尋包含有指定數目子檔案的資料夾。\r\n\tcomment:<text>\t 搜尋媒體用於註解的中繼資料。\r\n\tcontent:<text>\t 搜尋檔案內容的文字。\r\n\tcount:<max>\t 將結果的數量限制為最大。\r\n\tdateaccessed:<date>\t 搜尋指定存取時間的檔案和資料夾。\r\n\tdatecreated:<date>\t 搜尋指定建立日期的檔案和資料夾。\r\n\tdatemodified:<date>\t 搜尋指定修改日期的檔案和資料夾。\r\n\tdaterun:<date>\t 搜尋指定開啟時間的檔案和資料夾。\r\n\tda:<date>\t 搜尋指定存取時間的檔案和資料夾。\r\n\tdadupe:\t 尋找具有相同存取日期的檔案和資料夾。\r\n\tdc:<date>\t 搜尋指定建立日期的檔案和資料夾。\r\n\tdcdupe:\t 尋找與建立的日期相同的檔案和資料夾。\r\n\tdimensions:<w>X<h>\t 尋找具有指定寬度和高度的圖像。\r\n\tdm:<date>\t 搜尋指定修改日期的檔案和資料夾。\r\n\tdmdupe:\t 尋找修改日期相同的檔案和資料夾。\r\n\tdr:<date>\t 搜尋指定開啟時間的檔案和資料夾。\r\n\tdupe:\t 搜尋重複的檔案名稱。\r\n\tempty:\t 搜尋空資料夾。\r\n\tendwith:<text>\t 搜尋以指定文字結尾的檔案 (包含副檔名)。\r\n\text:<ext1;ext2;...>\t 在指定的分號分隔副檔名清單中搜尋具有符合副檔名的檔案。\r\n\tfilelist:<fn1|fn2|...>\t 搜尋在指定的管線 (|) 分隔檔案清單中的檔案名稱清單。\r\n\tfilelistfilename:<name>\t 搜尋檔案名稱清單中的檔案和資料夾。\r\n\tfrn:<frn>\t 搜尋具有指定檔案參照號碼的檔案和資料夾。\r\n\tfsi:<index>\t 搜尋指定磁碟機代號索引中檔案或資料夾 (索引 0 表示 C 槽，以此類推)\r\n\tgenre:<text>\t 搜尋媒體用於音樂類型的中繼資料。\r\n\theight:<height>\t 以像素為單位尋找具有指定高度的圖像。\r\n\tinfolder:<path>\t 搜尋指定路徑下的檔案和資料夾 (不包含子資料夾)。\r\n\tlen:<length>\t 搜尋和指定的檔案名稱長度相符合的檔案和資料夾。\r\n\tnamepartdupe:\t 搜尋具有相同名稱部分的檔案和資料夾。\r\n\torientation:<type>\t 搜尋具有指定方向 (橫向或縱向) 的圖像。\r\n\tparent:<path>\t 搜尋指定路徑下的檔案和資料夾 (不包含子資料夾)。\r\n\tparents:<count>\t 搜尋有指定數目父資料夾的檔案和資料夾。\r\n\trc:<date>\t 搜尋指定最近修改日期的檔案和資料夾。\r\n\trecentchange:<date>\t 搜尋指定最近修改日期的檔案和資料夾。\r\n\troot:\t 搜尋沒有父資料夾的檔案和資料夾。\r\n\truncount:<count>\t 搜尋指定開啟次數的檔案和資料夾。\r\n\tshell:<name>\t 搜尋已知的 shell 資料夾名稱，包含子目錄和檔案。\r\n\tsize:<size>\t 搜尋指定大小的檔案 (以位元組為單位)。\r\n\tsizedupe:\t 搜尋大小重複的檔案。\r\n\tstartwith:<text>\t 搜尋指定文字開頭的檔案。\r\n\ttitle:<text>\t 搜尋媒體用於標題的中繼資料。\r\n\ttrack:<number>\t 尋找具有指定曲目編號的媒體檔案。\r\n\ttype:<type>\t 搜尋指定的檔案類型的檔案和資料夾。\r\n\tutf16content:<text>\t 搜尋 UTF-16 檔案內容的文字。\r\n\tutf16becontent:<text>\t 搜尋 UTF-16 Big Endian 檔案內容的文字。\r\n\tutf8content:<text>\t 搜尋 UTF-8 檔案內容的文字。\r\n\twidth:<width>\t 以像素為單位尋找具有指定寬度的圖像。\r\n\r\n函數語法：\r\n\tfunction:value\t 等於某設定值。\r\n\tfunction:<=value\t 小於等於某設定值。\r\n\tfunction:<value\t 小於某設定值。\r\n\tfunction:=value\t 等於某設定值。\r\n\tfunction:>value\t 大於某設定值。\r\n\tfunction:>=value\t 大於等於某設定值。\r\n\tfunction:start..end\t 在起始值和終止值的範圍內。\r\n\tfunction:start-end\t 在起始值和終止值的範圍內。\r\n\r\n大小語法：\r\n\tsize[kb|mb|gb]\r\n\r\n大小常數：\r\n\tempty\r\n\ttiny\t0 KB < 大小 <= 10 KB\r\n\tsmall\t10 KB < 大小 <= 100 KB\r\n\tmedium\t100 KB < 大小 <= 1 MB\r\n\tlarge\t1 MB < 大小 <= 16 MB\r\n\thuge\t16 MB < 大小 <= 128 MB\r\n\tgigantic\t大小 > 128 MB\r\n\tunknown\r\n\r\n日期語法：\r\n\tyear\r\n\tmonth/year 或者 year/month 取決於本機設定\r\n\tday/month/year, month/day/year 或者 year/month/day 取決於本機設定\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMM[DD[Thh[mm[ss[.sss]]]]]\r\n\r\n日期常數：\r\n\ttoday\r\n\tyesterday\r\n\ttomorrow\r\n\t<last|past|prev|current|this|coming|next><year|month|week>\r\n\t<last|past|prev|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tunknown\r\n\r\n屬性常數：\r\n\tA\t 封存 (Archive)\r\n\tC\t 壓縮 (Compressed)\r\n\tD\t 目錄 (Directory)\r\n\tE\t 加密 (Encrypted)\r\n\tH\t 隱藏 (Hidden)\r\n\tI\t 未索引的內容 (Not content indexed)\r\n\tL\t 重新分析點 (Reparse point)\r\n\tN\t 一般 (Normal)\r\n\tO\t 離線 (Offline)\r\n\tP\t 疏鬆檔案 (Sparse file)\r\n\tR\t 唯讀 (Read only)\r\n\tS\t 系統 (System)\r\n\tT\t 暫存 (Temporary)\r\n\tV\t 裝置 (Device)
+命令列選項 - Everything
+\r\nEverything.exe [filename] [-options]\r\n\r\nfilename\t 開啟指定的檔案清單。\r\n\r\n-?\t 顯示說明。\r\n-admin\t 以系統管理員身分執行 Everything。\r\n-admin-server-share-links\t 在 ETP 連線中使用 \\\\Server\\C$ 的連結形式。\r\n-app-data\t 儲存資料到應用程式資料。\r\n-bookmark <name>\t 開啟指定的書籤。\r\n-case\t 啟用大小寫區分。\r\n-choose-language\t 顯示語言選擇視窗。\r\n-choose-volumes\t 停用自動索引。\r\n-close\t 關閉目前搜尋視窗。\r\n-config <filename>\t 指定 ini 檔案的檔案名稱。\r\n-connect <user:pass@host:port>\t 連線 ETP 服務器。\r\n-console\t 顯示偵錯主控台。\r\n-copyto <filename1> <...>\t 用指定的檔案名顯示多重檔案更名工具。\r\n-create-file-list <filename> <path>\t 建立一個路徑的檔案清單。\r\n-create-file-list-exclude-files <list>\t 為檔案排除分號分隔的萬用字元篩選器。\r\n-create-file-list-exclude-folders <list>\t 為資料夾排除分號分隔的萬用字元篩選器。\r\n-create-file-list-include-only-files <list> 僅包含用於檔案的分號分隔萬用字元篩選器。\r\n-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\r\n-db <filename>\t 指定資料庫的檔案名稱。\r\n-debug\t 顯示偵錯主控台。\r\n-debug-log\t 將偵錯資訊記錄到磁碟\r\n-delete-usn-journal <volume>\t 刪除 USN 日誌。\r\n-details\t 以詳細資料來檢視顯示結果。\r\n-diacritics\t 啟用讀音符號相符。\r\n-disable-run-as-admin\t 停用以管理員身分執行。\r\n-disable-update-notification\t 啟動時停用更新通知。\r\n-drive-links\t 在 ETP 連線中使用 C: 的連結形式。\r\n-edit <filename>\t 用檔案清單編輯器開啟檔案清單。\r\n-enable-run-as-admin\t 啟用以管理員身分執行。\r\n-enable-update-notification\t 啟動時啟用更新通知。\r\n-exit\t 離開 Everything。\r\n-first-instance\t 僅執行 Everything 的第一個執行個體-filelist <filename>\t 開啟指定的檔案清單。\r\n-filename <filename>\t 搜尋指定檔案名稱的檔案和資料夾。\r\n-filter <name>\t 選擇指定的搜尋篩選器。\r\n-focus-bottom-result\t 聚焦底部的結果。\r\n-focus-last-run-result\t 聚焦上次執行結果。\r\n-focus-most-run-result\t 聚焦最常執行的結果。\r\n-focus-results\t 聚焦結果清單。\r\n-focus-top-result\t 聚焦熱門搜尋結果。\r\n-ftp-links\t 在 ETP 連線中使用 ftp://host/C: 的連線形式。\r\n-fullscreen\t 全螢幕顯示搜尋視窗。\r\n-h\t 顯示說明。\r\n-help\t 顯示說明。\r\n-home\t 開啟搜尋首頁。\r\n-install <location>\t 安裝 Everything 到指定路徑。\r\n-install-client-service\t 安裝 Everything 用戶端服務\r\n-install-config <filename>\t 安裝指定 ini 檔案。\r\n-install-desktop-shortcut\t 建立桌面捷徑。\r\n-install-efu-association\t 建立 EFU 檔案關聯。\r\n-install-folder-context-menu\t 建立資料夾右鍵選單。\r\n-install-quick-launch-shortcut\t 建立快速啟動捷徑。\r\n-install-run-on-system-startup\t 在系統啟動時執行 Everything\r\n-install-service\t 安裝並開啟 Everything 服務。\r\n-install-service-pipe-name <name>\t 為 Everything 服務管線(pipe)名稱使用指定的名稱。\r\n-install-service-security-descriptor\t 指定管線(pipe)的安全性描述元。\r\n-install-start-menu-shortcuts\t 建立 Everything 到開始功能表。\r\n-install-url-protocol\t 安裝 URL 通訊協定。\r\n-instance <name>\t 指定 Everything 執行個體的名稱。\r\n-l\t 載入本機資料庫。\r\n-language <langID>\t 指定語言代碼以變更介面語言。\r\n-load-delay <milliseconds>\t 載入資料庫之前，指定以毫秒為單位的延遲。\r\n-local\t 載入本機資料庫。\r\n-matchpath\t 啟用完整路徑相符。\r\n-maximized\t 最大化搜尋視窗。\r\n-minimized\t 最小化搜尋視窗。\r\n-moveto <filename1> <...>\t 用指定的檔案名顯示多重檔案更名工具。\r\n-name-part <filename>\t 搜尋檔案名稱的名稱部分。\r\n-newwindow\t 建立一個新的搜尋視窗。\r\n-noapp-data\t 將資料儲存在執行檔位置。\r\n-nocase\t 停用大小寫區分。\r\n-nodb\t 不儲存或載入 Everything 資料庫。\r\n-nodiacritics\t 停用讀音符號相符。\r\n-nofullscreen\t 視窗化顯示搜尋視窗。\r\n-nomatchpath\t 停用完整路徑相符。\r\n-nomaximized\t 非最大化搜尋視窗。\r\n-nominimized\t 非最小化搜尋視窗。\r\n-nonewwindow\t 顯示存在的搜尋視窗。\r\n-noontop\t 停用最上層顯示。\r\n-noregex\t 停用正規表示式。\r\n-noverbose\t 顯示基本的偵錯訊息。\r\n-nowholeword\t 停用全字相符。\r\n-noww\t 停用全字相符。\r\n-ontop\t 啟用最上層顯示。\r\n-p <path>\t 搜尋指定的路徑。\r\n-parent <path>\t 搜尋指定資料夾中的檔案和子資料夾。\r\n-parentpath <path>\t 搜尋指定的父路徑。\r\n-path <path>\t 搜尋指定的路徑。\r\n-quit\t 離開 Everything。\r\n-read-only\t 以唯讀模式載入資料庫。\r\n-regex\t 啟用正規表示式。\r\n-reindex\t 強制重建資料庫。\r\n-rename <filename1> <...>\t 用指定的檔案名顯示多重檔案更名工具。\r\n-rescan-all\t 重新掃描所有資料夾索引。\r\n-s <text>\t 搜尋指定文字。\r\n-search <text>\t 搜尋指定文字。\r\n-search-file-list <filename>\t 在指定的文字搜尋清單中的檔案名稱。\r\n-select <filename>\t 聚焦並選擇指定的結果。\r\n-server-share-links\t 在 ETP 連線中使用 \\\\Server\\C: 的連結形式。\r\n-service-pipe-name <name>\t 連線到具有指定名稱的管線 (pipe) 服務。\r\n-sort <name>\t 以指定名稱排列。\r\n-sort-ascending\t 遞增排列。\r\n-sort-descending\t 遞減排列。\r\n-start-client-service\t 開啟 Everything 用戶端服務。\r\n-start-service\t 開啟 Everything 服務。\r\n-startup\t 在背景執行 Everything。\r\n-stop-client-service\t 停止 Everything 用戶端服務。\r\n-stop-service\t 停止 Everything 服務。\r\n-svc\t 以服務形式執行 Everything。\r\n-svc-pipe-name <name>\t 使用指定名稱承載管線 (pipe) 伺服器。\r\n-svc-security-descriptor <sd>\t 使用安全性描述元承載管線 (pipe) 伺服器。\r\n-thumbnail-size <size>\t 指定圖示大小。\r\n-thumbnails\t 以圖示檢視顯示結果。\r\n-toggle-window\t 隱藏或顯示前景搜尋視窗。\r\n-uninstall [path]\t 指定 Everything 路徑來移除。\r\n-uninstall-client-service\t 移除 Everything 用戶端服務。\r\n-uninstall-desktop-shortcut\t 移除桌面捷徑。\r\n-uninstall-efu-association\t 移除 EFU 檔案關聯。\r\n-uninstall-folder-context-menu\t 移除資料夾右鍵選單。\r\n-uninstall-quick-launch-shortcut\t 從快速啟動中移除。\r\n-uninstall-run-on-system-startup\t 移除 Everything 啟動項目。\r\n-uninstall-service\t 移除 Everything 服務。\r\n-uninstall-start-menu-shortcuts\t 從開始功能表中移除 Everything。\r\n-uninstall-url-protocol\t 移除 URL 通訊協定\r\n-uninstall-user\t 移除使用者檔案。\r\n-update\t 更新資料庫。\r\n-url <[es:]search>\t 搜尋指定連結 ES: URL。\r\n-verbose\t 顯示所有除錯訊息。\r\n-wholeword\t 啟用全字相符。\r\n-ww\t 啟用全字相符。
+切換視窗快速鍵(&T)：
+按下新的快速鍵來切換搜尋視窗。\n如果不存在一個搜尋視窗，則建立一個新的視窗。\n按下 Backspace 鍵清除。
+篩選器(&F)
+顯示或隱藏篩選器列。
+排序按照(&O)
+包含排序結果清單的指令。
+遞增(&A)
+遞減(&D)
+顯示指令包含(&C)：
+搜尋命令包含這段文字。
+篩選器(&F)
+包含使用篩選器的指令。
+新增至篩選器(&A)...
+新增目前的搜尋至您的篩選器。
+管理篩選器(&O)...
+開啟篩選管理器。
+新增篩選器
+編輯篩選器
+名稱(&N)：
+區分大小寫(&C)
+全字相符(&W)
+符合路徑(&P)
+符合變音符號(&D)
+正規表示式(&R)
+搜尋(&S)：
+新增(&N)...
+編輯(&E)...
+刪除(&D)
+上移(&U)
+下移(&M)
+管理篩選器
+匯入(&I)...
+匯出(&X)...
+匯入篩選器檔案
+匯出篩選器檔案
+巨集(&M)：
+鍵盤快速鍵(&K)：
+此篩選器的名稱
+符合或忽略大小寫。
+符合或忽略全字相符。
+符合或忽略路徑。
+符合或忽略變音符號。
+啟用或停用正規表示式。
+使用此篩選器時用來搜尋的值。
+在搜尋時用冒號 (:) 結尾鍵入此詞組時使用此篩選器搜尋。\n留白 = 無巨集。
+按下用於此篩選器的新快速鍵。\n按下 Backspace 鍵清除。
+篩選器清單。\n按下 F2 或是點兩下來編輯已存在的篩選器。\n按下刪除來刪除一個已存在的篩選器。
+建立一個新的篩選器。
+編輯選擇的篩選器。
+刪除選擇的篩選器。
+將選擇的篩選器上移一個位置。
+將選擇的篩選器下移一個位置。
+從逗號分隔(CSV)檔案匯入篩選器。
+將篩選器匯出至逗號分隔(CSV)檔案。
+重設(&R)
+還原預設篩選器。
+所有
+音訊
+壓縮檔
+文件
+執行檔
+資料夾
+圖片
+影片
+記住篩選器(&F)：
+記住此書籤的篩選器設定。啟用以指定此書籤的篩選器設定。停用則使用預設的篩選器設定。
+當開啟此書籤時，使用指定的篩選器。
+狀態列(&B)
+顯示或隱藏狀態列。
+自動完成搜尋
+歷程記錄
+即時搜尋(&S)
+在每次搜尋參數變更時，更新搜尋結果。
+多使用者資料庫檔案名稱(&M)
+使用此資料庫檔案名稱："Everything.Computer.User.db".
+顯示搜尋的歷程記錄
+顯示所有搜尋的歷程記錄
+前往(&G)
+包含瀏覽搜尋歷程記錄的指令。
+上一頁(&B)
+前往先前的搜尋。
+下一頁(&F)
+轉到下一個搜尋。
+自動調整結果清單大小
+調整適合欄位大小(&S)
+搜尋歷程記錄
+啟用搜尋歷程記錄(&E)
+啟用或關閉搜尋歷程記錄。
+保持搜尋歷程記錄於(&K)
+天
+在刪除前，保持搜尋歷程記錄的天數。
+立即清除(&C)
+在硬碟和記憶體中刪除所有搜尋歷程記錄。
+您確定要刪除所有搜尋歷程記錄嗎？\n\n此動作無法復原。
+還原預設值(&R)
+此頁面上的所有設定還原至預設狀態。
+始終顯示搜尋建議(&A)
+於搜尋輸入時，顯示建議的搜尋清單。
+壓縮資料庫(&C)
+儲存至磁碟時壓縮資料庫。\n啟用壓縮可改善緩慢硬碟的載入與儲存效能。
+取消目前的查詢？
+右鍵選單
+無法開啟 Everything 服務：%d
+無法建立 Everything 服務：%d
+無法開啟 Service Control Manager：%d
+無法啟動 Everything 服務：%d
+無法停止 Everything 服務：%d
+無法刪除 Everything 服務：%d
+用反斜線 (\\) 取代正斜線 (/) (&F)
+將正斜線 (/) 視為反斜線 (\\)。
+Everything 服務(&V)
+安裝或移除 Everything 服務。\nEverything 服務需要以標準使用者帳戶來索引 NTFS 磁碟區。\n啟用該服務將允許所有本機使用者帳戶對 NTFS 磁碟區上的所有檔名進行索引。
+服務連接埠(&O)：
+為本機主機連線指定服務網路連接埠。
+設定 %s 右鍵選單項目
+開啟 (資料夾)
+開啟 (檔案)
+右鍵選單項目(&I)：
+還原預設值(&R)
+此頁面上的所有設定還原至預設狀態。
+顯示此項目(&S)
+顯示此項目於右鍵選單中。
+當 Shift 鍵按住時顯示此項目(&K)
+在右鍵選單中按住 Shift 鍵時顯示此項目。
+不要顯示此項目
+不要顯示此項目於右鍵選單中。
+指令(&C)：
+右鍵選單項目指令。\n$exec(應用程式參數) 加上參數執行應用程式。\n$parent(檔案名稱) 返回指定的檔案或資料夾的上層資料夾。\n$pathpart(檔案名稱) 返回指定的檔案或資料夾的上層資料夾。\n$namepart(檔案名稱) 返回指定的檔案或資料夾的名稱部分。\n%1 = 選擇的檔案名稱。\n$$ = $\n$( = (\n$) = )
+結果
+還原預設值(&R)
+此頁面上的所有設定還原至預設狀態。
+儲存設定與資料於 %APPDATA%\\Everything
+儲存設定與資料於 %APPDATA%\\Everything。\n停用此選項將會把儲存設定及資料到 Everything.exe 的相同位置。
+Index of 
+上層目錄...
+%s 個結果
+%s 個結果
+%s 到 %s 在 %s 個結果
+< 上一頁
+下一頁 >
+綁定到介面(&I)：
+在指定的，以分號分隔的介面清單中監聽新的連線。\n留白 = 監聽所有介面。
+$s?{$s - }$t
+選擇(&T)...
+伺服器頁面從(&S)：
+設定載入 HTTP 檔案的資料夾。\n這些檔案不要求必須在資料庫中。\n留白 = 伺服器檔案的子資料夾中 HTTP 伺服器應用程式資料的預設位置。
+瀏覽(&B)...
+瀏覽 HTTP 伺服器根目錄。
+預設頁面(&D)：
+設定預設頁面。\n留白 = 顯示磁碟區清單。
+選擇(&C)...
+選擇預設頁面。
+大小上限(&Z)：
+還原預設值(&R)
+此頁面上的所有設定還原至預設狀態。
+選擇 HTTP 伺服器根目錄
+選擇預設頁面
+綁定到介面(&I)：
+在指定的，以分號分隔的介面清單中監聽新的連線。\n留白 = 監聽所有介面。
+大小上限(&Z)：
+選擇(&T)...
+還原預設值(&R)
+此頁面上的所有設定還原至預設狀態。
+無法啟動 ETP 伺服器：%s
+無法啟動 HTTP 伺服器：%s
+無法連線至 ETP 伺服器：%s
+從 ETP 伺服器切斷連線：%s
+ETP 伺服器 IP 或是主機名稱
+ETP 伺服器連接埠編號
+ETP 使用者名稱。\n留白 = 匿名
+ETP 密碼。
+連結類型(&L)：
+選擇路徑格式。
+C:
+\\\\Server\\C
+\\\\Server\\C$
+ftp://host/C:
+聆聽失敗 %d
+繫結失敗 %d
+連線失敗 %d
+getaddrinfo 失敗 %d
+伺服器連線已關閉
+socket 失敗 %d
+WSAStartup 失敗 %d
+不支援的 WSADATA %d %d
+接收失敗 %d
+傳送失敗 %d
+無法建立連線。
+無效的使用者名稱或密碼。
+檔案清單檔案名稱
+開啟或關閉檔案清單檔案名稱欄位
+複製為 CSV 格式(&C)
+取消目前排序？
+取消目前讀取額外資訊？
+最上層顯示(&T)
+包含維持此視窗在其他視窗之上的指令。
+從不(&N)
+允許其他視窗覆蓋此視窗之上。
+總是(&A)
+始終維持此視窗在其他視窗之上。
+當搜尋時(&S)
+當搜尋時維持此視窗在其他視窗之上。
+無法開啟檔案清單：%s
+%s 未找到。
+%s 並非有效的檔案清單。
+記住索引(&B)：
+記住此書籤的索引。 啟用指定索引用於此書籤。 停用則維持索引不變。
+本機資料庫(&L)
+開啟此書籤時載入本機資料庫。
+檔案清單(&E)：
+開啟此書籤時開啟指定的檔案清單。
+瀏覽...
+選擇檔案清單。
+ETP 伺服器(&V)：
+開啟此書籤時連線到指定的 ETP 伺服器。\n例如：username:password@host:port
+連結類型：
+選擇路徑格式。
+搜尋時清除選擇(&A)
+搜尋參數改變時，清除結果選擇與焦點。
+啟用 ETP/FTP 伺服器(&E)
+允許遠端使用者使用 ETP/ FTP 用戶端搜尋與存取您的資料夾與檔案。
+啟用 HTTP 伺服器(&E)
+允許遠端使用者使用網路瀏覽器搜尋與存取您的資料夾與檔案。
+快速鍵目前使用於(&C)：
+已經分配快速鍵的指令清單。\n新增一個新的快速鍵將移除現有與其衝突之快速鍵。
+以系統管理員身分執行失敗
+無法更新 Everything 服務：%d
+執行次數
+最近更改日期
+開啟或關閉執行次數欄位
+開啟或關閉最近更改日期欄位
+查詢中...
+從 USN 日誌中載入最近的變更(&C)
+在 USN 日誌中包含此磁碟區所有檔案和資料夾的最近的變更。\n啟用此選項可能會降低此程式的啟動效能。
+bytes
+執行歷程記錄
+執行歷程記錄(&H)
+啟用或關閉執行歷程記錄。\n執行歷程記錄會記住一個結果開啟了多少次。\n從搜尋編輯中按 ENTER 將使結果聚焦在最高的執行次數。
+保持執行歷程記錄於(&F)
+天
+在刪除前，保持執行歷程記錄的天數。
+立即清除(&N)
+在硬碟和記憶體中刪除所有執行歷程記錄。
+您確定要刪除所有執行歷程記錄嗎？\n\n此動作無法復原。
+設定執行次數
+執行次數：
+設定此項目已執行次數。\n設為 0 則移除執行次數。
+設定執行次數...
+設定所選取項目的執行次數。
+開啟或關閉日期存取欄位
+首頁
+使用最後一次的值
+啟用
+關閉
+區分大小寫(&C)：
+開啟一個新的搜尋視窗時區分大小寫。
+全字相符(&W)：
+開啟一個新的搜尋視窗時全字相符。
+路徑相符(&P)：
+開啟一個新的搜尋視窗時路徑相符。
+讀音符號相符(&D)：
+開啟一個新的搜尋視窗時讀音符號相符。
+正則相符(&R)：
+開啟一個新的搜尋視窗時符合正規表示式。
+搜尋(&S)：
+設定自訂搜尋。
+開啟新的搜尋視窗時使用的搜尋。
+篩選(&F)：
+開啟新的搜尋視窗時使用的篩選。
+排序(&T)：
+指定開啟新的搜尋視窗時使用的排序。\n只有快速排序才會使用的上次數值。
+索引(&I)：
+指定開啟新的搜尋視窗時使用的索引。
+檔案清單(&L)：
+指定開啟新的搜尋視窗時使用的檔案清單。
+瀏覽(&B)...
+瀏覽檔案清單。
+&ETP 伺服器:
+開啟新的搜尋視窗時連結到 ETP 伺服器。\n例如：username:password@host:port
+連結類型(&K)：
+指定連結類型。
+自訂
+本機資料庫
+檔案清單
+ETP 伺服器
+還原預設值(&R)
+此頁面上的所有設定恢復到預設狀態。
+首頁(&H)
+開啟首頁。
+使用萬用字元時符合完整檔案名稱(&W)
+停用此選項後，萬用字元將符合檔案名稱的任意位置。使用 wholefilename: 或者 nowholefilename: 來覆蓋此選項。
+執行日期
+切換至執行日期欄
+以系統管理員執行(&N)
+確保 Everything 以系統管理員身分執行。\n當作為系統管理員執行時，不需要 Everything 服務。\n警告：當啟用時，從 Everything 執行的應用程式也會以系統管理員權限執行。\n需要重新啟動。
+切換 LTR/RTL 方向
+切換結果清單中的文字方向從左到右(LTR)或從右到左(RTL)。
+拒絕存取：安裝 Everything 服務，或以系統管理員身分執行以索引此磁碟區。
+Everything 需要系統管理員權限以索引 NTFS 磁碟區。以系統管理員身分執行或是安裝 Everything 服務以索引 NTFS 磁碟區
+選擇一個選項：
+以系統管理員身分執行(&A)
+安裝 Everything 服務(&S)
+不要索引 NTFS 磁碟區(&D)
+詳細資料(&D)
+顯示視窗中有關每個項目的資訊。
+中型圖示(&M)
+使用中型圖示顯示項目。
+大型圖示(&L)
+使用大型圖示顯示項目。
+超大型圖示(E&)
+使用超大型圖示顯示項目。
+載入圖示優先順序(&T)
+載入圖示執行緒的優先順序。
+向左連續選擇
+向右連續選擇
+向左逐條複選
+向右逐條複選
+滑鼠停留
+滑鼠停留 (反白顯示)
+選取滑鼠停留熱點
+選取滑鼠停留熱點 (反白顯示)
+移除(&R)
+從清單中移除選取的離線 NTFS 磁碟區。
+TB
+PB
+運算子優先順序(&O)：
+OR 的優先順序高於 AND：A B | C D = A (B | C) D\nAND 的優先順序高於 OR：A B | C D = (A B) | (C D)
+OR > AND
+AND > OR
+滑鼠停留圖示
+滑鼠停留圖示 (反白顯示)
+按一下開啟(&O)：
+按一下或按兩下開啟某項目。
+系統預設
+按一下
+按兩下
+圖示標題加底線(&U)：
+指定圖示標題何時加底線。必須啟用，按一下開啟。
+系統預設
+總是
+從不
+停留時
+整列選取(&F)
+擴大選取的項目到整列。
+正在索引 %s...
+是否永久刪除此檔案?\n\n%s
+錯誤 %d：無法永久刪除：\n%s\n\n是否重試？
+ReFS
+移除(&R)
+從清單中移除選取的離線 ReFS 磁碟區。
+本機 ReFS 磁碟區(&L)：
+選擇磁碟區以編輯其選項。
+僅包含(&O)：
+僅包含此磁碟區中分號間隔的資料夾清單中的資料夾。\n留白 = 包含所有資料夾。
+本機 ReFS 磁碟區設定
+%s 的設定
+自動包含新增的抽取式磁碟區(&R)
+Everything 將在新增抽取式磁碟區時重建資料庫。
+自動包含新增固定磁碟區(&F)
+Everything 將在新增固定磁碟區時重建資料庫。
+啟用 USN 日誌(&U)
+啟用或停用此磁碟區的 USN 日誌功能。
+最大值(&S)：
+變更日誌的佔用大小上限，單位為 KB。
+分配增量(&D)：
+以 KB 為單位分配記憶體大小，移除變更日誌開頭並增加到變更日誌結尾。
+包含到資料庫(&I)
+包含此磁碟區到 Everything 資料庫中。
+監視變更(&M)
+監視此磁碟區中檔案名稱的變化。
+拒絕存取：安裝 Everything 服務或以管理員身分執行來索引此磁碟區。
+從 USN 日誌中載入最近的變更(&C)
+在 USN 日誌中包含此磁碟區所有檔案和資料夾的最近的變更。\n啟用此選項可能會降低此程式的啟動效能。
+預覽(&P)
+顯示或隱藏預覽窗格。
+預覽
+狀態列顯示大小(&Z)
+狀態列顯示選取檔案的大小總和。必須啟用大小索引。啟用此選項會降低效能。
+跳轉到最大執行次數項目
+跳轉到上次執行項目
+依名稱排序。
+依路徑排序。
+依大小排序。
+依副檔名排序。
+依類型排序。
+依修改日期排序。
+依建立日期排序。
+依屬性排序。
+依檔案清單名稱排序。
+依執行次數排序。
+依最近修改時間排序。
+依存取時間排序。
+依最近開啟時間排序。
+依遞增排序。
+依遞減排序。
+資料夾更新通知(&P)
+收到目錄更新通知後重新掃瞄資料夾，子資料夾以及檔案。\n目錄大量變更後會發出目錄更新通知。\n啟用此選項會降低資料夾索引效能。
+監視變更(&M)
+檔案清單修改後重新載入。
+檔案清單設定 %s
+選取檔案清單設定
+管理搜尋歷程記錄
+搜尋：
+篩選搜尋歷程記錄清單
+搜尋歷程記錄清單。
+開啟(&O)
+開啟選取的搜尋歷程記錄。
+刪除(&D)
+刪除選取的搜尋歷程記錄。
+刪除全部(&A)
+刪除所有搜尋歷程記錄。
+匯入(&I)...
+從 CSV 檔案匯入搜尋歷程記錄。已有的搜尋歷程記錄將會更新。
+匯出(&E)...
+匯出所有搜尋歷程記錄到 CSV 檔案。
+搜尋
+搜尋次數
+上次搜尋日期
+匯入搜尋歷程記錄
+匯出搜尋歷程記錄
+搜尋歷程記錄管理員(&A)
+開啟以管理搜尋歷程記錄。
+索引檔案大小(&S)
+索引檔案大小資訊。啟用此選項後，每個檔案需要額外 %d 位元組的儲存空間。
+索引資料夾大小(&Z)
+索引資料夾大小資訊。啟用此選項會降低效能，且每個資料夾需要額外 %d 位元組的儲存空間。
+索引建立日期(&D)
+索引檔案和資料夾建立日期資訊。啟用此選項後，每個檔案和資料夾需要額外 %d 位元組的儲存空間。
+索引修改日期(&T)
+索引檔案和資料夾修改日期資訊。啟用此選項後，每個檔案和資料夾需要額外 %d 位元組的儲存空間。
+索引存取日期(&E)
+索引檔案和資料夾存取日期資訊。啟用此選項後，每個檔案和資料夾需要額外 %d 位元組的儲存空間。
+索引屬性(&A)
+索引檔案和資料夾屬性資訊。啟用此選項後，每個檔案和資料夾需要額外 %d 位元組的儲存空間。
+快速大小排序(&I)
+使用快速大小排序。啟用此選項後，每個檔案和資料夾需要額外 %d 位元組的儲存空間。
+快速建立日期排序
+使用快速建立日期排序。啟用此選項後，每個檔案和資料夾需要額外 %d 位元組的儲存空間。
+快速修改日期排序(&O)
+使用快速修改日期排序。啟用此選項後，每個檔案和資料夾需要額外 %d 位元組的儲存空間。
+快速存取日期排序
+使用快速存取日期排序。啟用此選項後，每個檔案和資料夾需要額外 %d 位元組的儲存空間。
+快速屬性排序(&U)
+使用快速屬性排序。啟用此選項後，每個檔案和資料夾需要額外 %d 位元組的儲存空間。
+快速路徑排序(&P)
+使用快速路徑排序。啟用此選項後，每個檔案和資料夾需要額外 %d 位元組的儲存空間。
+快速副檔名排序(&X)
+使用快速副檔名排序。啟用此選項後，每個檔案和資料夾需要額外 %d 位元組的儲存空間。
+重新命名
+原始檔案名稱表示式(&F)：
+符合原始檔案名稱的表示式。\n%0-%9 = 符合零個及以上字元(非嚴格)，並快取到變數 0-9 中。\n%% = 字元 %
+新檔案名稱表示式(&M)：
+產生新檔案名稱的表示式。\n%0-%9 = 符合快取到變數 0-9 的字元。\n%% = 字元 %。
+原始檔案名稱(&O)：
+原始檔案名稱清單。
+新檔案名稱(&N)：
+新檔案名稱清單預覽。
+錯誤 %d：無法重新命名：\n%s\n到：\n%s\n\n是否重試？
+<原始檔案名稱不符合原始檔案名稱表示式>
+<新檔案名稱與原始檔案名稱重複>
+進階搜尋(&A)...
+執行更加複雜的搜尋，例如搜尋檔案內容、大小、日期以及類型。
+進階搜尋
+區分大小寫
+區分或忽略大小寫。
+全字拼寫須相符
+文字須相符或僅全字相符。
+讀音符號相符
+區分或忽略重音符號。
+到
+檔案名稱中包含有...
+必須包含單字(&A)：
+使用空格來分隔關鍵字。\n使用 * 來符合零個及以上的字元\n使用 ? 來符合單一字元。
+必須包含片語(&E)：
+搜尋中包含空格。
+任一單字(&O)：
+使用空格來分隔關鍵字。
+不含單字(&N)：
+使用空格來分隔關鍵字。
+檔案內容中包含的單字或片語(&I)：
+在檔案内容中搜尋指定的單字或片語。
+檔案內容尚未索引。請組合其他的篩選器以取得更佳效果。
+檔案編碼：
+自動偵測
+ANSI
+UTF-8
+UTF-16
+UTF-16 big endian
+自動偵測將會使用關聯的篩選器來讀取檔案內容。\n若沒有關聯的篩選器則使用 UTF-8 編碼。
+搜尋資料夾(&L)：
+指定搜尋路徑。
+瀏覽(&W)...
+瀏覽指定路徑...
+搜尋資料夾
+包含子資料夾
+同時搜尋子資料夾。
+修改時間(&D)：
+修改時間範圍。\n留白 = 搜尋所有檔案。\n僅設定開始日期則搜尋此修改時間點及之後的檔案。\n僅設定結束日期則搜尋此修改時間點及之前的檔案。\n設定開始和結束日期則搜尋此修改時間段的檔案。
+修改時間尚未索引。 請組合其他的篩選器以取得更佳效果或啟用修改時間索引。
+建立時間：
+建立時間範圍。\n留白 = 搜尋所有檔案。\n僅設定開始日期則搜尋此建立時間點及之後的檔案。\n僅設定結束日期則搜尋此建立時間點及之前的檔案。\n設定開始和結束日期則搜尋此建立時間段的檔案。
+建立時間尚未索引。 請組合其他的篩選器以取得更佳效果或啟用建立時間索引。
+上次存取日期：
+上次存取日期範圍。\n留白 = 搜尋所有檔案。\n僅設定開始日期則搜尋此上次存取日期點及之後的檔案。\n僅設定結束日期則搜尋此上次存取日期點及之前的檔案。\n設定開始和結束日期則搜尋此上次存取日期段的檔案。
+上次存取日期尚未索引。 請組合其他的篩選器以取得更佳效果或啟用上次存取日期索引。
+最近的變更時間：
+最近的變更時間範圍。\n留白 = 搜尋所有檔案。\n僅設定開始日期則搜尋此最近的變更時間點及之後的檔案。\n僅設定結束日期則搜尋此最近的變更時間點及之前的檔案。\n設定開始和結束日期則搜尋此最近的變更時間段的檔案。
+篩選器(&F)：
+用預先定義的篩選器搜尋。
+類型(&T)：
+搜尋指定檔案類型或限定僅搜尋資料夾。
+(所有檔案和資料夾)
+所有檔案類型
+無副檔名的檔案
+資料夾
+空資料夾
+根目錄
+副檔名(&X):
+待搜尋的副檔名清單。\n用分號 (;) 區隔副檔名。
+大小(&S)：
+檔案大小範圍。\n留白則搜尋所有檔案。\n僅設定初始大小則搜尋此大小即以上的檔案。\n僅設定截止大小則搜尋此大小即以下的檔案。\n設定初始和截止大小則搜尋此大小範圍的檔案。
+檔案大小尚未索引。請組合其他的篩選器以取得更佳效果或啟用檔案大小索引。
+bytes
+KB
+MB
+GB
+選擇大小格式。\nKB = 1024 bytes.\nMB = 1024 KB.\nGB = 1024 MB.\n
+屬性(&B)：
+封存
+壓縮
+目錄
+加密
+隱藏
+未編製索引的內容
+重新分析點
+一般
+離線
+疏鬆檔案
+唯讀
+系統
+暫存
+裝置
+搜尋指定屬性的檔案。\n全部留空則搜尋所有檔案。\n
+屬性資訊尚未索引，目前操作會花費更多的時間，請組合其他的篩選器以取得更佳效果或啟用屬性資訊索引。
+符合正規表示式(&R)：
+基於正規表示式搜尋。\n詳情請查閱說明 -> 正規表示式。\n
+檔案名稱長度(&M)：
+檔案名稱字元長度。
+包含路徑長度
+使用檔案的完整路徑長度。
+資料夾深度(&P)：
+根目錄到指定資料夾的資料夾數目。
+執行次數(&U)：
+檔案或資料夾開啟次數。
+執行日期：
+執行日期範圍。\n留白 = 搜尋所有檔案。\n僅設定開始日期則搜尋此執行時間點及之後的檔案。\n僅設定結束日期則搜尋此執行時間點及之前的檔案。\n設定開始和結束日期則搜尋此執行時間段的檔案。
+資料夾中的子資料夾名稱或檔案名稱包含有(&C)：
+搜尋包含有指定名稱的檔案或子資料夾的資料夾。
+包含有指定數目子資料夾或檔案的資料夾：
+搜尋包含有指定數目子資料夾或檔案的資料夾。
+包含有指定數目檔案的資料夾：
+搜尋包含有指定數目檔案的資料夾。
+包含有指定數目子資料夾的資料夾：
+搜尋包含有指定數目子資料夾的資料夾。
+重複搜尋：
+名稱
+修改時間
+建立時間
+存取時間
+大小
+屬性
+搜尋重複的檔案和資料夾。\n此動作會在搜尋整個索引而不是目前結果中尋找重複的檔案和資料夾。\n請搭配副檔名或類型以取得更好的結果。
+重複搜尋僅可用於被索引且啟用快速排序的資訊。
+檔案清單名稱包含有(&G)：
+搜尋索引的檔案清單中符合的檔案和資料夾。
+搜尋檔案清單(&H)：
+搜尋文字檔案中的檔案清單或 Everything 檔案清單。\n文字檔案中每行的每個檔案或資料夾必須是完整名稱。\n檔案名稱的完整路徑可以含有雙斜線 (\\)。
+瀏覽...
+瀏覽檔案清單
+瀏覽檔案清單
+放大圖示大小
+縮小圖示大小
+捐贈(&D)
+捐贈以幫助 Everything 的後續開發。
+https://www.voidtools.com/donate/
+用 Everything 搜尋...
+複製檔案名稱至剪貼簿
+僅複製檔案名稱部分到剪貼簿。
+開啟選取的檔案且不關閉 Everything
+自動移除離線磁碟區(&V)
+離線時自動刪除索引中包含的磁碟區。
+自動移除離線磁碟區(&V)
+離線時自動刪除索引中包含的磁碟區。
+非使用中的選取項目滑鼠停留
+非使用中的選取項目滑鼠停留 (反白顯示)
+記住檢視設定(&V)：
+記住書籤的檢視狀態。啟用此選項後，開啟書籤則載入設定的檢視狀態。停用則載入目前預設檢視狀態。
+設定書籤開啟時的檢視狀態。
+詳細資料
+圖示 (%d x %d)
+中型圖示 (%d x %d)
+大型圖示 (%d x %d)
+超大圖示 (%d x %d)
+記住搜尋關鍵字(&S):
+記住目前書籤的搜尋關鍵字。啟用此選項後，開啟書籤則指定設定的搜尋關鍵字。停用則保持搜尋關鍵字不變。
+編輯(&D)...
+修改選取的排除資料夾或篩選器。
+開啟經常執行的檔案
+無法儲存設定。\n\n是否儲存設定與資料到 %APPDATA%\\Everything？
+啟用此選項以儲存搜尋歷程記錄到指定天數。\n停用則永久儲存。
+啟用此選項以儲存執行歷程記錄到指定天數。\n停用則永久儲存。
+索引最近的變更(&G)
+儲存變更清單到 Everything 資料庫。\n允許依日期搜尋和儲存最近的變更。\n啟用此選項將會降低 Everything 效能。\n索引最近的變更和索引修改日期相似，除了僅索引最近修改的檔案。\n
+附加搜尋選項：
+在進階搜尋結束後包含附加的搜尋選項。
+搜尋歷程記錄結果排序方式(&S)：
+當點下搜尋關鍵字下拉按鈕時，依指定排序方式顯示所有搜尋關鍵字。
+搜尋日期
+搜尋次數
+搜尋關鍵字
+取代
+檔案名稱清單。\n每行代表一個檔案。\n檔案的初始行數數量必須符合。
+(&R)取代...
+尋找與取代文字。
+複製到資料夾(&F)...
+複製選取的檔案到別處。
+移動到資料夾(&V)...
+移動選取的檔案到別處。
+複製到
+移動到
+預覽
+焦點預覽
+授權(&L)
+授權 - Everything
+\r\nEverything\r\n\r\n\tCopyright © 2026 voidtools\r\n\t\r\n\tPermission is hereby granted, free of charge, to any person obtaining a copy of\r\n\tthis software and associated documentation files (the "Software"), to deal in \r\n\tthe Software without restriction, including without limitation the rights to \r\n\tuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\r\n\tof the Software, and to permit persons to whom the Software is furnished to do\r\n\tso, subject to the following conditions:\r\n\t\r\n\tThe above copyright notice and this permission notice shall be included in all\r\n\tcopies or substantial portions of the Software.\r\n\t\r\n\tTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR \r\n\tIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, \r\n\tFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE \r\n\tAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER \r\n\tLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, \r\n\tOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE \r\n\tSOFTWARE.\r\n\r\nPerl-Compatible Regular Expressions\r\n\r\n\tCopyright (c) 1997-2012 University of Cambridge\r\n\t\r\n\tRedistribution and use in source and binary forms, with or without\r\n\tmodification, are permitted provided that the following conditions are met:\r\n\t\r\n\t* Redistributions of source code must retain the above copyright notice,\r\n\t  this list of conditions and the following disclaimer.\r\n\t\r\n\t* Redistributions in binary form must reproduce the above copyright\r\n\t  notice, this list of conditions and the following disclaimer in the\r\n\t  documentation and/or other materials provided with the distribution.\r\n\t\r\n\t* Neither the name of the University of Cambridge nor the names of its\r\n\t  contributors may be used to endorse or promote products derived from\r\n\t  this software without specific prior written permission.\r\n\t\r\n\tTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"\r\n\tAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\r\n\tIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\r\n\tARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\r\n\tLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\r\n\tCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\r\n\tSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\r\n\tINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\r\n\tCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\r\n\tARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\r\n\tPOSSIBILITY OF SUCH DAMAGE.\r\n
+區分大小寫(&C)
+區分或不區分大小寫。\n原始檔案名稱表示式總是區分大小寫。
+正規表示式(&R)
+啟用正規表示式。\n如果啟用，將會重新產生原始檔案表示式。
+啟用正規表示式符合原始檔案名稱。\n所有檔案名稱中符合項目將被取代。\n
+符合原始檔案名稱表示式的檔案名稱將依照表示式取代。\n更改新檔案名稱表示式將會產生新的檔案名稱。\n
+%s [正在掃描]
+檢視(&V)：
+開啟新的搜尋視窗時指定使用的檢視。
+進階(&E)
+包含進階命令。
+進階複製(&F)...
+複製選取的檔案到其他位置。
+進階移動(&V)...
+移動選取的檔案到其他位置。
+緩衝區大小(&S)：
+儲存資料夾，子資料夾及檔案變更的緩衝大小。\n如果緩衝不夠快，Everything 將無法監視此變化。\n網路磁碟機緩衝大小被限制到 64 KB。
+全緩衝區完整掃瞄(&B)
+當短時間內太多變化導致緩衝區滿時，重新掃描整個資料夾，子資料夾及檔案變更。
+瀏覽資料夾
+瀏覽資料夾...
+(.*?) 符合和儲存任意數量的字元 (懶人模式)
+(.*)  符合和儲存任意數量的字元 (貪婪模式)
+.    任意單一字元
+*    零次或更多次
++    一次或更多次
+^    檔案名稱開頭
+$    檔案名稱結尾
+\\b   單字邊界
+[ ]  範圍內任一字元
+[^ ] 不在範圍內任一字元
+|    或
+\\    溢出特殊字元
+( )  儲存符合的子運算式
+說明...\tF1
+\\0   原始表示式中符合文字
+\\%d   儲存符合的 %d
+說明...\tF1
+%%%d   符合任意數量的字元並儲存符合到變數 %d 中
+%%   符合單一字元 %
+%%%d  用變數 %d 中儲存的符合取代
+$pathpart(x)   x 的路徑部分
+$strippath(x)   移除 x 的路徑部分
+$striproot(x)   移除 x 的根目錄部分
+$uppercase(x)   轉換 x 為大寫
+$lowercase(x)   轉換 x 為小寫
+$titlecase(x)   轉換 x 為首字母大寫
+%%   單一字元 %
+$$   單一字元 $
+$(   單一字元 (
+$)   單一字元 )
+\0
+\0
+\0
+\0
+開啟上次執行
+離線磁碟
+%S %S
+原始完整檔案名稱表示式(&F)：
+符合原始路徑及檔案名稱的表示式。\n完整路徑及檔案名稱已符合
+新的完整檔案名稱表示式(&M)：
+新的完整路徑及檔案名稱表示式。\n不符合原始表示式的完整路徑及檔案名稱不受新表示式影響。\n更改表示式將會產生新的完整路徑及檔案名稱。
+原始完整路徑及檔案名稱(&O)：
+原始完整路徑及檔案名稱清單。
+新的完整路徑及檔案名稱(&N)：
+新的完整路徑及檔案名稱預覽清單。
+%S %S
+管理欄位(&M)...
+管理欄位
+新增(&A)...
+選擇新的欄位類型並加入清單。
+移除(&V)
+從清單中移除選取的欄位。
+上移(&U)
+將選取的欄位往上移。
+下移(&M)
+將選取的欄位往下移。
+新增欄位(&C)...
+搜尋(&S):
+輸入部分屬性名稱以篩選結果。
+名稱
+類型
+標準名稱
+選擇屬性
+依 {{NAME}} 排序。
+完整性資料流
+免清理資料
+符合前綴(&M)
+只比對單字開頭。
+符合前綴
+符合後綴(&X)
+只比對單字結尾。
+符合後綴
+忽略標點符號(&G)
+切換比對或忽略標點符號。
+!標點
+忽略空白字元(&O)
+切換比對或忽略空白字元。
+!空白
+正在將 Everything 資料庫儲存到磁碟。
+正在重新掃描: {{PATH}}
+正在載入最近的變更...
+正在載入執行記錄...
+貼上但不含標點符號(&W)
+歷程記錄(&O)
+包含瀏覽搜尋記錄的命令。
+隨機(&R)
+將結果清單隨機排序。
+開啟方式
+寬度
+高度
+尺寸
+長寬比
+位元深度
+長度
+音訊取樣率
+音訊聲道
+音訊位元深度
+音訊位元率
+音訊格式
+檔案簽章
+標題
+演出者
+專輯
+年份
+註解
+曲目
+類型
+影格速率
+視訊格式
+視訊位元率
+評等
+標籤
+MD5
+SHA-1
+SHA-256
+CRC-32
+磁碟大小
+描述
+版本
+產品名稱
+產品版本
+公司
+種類
+名稱長度
+完整路徑長度
+主旨
+作者
+拍攝日期
+軟體
+取得日期
+版權
+影像 ID
+水平解析度
+垂直解析度
+壓縮方式
+解析度單位
+色彩表示法
+壓縮後每像素位元數
+相機製造商
+相機型號
+光圈值
+曝光時間
+ISO 感光度
+曝光補償
+焦距
+最大光圈
+光圈
+測光模式
+主體距離
+閃光燈模式
+閃光強度
+35mm 等效焦距
+鏡頭製造商
+鏡頭型號
+閃光燈製造商
+閃光燈型號
+相機序號
+對比
+亮度
+光源
+曝光程式
+飽和度
+銳利度
+白平衡
+光度解譯
+數位變焦
+Exif 版本
+緯度
+經度
+海拔高度
+副標題
+總位元率
+導演
+製作人
+編劇
+發行者
+內容提供者
+編碼日期
+編碼者資訊
+作者網址
+宣傳網址
+離線可用性
+離線狀態
+共用對象
+擁有者
+電腦
+專輯演出者
+分級原因
+作曲者
+指揮
+群組描述
+心情
+所屬套組
+起始調性
+每分鐘節拍數
+受保護
+屬於合輯
+家長分級
+年代
+人物
+分類
+內容狀態
+文件類型
+頁數
+字數
+字元數
+行數
+純文字行數
+段落數
+範本
+縮放比例
+連結已變更
+語言
+最後作者
+修訂編號
+版本編號
+主管
+建立日期
+儲存日期
+列印日期
+總編輯時間
+原始檔案名稱
+發行日期
+投影片數量
+備註數
+隱藏投影片數
+簡報格式
+註冊商標
+顯示名稱
+名稱 UTF-8 位元組長度
+完整路徑 UTF-8 位元組長度
+子項目數量
+子資料夾數量
+子檔案數量
+磁碟實際子項目總數
+磁碟實際子資料夾數
+磁碟實際子檔案數
+資料夾深度
+總大小
+磁碟佔用總大小
+變更日期
+硬連結數量
+等待刪除
+是否為目錄
+替代資料流數量
+替代資料流名稱
+替代資料流總大小
+磁碟上替代資料流總大小
+壓縮後大小
+壓縮格式
+壓縮單位位移
+壓縮區塊位移
+壓縮叢集位移
+壓縮率
+重新剖析標籤
+遠端通訊協定
+遠端通訊協定版本
+遠端通訊協定旗標
+每磁區邏輯位元組數
+原子性所需每磁區實體位元組數
+效能所需每磁區實體位元組數
+原子性有效每磁區實體位元組數
+檔案儲存資訊旗標
+磁區對齊的位元組位移
+磁碟分割對齊的位元組位移
+對齊需求
+磁碟區序號
+檔案 ID
+影格數
+叢集大小
+磁區大小
+可用磁碟空間
+剩餘磁碟空間
+磁碟總容量
+\0
+最大元件長度
+檔案系統旗標
+檔案系統類型
+方向
+檔案結束位置
+短檔名
+完整短路徑
+加密狀態
+硬連結檔案名稱
+索引類型
+磁碟機類型
+二進位類型
+正規表示式比對 0
+正規表示式比對 1
+正規表示式比對 2
+正規表示式比對 3
+正規表示式比對 4
+正規表示式比對 5
+正規表示式比對 6
+正規表示式比對 7
+正規表示式比對 8
+正規表示式比對 9
+同層項目數
+同層資料夾數
+同層檔案數
+索引編號
+捷徑目標
+已過期
+有尋軌延遲
+製造商註解
+相關音效檔
+快門速度
+同步轉碼
+區分大小寫的目錄
+索引日期
+名稱出現頻率
+大小出現頻率
+副檔名出現頻率
+正規表示式比對 1-9
+URL
+完整路徑
+上層檔案 ID
+SHA-512
+SHA-384
+CRC-64
+開頭 1 位元組
+開頭 2 位元組
+開頭 4 位元組
+開頭 8 位元組
+開頭 16 位元組
+開頭 32 位元組
+開頭 64 位元組
+開頭 128 位元組
+結尾 1 位元組
+結尾 2 位元組
+結尾 4 位元組
+結尾 8 位元組
+結尾 16 位元組
+結尾 32 位元組
+結尾 64 位元組
+結尾 128 位元組
+位元組順序標記
+磁碟區標籤
+檔案清單完整路徑
+顯示用完整路徑
+剖析名稱
+剖析完整路徑
+主檔名
+Shell 屬性
+是否為資料夾
+有效的 UTF-8
+主檔名長度
+副檔名長度
+路徑長度
+修改時間
+建立時間
+存取時間
+修改日期
+建立日期
+存取日期
+上層資料夾名稱
+重新剖析目標
+後代項目數量
+後代資料夾數量
+後代檔案數量
+圖示
+縮圖
+內容
+-
+統計資料(&S)
+顯示索引統計資料。
+統計資料
+貼上並保留換行字元
+移除欄位(&R)
+尋找(&F)...
+尋找下一個檔案名稱。
+尋找上一個
+套用(&A)
+尋找下一個(&N)
+尋找下一個符合目前搜尋條件的檔案和資料夾。
+搜尋欄位值
+使用預設的顯示設定。
+跳至(&G)...
+跳至指定結果編號的檔案和資料夾。
+進階排序(&S)...
+進階排序，可設定第一、第二、第三排序規則。
+屬性
+使用 "Everything" 開啟 es: URL。\n不確定 = 部分安裝。
+功能表列
+顯示或隱藏功能表列。隱藏後可在工具列或狀態列按滑鼠右鍵重新顯示。
+複製為 TSV 格式(&T)
+TXT Tab 分隔值
+佈景主題(&H)
+變更視窗的佈景主題。
+使用者預設(&U)
+使用系統預設的佈景主題。
+標準(&S)
+使用標準佈景主題。
+深色佈景主題(&D)
+使用深色佈景主題。
+索引(&I)
+包含處理索引的命令。
+尋找篩選器...
+下一個篩選器
+上一個篩選器
+FAT
+網路磁碟機
+是否要永久刪除此資料夾？\n\n{{FILENAME}}
+Everything 屬性
+音訊
+內容
+文件
+Exif
+檔案
+ID3
+索引
+IPTC
+圖片
+程式
+搜尋
+捷徑
+視訊
+磁碟區
+Vorbis 註解
+XMP
+Windows 屬性系統
+設定檔案時間(&T)...
+設定選取檔案的修改時間、建立時間和存取時間。
+貼上空格字元
+網路索引
+復原(&U)
+復原移動(&U)
+復原複製(&U)
+復原刪除(&U)
+復原重新命名(&U)
+復原前一個檔案操作。
+復原將 {{OLD_FILENAME}} 移動到 {{NEW_PATH}}
+復原將 {{OLD_FILENAME}} 複製到 {{NEW_PATH}}
+復原刪除 {{FILENAME}}
+復原將 {{OLD_FILENAME}} 重新命名為 {{NEW_FILENAME}}
+重做(&R)
+重做移動(&R)
+重做複製(&R)
+重做刪除(&R)
+重做重新命名(&R)
+重做前一個檔案操作。
+重做將 {{NEW_FILENAME}} 移動到 {{OLD_PATH}}
+重做將 {{NEW_FILENAME}} 複製到 {{OLD_PATH}}
+重做刪除 {{FILENAME}}
+重做將 {{NEW_FILENAME}} 重新命名為 {{OLD_FILENAME}}
+復原記錄(&O)...
+顯示所有復原記錄，並可一次復原多個檔案操作。
+Copyright © {{YEAR}} voidtools
+索引日誌(&J)...
+顯示所有索引變更。
+啟用結果忽略(&O)
+在搜尋結果中隱藏已忽略的檔案和資料夾。
+清除結果忽略(&N)
+隨機化
+內容
+關閉窗格
+更新索引(&U)
+監控索引變更，並即時更新結果。
+暫停更新(&P)
+持續監控索引變更，取消暫停後再更新結果。
+停止更新(&S)
+停止監控索引變更。停止後將無法監控 FAT 磁碟區、網路磁碟機及資料夾索引的變更。
+更新索引的屬性(&D)
+從磁碟讀取屬性。
+暫停屬性索引(&X)
+停止從磁碟讀取屬性。
+其他(&O)...
+選擇排序屬性。
+混合排序(&M)
+將檔案和資料夾一併排序。
+尋找重複的 {{NAME}}
+外掛程式
+強調色(&N):
+定義用於醒目提示項目的強調色。
+B
+來源日期已變更
+ANSI 內容
+UTF-8 內容
+UTF-16 內容
+UTF-16BE 內容
+純文字內容
+介面縮放(&S):
+控制視窗、控制項以及字型大小。\n需要重新啟動。
+%
+(使用預設顯示方式(&D))
+忽略
+將目前選取項目加入結果忽略清單。
+忽略副檔名
+將選取檔案的副檔名加入結果忽略清單。
+移除結果忽略
+將目前選取項目從結果忽略清單中移除。
+中繼資料
+檔案
+索引
+內容
+磁碟區
+管理結果忽略(&M)...
+管理結果忽略清單。
+搜尋
+屬性系統
+重新掃描(&R)
+包含重新掃描 FAT 磁碟區、網路磁碟機及資料夾索引的命令。
+重新掃描全部
+重新掃描全部 FAT 磁碟區、網路磁碟機及資料夾索引。
+預覽
+開機時自動執行 "Everything"。\n未勾選 = 停用。\n已勾選 = 啟用。\n不確定 = 部分安裝。
+游標所在項目
+游標所在項目的上層資料夾
+選取
+選取項目: {{FILENAME}}
+切換選取
+取消選取
+複製欄位值
+複製 {{FILENAME}} 的 {{PROPERTY}}
+開啟: {{FILENAME}}
+搜尋 {{NAME}}。
+瀏覽: {{FILENAME}}
+搜尋 {{FILENAME}} 的 {{NAME}}
+複製名稱: {{FILENAME}}
+複製路徑: {{FILENAME}}
+複製完整路徑: {{FILENAME}}
+忽略: {{FILENAME}}
+忽略副檔名: {{EXTENSION}}
+剪下: {{FILENAME}}
+複製: {{FILENAME}}
+貼上到: {{FILENAME}}
+刪除: {{FILENAME}}
+重新命名: {{FILENAME}}
+顯示屬性: {{FILENAME}}
+網路磁碟機
+進階重新命名(&M)...
+批次重新命名。
+最近的檔案清單
+開啟最近開啟過的檔案清單。。
+將篩選器列移至左側(&L)
+將篩選器列移至右側(&R)
+匯入匯出設定(&S)...
+備份、還原或重設 Everything 設定。
+尋找搜尋記錄...
+尋找並還原上一次的搜尋。
+尋找書籤...
+下一個書籤
+上一個書籤
+焦點移至下一欄
+焦點移至上一欄
+ID
+日期
+動作
+名稱
+路徑
+新名稱
+新路徑
+大小
+修改日期
+建立日期
+存取日期
+屬性
+上層資料夾修改日期
+新上層資料夾修改日期
+執行記錄(&R)...
+管理 Everything 中檔案和資料夾的開啟記錄。
+立即切換到新的搜尋分頁(&M)
+在新分頁開啟搜尋時，立即切換到該分頁。
+功能表
+工具列
+搜尋框
+篩選器列
+欄位標題列
+結果清單
+狀態列
+預覽
+偵錯(&D)
+包含 Everything 偵錯命令。
+複製游標所在欄位值
+將 {{PROPERTY}} 複製到剪貼簿。
+顯示或隱藏偵錯主控台。
+上一個項目
+下一個項目
+焦點移至上一個項目
+焦點移至下一個項目
+延伸選取至上一個項目
+延伸選取至下一個項目
+焦點移至上一個項目並延伸選取
+焦點移至下一個項目並延伸選取
+複製路徑 (加上引號)
+複製完整路徑 (加上引號)
+寄件者
+收件者
+接收日期
+傳送日期
+容器檔案名稱
+容器檔案數量
+將 "Everything" 檔案清單 (EFU 檔案) 關聯至 "Everything"。\n未勾選 = 未安裝。\n已勾選 = 已安裝。\n不確定 = 部分安裝。
+空
+資料夾側邊欄(&F)
+顯示或隱藏資料夾側邊欄。
+自訂屬性 0
+自訂屬性 1
+自訂屬性 2
+自訂屬性 3
+自訂屬性 4
+自訂屬性 5
+自訂屬性 6
+自訂屬性 7
+自訂屬性 8
+自訂屬性 9
+配置大小
+SFV CRC-32
+附屬檔案 MD5
+附屬檔案 SHA-1
+附屬檔案 SHA-256
+SFV 驗證通過
+附屬檔案 MD5 驗證通過
+附屬檔案 SHA-1 驗證通過
+附屬檔案 SHA-256 驗證通過
+ANSI 編碼替代資料流
+UTF-8 編碼替代資料流
+UTF-16LE 編碼替代資料流
+UTF-16BE 編碼替代資料流
+純文字格式替代資料流
+十六進位格式替代資料流
+識別類型
+內容類型
+開啟的程式
+目標機器
+無法在 {{VOLUME}} 建立 USN 日誌\n\n錯誤 {{ERROR}}
+無法刪除 {{VOLUME}} 的 USN 日誌\n\n錯誤 {{ERROR}}
+使用 Everything 搜尋
+使用 Everything 搜尋路徑
+資料夾側邊欄
+篩選器側邊欄
+書籤側邊欄
+視窗(&W)
+下一個窗格
+上一個窗格
+複製完整路徑 (使用正斜線)
+篩選器列(&E)
+篩選器側邊欄(&S)
+顯示或隱藏篩選器側邊欄。
+附屬檔案 SHA-512
+附屬檔案 SHA-512 驗證通過
+(預設)
+上層資料夾
+預覽
+上層路徑
+開頭 256 位元組
+開頭 512 位元組
+結尾 256 位元組
+結尾 512 位元組
+窗格
+線上
+展開(&A)
+摺疊(&A)
+展開或摺疊選取的資料夾。
+向上捲動
+向下捲動
+向左捲動
+向右捲動
+向上捲動一頁
+向下捲動一頁
+向左捲動一頁
+向右捲動一頁
+搜尋 {{NAME}}...
+增加執行次數
+減少執行次數
+清除執行次數
+欄 0
+欄 1
+欄 2
+欄 3
+欄 4
+欄 5
+欄 6
+欄 7
+欄 8
+欄 9
+使用 Everything 瀏覽
+在資料夾側邊欄中瀏覽選取的資料夾。
+使用 Everything 瀏覽路徑
+在 Everything 中瀏覽: {{FILENAME}}
+application/zip
+audio/flac
+audio/midi
+audio/mpeg
+audio/ogg
+audio/wav
+audio/x-ape
+image/bmp
+image/gif
+image/jpeg
+image/png
+image/tiff
+image/vnd.adobe.photoshop
+image/webp
+image/x-icon
+image/x-pcx
+image/x-tga
+text/plain
+video/avi
+video/x-flv
+video/mp4
+video/x-matroska
+application/x-msdownload
+application/pdf
+暫時忽略
+暫時忽略選取的結果，直到視窗關閉為止。。
+暫時忽略: {{FILENAME}}
+在 Everything 中搜尋: {{FILENAME}}
+使用命令列開啟
+暫時忽略副檔名
+暫時忽略選取項目的副檔名，直到視窗關閉為止。
+上層資料夾
+包含與上層資料夾相關的命令。
+查找重复名称
+查找重复大小
+關閉窗格
+區域 ID
+來源網址
+主機網址
+字元編碼
+匯入(&I)...
+匯入檔案名稱。
+匯出(&E)...
+匯出目前的清單。
+開啟(&O)\tEnter
+開啟選取的項目。
+開啟路徑\tCtrl+Enter
+開啟包含選取項目的資料夾。
+剪下(&T)\tCtrl+X
+將選取的檔案名稱剪下到剪貼簿。
+複製(&C)\tCtrl+C
+將選取的檔案名稱複製到剪貼簿。
+貼上(&P)\tCtrl+V
+將檔案名稱貼到檔案清單。
+重新命名項目(&M)\tF2
+修改選取項目的路徑。
+工具(&T)
+包含工具命令。
+更新(&U)
+重新掃描檔案清單中的根資料夾。
+計算資料夾大小(&S)
+計算檔案清單中的資料夾大小。
+移除重複項目(&D)
+從檔案清單中移除重複的檔案名稱。
+欄位標題列
+根名稱
+已用磁碟空間
+磁碟區路徑
+application/x-ole-storage
+清除
+刪除下一個單字
+設定檔案清單插槽 0
+設定檔案清單插槽 1
+設定檔案清單插槽 2
+設定檔案清單插槽 3
+設定檔案清單插槽 4
+設定檔案清單插槽 5
+設定檔案清單插槽 6
+設定檔案清單插槽 7
+設定檔案清單插槽 8
+設定檔案清單插槽 9
+指定選取項目的字型名稱。
+指定選取項目的字型大小。
+重新整理搜尋結果、所有延伸資訊、圖示及縮圖。
+開啟選取的書籤時設定指定的搜尋。\n使用 $param: 參照傳遞給巨集的參數。\n使用 Shift + Enter 換行。
+正規表示式語法
+搜尋語法
+\r\n運算子: \r\n\r\n\tspace\t且 (AND)\r\n\t|\t或 (OR)\r\n\t!\t非 (NOT)\r\n\t< >\t群組\r\n\t" "\t逸出運算子字元。\r\n\r\n萬用字元比對: \r\n\r\n\t*\t比對任意字元 0 次或多次 (不含 \\)。\r\n\t**\t比對任意字元 0 次或多次。\r\n\t?\t比對任意單一字元 (不含 \\)。\r\n\t使用萬用字元時會比對整個檔案名稱。\r\n\r\n字元實體:\r\n\r\n\t&sp:\t空格 ( )\r\n\t&vert:\t直線 (|)\r\n\t&excl:\t驚嘆號 (!)\r\n\tlt:\t小於 (<)\r\n\tgt:\t大於 (>)\r\n\tquot:\t雙引號 (")\r\n\t#<n>:\t十進位 Unicode 字元 <n>。\r\n\t#x<n>:\t十六進位 Unicode 字元 <n>。\r\n\r\n巨集: \r\n\r\n\taudio:\t搜尋音訊檔案。\r\n\tzip:\t搜尋壓縮檔。\r\n\tdoc:\t搜尋文件檔。\r\n\texe:\t搜尋可執行檔。\r\n\timage:\t搜尋圖片檔。\r\n\tvideo:\t搜尋影片檔。\r\n\r\n修飾詞: \r\n\r\n\tbinary:\t依位元組比對，\\\\ = \\ \\xff = 十六進位位元組。\r\n\tcase:\t符合大小寫。\r\n\tdiacritics:\t符合變音符號。\r\n\tendwith:\t比對檔案名稱或屬性的結尾。\r\n\tfile:\t只比對檔案。\r\n\tfolder:\t只比對資料夾。\r\n\thex:\t將成對的十六進位字元轉換為位元組。\r\n\thighlight:\t醒目提示搜尋字詞。\r\n\tignorepunc:\t忽略檔案名稱或屬性中的標點符號。\r\n\tignorews:\t忽略檔案名稱或屬性中的空白字元。\r\n\tlen:\t比對檔案名稱長度或十六進位屬性字元。\r\n\tfromdisk:\t從磁碟搜尋內容及屬性。\r\n\ttonumber:\t將文字轉換為數字以進行比較。\r\n\tpath:\t比對完整路徑。\r\n\tprefix:\t比對單字開頭。\r\n\tregex:\t啟用正規表示式。\r\n\tstartwith:\t比對檔案名稱或屬性的開頭。\r\n\tsuffix:\t比對單字結尾。\r\n\ttostring:\t將屬性轉換為顯示字串以進行比較。\r\n\twhole:\t比對完整的檔案名稱或屬性。\r\n\tww:\t只比對完整單字。\r\n\twildcards:\t自動使用內容萬用字元。\r\n\t使用 no 前置詞可停用修飾詞。\r\n\t修飾詞可與搜尋函式組合使用。\r\n\t使用 ? 前置詞可全域啟用修飾詞。\r\n\r\nwildcards: 搜尋修飾詞語法:\r\n\r\n\t*\t比對任意字元 0 次或多次。\r\n\t?\t比對任意單一字元。\r\n\t#\t比對任意數字 (0-9)。\r\n\t[ ]\t比對括號內的任一字元。\r\n\t[! ]\t比對不在括號內的任一字元。\r\n\t\\\t逸出下一個字元。\r\n\r\n函式:\r\n\r\n\talbum:\t搜尋媒體專輯中繼資料。\r\n\tartist:\t搜尋媒體演出者中繼資料。\r\n\tattrib:\t搜尋具有指定檔案屬性的檔案和資料夾。\r\n\tbitdepth:\t搜尋具有指定位元深度的媒體檔案。\r\n\tchild:\t搜尋包含相符檔案名稱的資料夾。\r\n\tchild-count:\t搜尋含有指定數量子資料夾或檔案的資料夾。\r\n\tchild-file-count:\t搜尋含有指定數量檔案的資料夾。\r\n\tchild-folder-count:\t搜尋含有指定數量子資料夾的資料夾。\r\n\tcomment:\t搜尋媒體註解中繼資料。\r\n\tcontent:\t搜尋檔案內容。\r\n\tcount:\t指定搜尋結果的數量上限。\r\n\tdc:\t搜尋具有指定建立日期的檔案和資料夾。\r\n\tdepth:\t搜尋具有指定上層資料夾數量的檔案和資料夾。\r\n\tdm:\t搜尋具有指定修改日期的檔案和資料夾。\r\n\tdupe:\t搜尋指定屬性重複的檔案和資料夾。\r\n\tempty:\t搜尋空的資料夾。\r\n\text:\t搜尋具有指定副檔名的檔案 (副檔名以分號分隔)。\r\n\tfilelist:\t搜尋名稱在指定清單中的檔案和資料夾 (清單中的名稱以分號分隔)。\r\n\tfilelist-filename:\t搜尋檔案名稱清單中的檔案和資料夾。\r\n\tfrn:\t搜尋具有指定檔案索引編號的檔案和資料夾。\r\n\tgenre:\t搜尋指定類型的媒體檔案。\r\n\theight:\t搜尋具有指定像素高度的媒體檔案。\r\n\tindex-type:\t搜尋指定索引類型的檔案和資料夾。\r\n\tlength:\t搜尋具有指定長度的媒體檔案。\r\n\tname:\t搜尋含有相同名稱部分的檔案和資料夾。\r\n\torientation:\t搜尋指定方向的圖片 (水平或垂直)。\r\n\tparent:\t搜尋指定路徑下的檔案和資料夾 (不含子資料夾)。\r\n\tpath-part:\t搜尋含有相同路徑部分的檔案和資料夾。\r\n\troot:\t搜尋沒有上層資料夾的檔案和資料夾。\r\n\trun-count:\t搜尋具有指定開啟次數的檔案和資料夾。\r\n\tsi:\t使用進階查詢語法搜尋系統索引。\r\n\tsize:\t搜尋指定大小的檔案 (以位元組為單位)。\r\n\tstar-rating:\t搜尋指定評等 (1-5) 的媒體檔案。\r\n\tstem:\t搜尋含有相同主檔名的檔案和資料夾。\r\n\ttag:\t搜尋媒體標籤中繼資料。\r\n\ttitle:\t搜尋媒體標題中繼資料。\r\n\ttrack:\t搜尋媒體曲目中繼資料。\r\n\ttype:\t搜尋指定檔案類型的檔案和資料夾。\r\n\twidth:\t搜尋具有指定像素寬度的媒體檔案。\r\n\r\n函式語法:\r\n\r\n\tfunction:value\t在指定的精確度內等於某個值。\r\n\tfunction:<=value\t小於或等於某個值。\r\n\tfunction:<value\t小於某個值。\r\n\tfunction:=value\t等於某個值。\r\n\tfunction:==value\t等於某個值。\r\n\tfunction:>value\t大於某個值。\r\n\tfunction:>=value\t大於或等於某個值。\r\n\tfunction:!=value\t不等於某個值。\r\n\tfunction:!value\t在指定的精確度內不等於某個值。\r\n\tfunction:start..end\t介於起始值與結束值的範圍內。\r\n\tfunction:start-end\t介於起始值與結束值的範圍內。\r\n\tfunction:<val1 val2>\t同時符合 val1 與 val2。\r\n\tfunction:<val1 | val2>\t符合 val1 或 val2。\r\n\tfunction:val1;val2\t符合 val1 或 val2。\r\n\r\n大小語法:\r\n\r\n\tsize[kb|mb|gb]\r\n\r\n大小常數:\r\n\r\n\tempty\t空\r\n\ttiny\t0 KB < 大小 <= 10 KB\r\n\tsmall\t10 KB < 大小 <= 100 KB\r\n\tmedium\t100 KB < 大小 <= 1 MB\r\n\tlarge\t1 MB < 大小 <= 16 MB\r\n\thuge\t16 MB < 大小 <= 128 MB\r\n\tgigantic\t大小 > 128 MB\r\n\tunknown\r\n\r\n長度語法:\r\n\r\n\t[[[DD:]HH:]MM:]SS[.sss]\r\n\t[<n><d|day|days>][<n><h|hour|hours>][<n><m|min|mins|minute|minutes>][<n><s|sec|secs|second|seconds>]\r\n\tP[n]Y[n]M[n]DT[n]H[n]M[n]S\r\n\tP[n]W\r\n\tPYYYYMMDDThhmmss\r\n\tP[YYYY]-[MM]-[DD]T[hh]:[mm]:[ss]\r\n\r\n長度常數:\r\n\r\n\tvery-short\t小於 1 分鐘。\r\n\tshort\t1 - 5 分鐘。\r\n\tmedium\t5 - 30 分鐘。\r\n\tlong\t30 - 60 分鐘。\r\n\tvery-long\t超過 60 分鐘。\r\n\tunknown\r\n\r\n日期語法:\r\n\r\n\tyear\r\n\tmonth/year 或 year/month，視地區設定而定\r\n\tday/month/year、month/day/year 或 year/month/day，視地區設定而定\r\n\tYYYY[-MM[-DD[Thh[:mm[:ss[.sss]]]]]]\r\n\tYYYYMMDD[Thh[mm[ss[.sss]]]]]\r\n\tYYMMDD\r\n\tFILETIME (>99999999)\r\n\r\n日期常數:\r\n\r\n\ttoday\r\n\tyesterday\r\n\t<last|current|this|coming|next><year|month|week>\r\n\t<last|coming|next><x><years|months|weeks|days|hours|minutes|mins|seconds|secs>\r\n\tpast[x]<year[s]|month[s]|week[s]|day[s]|hour[s]|minute[s]|min[s]|second[s]|sec[s]>\r\n\t<prev|previous>[x]<year[s]|month[s]|week[s]>\r\n\tjanuary|february|march|april|may|june|july|august|september|october|november|december\r\n\tjan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec\r\n\tsunday|monday|tuesday|wednesday|thursday|friday|saturday\r\n\tsun|mon|tue|wed|thu|fri|sat\r\n\tmtd|ytd\r\n\tunknown\r\n\r\n屬性常數:\r\n\r\n\tA\t封存\r\n\tC\t壓縮\r\n\tD\t目錄\r\n\tE\t加密\r\n\tH\t隱藏\r\n\tI\t未建立內容索引\r\n\tL\t重新剖析點\r\n\tM\t存取時召回\r\n\tN\t一般\r\n\tO\t離線\r\n\tP\t疏鬆檔案\r\n\tR\t唯讀\r\n\tS\t系統\r\n\tT\t暫存\r\n\tU\t僅線上\r\n\tV\t完整性資料流\r\n\tX\t免清理資料\r\n\r\n檔案名稱組成:\r\n\r\n\t完整路徑\tC:\\folder\\file.txt\r\n\t名稱\tfile.txt\r\n\t路徑\tC:\\folder\r\n\t主檔名\tfile\r\n\t副檔名\ttxt\r\n\r\n範例:\r\n\r\n\tc:\t搜尋 C: 磁碟機中的檔案和資料夾。\r\n\td:|e:\t搜尋 D: 或 E: 磁碟機中的檔案和資料夾。\r\n\t!f:\t搜尋不在 F: 磁碟機中的檔案和資料夾。\r\n\t\\downloads\t搜尋 Downloads 資料夾下的檔案和資料夾。\r\n\t!\\appdata\t搜尋不在 appdata 資料夾下的檔案和資料夾。\r\n\tc:\\windows\\\t搜尋 C:\\Windows 資料夾下的檔案和資料夾。\r\n\t"c:\\Program Files\\"\t搜尋 C:\\Program Files 資料夾下的檔案和資料夾。\r\n\tsize:>50mb\t搜尋大小超過 50 MB 的檔案和資料夾。\r\n\tsize:10mb..50mb\t搜尋大小介於 10 MB 至 50 MB 之間的檔案和資料夾。\r\n\tsize:<1mb\t搜尋大小小於 1 MB 的檔案和資料夾。\r\n\tdm:today\t搜尋今天修改的檔案和資料夾。\r\n\tdm:>2022\t搜尋修改日期在 2022 年之後的檔案和資料夾。\r\n\tdm:2021-07..2022-06\t搜尋修改日期介於 2021-07 與 2022-06 之間的檔案和資料夾。\r\n\tdm:<2020\t搜尋修改日期在 2020 年之前的檔案和資料夾。\r\n\t*.mp3\t搜尋 mp3 檔案。\r\n\text:jpg;png\t搜尋副檔名為 jpg 或 png 的檔案和資料夾。\r\n\tattrib:h\t搜尋具有隱藏屬性的檔案和資料夾。\r\n\tlength:>1hour\t搜尋長度超過 1 小時的媒體檔案。\r\n\tlength:10mins..30mins\t搜尋長度介於 10 至 30 分鐘的媒體檔案。\r\n\tlength:<1min\t搜尋長度小於 1 分鐘的媒體檔案。\r\n\tcontent:abc\t搜尋內容包含 abc 的檔案。\r\n\tcontent:<abc 123>\t搜尋內容同時包含 abc 和 123 的檔案。\r\n\tregex:content:^foo\t搜尋內容以 foo 開頭的檔案。\r\n
+命令列選項
+\r\n語法:\r\n\tEverything.exe [檔案名稱] [-選項]\r\n\r\n檔案名稱:\r\n\t搜尋指定的檔案或資料夾。\r\n\r\n\r\n\r\n搜尋:\r\n\r\n\t-basename <path>\r\n\t\t搜尋指定路徑下的檔案名稱 (含副檔名)。\r\n\r\n\t-bookmark <name>\r\n\t\t開啟書籤。\r\n\r\n\t-case\r\n\t-no-case\r\n\t\t啟用或停用大小寫比對。\r\n\r\n\t-diacritics\r\n\t-no-diacritics\r\n\t\t啟用或停用變音符號比對。\r\n\r\n\t-explore <path-list>\r\n\t\t將資料夾側邊欄的選取項目設為指定的路徑清單 (以分號 (;) 分隔)。\r\n\r\n\t-explore-expand\r\n\t\t可與 -explore 或 -explore-path 組合使用。\r\n\t\t在資料夾側邊欄中展開瀏覽的項目。\r\n\r\n\t-explore-sub-folders\r\n\t-no-explore-sub-folders\r\n\t\t可與 -explore 或 -explore-path 組合使用。\r\n\t\t啟用或停用搜尋子資料夾。\r\n\r\n\t-extension <filename>\r\n\t\t搜尋具有指定副檔名的檔案。\r\n\r\n\t-filename <filename>\r\n\t\t搜尋檔案或資料夾。\r\n\r\n\t-filter <name>\r\n\t\t選擇搜尋篩選器。\r\n\r\n\t-home\r\n\t\t開啟首頁搜尋。\r\n\r\n\t-ignore-punctuation\r\n\t-no-ignore-punctuation\r\n\t\t比對或忽略檔案名稱中的標點符號。\r\n\r\n\t-ignore-white-space\r\n\t-no-ignore-white-space\r\n\t\t比對或忽略檔案名稱中的空白字元。\r\n\r\n\t-local\r\n\t\t載入本機資料庫。\r\n\r\n\t-match-path\r\n\t-no-match-path\r\n\t\t比對完整路徑或僅比對檔案名稱。\r\n\r\n\t-omit-results\r\n\t-no-omit-results\r\n\t\t啟用或停用結果忽略。\r\n\r\n\t-path <path>\r\n\t-p <path>\r\n\t\t搜尋路徑。\r\n\r\n\t-path-part <filename>\r\n\t\t搜尋包含指定名稱的部分路徑。\r\n\r\n\t-parent <path>\r\n\t\t搜尋指定資料夾下的檔案和子資料夾。\r\n\r\n\t-prefix\r\n\t-no-prefix\r\n\t\t比對單字開頭。\r\n\r\n\t-regex\r\n\t-no-regex\r\n\t\t啟用正規表示式。\r\n\r\n\t-search <text>\r\n\t-s <text>\r\n\t\t設定搜尋內容。\r\n\r\n\t-search* ...\r\n\t-s* ...\r\n\t\t將目前的命令列設為搜尋內容。\r\n\t\t目前的命令列會以純文字方式處理。\r\n\r\n\t-search-file-list <filename>\r\n\t\t從檔案名稱清單中搜尋指定的檔案名稱。\r\n\r\n\t-stem <filename>\r\n\t\t從指定的檔案名稱搜尋主檔名。\r\n\r\n\t-suffix\r\n\t-no-suffix\r\n\t\t比對單字結尾。\r\n\r\n\t-temp-omit-results\r\n\t-no-temp-omit-results\r\n\t\t啟用或停用暫時結果忽略。\r\n\r\n\t-whole-words\r\n\t-ww\r\n\t-no-whole-words\r\n\t-no-ww\r\n\t\t啟用或停用全字比對。\r\n\r\n\t-url <[es:]search>\r\n\t\t從 es: URL 設定搜尋內容。\r\n\r\n\r\n\r\n結果:\r\n\r\n\t-columns <property-list>\r\n\t-add-columns <property-list>\r\n\t-remove-columns <property-list>\r\n\t\t依清單設定、新增或移除指定的欄位 (清單中的名稱以分號分隔)。\r\n\r\n\t-details\r\n\t\t顯示結果詳細資料。\r\n\r\n\t-select <filename>\r\n\t\t將焦點移至並選取指定的結果。\r\n\r\n\t-select-bottom-result\r\n\t-select-last-run-result\r\n\t-select-most-run-result\r\n\t-select-top-result\r\n\t\t將焦點移至並選取指定的結果。\r\n\r\n\t-sort <name>\r\n\t\t依指定的屬性名稱設定排序。\r\n\r\n\t-sort-ascending\r\n\t-sort-descending\r\n\t\t以遞增或遞減順序排序。\r\n\r\n\t-secondary-sort <name>\r\n\t\t依指定的屬性名稱設定第二排序。\r\n\r\n\t-secondary-sort-ascending\r\n\t-secondary-sort-descending\r\n\t\t設定第二排序。\r\n\r\n\t-tertiary-sort <name>\r\n\t\t依指定的屬性名稱設定第三排序。\r\n\r\n\t-tertiary-sort-ascending\r\n\t-tertiary-sort-descending\r\n\t\t設定第三排序。\r\n\r\n\t-thumbnails\r\n\t\t以縮圖檢視顯示結果。\r\n\r\n\t-thumbnail-size <size>\r\n\t\t指定縮圖的像素大小。\r\n\r\n\r\n\r\n視窗:\r\n\r\n\t-bookmarks-sidebar\r\n\t-folders-sidebar\r\n\t-preview\r\n\t-filters-sidebar\r\n\t-no-bookmarks-sidebar\r\n\t-no-folders-sidebar\r\n\t-no-preview\r\n\t-no-filters-sidebar\r\n\t\t顯示或隱藏指定的側邊欄。\r\n\r\n\t-close\r\n\t\t關閉目前的搜尋視窗。\r\n\r\n\t-close-all\r\n\t\t關閉全部搜尋視窗。\r\n\r\n\t-filters-bar\r\n\t-no-filters-bar\r\n\t\t顯示或隱藏篩選器列。\r\n\r\n\t-filter-bar-right-align\r\n\t-no-filter-bar-right-align\r\n\t\t控制篩選器列的顯示位置。\r\n\r\n\t-filters-sidebar\r\n\t-no-filters-sidebar\r\n\t\t顯示或隱藏篩選器側邊欄。\r\n\r\n\t-focus-folders-sidebar\r\n\t-focus-result-list\r\n\t-focus-search-edit\r\n\t\t將焦點移至指定的控制項。\r\n\r\n\t-fullscreen\r\n\t-no-fullscreen\r\n\t\t是否以全螢幕顯示搜尋視窗。\r\n\r\n\t-invert-layout\r\n\t-no-invert-layout\r\n\t\t反轉閱讀順序。\r\n\r\n\t-maximize\r\n\t-no-maximize\r\n\t\t最大化或還原搜尋視窗。\r\n\r\n\t-menu\r\n\t-fullscreen-menu\r\n\t-no-menu\r\n\t-no-fullscreen-menu\r\n\t\t顯示或隱藏功能表。\r\n\r\n\t-minimize\r\n\t-unminimize\r\n\t\t最小化或還原搜尋視窗。\r\n\r\n\t-minimize-all\r\n\t-unminimize-all\r\n\t\t最小化或還原全部搜尋視窗。\r\n\r\n\t-new-window\r\n\t-no-new-window\r\n\t\t建立新的搜尋視窗，或開啟既有的搜尋視窗。\r\n\r\n\t-new-tab\r\n\t-no-new-tab\r\n\t\t建立新的分頁，或開啟既有的視窗。\r\n\r\n\t-ontop\r\n\t-no-ontop\r\n\t\t啟用或停用視窗置頂。\r\n\r\n\t-standard-theme\r\n\t-dark-theme\r\n\t\t設定標準或深色佈景主題。\r\n\r\n\t-status-bar\r\n\t-no-status-bar\r\n\t\t顯示或隱藏狀態列。\r\n\r\n\t-toggle-window\r\n\t\t隱藏目前作用中的搜尋視窗，或顯示搜尋視窗。\r\n\r\n\t-x <x>\r\n\t-y <y>\r\n\t-width <width>\r\n\t-height <height>\r\n\t\t設定視窗位置和尺寸。\r\n\r\n\t-zoom <percent>\r\n\t\t設定指定的視窗縮放比例。\r\n\r\n\r\n\r\n資料庫:\r\n\r\n\t-add-exclude-folders <folder-path-list>\r\n\t-exclude-folders <folder-path-list>\r\n\t\t新增或選擇指定的資料夾清單 (以分號 (;) 分隔) 以排除。\r\n\r\n\t-add-filelists <filelist-filename-list>\r\n\t-filelists <filelist-filename-list>\r\n\t\t新增或選擇指定的檔案清單清單 (以分號 (;) 分隔) 以建立索引。\r\n\r\n\t-add-folders <folder-path-list>\r\n\t-folders <folder-list>\r\n\t\t新增或選擇指定的資料夾清單 (以分號 (;) 分隔) 以建立索引。\r\n\r\n\t-add-network-indexes <host-list>\r\n\t-network-indexes <host-list>\r\n\t\t新增或選擇指定的網路磁碟機清單 (以分號 (;) 分隔) 以建立索引。\r\n\r\n\t-add-properties <list>\r\n\t-properties <list>\r\n\t\t新增或選擇指定的屬性清單 (以分號 (;) 分隔) 以建立索引。\r\n\r\n\t-add-volumes <volume-list>\r\n\t-volumes <volume-list>\r\n\t\t新增或選擇指定的磁碟區清單 (以分號 (;) 分隔) 以建立索引。\r\n\r\n\t-db <filename>\r\n\t\t指定資料庫名稱。\r\n\r\n\t-load-delay <milliseconds>\r\n\t\t指定載入資料庫前的延遲時間 (以毫秒為單位)。\r\n\r\n\t-monitor-pause\r\n\t-monitor-resume\r\n\t\t監控索引變更，但不更新結果。\r\n\t\t暫停後，Everything 會繼續監控磁碟區變更。\r\n\r\n\t-monitor-start\r\n\t-monitor-stop\r\n\t\t開始或停止監控索引變更。\r\n\t\t停止後將遺失部分索引變更。\r\n\r\n\t-no-auto-include\r\n\t\t不自動包含磁碟區。\r\n\r\n\t-no-db\r\n\t\t不儲存到資料庫，也不從 "Everything" 資料庫載入。\r\n\r\n\t-read-only\r\n\t\t以唯讀模式載入資料庫。\r\n\r\n\t-reindex\r\n\t\t強制重建資料庫。\r\n\r\n\t-rescan <path>\r\n\t\t重新掃描指定路徑下的 FAT 磁碟區、網路磁碟機或資料夾索引。\r\n\r\n\t-rescan-all\r\n\t\t重新掃描全部 FAT 磁碟區、網路磁碟機或資料夾索引。\r\n\r\n\t-save-db\r\n\t-save-db-now\r\n\t\t將資料庫儲存到磁碟。\r\n\t\t使用 -save-db-now 可立即儲存資料庫。\r\n\r\n\r\n\r\n檔案清單:\r\n\r\n\t-create-file-list <filename> <path-list>\r\n\t\t從指定的路徑清單 (以分號 (;) 分隔) 建立檔案清單。\r\n\r\n\t-create-file-list-exclude-files <list>\r\n\t\t排除符合萬用字元篩選條件 (以分號 (;) 分隔) 的檔案。\r\n\r\n\t-create-file-list-exclude-folders <list>\r\n\t\t排除符合萬用字元篩選條件 (以分號 (;) 分隔) 的資料夾。\r\n\r\n\t-create-file-list-include-only-files <list>\r\n\t\t只包含符合萬用字元篩選條件 (以分號 (;) 分隔) 的檔案。\r\n\r\n\t-create-file-list-include-only-folders <list>\r\n\t\t只包含符合萬用字元篩選條件 (以分號 (;) 分隔) 的資料夾。\r\n\r\n\t-create-file-list-no-files\r\n\t\t不包含檔案。\r\n\r\n\t-create-file-list-no-folders\r\n\t\t不包含資料夾。\r\n\r\n\t-create-file-list-no-subfolders\r\n\t\t不遍歷子資料夾。\r\n\r\n\t-edit <filename>\r\n\t\t使用檔案清單編輯器開啟檔案清單。\r\n\r\n\t-filelist <filename>\r\n\t\t開啟檔案清單。\r\n\r\n\t-filelist-editor\r\n\t\t開啟檔案清單編輯器。\r\n\r\n\r\n\r\nETP:\r\n\r\n\t-admin-server-share-links\r\n\t\t在 ETP 連線中使用 \\\\Server\\C$ 連結。\r\n\r\n\t-connect <user:pass@host:port>\r\n\t\t連線到 ETP 伺服器。\r\n\r\n\t-drive-links\r\n\t\t在 ETP 連線中使用 C: 連結。\r\n\r\n\t-ftp-links\r\n\t\t在 ETP 連線中使用 ftp://host/C: 連結。\r\n\r\n\t-server-share-links\r\n\t\t在 ETP 連線中使用 \\\\Server\\C: 連結。\r\n\r\n\r\n\r\n程式安裝:\r\n\r\n\t-app-data\r\n\t-no-app-data\r\n\t\t將資料儲存到 %APPDATA%\\Everything 或 Everything.exe 所在的資料夾。\r\n\r\n\t-create-usn-journal <volume> <max-size-bytes> <allocation-delta-bytes>\r\n\t\t為指定的磁碟區建立 USN 日誌。\r\n\t\t以位元組為單位指定最大大小與配置增量值。\r\n\r\n\t-delete-usn-journal <volume>\r\n\t\t刪除 USN 日誌。\r\n\r\n\t-enable-run-as-admin\r\n\t-disable-run-as-admin\r\n\t\t啟用或停用以系統管理員身分執行。\r\n\r\n\t-enable-index-as-admin\r\n\t-disable-index-as-admin\r\n\t\t啟用或停用以系統管理員身分執行索引。 \r\n\r\n\t-enable-update-notification\r\n\t-disable-update-notification\r\n\t\t啟用或停用啟動時檢查更新。\r\n\r\n\t-install-client-service\r\n\t-uninstall-client-service\r\n\t\t安裝或解除安裝 "Everything" 用戶端服務。\r\n\r\n\t-install-config <filename>\r\n\t\t安裝指定的 ini 檔案。\r\n\r\n\t-install-desktop-shortcut\r\n\t-uninstall-desktop-shortcut\r\n\t\t安裝或解除安裝桌面捷徑。\r\n\r\n\t-install-efu-association\r\n\t-uninstall-efu-association\r\n\t\t安裝或解除安裝 EFU 檔案關聯。\r\n\r\n\t-install-folder-context-menu\r\n\t-uninstall-folder-context-menu\r\n\t\t安裝或解除安裝檔案總管快顯功能表。\r\n\r\n\t-install-language <language-id>\r\n\t\t選擇指定的語言。\r\n\r\n\t-install-quick-launch-shortcut\r\n\t-uninstall-quick-launch-shortcut\r\n\t\t安裝或解除安裝快速啟動列捷徑。\r\n\r\n\t-install-run-on-system-startup\r\n\t-uninstall-run-on-system-startup\r\n\t\t系統啟動時自動執行 "Everything"。\r\n\r\n\t-install-service\r\n\t-uninstall-service\r\n\t\t安裝或解除安裝 "Everything" 服務。\r\n\r\n\t-install-service-pipe-name <name>\r\n\t\t指定特定的 "Everything" 服務 pipe 名稱。\r\n\r\n\t-install-service-security-descriptor\r\n\t\t指定 pipe 的安全性描述元。\r\n\r\n\t-install-start-menu-shortcuts\r\n\t-uninstall-start-menu-shortcuts\r\n\t\t安裝或解除安裝 "Everything" 開始功能表捷徑。\r\n\r\n\t-install-url-protocol\r\n\t-uninstall-url-protocol\r\n\t\t安裝或解除安裝 URL 通訊協定關聯。\r\n\r\n\t-setup\r\n\t\t執行 Everything 安裝精靈。\r\n\r\n\t-start-client-service\r\n\t-stop-client-service\r\n\t\t啟動或停止 "Everything" 用戶端服務。\r\n\r\n\t-start-service\r\n\t-stop-service\r\n\t\t啟動或停止 "Everything" 服務。\r\n\r\n\t-unsetup\r\n\t\t執行 Everything 解除安裝精靈。\r\n\r\n\t安裝命令會立即傳回。\r\n\r\n\r\n\r\n一般:\r\n\r\n\t-?\r\n\t-help\r\n\t-h\r\n\t\t顯示說明。\r\n\r\n\t-add-config\r\n\t\t載入設定檔。\r\n\t\t需要重新啟動 "Everything" 才會套用變更。\r\n\r\n\t-admin\r\n\t\t以系統管理員身分執行 "Everything"。\r\n\r\n\t-config <filename>\r\n\t\t指定 ini 檔案名稱。\r\n\r\n\t-debug\r\n\t\t開啟偵錯主控台。\r\n\r\n\t-debug-log\r\n\t\t將偵錯資訊記錄到磁碟。\r\n\r\n\t-exit\r\n\t\t結束 "Everything"。\r\n\r\n\t-index-as-admin\r\n\t\t以系統管理員身分執行額外的索引處理程序。\r\n\r\n\t-instance <name>\r\n\t\t指定 "Everything" 執行個體名稱。\r\n\r\n\t-language <language-id>\r\n\t\t選擇指定的語言。\r\n\r\n\t-rename <filename1> <...>\r\n\t-copy-to <filename1> <...>\r\n\t-move-to <filename1> <...>\r\n\t\t為指定的檔案名稱開啟批次重新命名工具。\r\n\r\n\t-rename-list <file-list.txt>\r\n\t-copy-to-list <file-list.txt>\r\n\t-move-to-list <file-list.txt>\r\n\t\t從指定的文字清單讀取檔案名稱，並啟動批次重新命名工具。\r\n\r\n\t-restart\r\n\t\t重新啟動 Everything。\r\n\r\n\t-restore-previous-session\r\n\t\t還原上一個工作階段。\r\n\r\n\t-restore-session <session.json>\r\n\t\t從指定的 JSON 檔案還原工作階段。\r\n\r\n\t-safemode\r\n\t\t以停用外掛程式的方式啟動 "Everything"。\r\n\r\n\t-startup\r\n\t\t在背景執行 "Everything"。\r\n\r\n\t-svc\r\n\t\t"Everything" 服務進入點。\r\n\r\n\t-verbose\r\n\t-no-verbose\r\n\t\t顯示完整或簡要的偵錯資訊。\r\n\r\n\t-wait\r\n\t\t傳回前先等待 Everything 處理程序結束。\r\n\t\t與 -exit 組合使用\r\n\r\n命令列中的短破折號 (-) 會被忽略。\r\n
+此篩選器生效時搜尋指定的關鍵字。\n使用 $param: 參照傳遞給巨集的參數。
+安裝或解除安裝 "Everything" 服務。\n以標準使用者身分索引 NTFS 磁碟區時，必須安裝 Everything 服務或以系統管理員身分執行索引處理程序。\n安裝 Everything 服務後，就不需要以系統管理員身分執行索引處理程序。\n安裝 Everything 服務後，就不需要以系統管理員身分執行本程式。\n啟用 Everything 服務後，所有本機使用者都可以索引 NTFS 磁碟區內的全部檔案名稱。\n未勾選 = 未安裝。\n已勾選 = 已安裝並執行中。\n不確定 = 已安裝但未執行。
+快顯功能表命令。\n<pathpart:filename> 會傳回檔案路徑。\n<basename:filename> 會傳回含副檔名的檔案名稱。\n%1 = 選取的檔案名稱。
+用來比對原檔名的運算式。\n使用變數時會比對完整檔案名稱。
+自動偵測會使用關聯的解析器讀取檔案內容。\n沒有關聯解析器的檔案將以純文字方式處理。
+iFilter 內容
+子項目最大深度
+尋找列
+疑難排解資訊(&T)
+顯示 Everything 執行資訊。
+新增資料夾(&W)
+回到上一層
+子項目總大小
+列
+子項目出現次數
+重新索引屬性
+複製 {{NAME}}
+磁碟區名稱
+欄 A
+欄 B
+欄 C
+欄 D
+欄 E
+欄 F
+尋找並選取(&S)...
+焦點移至上一個選取項目
+焦點移至下一個選取項目
+$s?{$s - }$t$i?{ ($i)}
+清除尋找重複項目
+進階
+開新分頁(&T)
+開啟新的搜尋分頁。
+關閉分頁(&C)
+關閉目前的搜尋分頁。
+分頁
+允許使用者透過瀏覽器搜尋並存取您的檔案。
+允許使用者透過 ETP/FTP 用戶端搜尋並存取您的檔案
+Everything 伺服器
+允許使用者透過 "Everything" 存取您的索引
+https://www.voidtools.com/everything/plugins/
+後代出現次數
+書籤側邊欄(&A)
+顯示或隱藏書籤側邊欄。
+切換排序方向
+選項
+物件 ID
+原始磁碟區 ID
+原始物件 ID
+網域 ID
+將 "使用 Everything 搜尋..." 加入快顯功能表。\n未勾選 = 未安裝。\n已勾選 = 已安裝。\n不確定 = 部分安裝。
+尋找並套用選取的篩選器。
+尋找並開啟選取的書籤。
+最近移除的欄位
+還原最近移除的欄位
+自訂開啟 1
+自訂開啟 2
+自訂開啟 3
+自訂開啟 4
+自訂開啟 5
+自訂開啟 6
+自訂開啟 7
+自訂開啟 8
+自訂開啟 9
+自訂開啟 10
+自訂開啟 11
+自訂開啟 12
+application/vnd.rar
+application/x-7z-compressed
+複製欄位值
+顯示資料夾側邊欄
+顯示書籤側邊欄
+顯示篩選器側邊欄
+顯示預覽側邊欄
+暫時忽略副檔名: {{EXTENSION}}
+清除選取
+清除暫時結果忽略(&C)
+顯示篩選器列
+資料夾資料 CRC-32
+資料夾資料 CRC-64
+資料夾資料 MD5
+資料夾資料 SHA-1
+資料夾資料 SHA-256
+資料夾資料 SHA-512
+資料夾資料和名稱 CRC-32
+資料夾資料和名稱 CRC-64
+資料夾資料和名稱 MD5
+資料夾資料和名稱 SHA-1
+資料夾資料和名稱 SHA-256
+資料夾資料和名稱 SHA-512
+資料夾名稱 CRC-32
+資料夾名稱 CRC-64
+資料夾名稱 MD5
+資料夾名稱 SHA-1
+資料夾名稱 SHA-256
+資料夾名稱 SHA-512
+從磁碟讀取的資料夾資料 CRC-32
+從磁碟讀取的資料夾資料 CRC-64
+從磁碟讀取的資料夾資料 MD5
+從磁碟讀取的資料夾資料 SHA-1
+從磁碟讀取的資料夾資料 SHA-256
+從磁碟讀取的資料夾資料 SHA-512
+從磁碟讀取的資料夾資料和名稱 CRC-32
+從磁碟讀取的資料夾資料和名稱 CRC-64
+從磁碟讀取的資料夾資料和名稱 MD5
+從磁碟讀取的資料夾資料和名稱 SHA-1
+從磁碟讀取的資料夾資料和名稱 SHA-256
+從磁碟讀取的資料夾資料和名稱 SHA-512
+從磁碟讀取的資料夾名稱 CRC-32
+從磁碟讀取的資料夾名稱 CRC-64
+從磁碟讀取的資料夾名稱 MD5
+從磁碟讀取的資料夾名稱 SHA-1
+從磁碟讀取的資料夾名稱 SHA-256
+從磁碟讀取的資料夾名稱 SHA-512
+長檔名
+完整長路徑
+數位簽章名稱
+數位簽章時間戳記
+切換子資料夾選取
+音訊軌數
+視訊軌數
+字幕軌數
+網路索引主機
+問題回報(&B)...
+透過瀏覽器向 voidtools 傳送匿名問題回報。
+複製屬性
+將選取的屬性值複製到剪貼簿。
+原始位置
+刪除日期
+下一個分頁
+上一個分頁
+DB Everything 資料庫
+以 Tab 分隔格式複製所有屬性。
+編輯...
+是否要貼上到 {{COUNT}} 個資料夾？
+狀態
+搜尋指定位置的檔案和資料夾。
+<TEXTJOIN:" - ",TRUE,$s,$a,$d,$f>
+在分頁中開啟搜尋(&O)
+透過搜尋、URL 或檔案清單啟動 Everything 時，建立新的分頁。\n會開啟新分頁，而不是新的搜尋視窗。
+M3U Winamp 播放清單
+M3U8 Winamp 播放清單 (UTF-8)
+message/rfc822
+啟用暫時結果忽略(&T)
+在搜尋結果中暫時隱藏已忽略的檔案和資料夾，直到搜尋視窗關閉為止。
+Vorbis 註解
+QuickTime 中繼資料
+QuickTime 中繼資料
+重設欄位
+還原上一次的搜尋
+依照上一次的搜尋重新開啟相同的搜尋視窗和分頁。
+最近關閉的分頁
+包含還原最近關閉分頁的命令。
+最近關閉的視窗
+包含還原最近關閉視窗的命令。
+還原最近關閉的分頁
+還原最近關閉的視窗
+清除最近的檔案清單
+從最近的檔案清單記錄中移除所有檔案名稱。
+從暫時結果忽略清單中移除全部檔案和資料夾。
+詳細模式(&V)
+顯示完整或基本的偵錯結果。
+開始偵錯記錄(&L)
+將偵錯結果記錄到 %TEMP%\\Everything Debug Log.txt
+停止偵錯記錄(&T)
+停止將偵錯結果記錄到 %TEMP%\\Everything Debug Log.txt，並以文字編輯器開啟。
+設定檔(&I)
+以文字編輯器開啟 Everything 設定檔。
+取消全選
+建立新的空白資料夾。
+重新開啟全部分頁
+重新開啟全部最近關閉的分頁。
+重新開啟全部視窗
+重新開啟全部最近關閉的視窗。
+選擇分頁 1
+選擇分頁 2
+選擇分頁 3
+選擇分頁 4
+選擇分頁 5
+選擇分頁 6
+選擇分頁 7
+選擇分頁 8
+選擇分頁 9
+選擇分頁 10
+圖片
+重新開啟已關閉的分頁(&O)
+使用 Everything 搜尋 (開新視窗)
+使用 Everything 搜尋 (開新分頁)
+使用 Everything 搜尋路徑 (開新視窗)
+使用 Everything 搜尋路徑 (開新分頁)
+使用 Everything 瀏覽 (開新視窗)
+使用 Everything 瀏覽 (開新分頁)
+使用 Everything 瀏覽路徑 (開新視窗)
+使用 Everything 瀏覽路徑 (開新分頁)
+上層項目大小
+根目錄大小
+JSON JavaScript 物件標記法
+HTML 網頁
+僅線上
+常駐
+存取資料時召回
+延伸選取至焦點項目
+切換焦點項目選取並延伸
+搜尋 {{PROPERTY}}
+自動完成單字
+複製分頁(&D)
+(空)
+隨機選取結果
+以系統管理員身分執行索引處理程序(&X)
+以系統管理員身分執行額外的 Everything 索引處理程序，以索引及監控 NTFS 磁碟區。\n以系統管理員身分執行索引處理程序時，不需要 Everything 服務。\n以系統管理員身分執行索引處理程序時，不需要以系統管理員身分執行本程式。
+無
+最大大小:
+設定日誌大小。\n較早的項目會從日誌中刪除。\n1 KB = 1024 位元組。
+啟用日誌
+啟用後會記錄 Everything 資料庫的變更。
+佈景主題(&T):
+選擇深色或標準佈景主題。
+項目(&M):
+選擇項目以顯示其佈景主題設定。\n所有項目都會繼承 (預設) 設定。
+大小標準(&S):
+以二進位或十進位顯示大小。\n此選項會影響大小搜尋。\nJEDEC: 1 KB = 1024 位元組。\nIEC: 1 KiB = 1024 位元組。\nMetric: 1 kB = 1000 位元組。
+JEDEC
+IEC
+Metric
+MB
+ 
+搜尋延遲(&D):
+指定搜尋延遲時間。\n0 = 不延遲。
+毫秒
+符合前綴(&M):
+開啟新的搜尋視窗時符合前綴。
+符合後綴(&H):
+開啟新的搜尋視窗時符合後綴。
+忽略標點符號(&G):
+開啟新的搜尋視窗時忽略檔案名稱中的標點符號。
+比對空白字元(&O):
+開啟新的搜尋視窗時忽略檔案名稱中的空白字元。
+欄位(&U):
+選擇要顯示的欄位以及顯示順序。
+選擇欄位...
+選擇...
+進階排序
+排序方式
+次要排序
+(無)
+其他...
+遞增
+遞減
+設定第一排序條件。
+設定第二排序條件。
+設定第三排序條件。
+以遞增或遞減順序排列。
+復原記錄
+復原(&U)
+復原選取的項目。
+搜尋(&S):
+動作(&A):
+所有動作
+刪除
+重新命名
+移動
+複製
+日期
+動作
+名稱
+路徑
+新名稱
+新路徑
+開啟新路徑(&O)
+開啟路徑(&P)
+複製新的完整路徑(&C)
+複製完整路徑(&Y)
+刪除(&D)
+重新命名(&M)
+索引日誌
+開啟路徑(&O)
+開啟選取項目所在的位置。\n已移動的檔案和資料夾會開啟新的路徑。
+復原(&U)
+復原此動作。\n已刪除的檔案和資料夾無法復原。
+刪除(&D)
+刪除選取的項目。\n按住 Shift 鍵可永久刪除。
+匯出(&X)...
+匯出到 CSV 檔案。
+搜尋(&S):
+動作(&A):
+所有動作
+建立資料夾
+刪除資料夾
+重新命名資料夾
+移動資料夾
+修改資料夾
+建立檔案
+刪除檔案
+重新命名檔案
+移動檔案
+修改檔案
+匯出索引記錄
+開啟新路徑(&O)
+開啟路徑(&P)
+複製新的完整路徑(&C)
+複製完整路徑(&Y)
+複製完整路徑(&C)
+重新命名(&M)
+索引日誌
+關於
+啟動 "Everything" 服務(&S)
+{{NAME}} (建議)
+以系統管理員身分執行索引處理程序(&X)
+以系統管理員身分執行額外的 Everything 索引處理程序。\nEverything 主視窗仍會以標準使用者身分執行。
+安裝並啟動 Everything 服務。
+以系統管理員身分執行 Everything。
+停用自動索引 NTFS 磁碟區。\n請從 Everything 選項中手動索引 NTFS 磁碟區。
+符合路徑
+比對完整路徑或僅比對名稱。
+在系統索引中比對進階查詢(&Q):
+使用指定的進階查詢語法搜尋系統索引。
+尋找特定屬性重複的檔案和資料夾。
+搭配其他篩選器使用可獲得最佳效能。
+選擇...
+按一下以選擇新的圖示。
+選擇...
+按一下以選擇欄位。
+符合大小寫(&C):
+符合變音符號(&D):
+全字相符(&W):
+符合路徑(&P):
+符合前綴(&A):
+只比對單字開頭。
+符合後綴(&H):
+只比對單字結尾。
+忽略標點符號(&G):
+比對或忽略標點符號。
+比對空白字元(&O):
+比對或忽略空白字元。
+正規表示式(&X):
+圖示:
+搜尋(&S):
+篩選器(&F):
+欄位(&U):
+開啟選取的書籤時只顯示選取的欄位。
+排序(&T):
+以遞增或遞減順序排列。
+檢視(&V):
+索引(&I):
+選取書籤時開啟選取的索引。
+檔案清單(&L):
+ETP 伺服器(&E):
+(不變更)
+已啟用
+已停用
+自訂
+本機資料庫
+檔案清單
+ETP 伺服器
+選擇欄位...
+新增書籤
+此鍵盤快速鍵目前用於:\n{{NAME}}
+此巨集目前用於:\n{{NAME}}
+搜尋(&S):
+名稱
+搜尋關鍵字
+巨集
+快速鍵
+(分隔線)
+書籤
+新增資料夾
+書籤
+開啟(&O)
+開啟所有書籤(&A)
+開啟所有書籤(&O)
+在新分頁開啟(&W)
+在新搜尋視窗開啟(&N)
+將關鍵字附加到搜尋(&A)
+剪下(&T)
+複製(&C)
+貼上(&P)
+重新命名(&R)
+新增書籤(&B)...
+新增資料夾(&F)...
+新增分隔線(&S)
+摺疊(&A)
+展開(&A)
+無法重新命名書籤資料夾。\n\n該書籤資料夾名稱已存在。
+依名稱排序(&N)
+選擇書籤
+搜尋(&S):
+開啟(&O)
+開啟全部書籤(&L)
+在新分頁開啟(&W)
+在新搜尋視窗開啟(&N)
+將關鍵字附加到搜尋(&A)
+複製關鍵字(&C)
+摺疊(&A)
+展開(&A)
+書籤 | {{NAME}}
+刪除書籤
+是否要刪除選取的書籤？\n\n{{NAME}}
+{{NAME}} ({{NUMBER}})
+書籤
+搜尋書籤
+展開(&A)
+摺疊(&A)
+全部展開
+全部摺疊
+開啟(&O)
+在新分頁開啟(&W)
+在新搜尋視窗開啟(&N)
+將關鍵字附加到搜尋(&A)
+編輯(&E)...
+複製(&C)
+刪除(&D)
+清除
+搜尋
+欄位
+編輯(&E)...
+變更選取的欄位。
+重設(&R)
+還原為預設的欄位設定。
+選擇欄位
+剪下(&T)
+複製(&C)
+貼上(&P)
+開啟檔案清單
+匯入檔案清單
+偵錯主控台
+搜尋 {{NAME}}
+複製 {{NAME}}
+開新分頁
+在此分頁中搜尋
+在新分頁瀏覽(&T)
+瀏覽並附加(&A)
+瀏覽(&E)
+開啟檔案清單(&F)
+附加檔案名稱(&A)
+搜尋完整檔案名稱(&W)
+在新分頁搜尋檔案名稱(&T)
+在新視窗搜尋檔案名稱
+搜尋檔案名稱(&S)
+取消
+搜尋名稱(&N)
+搜尋完整名稱(&H)
+搜尋文字(&S)
+在新分頁搜尋文字(&T)
+搜尋不含標點符號的文字(&P)
+附加文字(&A)
+編輯檔案清單 {{NUMBER}}
+新增資料夾(&F)...
+瀏覽並將資料夾加入檔案清單。
+新增檔案(&D)...
+瀏覽並將檔案加入檔案清單。
+新增(&N)...
+在檔案清單中新增檔案名稱。
+編輯(&E)...
+編輯選取的檔案名稱。
+移除(&V)
+從檔案清單中移除選取的檔案名稱。
+匯入(&I)...
+從 CSV 檔案匯入檔案名稱。
+匯出(&X)...
+將全部檔案名稱匯出到 CSV 檔案。
+全部移除(&A)
+從檔案清單中移除全部檔案名稱。
+檔案名稱
+新檔案名稱
+匯入檔案清單
+匯出檔案清單
+剪下(&T)
+複製(&C)
+貼上(&P)
+新增資料夾
+新增檔案
+檔案名稱:
+完整路徑與檔案名稱，或僅檔案名稱。\n支援萬用字元。
+篩選器 | {{NAME}}
+{{NAME}} ({{NUMBER}})
+選擇...
+欄位(&U):
+此篩選器生效時暫時加入選取的欄位。
+排序(&T):
+此篩選器生效時暫時設定指定的排序。
+檢視(&V):
+此篩選器生效時暫時設定指定的檢視方式。
+符合前綴(&A)
+只比對檔案名稱的開頭。
+符合後綴(&H)
+只比對檔案名稱的結尾。
+忽略標點符號(&G)
+忽略檔案名稱中的標點符號。
+比對空白字元(&O)
+忽略檔案名稱中的空白字元。
+(不變更)
+新增欄位...
+名稱
+搜尋內容
+巨集
+快速鍵
+篩選器
+剪下(&T)
+複製(&C)
+貼上(&P)
+重新命名(&R)
+選擇篩選器
+搜尋(&S):
+啟用(&A)
+複製搜尋內容(&C)
+刪除篩選器
+是否要刪除選取的篩選器？\n\n{{NAME}}
+篩選器
+啟用(&A)
+切換(&T)
+編輯(&E)...
+複製(&C)
+刪除(&D)
+關閉尋找列
+上一個
+尋找上一個
+下一個
+尋找下一個
+全部醒目提示(&A)
+符合大小寫(&C)
+符合變音符號(&M)
+全字相符(&W)
+已到達結果頂端，將從底部繼續尋找。
+已到達結果底部，將從頂端繼續尋找。
+找不到相符的結果: {{TEXT}}
+快速尋找
+在結果中尋找
+資料夾
+子資料夾
+Everything
+全部摺疊
+全部展開
+顯示快速啟動列捷徑。\n未勾選 = 未安裝。\n已勾選 = 已安裝。\n不確定 = 部分安裝。
+新增資料夾 ({{NUMBER}})
+新增資料夾
+子資料夾
+從剪貼簿路徑瀏覽資料夾
+{{LABEL}} ({{PATH}})
+跳至結果
+跳至(&O):
+檔案和資料夾
+資料夾
+檔案
+設定新的結果編號。\n可以使用運算式，例如: 1 + 2。\n使用 +/- 指定位移，例如: +5。
+結果編號
+資料夾結果編號
+檔案結果編號
+{{WHAT}} (1 - {{END}}):
+{{WHAT}} (0):
+搜尋 {{NAME}}
+尋找重複項目(&D) (包含第一個)
+尋找重複項目 (排除第一個(&E))
+尋找唯一項目 (包含第一個重複項目(&F))
+尋找唯一項目(&U) (不重複)
+正規比對 0
+正規比對 1
+正規比對 2
+正規比對 3
+正規比對 4
+正規比對 5
+正規比對 6
+正規比對 7
+正規比對 8
+正規比對 9
+BPM
+BPP
+複製(&C)
+尋找(&F)...
+尋找下一個(&N)
+全選(&A)
+疑難排解資訊
+https://www.voidtools.com/bugreport/
+編輯清單
+新增資料夾(&F)...
+瀏覽資料夾以加入清單。
+新增檔案(&D)...
+瀏覽檔案以加入清單。
+新增篩選器(&L)...
+建立新的篩選器。
+編輯(&E)...
+編輯選取的項目。
+移除(&V)
+從清單中移除選取的項目。
+匯入(&I)...
+從文字檔匯入。
+匯出(&X)...
+匯出到文字檔。
+全部移除(&A)
+從清單中移除全部項目。
+項目
+新增篩選器
+選擇檔案
+選擇資料夾
+新增資料夾
+新增檔案
+編輯篩選器
+匯入清單
+匯出清單
+剪下(&T)
+複製(&C)
+貼上(&P)
+篩選器:
+輸入萬用字元篩選條件。\n** = 比對任意字元 0 次或多次。\n* = 比對任意字元 0 次或多次 (不含 \\)。\n比對完整檔案名稱。\n包含路徑分隔符號 (\\) 可比對完整路徑與檔案名稱。\nregex: = 使用正規表示式比對。
+授權
+新增資料夾(&W)
+搜尋 {{NAME}}
+無效的字元
+巨集名稱不能包含冒號 (:)
+ - 
+(空)
+管理結果忽略
+檔案名稱
+類型
+加入日期
+新增資料夾(&F)...
+瀏覽資料夾以加入結果忽略清單。\n子資料夾和檔案也會一併忽略。
+新增檔案(&D)...
+瀏覽檔案以加入結果忽略清單。
+新增篩選器(&L)...
+將自訂篩選器加入結果忽略清單。
+編輯(&E)...
+編輯選取的結果忽略項目。
+移除(&V)
+從結果忽略清單中移除選取的項目。
+匯入(&I)...
+從 CSV 檔案匯入檔案名稱。
+匯出(&X)...
+將結果忽略項目匯出到 CSV 檔案。
+全部移除(&A)
+從結果忽略清單中移除全部檔案、資料夾及篩選器。
+搜尋(&S):
+啟用(&N)
+停用(&I)
+開啟路徑
+剪下(&T)
+複製(&C)
+貼上(&P)
+匯出忽略結果
+匯入忽略結果
+結果忽略
+編輯忽略結果篩選器
+新增忽略結果篩選器
+篩選器(&F)
+輸入萬用字元篩選條件。\n** = 比對任意字元 0 次或多次。\n* = 比對任意字元 0 次或多次 (不含 \\)。\n? = 比對任意單一字元。\n比對完整檔案名稱。\n包含路徑分隔符號 (\\) 可比對完整路徑與檔案名稱。\nregex: = 使用正規表示式比對。
+忽略檔案和資料夾(&A)
+使用篩選條件比對檔案和資料夾。
+忽略資料夾(&O)
+只使用篩選條件比對資料夾。
+忽略檔案(&E)
+只使用篩選條件比對檔案。
+資料夾名稱
+資料夾篩選器
+檔案名稱
+檔案篩選器
+檔案和資料夾篩選器
+是否要清除全部結果忽略項目？
+全部檔案、資料夾及篩選器都會從結果忽略清單中移除。\n\n此操作無法復原。
+編輯(&E)...
+重新索引(&I)
+立即重新掃描(&O)
+進階(&V)
+執行緒(&T)
+(使用者預設(&U))
+多執行緒(&M)
+獨立裝置執行緒(&D)
+單一執行緒(&S)
+移除(&R)
+新增(&A)...
+新增資料夾(&F)...
+新增篩選器(&L)...
+新增自訂(&U)...
+{{NAME}} ({{FILENAME}})
+{{LABEL}} ({{PATH}})
+{{NAME}} (自訂)
+{{NAME}} (離線)
+{{NAME}} ({{DEFAULT}})
+...
+開啟清單編輯器。
+手動重新啟動
+是否要結束 Everything？
+按一下「是」結束 Everything。\n請重新啟動 Everything 以切換為標準使用者身分執行。
+{{NAME}} (使用者預設)
+{{CATEGORY}} | {{COMMAND}}
+{{PARENT}} | {{CATEGORY}} | {{COMMAND}}
+無法寫入資料庫位置:\n\n{{PATH}}\n\n請選擇其他資料庫位置。
+選取命令的快速鍵
+{{COMMAND}} ({{USE_IN}})
+自動包含新的固定磁碟區(&F)
+Everything 會重建資料庫，以包含新的固定磁碟區。
+自動包含新的卸除式磁碟區(&R)
+Everything 會重建資料庫，以包含新的卸除式磁碟區。
+自動移除離線磁碟區(&V)
+從索引中自動移除離線的磁碟區。
+本機 FAT/FAT32/exFAT 磁碟區(&L):
+移除(&R)
+移除選取的離線 FAT 磁碟區。
+立即重新掃描(&O)
+重新掃描選取的 FAT 磁碟區。
+立即重新掃描全部(&N)
+立即重新掃描全部 FAT 磁碟區。
+納入資料庫(&I)
+將此磁碟區納入 Everything 資料庫。\n若未選取，Everything 將無法自動索引此磁碟區。
+僅包含(&O):
+只包含此磁碟區中，以分號分隔的資料夾清單內的資料夾。\n留空表示包含所有資料夾。\n例如: C:\\Windows;C:\\Program Files
+監控變更(&M)
+監控此磁碟區中的檔案名稱變更。\n短時間內的大量變更有可能遺漏。
+緩衝區大小(&Z):
+用於儲存磁碟區變更的緩衝區大小。\n當 Everything 無法即時處理緩衝區時，變更將被捨棄。\n1 KB = 1024 位元組。
+緩衝區滿載時重新掃描(&B)
+變更緩衝區滿載時重新掃描整個 FAT 磁碟區。
+重新掃描(&C)
+在每天的特定時間點重新掃描此 FAT 磁碟區。
+指定重新掃描的日期。
+時間(&T)
+指定重新掃描的時間。
+重新掃描週期(&E)
+以特定的時間週期重新掃描此 FAT 磁碟區。
+以分鐘或小時指定重新掃描的週期時間。
+指定重新掃描的週期
+不自動掃描(&S)
+永不自動掃描此 FAT 磁碟區，請按一下以手動掃描。
+{{NAME}} 的設定
+選取的本機 FAT 磁碟區設定
+自動包含新的網路磁碟機(&Y)
+Everything 會重建資料庫，以包含新的網路磁碟機。
+自動移除離線的網路磁碟機(&V)
+從索引中自動移除離線的網路磁碟機。
+網路磁碟機(&K):
+移除(&R)
+移除選取的離線網路磁碟機。
+立即重新掃描(&O)
+重新掃描選取的網路磁碟機。
+立即重新掃描全部(&N)
+立即重新掃描全部網路磁碟機。
+納入資料庫(&I)
+將網路磁碟機納入 Everything 資料庫。
+僅包含(&D):
+只包含此網路磁碟機中，以分號分隔的資料夾清單內的資料夾。\n留空表示包含所有資料夾。\n例如: C:\\Windows;C:\\Program Files
+監控變更(&M)
+監控此網路磁碟機的變更。\n短時間內的大量變更有可能遺漏。
+緩衝區大小(&Z):
+用於儲存網路磁碟機變更的緩衝區大小。\n當 Everything 無法即時處理緩衝區時，變更將被捨棄。\n1 KB = 1024 位元組。
+緩衝區滿載時重新掃描(&B)
+變更緩衝區滿載時重新掃描整個網路磁碟機。
+快速重新掃描(&F)
+只重新掃描自上次掃描後修改過的資料夾。\n目標伺服器必須位於 NTFS 或相容的磁碟區。\n需要啟用修改日期索引。
+重新掃描(&C)
+在每天的特定時間點重新掃描此網路磁碟機。
+指定重新掃描的日期。
+時間(&T)
+指定重新掃描的時間。
+重新掃描週期(&E)
+以特定的時間週期重新掃描此網路磁碟機。
+以分鐘或小時指定重新掃描的週期時間。
+指定重新掃描的週期
+不自動掃描(&S)
+永不自動掃描此網路磁碟機，請按一下以手動掃描。
+{{NAME}} 的設定
+選取的網路磁碟機設定
+新增自訂資料夾(&U)...
+新增虛擬資料夾或含有環境變數的路徑。
+包含子資料夾(&I)
+遍歷子資料夾。
+快速重新掃描(&S)
+只重新掃描自上次掃描後修改過的資料夾。\n不支援 FAT 磁碟區。\n需要啟用修改日期索引。
+新增資料夾
+是否要新增 NTFS 資料夾？
+此資料夾已在 NTFS 磁碟區中建立索引。
+正在掃描: {{PATH}}
+新增自訂路徑
+編輯自訂路徑
+路徑(&P):
+完整路徑，例如:\nD:\\\n\\\\Server\nControl Panel\nftp://server/share\n%TEMP%
+瀏覽(&B)...
+瀏覽資料夾。
+遠端 Everything 索引(&X):
+新增(&D)...
+新增遠端 Everything 索引。
+移除(&R)
+移除選取的遠端 Everything 索引
+密碼(&P):
+設定登入密碼。\n密碼區分大小寫。
+僅包含(&I):
+包含的資料夾清單。\n包含的資料夾可對應到其他路徑。\n例如，將 D:\\media 對應到 \\\\server\\media\n留空表示索引全部檔案和資料夾。
+新增資料夾(&F)...
+將選取的資料夾加入包含清單。\n支援將資料夾對應到其他路徑。
+編輯(&E)...
+編輯包含清單中選取的資料夾。
+移除(&V)
+從包含清單中移除選取的資料夾。
+監控變更(&M)
+監控遠端 Everything 索引的變更。
+{{NAME}} 的設定
+選取的遠端 Everything 索引設定
+{{NAME}} (登入失敗)
+{{PATH}} ({{MOUNT}})
+新增遠端 Everything 索引
+編輯遠端 Everything 索引
+主機(&H):
+Everything 伺服器主機與連接埠。\n語法: host:port\nhost: 主機名稱或 IP 位址。\nport: 伺服器連接埠 (選用)。\n預設連接埠 14630
+使用者名稱(&U):
+登入使用者名稱。
+密碼(&P):
+登入密碼。\n密碼區分大小寫。
+無法{{ACTION}}網路索引
+編輯
+新增
+新增僅包含項目
+編輯僅包含項目
+路徑(&P):
+伺服器上要包含的資料夾路徑。\n例如: D:\\Media
+掛載為(&M):
+設定路徑的掛載位置。\n留空表示掛載為相同路徑。\n例如: \\\\Server\\Media
+屬性(&P)
+新增(&D)...
+將屬性加入索引。
+移除(&R)
+從索引中移除選取的屬性。
+包含資料夾(&F)
+為資料夾建立選取屬性的索引。
+包含檔案(&L)
+為檔案建立選取屬性的索引。
+僅包含資料夾(&O):
+以分號分隔的包含資料夾萬用字元篩選條件清單。\n** = 比對任意字元 0 次或多次。\n* = 比對任意字元 0 次或多次 (不含 \\)。\n已包含子資料夾。\n包含路徑分隔符號 (\\) 可比對完整路徑與檔案名稱，否則只比對名稱。\n留空表示包含全部資料夾。\nregex: 使用正規表示式。\n例如: C:\\Downloads;D:\\My Documents;E:\\
+排除資料夾(&E):
+以分號分隔的排除資料夾萬用字元篩選條件清單。\n** = 比對任意字元 0 次或多次。\n* = 比對任意字元 0 次或多次 (不含 \\)。\n包含路徑分隔符號 (\\) 可比對完整路徑與檔案名稱，否則只比對名稱。\n留空表示包含全部資料夾。\nregex: 使用正規表示式。\n例如: C:\\Windows;D:\\Temp;E:\\
+僅包含檔案(&I):
+以分號分隔的包含檔案萬用字元篩選條件清單。\n** = 比對任意字元 0 次或多次。\n* = 比對任意字元 0 次或多次 (不含 \\)。\n包含路徑分隔符號 (\\) 可比對完整路徑與檔案名稱，否則只比對名稱。\n留空表示包含全部檔案。\nregex: 使用正規表示式。\n例如: *.jpg;*.png;D:\\**.gif
+排除檔案(&X):
+以分號分隔的排除檔案萬用字元篩選條件清單。\n** = 比對任意字元 0 次或多次。\n* = 比對任意字元 0 次或多次 (不含 \\)。\n包含路徑分隔符號 (\\) 可比對完整路徑與檔案名稱，否則只比對名稱。\n留空表示不排除檔案。\nregex: 使用正規表示式。\n例如: *.tmp;*.db;D:\\Images\\**(BAD)*.gif
+排除未建立內容索引的項目(&N)
+排除具有「未建立內容索引」屬性的檔案和資料夾。
+排除存取資料時召回(&C)
+排除具有「存取資料時召回」屬性的檔案和資料夾。\n啟用可避免從雲端下載這類內容。
+最大大小(&Z):
+忽略大於指定大小的檔案屬性。\n0 = 全部包含。\n1 KB = 1024 位元組。\n1 MB = 1024 KB。\n1 GB = 1024 MB。
+快速排序(&S)
+切換屬性類型的快速排序。\n啟用後，屬性排序會立即完成並持續保留。
+{{NAME}} 的設定
+選取的屬性設定
+正在建立索引: {{FILENAME}}
+無法新增屬性
+名稱和路徑屬性一律會建立索引。
+大小、建立日期、修改日期、存取日期和屬性可在「索引」頁籤中建立索引。
+索引檔案內容(&F)
+為指定的檔案內容建立索引。\nEverything 會將檔案內容保存在記憶體中。\n為獲得最佳效能，請使用內容排除篩選條件限制建立索引的檔案數量。
+僅包含資料夾(&O):
+以分號分隔的包含資料夾萬用字元篩選條件清單。\n** = 比對任意字元 0 次或多次。\n* = 比對任意字元 0 次或多次 (不含 \\)。\n已包含子資料夾。\n包含路徑分隔符號 (\\) 可比對完整路徑與檔案名稱，否則只比對名稱。\n留空表示包含全部資料夾。\nregex: 使用正規表示式。\n例如: C:\\Downloads;D:\\My Documents;E:\\
+排除資料夾(&E):
+以分號分隔的排除資料夾萬用字元篩選條件清單。\n** = 比對任意字元 0 次或多次。\n* = 比對任意字元 0 次或多次 (不含 \\)。\n包含路徑分隔符號 (\\) 可比對完整路徑與檔案名稱，否則只比對名稱。\n留空表示包含全部資料夾。\nregex: 使用正規表示式。\n例如: C:\\Windows;D:\\Temp;E:\\
+僅包含檔案(&I):
+以分號分隔的包含檔案萬用字元篩選條件清單。\n** = 比對任意字元 0 次或多次。\n* = 比對任意字元 0 次或多次 (不含 \\)。\n包含路徑分隔符號 (\\) 可比對完整路徑與檔案名稱，否則只比對名稱。\n留空表示包含全部檔案。\nregex: 使用正規表示式。\n例如: *.docx;*.pdf;D:\\**.txt
+排除檔案(&X):
+以分號分隔的排除檔案萬用字元篩選條件清單。\n** = 比對任意字元 0 次或多次。\n* = 比對任意字元 0 次或多次 (不含 \\)。\n包含路徑分隔符號 (\\) 可比對完整路徑與檔案名稱，否則只比對名稱。\n留空表示不排除檔案。\nregex: 使用正規表示式。\n例如: *.tmp;*.db;D:\\Docs\\**(BAD)*.txt
+排除未建立內容索引的項目(&N)
+排除具有「未建立內容索引」屬性的檔案和資料夾。
+排除存取資料時召回(&C)
+排除具有「存取資料時召回」屬性的檔案和資料夾。\n啟用可避免從雲端下載這類內容。
+最大大小(&Z):
+忽略大於指定大小的檔案內容。\n0 = 全部包含。\n1 KB = 1024 位元組。\n1 MB = 1024 KB。\n1 GB = 1024 MB。
+文字內容會儲存在記憶體中。
+為獲得最佳效能，請設定內容排除篩選條件。
+啟用外掛程式(&E)
+啟用或停用外掛程式。\n需要重新啟動程式。
+外掛程式(&P):
+{{NAME}} ({{FILENAME}})
+移除(&R)
+移除選取的外掛程式。\n需要重新啟動程式。
+描述(&D):
+作者(&O):
+版本(&V):
+連結(&L):
+啟用外掛程式(&E)
+啟用或停用選取的外掛程式。\n需要重新啟動程式。
+尋找更多外掛程式(&F)...
+以瀏覽器開啟 voidtools 外掛程式下載頁面。
+{{NAME}} 的設定
+選取的外掛程式設定
+(啟用後顯示)
+移除外掛程式
+是否要移除選取的外掛程式？\n\n{{NAME}}\n\n選取的外掛程式將被永久刪除。\nEverything 會自動重新啟動以移除外掛程式。
+只顯示已修改的設定(&M)
+顯示全部設定或只顯示已修改的設定。
+設定關鍵字(&S):
+搜尋含有關鍵字的設定。
+true(&T)
+false(&F)
+編輯(&D)...
+重設(&E)
+將選取的設定重設為預設值。
+設定
+設定值
+還原預設值(&R)
+將本頁的全部設定還原為預設狀態。
+選擇顏色。
+切換(&R)
+複製(&C)
+設定 {{NAME}}
+選取設定的設定值。
+https://www.voidtools.com/everything/options/advanced/
+新增 NTFS 磁碟區
+編輯 NTFS 磁碟區
+新增 ReFS 磁碟區
+編輯 ReFS 磁碟區
+新增 FAT 磁碟區
+編輯 FAT 磁碟區
+新增網路磁碟機
+編輯網路磁碟機
+UNC 路徑(&U):
+網路共用路徑。\n例如: \\\\server\\share
+磁碟區名稱(&V):
+磁碟區名稱或映像檔名稱。\n例如: \\\\?\\Volume{GUID}\n按一下「選擇...」，再以磁碟機代號選擇現有的磁碟區名稱。
+掛載路徑(&M):
+在 Everything 索引中的掛載路徑。\n例如: C:
+根目錄(&R):
+相對於磁碟區根目錄，要索引的根資料夾。\n留空表示索引全部檔案和資料夾。\n例如: Program Files\\Everything
+選擇(&S)...
+瀏覽(&B)...
+此 NTFS 磁碟區已存在。
+此 ReFS 磁碟區已存在。
+此 FAT 磁碟區已存在。
+此網路磁碟機已存在。
+選擇磁碟區
+磁碟區(&V):
+{{NAME}} ({{PATH}})
+顯示進階屬性(&A)
+{{VALUE}} kbps
+{{VALUE}} kHz
+{{VALUE}} fps
+{{VALUE}} dpi
+{{VALUE}} m
+{{VALUE}} bcps
+{{VALUE}} step
+f/{{VALUE}}
+1/{{VALUE}} sec
+{{VALUE}} sec
+{{VALUE}} mm
+mm:ss
+hh:mm:ss
+d:hh:mm:ss
+{{WIDTH}} x {{HEIGHT}}
+是
+否
+重新命名
+位置(&L):
+新名稱(&N):
+輸入新的檔案名稱。
+預設集(&P)
+載入或儲存預設集。
+符合變音符號(&D)
+比對或忽略原檔名運算式中的變音符號。
+忽略副檔名(&E)
+忽略檔案的副檔名。\n切換後會重新產生原檔名運算式。
+將運算式插入原檔名運算式。(Ctrl+Space)
+將運算式插入新檔名運算式。(Ctrl+Space)
+檔案名稱無效或過長:\n\n{{FILENAME}}\n\n請選擇其他檔案名稱。
+{{NAME}}   檔案名稱編號
+{{NAME}}   檔案名稱總數
+{{NAME}}   取得路徑
+{{NAME}}   取得基本名稱
+{{NAME}}   取得相對路徑
+{{NAME}}   轉換為大寫
+{{NAME}}   轉換為小寫
+{{NAME}}   轉換為首字母大寫
+插入屬性...
+加入預設集...
+管理預設集...
+檔案名稱無效或過長。
+檔案名稱不能超過 255 個字元。
+檔案名稱不能包含下列字元:\n\t \\ / : * ? " < > |
+管理預設集
+名稱
+原檔名運算式
+新檔名運算式
+新增(&N)
+建立新的預設集。
+編輯(&E)...
+編輯選取的預設集。
+上移(&V)
+將選取的預設集往上移。\n(Alt + 上方向鍵)
+下移(&M)
+將選取的預設集往下移。\n(Alt + 下方向鍵)
+刪除(&D)
+刪除選取的預設集。
+匯入(&I)
+從 CSV 檔案匯入預設集。
+匯出(&X)
+將預設集匯出到 CSV 檔案。
+剪下(&T)
+複製(&C)
+貼上(&P)
+重新命名(&R)
+匯入預設集
+匯出預設集
+重新命名預設集
+編輯預設集
+新增預設集
+名稱(&N):
+預設集的描述名稱。
+原檔名運算式(&F):
+新檔名運算式(&M):
+符合大小寫(&C)
+符合變音符號(&D)
+正規表示式(&R)
+忽略副檔名(&E)
+執行記錄
+搜尋(&S):
+開啟(&O)
+開啟選取的項目
+開啟路徑(&P)
+開啟選取項目所在的路徑。
+移除(&R)
+移除選取的執行記錄
+匯入(&I)...
+從 CSV 檔案匯入執行記錄。
+匯出(&X)...
+將執行記錄匯出到 CSV 檔案。
+全部移除(&A)
+移除全部執行記錄
+匯入執行記錄
+匯出執行記錄
+執行記錄
+名稱
+路徑
+執行次數
+執行日期
+複製(&C)
+搜尋
+編輯檔案清單插槽...
+編輯檔案清單...
+選擇要包含的檔案...
+選擇要包含的檔案清單...
+選擇路徑清單...
+復原(&U)
+剪下(&T)
+複製(&C)
+貼上(&P)
+貼上並搜尋
+刪除(&D)
+全選(&A)
+從右至左的閱讀順序(&R)
+搜尋運算子
+且 (AND)\tspace
+或 (OR)\t|
+非 (NOT)\t!
+群組\t< >
+逸出\t" "
+搜尋修飾詞
+符合大小寫\tcase:
+符合變音符號\tdiacritics:
+全字相符\tww:
+符合路徑\tpath:
+符合前綴\tprefix:
+符合後綴\tsuffix:
+忽略標點符號\tnopunc:
+忽略空白字元\tnows:
+正規表示式\tregex:
+搜尋函式
+內容搜尋\tcontent:
+搜尋位置...
+修改日期早於\tdm:<
+修改日期晚於\tdm:>
+大小小於\tsize:<
+大小大於\tsize:>
+屬性搜尋...
+搜尋記錄
+在新分頁開啟(&W)
+在新搜尋視窗開啟(&N)
+複製(&C)
+選擇搜尋記錄
+搜尋(&S):
+搜尋關鍵字
+搜尋次數
+最近搜尋日期
+開啟(&O)
+在新分頁開啟(&W)
+在新搜尋視窗開啟(&N)
+複製(&C)
+設定檔案時間
+設定建立日期
+自訂(&U):
+不變更(&C)
+修改日期(&D)
+存取日期(&A)
+現在(&N)
+設定修改日期
+自訂(&T):
+不變更(&H)
+建立日期(&R)
+存取日期(&S)
+現在(&O)
+設定存取日期
+自訂(&M):
+不變更(&G)
+建立日期(&E)
+修改日期(&I)
+現在(&W)
+輸入符合 ISO 8601 的日期:\nYYYY-MM-DDThh:mm:ss\n省略的部分會採用最早的時間。\n例如: {{NOW}}\n使用 $property-name: 可存取目前檔案的屬性值。\n例如: $date-taken:
+無法設定檔案時間:\n\n{{FILENAME}}\n\n錯誤 {{ERROR}}
+該檔案已由其他程式開啟，或檔案名稱無效或過長。
+檔案名稱無效或過長。
+找不到檔案。
+找不到路徑。
+檔案已存在。
+存取被拒絕。
+是否要覆寫 "{{FILENAME}}"？
+是否要將 "{{OLD_FILENAME}}" 重新命名為 "{{NEW_FILENAME}}"？
+此位置已有相同名稱的檔案。
+無法覆寫既有的檔案。
+找不到檔案，或檔案名稱無效或過長。
+刪除
+檔案名稱過長。\n\n刪除時按住 Shift 可永久刪除這些檔案和資料夾。
+檔案名稱結尾包含點 (.)。\n\n刪除時按住 Shift 可永久刪除這些檔案和資料夾。
+是否要永久刪除這 {{COUNT}} 個項目？
+複製
+移動
+是否要覆寫既有的檔案？
+此檔案已存在:\n\n{{NEW_FILENAME}}\n\n是否要以下列檔案取代:\n\n{{OLD_FILENAME}}
+無法{{ACTION}}:\n\n{{OLD_FILENAME}}\n\n到:\n\n{{NEW_FILENAME}}\n\n錯誤 {{ERROR}}
+無法{{ACTION}}:\n\n{{OLD_FILENAME}}\n\n到:\n\n{{NEW_FILENAME}}\n\n錯誤 {{ERROR}}: {{MESSAGE}}
+無法{{ACTION}}:\n\n{{FILENAME}}\n\n錯誤 {{ERROR}}: {{MESSAGE}}
+無法{{ACTION}}:\n\n{{FILENAME}}\n\n錯誤 {{ERROR}}
+無法{{ACTION}}\n\n錯誤 {{ERROR}}: {{MESSAGE}}
+複製
+移動
+重新命名
+刪除
+永久刪除
+檔案操作錯誤: {{ERROR}}
+{{STEM}} ({{NUMBER}}){{EXTENSION}}
+忽略
+結果已被忽略。\n按兩下可停用結果忽略。\n按住 Alt 並按兩下可編輯結果忽略。
+暫時忽略
+結果已被暫時忽略。\n按兩下可清除暫時忽略的結果。
+重複
+唯一
+不重複
+!不重複
+已暫停
+已停止
+{{ACTION}}:
+正在建立屬性索引
+正在建立屬性索引 (已暫停)
+正在建立索引
+正在搜尋內容
+正在搜尋屬性
+正在搜尋屬性
+正在排序
+正在讀取檔案延伸資訊
+正在等待 Everything 服務...
+縮放: {{PERCENT}}%
+正在建立項目清單...
+索引已取消。
+取消索引
+暫停屬性索引
+繼續屬性索引
+取消內容搜尋
+取消屬性搜尋
+取消屬性搜尋
+取消排序
+取消讀取檔案延伸資訊
+取消重新掃描
+{{ACTION}}: {{PERCENT}}%
+{{ACTION}}: {{PERCENT}}%\n{{DETAIL}}
+根目錄
+   |   
+{{KEY}}: {{VALUE}}
+{{STATUS}} ({{JUMP_TO_LABEL}}: {{JUMP_TO_TEXT}})
+{{DB_STATUS}} {{STATUS}}
+列出全部分頁
+開啟新的分頁
+關閉分頁
+關閉多個分頁(&M)
+關閉左側的分頁(&L)
+關閉右側的分頁(&R)
+關閉其他分頁(&O)
+新分頁
+{{COMMAND}} ({{KEY}})
+編輯表格
+新增項目(&D)...
+建立新的項目。
+編輯(&E)...
+編輯選取的項目。
+移除(&V)
+移除選取的項目。
+匯入(&I)...
+從文字檔匯入項目。
+匯出(&X)...
+將項目匯出到文字檔。
+全部移除(&A)
+移除全部項目。
+匯入表格
+匯出表格
+剪下(&T)
+複製(&C)
+貼上(&P)
+新增項目
+編輯項目
+重試(&R)
+略過(&S)
+全部略過(&A)
+是(&Y)
+否(&N)
+等待(&W)
+終止(&T)
+回到上一個搜尋
+前往下一個搜尋
+下一步(&N)
+上一步(&B)
+選擇顯示語言
+授權合約
+我同意(&A)
+安裝位置
+安裝選項
+安裝選項
+安裝(&I)
+完成(&F)
+正在安裝
+安裝完成
+解除安裝(&I)
+解除安裝
+正在解除安裝
+解除安裝完成
+選擇設定動作
+匯出設定
+匯出(&E)
+匯出完成
+匯入設定
+匯入(&I)
+匯入完成
+重設設定
+重設(&R)
+重設完成
+是否確定？\n\n目前的設定將會被捨棄。
+新增(&A)
+新增外掛程式
+Everything {{VERSION}} 安裝精靈
+Everything {{VERSION}} 匯入匯出設定
+無法新增外掛程式\n\n錯誤 {{ERROR}}
+無法執行新增命令:\n\n{{COMMAND}}\n\n錯誤 {{ERROR}}
+語言:
+授權合約:
+安裝資料夾(&F):
+瀏覽(&R)...
+安裝至少需要 {{SIZE_IN_MB}} MB 的硬碟空間。
+設定與資料位置
+%&APPDATA%\\Everything
+安裝資料夾(&I)
+請先確認 Everything 具有寫入安裝資料夾的權限。
+{{NAME}} (建議)
+NTFS 索引
+安裝 Everything 服務(&S)
+以服務形式索引及監控 NTFS 磁碟區，主程式仍以標準使用者身分執行。
+以系統管理員身分執行索引處理程序(&X)
+以系統管理員身分執行額外的處理程序，以索引及監控 NTFS 磁碟區。
+以系統管理員身分執行(&R)
+手動設定(&M)
+可透過「工具」->「選項」->「NTFS」手動設定 NTFS 索引。
+自動索引 NTFS 磁碟區(&N)
+自動索引 FAT 磁碟區(&V)
+開機時自動執行 "Everything"。
+將 "使用 Everything 搜尋..." 加入快顯功能表。
+建立開始功能表捷徑。
+建立桌面捷徑。
+在工作列建立快速啟動列捷徑。
+透過 es: URL 開啟 "Everything"。
+將 EFU 檔案 (Everything 檔案清單) 關聯至 "Everything"。
+正在執行安裝指令碼(&S):
+已成功安裝 Everything。
+開啟 Everything(&R)
+Everything 解除安裝資料夾(&F):
+正在執行解除安裝指令碼(&S):
+已成功解除安裝 Everything。
+匯出設定(&E)
+匯入設定(&I)
+重設設定(&R)
+搜尋記錄、執行記錄、篩選器以及書籤不包含在設定中。
+瀏覽(&R)...
+匯出檔案(&F):
+Everything 已成功匯出您的設定。
+瀏覽(&R)...
+匯入檔案(&F):
+Everything 已成功匯入您的設定。
+重新啟動 Everything(&R)
+Everything 會將您的設定重設為預設值
+Everything 已重設您的設定
+名稱:
+描述:
+作者:
+版本:
+連結:
+重新啟動 Everything(&R)
+{{NAME}} ({{FILENAME}})
+安裝精靈
+解除安裝精靈
+無法執行系統管理員命令。\n\n錯誤 {{ERROR}}
+無法執行使用者命令。\n\n錯誤 {{ERROR}}
+選擇 Everything 安裝資料夾
+匯入匯出設定
+設定外掛程式
+無法讀取:\n\n{{FILENAME}}\n\n錯誤 {{ERROR}}
+KiB
+MiB
+GiB
+TiB
+PiB
+kB
+MB
+GB
+TB
+PB
+無法連線到網路索引。錯誤 {{ERROR}}
+無法解析網路索引主機。錯誤 {{ERROR}}
+使用者名稱或密碼無效。
+已到達結果頂端，將從底部繼續。
+已到達結果底部，將從頂端繼續。
+找不到選取的項目。
+選擇檔案清單
+選擇文字檔
+是否要重新載入設定檔？
+{{FILENAME}}\n\n此 Everything 設定檔已在 Everything 之外被修改。\n是否要重新載入修改後的設定檔？\n\nEverything 將重新啟動以重新載入修改後的設定檔。
+是否要刪除全部最近的檔案清單記錄？\n\n此操作無法復原。
+{{TITLE}} (另有 1 個分頁)
+{{TITLE}} (另有 {{NUMBER}} 個分頁)
+{{NAME}} ({{CANONICAL_NAME}})
+正在移轉...
+正在載入 .metadata.efu...
+正在載入結果忽略...
+Everything 資料庫已損毀。按一下「確定」結束程式。請重新啟動 Everything 以重建資料庫。錯誤 {{MESSAGE}}
+正在連線到 {{HOST}}...
+正在建立索引清單...
+正在建立資料夾階層...
+是否要終止現有的 Everything 執行個體？
+Everything 正在關閉。\n這可能還需要一點時間。
+等待 Everything.exe 關閉時逾時。
+無法配置 {{SIZE}} 位元組
+子資料夾和檔案
+僅匯出選取項目
+{{LABEL}} ({{PATH}})
+{{NAME}} ({{PATH}})
+為 Everything 搜尋用戶端提供 NTFS 索引與 USN 日誌服務。
+{{FILE}}({{LINE}}): {{FUNCTION}}(): 嚴重錯誤: {{MESSAGE}}
+{{KEY}} ({{USE_IN}})
+...
+INI 檔案
+https://www.voidtools.com/everything/beta-update.ini
+{{TITLE}} [系統管理員模式]
+{{TITLE}} [唯讀模式]
+{{TITLE}} [安全模式]
+$s?{$s - }$a?{$a - }$d?{$d - }$f?{$f - }$t$i?{ ($i)}
+啟用 Everything 伺服器
+啟用或停用 Everything 伺服器
+繫結至介面(&B):
+在指定的介面清單 (以分號分隔) 上接聽新的連線。\n留空表示接聽所有介面。
+連接埠(&T):
+Everything 伺服器連接埠
+使用者帳戶(&U):
+使用者帳戶清單。\n使用者必須在用戶端登入。
+新增(&D)...
+建立具有特定存取權限的使用者帳戶。
+移除(&R)
+移除選取的使用者帳戶。
+選取使用者帳戶的設定
+密碼(&P):
+設定選取使用者帳戶的密碼。
+僅包含(&I):
+包含路徑與對應清單。\n留空表示包含所有資料夾。
+新增資料夾(&F)...
+建立新的包含路徑與對應。
+編輯(&E)...
+編輯選取的包含路徑。
+移除(&V)
+移除選取的包含路徑。
+是否要啟用索引日誌？
+必須啟用索引日誌，才能讓用戶端取得日誌更新。
+是否要將索引日誌大小增加到 {{SIZE_IN_MB}} MB？
+建議索引日誌大小至少為 {{SIZE_IN_MB}} MB。
+是否要停用自動包含新磁碟區？
+停用自動包含新磁碟區，以防止用戶端未經授權存取新磁碟區。
+無法啟動 Everything 伺服器
+(空)
+{{PATH}} ({{MOUNT}})
+未授權
+授權給: {{NAME}}
+授權到期日: {{DATE}}
+授權失效日期: {{DATE}}
+註冊...
+輸入授權資訊。
+變更...
+續約...
+新增使用者
+編輯使用者
+使用者名稱:
+使用者名稱。\n可以留空。
+新增僅包含清單
+編輯僅包含清單
+路徑(&P):
+要包含的本機索引路徑。\n例如: D:\\Media
+對應到(&M):
+將本機路徑對應到新的遠端路徑。\n例如: \\\\Server\\Media\n留空表示不使用對應。
+Everything 伺服器授權註冊
+組織(&O):
+輸入公司、企業或非營利機構名稱。
+金鑰(&K):
+輸入授權金鑰。
+購買站台授權
+開啟 voidtools 網站以購買 Everything 伺服器站台授權。
+顯示開始功能表捷徑。\n未勾選 = 未安裝。\n已勾選 = 已安裝。\n不確定 = 部分安裝。
+顯示桌面捷徑。\n未勾選 = 未安裝。\n已勾選 = 已安裝。\n不確定 = 部分安裝。
+{{NAME}} (未授權)
+自動包含固定的 NTFS 磁碟區。
+自動包含固定的 FAT 磁碟區。
+複製 Everything 1.5a 的設定與資料
+如果您是初次從 Everything 1.5a 升級，請勾選此項目。
