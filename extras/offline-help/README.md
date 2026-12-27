@@ -7,6 +7,8 @@
 ```text
 offline-help/
 ├── build.py        # chm/ to Everything.chm, without HTML Help Workshop
+├── search.py       # the index of words behind the Search tab
+├── tables/         # settings of the word splitter, taken from the official .chm
 ├── chm/            # pages, contents and index taken from the official .chm
 └── html/           # the web version of the help
 ```
@@ -23,7 +25,7 @@ python build.py
 
 | Output | Bytes | SHA-256 |
 |---|---:|---|
-| `build/Everything.chm` | 1,779,919 | `c1b829efcf8b35144c1cf61436b195f677f4cd8b9b465cf668e9558add0caf31` |
+| `build/Everything.chm` | 1,962,430 | `c6a335352fe8d96ee24ad43da50837beb67fb7870a452ad4d16cc461da302336` |
 
 ## Use
 
@@ -33,12 +35,14 @@ Open `build/Everything.chm`, or any page of `html/`. In 1.5, **Help** opens `Eve
 
 | Area | Official file | Here |
 |---|---|---|
-| Size | 1,225,540 bytes, compressed | 1,779,919 bytes, not compressed |
-| **Search** tab | Yes | No. The file has no index of words |
+| Size | 1,225,540 bytes, compressed | 1,962,430 bytes, not compressed |
+| Index of words | 53,164 positions | 53,180 positions, 52,609 of them equal. Four single letters more, no word less |
 
 ## Verification
 
 The Windows help program unpacked the file built here, and the 153 files inside were equal to the ones in `chm/`. It opened with the same window, contents, index and pages.
+
+The **Search** tab was compared by typing 17 searches in both files: words, phrases, `*`, `AND`, `OR`, `NOT`, `NEAR` and a word that does not exist. The lists of topics were equal in all of them.
 
 ## Origin
 
@@ -49,4 +53,4 @@ The Windows help program unpacked the file built here, and the 153 files inside 
 
 ## License & Legal
 
-The pages are by voidtools. `build.py` is of this project, under the [MIT License](../../LICENSE).
+The pages are by voidtools. `build.py` and `search.py` are of this project, under the [MIT License](../../LICENSE).

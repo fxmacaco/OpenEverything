@@ -63,7 +63,6 @@ The program has many repeated English texts, such as three texts "Name", with di
 | Area | State |
 |---|---|
 | Reading the original `Everything.db` | Not started |
-| Asynchronous reading while searching (`Querying...`) | Searches that open files hold the window until they end |
-| Settings that nothing reads | About 2,600 |
+| Settings that nothing reads | 1,914 of 3,661 |
 | Right-to-left layout and preview pane | Partial |
 | ReFS on a real volume | Never run |

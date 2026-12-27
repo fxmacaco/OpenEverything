@@ -31,6 +31,7 @@ These comparisons were made during the work, with successive builds. The tests o
 |---|---|
 | Searches, data sets A and B | 152 and 152 equal |
 | Sort orders | 51 equal |
+| Switches that are not in the help window | 27 command lines, 2 different |
 | Sort orders with 75,000 items and many ties | 192 equal |
 | Sort orders while files change | 96 equal |
 | Options windows | 480 equal |

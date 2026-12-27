@@ -33,8 +33,8 @@ python build.py --out D:\out       # another output folder
 
 | File in `build/` | Bytes | SHA-256 |
 |---|---:|---|
-| `Everything.exe` | 778,752 | `9ccc55cade799d21ceff9c67c4282a85dc6e45366f88d5de0f26a11fa7d785af` |
-| `OpenEverything-1.4.1.1032.x86.zip` | 1,379,291 | `4d1004368a1a9539fc0d19d385a49db70b1635f75ef3d80f6c2657508b4b54d5` |
+| `Everything.exe` | 787,456 | `b2cc5254b600e1ca22e5af58fff0313bf9fbed936e025ab921d031b3f984b274` |
+| `OpenEverything-1.4.1.1032.x86.zip` | 1,384,065 | `5f854cba9652a1cafd27ca39bc2b5610a901a53fe04c1b8a907bb52bf68c8a0a` |
 
 `Everything.lng` is copied from `resources/`. These hashes are for the tool versions above. Another GCC gives different bytes.
 

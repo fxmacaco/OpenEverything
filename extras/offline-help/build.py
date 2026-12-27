@@ -2,6 +2,7 @@
 """Builds Everything.chm from the pages in chm/.   python build.py [--out DIR]
 The file is written directly, without HTML Help Workshop. The pages are stored without compression."""
 import os,struct,sys
+import search
 R=os.path.dirname(os.path.abspath(__file__)); SRC=os.path.join(R,'chm')
 TITLE,HOME,TOC,INDEX,NAME='Help on Everything','everything.htm','Everything.hhc','index.hhk','everything'
 CHUNK=4096; G=bytes.fromhex
@@ -9,14 +10,14 @@ def enc(n):
     b=bytes([n&127]); n>>=7
     while n: b=bytes([n&127|128])+b; n>>=7
     return b
-def system():
+def system(head):
     e=lambda c,d:struct.pack('<HH',c,len(d))+d; z=lambda s:s.encode('ascii')+b'\0'
-    # 4: language 1033, full-text search off, no keyword or associative link tables
-    return struct.pack('<I',3)+e(4,struct.pack('<I',1033)+bytes(32))+e(2,z(HOME))+e(3,z(TITLE))+e(6,z(NAME))+e(0,z(TOC))+e(1,z(INDEX))
+    # 4: language 1033, full-text search on. 13: a copy of #IDXHDR
+    return struct.pack('<I',3)+e(4,struct.pack('<III',1033,0,1)+bytes(24))+e(2,z(HOME))+e(3,z(TITLE))+e(6,z(NAME))+e(0,z(TOC))+e(1,z(INDEX))+e(12,bytes(4))+e(13,head)+e(15,bytes(4))
 def names():
     w='Uncompressed'; b=struct.pack('<H',len(w))+w.encode('utf-16le')+b'\0\0'; return struct.pack('<HH',len(b)//2+2,1)+b
 def files():
-    o=[('/',b''),('/#SYSTEM',system()),('::DataSpace/NameList',names())]
+    t=search.tables(SRC,TOC); o=[('/',b''),('/#SYSTEM',system(t['/#IDXHDR'])),*t.items(),('::DataSpace/NameList',names())]
     for d,s,f in os.walk(SRC):
         s.sort(); r=os.path.relpath(d,SRC).replace(os.sep,'/'); r='/' if r=='.' else '/'+r+'/'
         if r!='/': o.append((r,b''))
@@ -49,6 +50,6 @@ def build(out):
     a=0x60; b=a+0x18; c=b+84+len(D)
     head=b'ITSF'+struct.pack('<III',3,0x60,1)+struct.pack('>I',0)+struct.pack('<I',lang)+G('10fd017caa7bd0119e0c00a0c922e6ec11fd017caa7bd0119e0c00a0c922e6ec')+struct.pack('<QQQQQ',a,0x18,b,84+len(D),c); assert len(head)==0x60
     r=head+struct.pack('<IIQII',0x1fe,0,c+len(data),0,0)+itsp+D+data
-    os.makedirs(os.path.dirname(out),exist_ok=True); open(out,'wb').write(r); print('%10d  %s  (%d pages and images)'%(len(r),out,sum(1 for _,d in F if d)-2))
+    os.makedirs(os.path.dirname(out),exist_ok=True); open(out,'wb').write(r); print('%10d  %s  (%d pages and images)'%(len(r),out,sum(1 for n,d in F if d and n[:2] not in ('/#','/$','::'))-2))
 if __name__=='__main__':
     a=sys.argv[1:]; build(os.path.join(os.path.abspath(a[a.index('--out')+1]) if '--out' in a else os.path.join(R,'build'),'Everything.chm'))

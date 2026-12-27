@@ -20,6 +20,7 @@ CreateIconIndirect
 CreateMenu
 CreatePopupMenu
 CreateWindowExW
+DefDlgProcW
 DefWindowProcW
 DeferWindowPos
 DeleteMenu

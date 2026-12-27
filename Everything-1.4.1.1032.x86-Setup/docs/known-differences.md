@@ -10,10 +10,9 @@ What does not match the original program. The list comes from the comparisons de
 | Digital signature | Signed | Not signed |
 | `Everything.db` | Own format | Another format. Neither reads the other |
 | Memory with 200,000 items | 21.7 MB | 42.2 MB |
-| Internal switches, such as `-monitor-pause` | Have effect | [Accepted, no effect](reference/switches-without-effect.md) |
+| Internal switches, such as `-create-usn-journal` | Have effect | [Accepted, no effect](reference/switches-without-effect.md) |
+| `-path-instance`, `-version-instance` | Choose the name of the instance | Ignored |
 | Check for updates on startup | Available | The option is stored, no check is made. **Help > Check for Updates** opens the voidtools download page |
-| **Monitor changes** of an `.efu` list | Available | The option is stored, but the list is read again only at the next start or rebuild |
-| Item of an `.efu` list without a size | Empty column | Shows 0 KB |
 | Thumbnails | | 69 different pixels on the test screen |
 | Junction that leads back to a parent folder | Followed until the path is too long | Stops at the repetition. This is deliberate |
 | Position of the first window saved by a command-line switch | Chosen by Windows | Another position |

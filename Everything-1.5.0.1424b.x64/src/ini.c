@@ -126,6 +126,9 @@ const WCHAR *k15def(const char *k){ i15(); struct K15 *q=f15(k,0,lstrlenA(k)); r
 WCHAR *k15get(const char *k){ int i=k14(k); if(i>=0) return INI[i].type==2?wdup(isv[i]):wfmt(L"%d",iv[i]); return wdup(x15s(k)); }
 int k15int(const char *k){ int i=k14(k); return i>=0&&INI[i].type!=2?iv[i]:x15(k); }
 void k15set(const char *k,const WCHAR *v){ int i=k14(k); if(i>=0){ if(INI[i].type==2) iset(i,v); else iv[i]=geti(v); } i15(); struct K15 *q=f15(k,0,lstrlenA(k)); if(q){ WCHAR *o=q->v; q->v=wdup(v); mem_free(o); } }
+/* [getsetting:nome]: colunas e o que e' da janela dao vazio; numeros hexadecimais saem como no arquivo */
+static const char *const PU[10][2];
+WCHAR *k15ver(const char *k){ int L=lstrlenA(k); static const char *const F[]={"_column_visible","_column_pos","_column_width"}; for(int i=0;i<3;i++){ int n=lstrlenA(F[i]); if(L>n&&!lstrcmpA(k+L-n,F[i])) return wdup(L""); } if(!lstrcmpA(k,"folder_monitor_changes")) return wdup(L""); if(!lstrcmpA(k,"run_as_admin")) return wfmt(L"%d",k15int(k)); for(int i=0;i<10;i++) if(!lstrcmpA(k,PU[i][0])) return utf8_to_w(PU[i][1],-1); if(!lstrcmpA(k,"folders")&&nfolders){ WBuf b={0}; for(int i=0;i<nfolders;i++){ wb_str(&b,i?L",{\"path\":\"":L"[{\"path\":\""); for(const WCHAR *p=folders[i].path;*p;p++){ if(*p=='\\'||*p=='"') wb_chr(&b,'\\'); wb_chr(&b,*p); } wb_str(&b,L"\"}"); } wb_chr(&b,']'); return b.p; } WCHAR *v=k15get(k); const WCHAR *d=k15def(k); if(d&&d[0]=='0'&&d[1]=='x'&&v[0]!='0'){ WCHAR *h=wfmt(L"0x%08x",(u32)geti(v)); mem_free(v); return h; } if(d&&d[0]=='0'&&d[1]=='x'&&!v[1]){ mem_free(v); return wdup(L"0x00000000"); } if(!*v&&(!lstrcmpA(k,"filelists")||!lstrcmpA(k,"properties")||!lstrcmpA(k,"folders"))){ mem_free(v); return wdup(L"[]"); } return v; }
 BOOL k15has(const char *k){ i15(); return f15(k,0,lstrlenA(k))!=0; }
 void k15seti(const char *k,int v){ WCHAR *t=wfmt(L"%d",v); k15set(k,t); mem_free(t); }
 int k15list(const char *k,WCHAR ***o){ return plist(x15s(k),o); }

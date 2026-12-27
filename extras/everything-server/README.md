@@ -52,7 +52,7 @@ Users, passwords and the folders of each user are in **Tools > Options > Everyth
 
 | Area | Original | Here |
 |---|---|---|
-| Licence | Checks a key bought from voidtools | Checks no key and always answers "Unlicensed" |
+| Licence | Checks a key bought from voidtools | Checks no key and always answers "Unlicensed". voidtools sells the licence, so this project has no way around it |
 | Bytes and signature | Signed by voidtools | Compiled with GCC, not signed |
 
 ## Verification

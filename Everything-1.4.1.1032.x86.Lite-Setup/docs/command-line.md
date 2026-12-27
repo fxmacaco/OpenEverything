@@ -104,13 +104,22 @@ The switches used by the setup program are in [Installer](installer.md#3-switche
 | `-verbose`, `-noverbose` | More or less detail |
 | `-?`, `-h`, `-help` | Help window, exit code 0 |
 
-## 7. Names Without Effect
+## 7. Switches That Are Not in the Help Window
 
-The original has switches that are not in its help window. 25 names are accepted here but do nothing, among them `-focus-top-result` and `-monitor-pause`. The full list is in [Switches Without Effect](reference/switches-without-effect.md).
+| Switch | Effect |
+|---|---|
+| `-focus-top-result`, `-focus-results`, `-focus-last-run-result`, `-focus-most-run-result` | Selects the first result and moves the focus to the list |
+| `-focus-bottom-result` | The same with the last result |
+| `-monitor-pause`, `-monitor-resume` | Stops and resumes following changes on disk |
+| `-choose-language` | Opens only the options, on the **General** page |
+
+## 8. Names Without Effect
+
+The original has switches that are not in its help window. Most of them work here too, such as `-focus-top-result` and `-monitor-pause`. 9 of 124 names are accepted but do nothing, among them `-create-usn-journal`. The full list is in [Switches Without Effect](reference/switches-without-effect.md).
 
 The help window shows the original text, so it also describes some of these names.
 
-## 8. Commands Typed in the Search Box
+## 9. Commands Typed in the Search Box
 
 Type the command and press Enter. The code is in `src/comandos.c`. The prefix `/` can be changed with `search_command_prefix`.
 

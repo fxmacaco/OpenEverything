@@ -50,7 +50,7 @@ static void session_tab(WBuf *b,Win *w,Aba *a,int is_closed){
     session_key(b,4,L"ignore_punctuation"); wb_fmt(b,L"%d",opt->npunc);
     session_key(b,4,L"ignore_whitespace"); wb_fmt(b,L"%d",opt->nspace);
     session_key(b,4,L"match_regex"); wb_fmt(b,L"%d",opt->regex);
-    session_key(b,4,L"filter"); session_quote(b,(filter>0||(a?a->fz:w->fz))&&filter<nfilters?filter_name(filter):L"");
+    session_key(b,4,L"filter"); session_quote(b,(filter>0||(a?a->fz:w->fz))&&filter<nfilters?sw_fnm&&!lstrcmpiW(sw_fnm,filter_name(filter))?sw_fnm:filter_name(filter):L"");
     session_key(b,4,L"sort"); session_quote(b,sort>=0 && sort<NCOL?col_en(sort):L"");
     session_key(b,4,L"sort_ascending"); wb_fmt(b,L"%d",a?a->asc:w->asc);
     session_key(b,4,L"secondary_sort"); session_quote(b,L"");

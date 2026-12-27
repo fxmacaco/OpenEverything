@@ -10,10 +10,10 @@ What does not match the original program. The list comes from the comparisons de
 | Digital signature | Signed | Not signed |
 | `Everything.db` | Own format | Another format. Neither reads the other |
 | Memory with 200,000 items | 26.1 MB | 48.7 MB |
-| Internal switches, such as `-add-column` and `-monitor-pause` | Have effect | [Accepted, no effect](reference/switches-without-effect.md) |
+| Internal switches, such as `-add-volume` and `-create-usn-journal` | Have effect | [Accepted, no effect](reference/switches-without-effect.md) |
+| `-choose-language` | | The keyboard focus is on another control |
+| A lone `" "` after `-s TEXT` | | Another text in the search box |
 | Check for updates on startup | Available | The option is stored, no check is made. **Help > Check for Updates** opens the voidtools download page |
-| **Monitor changes** of an `.efu` list | Available | The option is stored, but the list is read again only at the next start or rebuild |
-| Item of an `.efu` list without a size | Empty column | Shows 0 KB |
 | Thumbnails | | 50 different pixels on the test screen |
 | Junction that leads back to a parent folder | Followed until the path is too long | Stops at the repetition. This is deliberate |
 | Position of the first window saved by a command-line switch | Chosen by Windows | Another position |
@@ -23,39 +23,39 @@ What does not match the original program. The list comes from the comparisons de
 | Area | Note |
 |---|---|
 | `EVERYTHING_PREVIEW_HANDLER` and `content_ifilter_*` | |
-| `invert-layout:`, filter columns and tooltips in the header | |
+| Filter columns and tooltips in the header | |
+| `invert-layout:` | Accepted, does not change the layout |
 | Windows verbs in the context menu of the folder tree, and dropping files on a folder | |
 | Toolbar menu, help for the function under the cursor | |
 | Pausing the property index | Only the status bar text changes |
 | `-setup-plug-in` and its wizard | The DLL is copied by hand, see [Plug-ins & IPC](plug-ins-and-ipc.md) |
-| Policies `ipc_allow_full_access` and `ipc_allow_read_access` | Not read |
-| About 2,600 settings | Kept in the file, not read |
+| 1,914 of 3,661 settings | Kept in the file, not read |
 | Nine texts of 1.4 that 1.5 does not have | Still in the executable, not shown |
 
 ## 3. Different Behaviour
 
 ### Searches
 
-The numbers are the results of the same search over the same 464 items.
+The numbers are the results of the same search over the same 475 items.
 
 | Search | Original | Here |
 |---|---:|---:|
-| `nocase:hex:42` | 0 | 61 |
-| `folder:!file:x` | 449 | 464 |
-| `name:len:2` | 164 | 0 |
-| `name:doc:ab` | 246 | 271 |
-| `name-part:casa` | 0 | 48 |
-| `content:a;b` | 0 | 3 |
-| `aspect-ratio:>1` | 1 | 2 |
-| `dupe:<term`, with the sign right after the colon | 464 | 0 |
+| `filter:audio\|size:>100` | 0 | 1 |
+| `filter:audio\|folder:` | 16 | 1 |
+| `size:>100\|size:<5\|filter:image` | 53 | 457 |
+| `size:>100\|!filter:image` | 40 | 0 |
+| `wfn:filter:audio` | 0 | 1 |
+| `size:<>=1kb` | 340 | 418 |
+| `isfolder:<>1` | 1 | 15 |
+| `len:<formatdatetime:5>` | 0 | 2 |
+
+`filter:` joined to other terms with `|` gives a result that depends on the order of the terms in the original. Here the order counts in another way. `filter:` alone, or inside `< >`, gives the same results.
 
 | Area | Original | Here |
 |---|---|---|
-| Searches that read files (`content:`, `orientation:` and similar) | Run in the background, with `Querying...` | Hold the window until they end. The final results were equal in the 8 cases measured |
 | Heavy regular expressions on names of 100 letters or more | Sometimes gives up and hides the item | Continues and shows it |
-| Preprocessor: `getsetting`, `bookmark`, `getproperty`, `getsize`, `getdate…`, `getattributes` | Return a value | Empty |
-| Preprocessor: `%variable%` inside brackets | Expanded | Not expanded |
-| Preprocessor with regex on, and columns written by it | Use the expanded text | Use the typed text |
+| Columns written by the preprocessor with regex on | Use the expanded text | Use the typed text |
+| `ftp://` lines in a `.txt` list | Read as addresses | Read as names |
 | Column formula with a loose `<`, such as `column0:=1<2` | Calculated | Read as text. 2 of 1,724 formulas |
 | `randomize:` | | Another order, both are drawn at random |
 | Ties in `sort:random` and `sort:run-count` | Keep the order of the previous list | May be in another order |
@@ -71,13 +71,22 @@ The numbers are the results of the same search over the same 464 items.
 | `folders_sidebar_*` in sessions, `group_match_case=0`, tolerance in date comparisons | Follow the setting | Ignored or different |
 | Indexing progress in the status bar | | Only some of the messages |
 
+### Rename window
+
+| Area | Original | Here |
+|---|---|---|
+| New format `a%b%` | `a32%` | Another text |
+| Fractions and dates inside a formula, such as `<n:1/2>` and `<n:2026-01-02>` | `0,5` and `2023` | `0` |
+
+293 formats were compared, and 4 differ, all of these two kinds.
+
 ### Other programs
 
 | Area | Original | Here |
 |---|---|---|
 | Window message that asks for a fast sort with number 0 | The program closes | Answers 0 |
 | Index journal | | The identifier and the numbers are of each run, so they never match. A file that is created and written at once may get one more "File Modify" line |
-| Everything Server plug-in | Checks a licence key | The rebuilt one checks no key and always shows "Unlicensed" |
+| Everything Server plug-in | Checks a licence key | The rebuilt one checks no key and always shows "Unlicensed". voidtools sells the licence, so this project has no way around it |
 
 ### Drawing
 
@@ -85,7 +94,6 @@ The numbers are the results of the same search over the same 464 items.
 |---|---|
 | Preview pane and right-to-left mode | 102 to 4,959 pixels per screen |
 | Icon edges, with alternate row colour or under the mouse | 3 to 217 pixels per screen |
-| Column widths in full screen | 109 and 355 instead of 256 and 256 |
 | Complete word window | 1 pixel wider, its tooltip 4 pixels wider |
 | Search header icons | Up to 2 pixels |
 
@@ -103,3 +111,4 @@ The numbers are the results of the same search over the same 464 items.
 | Keys Del, Ctrl+C, Ctrl+X, Ctrl+V and dragging in the folder tree | Written, never exercised: they use the Recycle Bin, the clipboard and the mouse |
 | Preprocessor functions `shell`, `clipboard`, `getenv` and `include` | Never run in the tests |
 | `taskbar_notification_title_format` | Not measured |
+| Switches that add volumes or change the USN journal | They act on real disks |

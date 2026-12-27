@@ -111,13 +111,28 @@ These switches change Windows and then the program ends. Those that need adminis
 | `-verbose`, `-noverbose` | More or less detail |
 | `-?`, `-h`, `-help` | Help window, exit code 0 |
 
-## 7. Names Without Effect
+## 7. Switches That Are Not in the Help Window
 
-The original has switches that are not in its help window. 186 names are accepted here but do nothing, among them `-add-column`, `-dark-theme`, `-focus-top-result` and `-monitor-pause`. The full list is in [Switches Without Effect](reference/switches-without-effect.md).
+They were found in the executable, and each one was compared with the original by opening both programs with the same command line.
+
+| Group | Switches |
+|---|---|
+| Columns | `-columns`, `-add-columns` and `-remove-columns`, with names separated by `;` |
+| Parts of the window | `-menu-bar`, `-filter-bar`, `-status-bar`, `-header`, `-preview`, `-folders-sidebar`, `-filters-sidebar`, `-bookmarks-sidebar` |
+| Look | `-dark-theme`, `-standard-theme`, `-alternate-row-color`, `-zoom N`, `-width N`, `-height N`, `-x N`, `-y N` |
+| Search options | `-prefix`, `-suffix`, `-whole-words`, `-ignore-punctuation`, `-ignore-white-space` |
+| Focus and selection | `-focus-search`, `-focus-results`, `-focus-top-result`, `-select-top-result` |
+| Sort | `-secondary-sort NAME`, `-tertiary-sort NAME`, `-sort-mix` |
+| Index | `-add-folder FOLDER`, `-add-exclude-folder FOLDER`, `-add-file-list FILE`, `-rescan FOLDER`, `-monitor-pause`, `-monitor-resume` |
+| Files | `-rename-list FILE`, `-copy-to-list FILE`, `-move-to-list FILE`, `-search-file-list FILE` |
+
+## 8. Names Without Effect
+
+The original has switches that are not in its help window. Most of them work here too, such as `-add-column`, `-dark-theme`, `-focus-top-result` and `-monitor-pause`. 72 of 285 names are accepted but do nothing, among them `-create-usn-journal`. The full list is in [Switches Without Effect](reference/switches-without-effect.md).
 
 The help window shows the original text, so it also describes some of these names.
 
-## 8. Commands Typed in the Search Box
+## 9. Commands Typed in the Search Box
 
 Type the command and press Enter. The code is in `src/comandos.c`. The prefix `/` can be changed with `search_command_prefix`.
 

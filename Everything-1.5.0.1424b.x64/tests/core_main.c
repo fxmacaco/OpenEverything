@@ -3,11 +3,13 @@
 #include "db.h"
 #include <objbase.h>
 #include <shellapi.h>
+int k15int(const char *k){ (void)k; return 2; } /* so' o formato de tamanho e' pedido pelas buscas */
 const WCHAR *T(int i){ (void)i; return L""; } void fmt_size(u64 v,int m,WBuf *b){ (void)m; wb_commas(b,v); } void fmt_dh(const SYSTEMTIME *t,WBuf *b){ (void)t; wb_str(b,L""); } /* text.c fica fora deste testador */
 void item_col(Item *i,int c,WBuf *b){ (void)i; (void)c; wb_str(b,L""); } /* texto de coluna vive na janela; as consultas daqui nao o usam */
 /* ini.c fica fora deste testador: as chaves saem do proprio INI15 (tab15.c), com o valor padrao do original */
 extern const char INI15[];
 const WCHAR *x15s(const char *k){ int n=lstrlenA(k); for(const char *p=INI15;*p;){ const char *e=p; while(*e&&*e!='\n') e++; int i=0; while(i<n&&p[i]==k[i]) i++; if(i==n&&p[n]=='='){ WBuf b={0}; wb_str(&b,L""); for(p+=n+1;p<e;p++) wb_chr(&b,(WCHAR)(u8)*p); return b.p; } p=*e?e+1:e; } ExitProcess(4); return 0; }
+WCHAR *k15ver(const char *k){ return wdup(x15s(k)); }
 int x15(const char *k){ const WCHAR *v=x15s(k); int n=0; BOOL s=*v=='-'; if(s) v++; while(*v>='0'&&*v<='9') n=n*10+*v++-'0'; if(*v) ExitProcess(4); return s?-n:n; }
 static WBuf out; static Db db; static QOpt opt; static int gs=S_NAME; static BOOL ga=TRUE;
 static void line(WCHAR *s){ WCHAR *a=s; while(*a&&*a!=' ') a++; if(*a) *a++=0; 

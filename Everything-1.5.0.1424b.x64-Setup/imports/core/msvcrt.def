@@ -13,6 +13,7 @@ log
 log10
 memcmp
 memcpy
+memmove
 memset
 pow
 sin

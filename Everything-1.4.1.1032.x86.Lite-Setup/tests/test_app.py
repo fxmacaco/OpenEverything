@@ -167,7 +167,7 @@ try:
     p=liga(); h=jan(); f={cls(x):x for x in filhos(h)}; ed=f['Edit']; time.sleep(.3); b=C.create_unicode_buffer('/restart'); sm(ed,12,0,C.cast(b,C.c_void_p).value); u.PostMessageW(ed,0x100,13,0); p.wait(15); time.sleep(.5); h2=jan(); pid=W.DWORD(); u.GetWindowThreadProcessId(h2,C.byref(pid)); ok('comando /restart',h2 and pid.value!=p.pid,(p.pid,pid.value)); f={cls(x):x for x in filhos(h2)}; b=C.create_unicode_buffer('/quit'); sm(f['Edit'],12,0,C.cast(b,C.c_void_p).value); u.PostMessageW(f['Edit'],0x100,13,0); z=time.time()+10
     while time.time()<z and u.IsWindow(h2): time.sleep(.05)
     ok('comando /quit',not u.IsWindow(h2)); time.sleep(.3)
-    ef=os.path.join(tmp,'lista.efu'); q=liga('-create-file-list',ef,raiz); q.wait(15); L=list(csv.reader(open(ef,encoding='utf-8-sig',newline=''))); ok('create-file-list',L[0]==['Filename','Size','Date Modified','Date Created','Attributes'] and sorted(x[0] for x in L[1:]) in (sorted(x for x,d in arv()),sorted(x for x,d in arv() if x!=raiz)) and all(int(x[1])==os.path.getsize(x[0]) for x in L[1:] if not int(x[4])&16),L[:3])
+    ef=os.path.join(tmp,'lista.efu'); q=liga('-create-file-list',ef,raiz); q.wait(15); L=list(csv.reader(open(ef,encoding='utf-8-sig',newline=''))); ok('create-file-list',L[0]==['Filename','Size','Date Modified','Date Created','Attributes'] and sorted(x[0] for x in L[1:]) in ((sorted(x+'\\'*d for x,d in arv()),) if package.cfg['ver']==15 else (sorted(x for x,d in arv()),sorted(x for x,d in arv() if x!=raiz))) and all(int(x[1])==os.path.getsize(x[0]) for x in L[1:] if not int(x[4])&16),L[:3])
 except Exception as er: import traceback; ok('execucao',0,traceback.format_exc()[-300:]); 
 finally:
     if p.poll() is None: p.kill()

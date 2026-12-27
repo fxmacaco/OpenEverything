@@ -36,7 +36,8 @@ class Ev:
         s.p=subprocess.Popen([s.exe,'-instance',s.inst,'-config',s.ini,'-db',os.path.join(s.dir,'x.db'),*args],cwd=s.dir); z=time.time()+20; s.h=None
         while time.time()<z and not s.h:
             s.h=next((x for x in s.tops() if cls(x).startswith('EVERYTHING') and not 'TASKBAR' in cls(x) and s.lv(x)),None); time.sleep(.05)
-        if not s.h: raise RuntimeError('sem janela: '+repr([(cls(x),txt(x)) for x in s.tops()]))
+            if not s.h and any('HELP' in cls(x) or '_RENAME' in cls(x) for x in s.tops()): break  # ajuda ou renomear: nao vem lista
+        if not s.h: t=repr([(cls(x),txt(x)) for x in s.tops()]); s.p.kill(); raise RuntimeError('sem janela: '+t)
         s.pega(); s.hp=k.OpenProcess(0x38,False,s.p.pid); w=W.BOOL(); C.windll.kernel32.IsWow64Process(P(s.hp),C.byref(w)); s.w32=bool(w.value); s.mem=k.VirtualAllocEx(s.hp,None,65536,0x3000,4)
     def lv(s,h): return next((x for x in filhos(h) if cls(x)=='SysListView32'),None)
     def pega(s):
@@ -54,6 +55,7 @@ class Ev:
         b=C.create_unicode_buffer(q); sm(s.ed,12,0,C.addressof(b)); z=time.time()+t; a=None; c=time.time(); time.sleep(.12)
         while time.time()<z:
             v=(s.n(),txt(s.st) if s.st else '')
+            if v[1].startswith("Querying"): c=time.time() # ainda lendo arquivos
             if v!=a: a=v; c=time.time()
             elif time.time()-c>est: break
             time.sleep(.03)

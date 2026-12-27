@@ -31,6 +31,10 @@ These comparisons were made during the work, with successive builds. The tests o
 |---|---|
 | Searches, data sets A and B | 152 and 152 equal |
 | Sort orders | 51 equal |
+| More searches: functions, formulas, preprocessor, lists of paths | 725 equal. The ones that differ are in [Known Differences](known-differences.md#searches) |
+| Rename, copy and move windows: controls, texts and menus | 181 lines equal |
+| New names written by the rename window | 293 formats, 4 different |
+| Switches that are not in the help window | 210 command lines. `-preview`, `-choose-language` and a search that ends in `" "` differ |
 | Sort orders with 75,000 items and many ties | 192 equal |
 | Sort orders while files change | 96 equal |
 | Options windows | 880 equal |
@@ -93,8 +97,8 @@ These numbers come from one computer. No test was made with millions of files.
 | `test_monitor.py` | opens windows | List against disk while files change |
 | `test_static.py` | the original, `pefile` | Resources and texts against the original file |
 | `test_es.py` | the original, `es.exe`, opens windows | Every command of `es.exe` against both programs |
-| `test_plugins.py` | the original, the plug-in DLLs, opens windows | Answers of the plug-ins, byte by byte |
-| `test_plugin_options.py` | the original, the plug-in DLLs, opens windows | Option pages and dialogs of the plug-ins |
+| `test_plugins.py` | the original, the plug-in DLLs, a build with `--trust-plugins`, opens windows | Answers of the plug-ins, byte by byte |
+| `test_plugin_options.py` | the original, the plug-in DLLs, a build with `--trust-plugins`, opens windows | Option pages and dialogs of the plug-ins |
 | `perf_side_by_side.py` | the original, opens windows | Time and memory of both |
 | `negative_control.py` | | Planted errors are caught |
 

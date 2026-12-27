@@ -63,12 +63,12 @@ key typed
 | `rt.c`, `rt.h` | Minimal runtime: memory, strings, text buffers, UTF-8, 64-bit arithmetic |
 | `app.h` | Declarations shared by every file |
 | `db.c`, `db.h` | Items, character folding, ordering, folder sizes, folder scan |
-| `query.c` | Search parser and evaluator |
+| `query.c`, `nomes15.h` | Search parser and evaluator |
 | `regex.c`, `regex15.h` | Regular expressions, and their extended syntax |
 | `index.c` | Building, saving and loading the index, live changes |
 | `servico.c`, `servico.h` | NTFS reader, USN journal, service and its pipe |
 | `bz2.c` | bzip2 decompressor |
-| `main.c` | Command line, start and end |
+| `main.c`, `sw15.h` | Command line, start and end |
 
 ### Settings, texts and system
 
@@ -91,7 +91,7 @@ key typed
 | `dialogs.c`, `dialogos.c`, `dlg.h`, `dlg15.h` | About, help, filters, bookmarks and other dialogs |
 | `busca.c`, `adv15.h` | Advanced search and search history |
 | `editor.c` | File list editor |
-| `renomear.c` | Multi-file rename, advanced move and copy |
+| `renomear.c`, `ren15.h` | Multi-file rename, advanced move and copy, and the presets of the rename window |
 | `comandos.c` | Commands typed in the search box |
 
 ### Network

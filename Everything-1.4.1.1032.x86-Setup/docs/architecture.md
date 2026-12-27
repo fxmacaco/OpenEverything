@@ -89,7 +89,7 @@ key typed
 | `dialogs.c`, `dialogos.c`, `dlg.h` | About, help, filters, bookmarks and other dialogs |
 | `busca.c` | Advanced search and search history |
 | `editor.c` | File list editor |
-| `renomear.c` | Multi-file rename, advanced move and copy |
+| `renomear.c` | Multi-file rename, advanced move and copy, and the presets of the rename window |
 | `comandos.c` | Commands typed in the search box |
 
 ### Network

@@ -198,7 +198,7 @@ static void c_coluna(Win *w,BOOL ant){ int o[NCOL],n=colorder(o),k=-1; for(int i
 
 /* ---- quadros: caixa de pesquisa, barras laterais e lista (FUN_1402374a0, FUN_140237830) ---- */
 static void c_quadro(Win *w,BOOL ant){
-  HWND c[6],f=GetFocus(); int k[6],n=0,at=-1,o[3]; Pn *p=w->pn; c[n]=w->bar; k[n++]=-1; if(p){ int m=pan_ord(p,o); for(int i=0;i<m;i++){ c[n]=p->p[o[i]]; k[n++]=o[i]; } } c[n]=w->list; k[n++]=3;
+  HWND c[6],f=GetFocus(); int k[6],n=0,at=-1,o[4]; Pn *p=w->pn; c[n]=w->bar; k[n++]=-1; for(int l=0;l<2;l++){ if(p){ int m=pan_ord(p,o,l); for(int i=0;i<m;i++) if(o[i]!=3){ c[n]=p->p[o[i]]; k[n++]=o[i]; } } if(!l){ c[n]=w->list; k[n++]=3; } }
   for(int i=0;i<n;i++) if(f==c[i]||IsChild(c[i],f)) at=i;
   int j=at<0?0:ant?(at+n-1)%n:(at+1)%n;
   if(k[j]<0) SetFocus(w->edit); else if(k[j]==3){ SetFocus(w->list); list_enter(w); } else SetFocus(k[j]==0?p->tree:k[j]==1?p->lb:p->bed);
@@ -317,7 +317,7 @@ static BOOL cmd15b(Win *w,int id){
     case 0xa0d2: c_termo(w,L"content",TRUE,TRUE,TRUE,TRUE); return TRUE; case 0xa0d4: c_termo(w,L"dm:<",FALSE,FALSE,TRUE,TRUE); return TRUE; case 0xa0d5: c_termo(w,L"dm:>",FALSE,FALSE,TRUE,TRUE); return TRUE; case 0xa0d6: c_termo(w,L"size:<",FALSE,FALSE,TRUE,TRUE); return TRUE; case 0xa0d7: c_termo(w,L"size:>",FALSE,FALSE,TRUE,TRUE); return TRUE;
     case 0xa0eb: c_envolve(w,0,L" "); return TRUE; case 0xa0ec: c_envolve(w,0,L" | "); return TRUE; case 0xa0ed: c_envolve(w,L"!",0); return TRUE; case 0xa0ee: c_envolve(w,L"<",L">"); return TRUE; case 0xa0ef: c_envolve(w,L"\"",L"\""); return TRUE;
     case 0xa0e4: cols_padrao(w); return TRUE;
-    case 0xa0e5: if(MessageBoxW(w->h,L"Clear recent file lists?",L"Everything",MB_OKCANCEL|MB_ICONWARNING)==IDOK) while(nrl) mem_free(rlists[--nrl]); return TRUE;
+    case 0xa0e5: if(MessageBoxW(w->h,L"Clear recent file lists?",L"Everything",MB_OKCANCEL|MB_ICONWARNING)==IDOK){ rlist_le(); while(nrl) mem_free(rlists[--nrl]); rlist_grava(); } return TRUE;
     case 0xa0d3: busca_pasta(w); return TRUE; case 0xa0d8: busca_prop(w); return TRUE;
     case 0xa0f0: completa_abre(w); return TRUE;
     case 0xa0f3: win_set_search(w,L""); return TRUE; case 0xa42f: win_set_search(w,L""); SetFocus(w->edit); return TRUE;

@@ -11,7 +11,7 @@ typedef struct QN { int op,kind,flags,sub; struct QN *a,*b; WCHAR *txt; int len;
  } QN;
 struct Query { QN *root,*all; QOpt o; int max;
 };
-typedef struct { const WCHAR *p; int depth; Query *q; const QMacro *m; int nm; BOOL neg;  int lk; } PS;
+typedef struct { const WCHAR *p; int depth; Query *q; const QMacro *m; int nm; BOOL neg;  int lk; BOOL nf; } PS; static BOOL q_ipc; /* pesquisa pedida pela linha de comando ou por outro programa: formula de coluna nao acha nada */
 static QN *nn(Query *q,int op){ QN *n=mem_zalloc(sizeof *n); n->op=op; n->next=q->all; q->all=n; return n; }
 static BOOL lit(const WCHAR **p,const char *s){ const WCHAR *q=*p; while(*s){ if(*q!=(WCHAR)*s) return FALSE; q++; s++; } *p=q; return TRUE; }
 static BOOL liti(const WCHAR **p,const char *s){ const WCHAR *q=*p; while(*s){ WCHAR c=*q; if(c>='A'&&c<='Z') c+=32; if(c!=(WCHAR)*s) return FALSE; q++; s++; } *p=q; return TRUE; }
@@ -57,7 +57,7 @@ static void pdate(const WCHAR **p,u64 *lo,u64 *hi,BOOL range){ u64 a=0,b=0; BOOL
         for(;c<3;c++){ if(c&&!lit(p,"/")){ if(peek(*p,"..")) break; if(!lit(p,".")&&!(dash&&lit(p,"-"))) break; } v3[c]=(int)pnum(p); } if(c>3) c=3; WCHAR w[8]; int ord=1; if(GetLocaleInfoW(LOCALE_USER_DEFAULT,LOCALE_IDATE,w,8)) ord=w[0]-'0';
         if(c==1){ yfix(&v3[0]); a=ymd(v3[0],1,1); b=ymd(v3[0]+1,1,1)-1; } else if(c==2){ int m=ord==2?v3[1]:v3[0],y=ord==2?v3[0]:v3[1]; yfix(&y); a=ymd(y,m,1); b=ymd(y,m+1,1)-1; }
         else { int d,m,y; if(ord==0) m=v3[0],d=v3[1],y=v3[2]; else if(ord==2) y=v3[0],m=v3[1],d=v3[2]; else d=v3[0],m=v3[1],y=v3[2]; yfix(&y); if(!liti(p,"t")){ a=ymd(y,m,d); b=a+DAY-1; } else { ZeroMemory(&s,sizeof s); s.wYear=(WORD)y; s.wMonth=(WORD)m; s.wDay=(WORD)d; s.wHour=(WORD)pnum(p); u=36000000000ull; if(lit(p,":")){ s.wMinute=(WORD)pnum(p); u=600000000; if(lit(p,":")){ s.wSecond=(WORD)pnum(p); u=10000000; if(!peek(*p,"..")&&lit(p,".")){ s.wMilliseconds=(WORD)pnum(p); u=10000; } } } a=st2ft(&s); b=a+u-1; } } } } }
-  if(range&&(lit(p,"..")||lit(p,"-")||(iso&&lit(p,"/")))){ u64 x; pdate(p,&x,&b,FALSE); } *lo=a; *hi=b; }
+  if(range&&(lit(p,"..")||lit(p,"-")||(iso&&lit(p,"/")))){ u64 x,b0=b; pdate(p,&x,&b,FALSE);  /* ao contrario tambem vale */ } *lo=a; *hi=b; }
 typedef void (*PR)(const WCHAR**,u64*,u64*,BOOL);
 static void pint(const WCHAR **p,u64 *lo,u64 *hi,BOOL range){ u64 a=(u32)pnum(p); *lo=*hi=a; if(range&&(lit(p,"..")||lit(p,"-"))) *hi=(u32)pnum(p); }
 static void prange(const WCHAR *p,PR f,u64 *lo,u64 *hi){ int c=pcmp(&p); f(&p,lo,hi,TRUE);  if(c==1) *hi=~1ull; else if(c==2){ *lo=*hi+1; *hi=~1ull; } else if(c==3) *lo=0; else if(c==4){ if(!*lo){ *lo=1; *hi=0; } else { *hi=*lo-1; *lo=0; } } }
@@ -67,6 +67,8 @@ static BOOL chr15(const WCHAR *p,WBuf *o){ BOOL cm=FALSE; while(*p=='<'||*p=='>'
   for(;;){ if(*p&&!(p[0]=='.'&&p[1]=='.')){ u32 v=0; if(p[0]=='0'&&(p[1]|32)=='x'){ p+=2; for(;dig(*p)||((*p|32)>='a'&&(*p|32)<='f');p++) v=v*16+(dig(*p)?*p-'0':(*p|32)-'a'+10); } else if(dig(*p)) while(dig(*p)) v=v*10+(*p++-'0'); else { static const char OP[]="!%&'(*+,-./<>?^`~"; v=*p++; if(v>=0xd800&&v<0xdc00&&*p>=0xdc00&&*p<0xe000) v=0x10000+((v-0xd800)<<10)+(*p++-0xdc00); for(const char *z=OP;*z;z++) if(v==(u32)*z){ wb_chr(o,'0'); return TRUE; } } wb_fmt(o,L"%u",v); }
     while(*p&&*p!='-'&&!(p[0]=='.'&&p[1]=='.')) p++; if(!*p) return TRUE; if(*p=='-') p++; else p+=2; wb_str(o,L".."); if(!*p){ wb_str(o,L"2147483647"); return TRUE; } } }
 /* ---- termo ---- */
+/* pasta raiz: a haste e so a ultima parte do caminho */
+static int stem_ini(const Item *i){ int k=i->len; if(!i->root) return 0; while(k>0&&i->name[k-1]!='\\') k--; return k?k:i->len; }
 static int stem15(const Item *i){ if(!i->folder) for(int k=i->len-1;k>=0;k--) if(i->name[k]=='.') return k; return i->len; }
 static const char *CMPF[]={"bitdepth","childcount","childfilecount","childfoldercount","count","dateaccessed","datecreated","datemodified","daterun","da","dc","dm","dr","frn","fsi","len","depth","parents","rc","recentchange","runcount","size","wide","width","high","height","dimension","dimensions","track","year","char"};
 static BOOL chref(const WCHAR **p,WCHAR *o){ const WCHAR *s=*p; if(*s!='#') return FALSE; s++; u32 v=0; if(*s=='x'||*s=='X'){ for(s++;;s++){ int d=dig(*s)?*s-'0':*s>='a'&&*s<='f'?*s-'a'+10:*s>='A'&&*s<='F'?*s-'A'+10:-1; if(d<0) break; v=v*16+d; } } else while(dig(*s)) v=v*10+*s++-'0'; if(*s!=':') return FALSE; *p=s+1; *o=(WCHAR)v; return TRUE; }
@@ -106,7 +108,7 @@ static const FN FNS[]={ {"size:",K_SIZE,0},{"datemodified:",K_DATE,0},
   {"len:",K_LEN,0},{"parents:",K_PARENTS,0},{"depth:",K_PARENTS,0},{"runcount:",K_RUNS,0},{"childcount:",K_CCOUNT,0},{"childfilecount:",K_CFILES,0},{"childfoldercount:",K_CFOLD,0},{"ext:",K_EXT,0},{"attributes:",K_ATTR,0},{"attribute:",K_ATTR,0},{"attrib:",K_ATTR,0},{"type:",K_TYPE,0},
 
   {"extension:",K_EXT,0},
- {"stemlen:",K_LEN,1},{"char:",K_CHAR,0},{"infolder:",K_INFOLDER,0},{"parent:",K_INFOLDER,0},{"nosubfolders:",K_INFOLDER,0},{"child:",K_CHILD,0},{"startwith:",K_START,0},{"endwith:",K_END,0},{"count:",K_COUNT,0},{"filelistfilename:",K_FLISTNAME,0},{"filelist:",K_FLIST,0},{"fsi:",K_FSI,0},
+ {"stemlen:",K_LEN,1},{"char:",K_CHAR,0},{"infolder:",K_INFOLDER,0},{"parent:",K_INFOLDER,0},{"nosubfolders:",K_INFOLDER,0},{"child:",K_CHILD,0},{"startwith:",K_START,0},{"endwith:",K_END,0},{"count:",K_COUNT,0},{"filelistfilename:",K_FLISTNAME,0},{"filelist:",K_FLIST,0},{"pathlist:",K_NONE,1},{"fsi:",K_FSI,0},
  {"frn:",K_FRN,0},
  {"shell:",K_SHELL,0},
   {"content:",K_CONTENT,0},{"ansicontent:",K_CONTENT,1},{"contenta:",K_CONTENT,1},{"wcharcontent:",K_CONTENT,2},{"unicodecontent:",K_CONTENT,2},{"contentw:",K_CONTENT,2},{"utf16content:",K_CONTENT,2},{"utf16lecontent:",K_CONTENT,2},{"utf16becontent:",K_CONTENT,3},{"utf8content:",K_CONTENT,4},
@@ -117,13 +119,14 @@ static u32 attrs(const WCHAR *p){ u32 v=0;   static const struct { char c; u16 a
 static void tolist(QN *n,const WCHAR *p,WCHAR sep){ for(;;){ const WCHAR *e=p; while(*e&&*e!=sep) e++; n->list=mem_realloc(n->list,(n->nlist+1)*sizeof(WCHAR*)); n->list[n->nlist++]=wndup(p,(int)(e-p)); if(!*e||!e[1]) break; p=e+1; } }
 static BOOL function(PS *s,QN *n,WCHAR *t){ const WCHAR *p=t; for(const FN *f=FNS;f->n;f++) if(lit(&p,f->n)){ n->kind=f->kind; n->sub=f->sub; WCHAR *a=t+(p-t); switch(n->kind){
       case K_SIZE: prange(p,psize,&n->lo,&n->hi);  break; case K_DATE: prange(p,pdate,&n->lo,&n->hi); break;
-      case K_LEN: case K_PARENTS: case K_RUNS: case K_CCOUNT: case K_CFILES: case K_CFOLD: case K_FSI: case K_BITS: case K_TRACK: pintr(p,&n->lo,&n->hi); break;
+      case K_LEN: case K_PARENTS: case K_RUNS: case K_CCOUNT: case K_CFILES: case K_CFOLD: case K_FSI: case K_BITS: case K_TRACK: pintr(p,&n->lo,&n->hi);  break;
       case K_CHAR: { WBuf b={0}; if(chr15(p,&b)) pintr(b.p?b.p:L"",&n->lo,&n->hi); else n->kind=K_NONE; wb_free(&b); break; }
       case K_IMG: if(n->sub==1||n->sub==2){ u64 x,y; pintr(p,&x,&y); n->lo=0; n->hi=~0u; n->lo2=0; n->hi2=~0u; if(n->sub==1) n->lo=x,n->hi=y; else n->lo2=x,n->hi2=y; } else if(!*p){ n->hi=n->hi2=~0u; } else { int c=pcmp(&p);  dims(&p,n,TRUE); if(c==1){ n->hi=n->hi2=~0u; } else if(c==2){ n->lo++; n->lo2++; n->hi=n->hi2=~0u; } else if(c==3){ n->lo=n->lo2=0; } else if(c==4){ if(n->hi) n->hi--; if(n->hi2) n->hi2--; n->lo=n->lo2=0; } } break;
-      case K_EXT: ; tolist(n,p,';'); break; case K_ATTR: n->lo=attrs(p); break; case K_COUNT: n->limit=(u32)pnum(&p); if(s->q->max<0||(int)n->limit<s->q->max) s->q->max=(int)n->limit; break;
+      case K_EXT: ;  tolist(n,p,';'); break; case K_ATTR: n->lo=attrs(p); break; case K_COUNT: n->limit=(u32)pnum(&p); if(s->q->max<0||(int)n->limit<s->q->max) s->q->max=(int)n->limit; break;
       case K_INFOLDER: if(s->q->o.slash) slashes(a); { int L=wlen(a); if(L==1&&*a=='\\'){ n->kind=K_NONE; break; } /* so a barra: nenhuma pasta */ if(L&&a[L-1]=='\\') a[L-1]=0; } settext(n,a); break;
-      case K_FLIST: if(s->q->o.slash) slashes(a); tolist(n,a,'|'); break; case K_FRN: { u64 v=0; if(p[0]=='0'&&(p[1]=='x'||p[1]=='X')){ for(p+=2;;p++){ int d=dig(*p)?*p-'0':*p>='a'&&*p<='f'?*p-'a'+10:*p>='A'&&*p<='F'?*p-'A'+10:-1; if(d<0) break; v=v*16+d; } } else while(dig(*p)) v=v*10+*p++-'0'; n->lo=v; break; }
-      case K_ORIENT: n->sub=liti(&p,"portrait")?2:liti(&p,"landscape")?1:0; break;
+      case K_FLIST: if(s->q->o.slash) slashes(a); tolist(n,a,'|');  break; case K_FRN: { u64 v=0; if(p[0]=='0'&&(p[1]=='x'||p[1]=='X')){ for(p+=2;;p++){ int d=dig(*p)?*p-'0':*p>='a'&&*p<='f'?*p-'a'+10:*p>='A'&&*p<='F'?*p-'A'+10:-1; if(d<0) break; v=v*16+d; } } else while(dig(*p)) v=v*10+*p++-'0'; n->lo=v; break; }
+      case K_ORIENT: n->sub=liti(&p,"portrait")?2:liti(&p,"landscape")?1:0;
+        break;
       case K_SHELL: { WCHAR *full=wfmt(L"shell:%s",a); IShellItem *it=0; settext(n,L""); if(SUCCEEDED(SHCreateItemFromParsingName(full,0,&IID_IShellItem,(void**)&it))){ LPWSTR z; if(SUCCEEDED(it->lpVtbl->GetDisplayName(it,SIGDN_FILESYSPATH,&z))){ mem_free(n->txt); settext(n,z); CoTaskMemFree(z); } it->lpVtbl->Release(it); } mem_free(full); if(!n->len) n->kind=K_NONE; break; }
       case K_TYPE: case K_CHILD: case K_FLISTNAME: case K_MEDIA: { QN *i=nn(s->q,N_TERM); i->flags=n->flags; WCHAR *c=wdup(a); plain(s->q,i,c,TRUE); mem_free(c); n->a=i; break; }
       default: settext(n,a); } return TRUE; }
@@ -131,18 +134,25 @@ static BOOL function(PS *s,QN *n,WCHAR *t){ const WCHAR *p=t; for(const FN *f=FN
   for(const FN *f=DUP;f->n;f++){ p=t; if(lit(&p,f->n)&&!*p){ n->kind=f->kind; n->sub=f->sub; return TRUE; } } return FALSE; }
 static QN *restrict_ff(Query *q,QN *n,int f){ (void)q; if(n->kind==K_ALL&&n->sub==77) f|=F_FOLDER; n->flags=(n->flags&~(F_FILE|F_FOLDER))|(f&(F_FILE|F_FOLDER)); return n; }
 static QN *primary(PS *s,int f);
+/* 1.5: X:\a;X:\b no texto simples: cada caminho vale como um "ou"; o ; sem unidade depois e' letra */
+static const WCHAR *corte(const WCHAR *t){ for(;*t;t++) if(*t==';'&&t[1]!='\\'&&t[1]!='/'&&absp(t+1)) return t; return 0; }
+static QN *caminhos(PS *s,QN *n,int f){ return 0;
+  QN *o=0; for(const WCHAR *t=n->txt,*z;t;t=z?z+1:0){ z=corte(t); WCHAR *p=wndup(t,z?(int)(z-t):wlen(t)); QN *k=nn(s->q,N_TERM); k->flags=f; plain(s->q,k,p,FALSE); mem_free(p); k=restrict_ff(s->q,k,f); if(o){ QN *u=nn(s->q,N_OR); u->a=o; u->b=k; k=u; } o=k; } return o; }
 static QN *term(PS *s,int f){
-  QN *n=nn(s->q,N_TERM); n->flags=f; const WCHAR *st=s->p; const WCHAR *k=st; while((*k>='a'&&*k<='z')||dig(*k)) k++; BOOL fn=!*k||*k==':'; WBuf b={0}; for(const FN *d=DUP;d->n;d++){ const WCHAR *z=s->p; if(lit(&z,d->n)){ wb_add(&b,s->p,(int)(z-s->p)); s->p=z; break; } } if(!b.n) gettext(s,&b); if(!b.p) wb_str(&b,L""); if(!fn||!function(s,n,b.p)) plain(s->q,n,b.p,FALSE); wb_free(&b); return restrict_ff(s->q,n,f); }
+  QN *n=nn(s->q,N_TERM); n->flags=f; QN *cam; const WCHAR *st=s->p; const WCHAR *k=st; while((*k>='a'&&*k<='z')||dig(*k)) k++; BOOL fn=!*k||*k==':'; WBuf b={0}; for(const FN *d=DUP;d->n;d++){ const WCHAR *z=s->p; if(lit(&z,d->n)){ wb_add(&b,s->p,(int)(z-s->p)); s->p=z; break; } } if(!b.n) gettext(s,&b); if(!b.p) wb_str(&b,L""); if(!fn||!function(s,n,b.p)){ plain(s->q,n,b.p,FALSE); if((cam=caminhos(s,n,f))!=0){ wb_free(&b); return cam; } } wb_free(&b); return restrict_ff(s->q,n,f); }
 static BOOL word_op(PS *s,const char *w){ if(!s->q->o.lit_ops) return FALSE; const WCHAR *q=s->p; if(!lit(&q,w)) return FALSE; if(*q&&*q!=' '&&*q!='\t'&&*q!='\r'&&*q!='\n'&&*q!='<'&&*q!='!'&&!(s->q->o.round_br&&(*q=='('||*q==')'))&&!(s->depth&&*q=='>')) return FALSE; s->p=q; return TRUE; }
 static BOOL is_or(PS *s){ if(lit(&s->p,"|")) return TRUE; return word_op(s,"OR"); }
 static QN *expr(PS *s,int f,int lvl);
 static const struct { const char *n; int set,clr; } MOD[]={ {"wholefilename:",F_EXACT|F_WWHOLE,0},{"wfn:",F_EXACT|F_WWHOLE,0},{"exact:",F_EXACT|F_WWHOLE,0},{"nowholefilename:",0,F_EXACT|F_WWHOLE},{"nowfn:",0,F_EXACT|F_WWHOLE},{"noexact:",0,F_EXACT|F_WWHOLE},{"file:",F_FILE,F_FOLDER},{"files:",F_FILE,F_FOLDER},{"nofolders:",F_FILE,F_FOLDER},{"folders:",F_FOLDER,F_FILE},{"folder:",F_FOLDER,F_FILE},{"nofiles:",F_FOLDER,F_FILE},{"nofileonly:",0,F_FILE},{"nofolderonly:",0,F_FOLDER},{"path:",F_PATH,0},{"nopath:",0,F_PATH},{"case:",F_CASE,0},{"nocase:",0,F_CASE},{"regex:",F_REGEX,0},{"noregex:",0,F_REGEX},{"diacritics:",F_DIA,0},{"nodiacritics:",0,F_DIA},{"wholeword:",F_WW,0},{"ww:",F_WW,0},{"wholewords:",F_WW,0},{"nowholeword:",0,F_WW},{"noww:",0,F_WW},{"nowholewords:",0,F_WW},{"utf8:",0,0},{"noascii:",0,0},{"ascii:",0,0},{"wildcards:",F_WILD|(0),0},{"nowildcards:",0,F_WILD|F_WC},
  {0,0,0} };
 static QN *primary(PS *s,int f){ ws(&s->p);
-  if(lit(&s->p,"!")||lit(&s->p,"not:")||word_op(s,"NOT")){ QN *n=nn(s->q,N_NOT); int ff=f&(F_FILE|F_FOLDER); n->a=primary(s,f&~ff); if(ff){ QN *a=nn(s->q,N_AND),*t=nn(s->q,N_TERM); t->kind=K_ALL; t->flags=ff; a->a=t; a->b=n; return a; } return n; }
+  if(lit(&s->p,"!")||lit(&s->p,"not:")||word_op(s,"NOT")){ QN *n=nn(s->q,N_NOT);
+    int ff=f&(F_FILE|F_FOLDER); n->a=primary(s,f&~ff);
+    if(ff){ QN *a=nn(s->q,N_AND),*t=nn(s->q,N_TERM); t->kind=K_ALL; t->flags=ff; a->a=t; a->b=n; return a; } return n; }
 
-  if(lit(&s->p,"<")||(s->q->o.round_br&&lit(&s->p,"("))){ s->depth++; QN *n=expr(s,f,0); ws(&s->p); if(*s->p=='>'||(s->q->o.round_br&&*s->p==')')) s->p++; s->depth--; return n; }
-  for(int i=0;MOD[i].n;i++) if(lit(&s->p,MOD[i].n)){ int st=MOD[i].set,cl=MOD[i].clr;
+  if(lit(&s->p,"<")||(s->q->o.round_br&&lit(&s->p,"("))){ s->depth++; QN *n=expr(s,f,0); ws(&s->p); if(*s->p=='>'||(s->q->o.round_br&&*s->p==')')) s->p++; s->depth--;
+    return n; }
+  for(int i=0;MOD[i].n;i++) if(lit(&s->p,MOD[i].n)){ int st=MOD[i].set,cl=MOD[i].clr; if(*MOD[i].n==1){ int o=s->lk; s->lk|=st|cl; QN *n=primary(s,(f&~cl)|st); s->lk=o; return n; }
     /* o modificador de fora vence o de dentro; na 1.5 file: e folder: se somam */
      int o=s->lk,lk=o;
     s->lk|=st|cl; QN *n=primary(s,(f&~(cl&~lk))|(st&~lk)); s->lk=o; return n;
@@ -152,8 +162,10 @@ static QN *primary(PS *s,int f){ ws(&s->p);
 static BOOL ended(PS *s){ ws(&s->p); return !*s->p||(s->depth&&(*s->p=='>'||(s->q->o.round_br&&*s->p==')'))); }
 /* lvl 0 = operador mais fraco. Por omissao OR liga mais forte que AND. */
 static QN *expr(PS *s,int f,int lvl){ BOOL or_here=s->q->o.and_first?lvl==0:lvl==1; QN *l=lvl==1?primary(s,f):expr(s,f,1); for(;;){ if(ended(s)) return l; const WCHAR *sv=s->p; if(or_here){ if(!is_or(s)) return l; } else { if(is_or(s)){ s->p=sv; return l; } word_op(s,"AND"); if(ended(s)) return l; }
-    QN *r=lvl==1?primary(s,f):expr(s,f,1); QN *n=nn(s->q,or_here?N_OR:N_AND); n->a=l; n->b=r; l=n; } }
+    QN *r=lvl==1?primary(s,f):expr(s,f,1);
+    QN *n=nn(s->q,or_here?N_OR:N_AND); n->a=l; n->b=r; l=n; } }
 static Query *q_parse0(const WCHAR *t,const QOpt *o,const QMacro *m,int nm);
+void q_fora(BOOL v){ q_ipc=v; } BOOL q_efora(void){ return q_ipc; }
 Query *q_parse(const WCHAR *t,const QOpt *o,const QMacro *m,int nm){ return q_parse0(t,o,m,nm);
   return 0;
 }
@@ -164,14 +176,23 @@ void q_free(Query *q){
 int q_fsz; int q_idx=3; /* o que o indice guarda: 1 tamanho, 2 modificacao, 4 criacao, 8 acesso, 16 atributos */
 int q_max(Query *q){ return q->max; }
 /* ---- arquivos: conteudo, imagens e metadados ---- */
+static int memcmp4(const u8 *a,const char *b){ for(int i=0;i<4;i++) if(a[i]!=(u8)b[i]) return 1; return 0; }
+/* orientacao gravada na foto (0x112): de 5 a 8 a imagem aparece deitada, com largura e altura trocadas */
+static int exif_gira(const u8 *b,int t,int z){ if(t+16>z) return 0; BOOL be=b[t]=='M';
+  #define G2(o) (be?b[o]<<8|b[(o)+1]:b[o]|b[(o)+1]<<8)
+  #define G4(o) (be?(u32)G2(o)<<16|G2((o)+2):(u32)G2((o)+2)<<16|G2(o))
+  u32 d=G4(t+4); if(d>(u32)(z-t-16)) return 0; int e=t+(int)d,k=G2(e); for(int i=0;i<k&&e+14+i*12<z;i++) if(G2(e+2+i*12)==0x112) return G2(e+10+i*12); return 0; }
 static BOOL img_info(const WCHAR *fn,u32 *w,u32 *h,u32 *bpp){ HANDLE f=CreateFileW(fn,GENERIC_READ,7,0,OPEN_EXISTING,0,0); if(f==INVALID_HANDLE_VALUE) return FALSE; u8 *b=mem_zalloc(65536+16); DWORD n=0; ReadFile(f,b,65536,&n,0); BOOL r=FALSE; *w=*h=*bpp=0;
   if(n>32&&b[0]==0x89&&b[1]=='P'){ *w=b[16]<<24|b[17]<<16|b[18]<<8|b[19]; *h=b[20]<<24|b[21]<<16|b[22]<<8|b[23]; int c=b[25]; *bpp=b[24]*(c==2?3:c==4?2:c==6?4:1); r=TRUE; } else if(n>10&&b[0]=='G'&&b[1]=='I'&&b[2]=='F'){ *w=b[6]|b[7]<<8; *h=b[8]|b[9]<<8; *bpp=(b[10]&7)+1; r=TRUE; }
   else if(n>30&&b[0]=='B'&&b[1]=='M'){ *w=*(u32*)(b+18); int q=*(int*)(b+22); *h=q<0?-q:q; *bpp=*(u16*)(b+28); r=TRUE; }
-  else if(n>4&&b[0]==0xff&&b[1]==0xd8){ LARGE_INTEGER o; o.QuadPart=2; for(int k=0;k<200;k++){ u8 m[10]; if(!SetFilePointerEx(f,o,0,0)||!ReadFile(f,m,10,&n,0)||n<10||m[0]!=0xff) break; if(m[1]>=0xc0&&m[1]<=0xcf&&m[1]!=0xc4&&m[1]!=0xc8&&m[1]!=0xcc){ *h=m[5]<<8|m[6]; *w=m[7]<<8|m[8]; *bpp=m[4]*m[9]; r=TRUE; break; } o.QuadPart+=2+(m[2]<<8|m[3]); } } CloseHandle(f); mem_free(b); return r; }
-static WCHAR *media(const WCHAR *fn,int sub,u32 *num){ static const struct { GUID g; DWORD p; } K[]={ {{0xF29F85E0,0x4FF9,0x1068,{0xAB,0x91,0x08,0x00,0x2B,0x27,0xB3,0xD9}},2},{{0x56A3372E,0xCE9C,0x11D2,{0x9F,0x0E,0x00,0x60,0x97,0xC6,0x86,0xF6}},2},{{0x56A3372E,0xCE9C,0x11D2,{0x9F,0x0E,0x00,0x60,0x97,0xC6,0x86,0xF6}},4},{{0xF29F85E0,0x4FF9,0x1068,{0xAB,0x91,0x08,0x00,0x2B,0x27,0xB3,0xD9}},6},{{0x56A3372E,0xCE9C,0x11D2,{0x9F,0x0E,0x00,0x60,0x97,0xC6,0x86,0xF6}},11},{{0x56A3372E,0xCE9C,0x11D2,{0x9F,0x0E,0x00,0x60,0x97,0xC6,0x86,0xF6}},7} };
+  else if(n>4&&b[0]==0xff&&b[1]==0xd8){ LARGE_INTEGER o; o.QuadPart=2; for(int k=0,gira=0;k<200;k++){ u8 m[10]; if(!SetFilePointerEx(f,o,0,0)||!ReadFile(f,m,10,&n,0)||n<10||m[0]!=0xff) break;  if(m[1]>=0xc0&&m[1]<=0xcf&&m[1]!=0xc4&&m[1]!=0xc8&&m[1]!=0xcc){ *h=m[5]<<8|m[6]; *w=m[7]<<8|m[8]; *bpp=m[4]*m[9]; if(gira>4&&gira<9){ u32 z=*w; *w=*h; *h=z; } r=TRUE; break; } o.QuadPart+=2+(m[2]<<8|m[3]); } } CloseHandle(f); mem_free(b); return r; }
+/* tipos de arquivo sem leitor de propriedades no Windows nem sao abertos (titulo, artista, faixa...) */
+static BOOL sem_leitor(const WCHAR *fn){ static HRESULT (WINAPI *lk)(PCWSTR,CLSID*); static int c; static struct { WCHAR e[16]; BOOL nao; } m[64]; static int nm; if(!c){ c=1; HMODULE h=LoadLibraryW(L"propsys.dll"); if(h) lk=(void*)GetProcAddress(h,"PSLookupPropertyHandlerCLSID"); } const WCHAR *e=0; for(const WCHAR *p=fn;*p;p++) if(*p=='.') e=p; else if(*p=='\\') e=0; if(!lk||!e||wlen(e)>15) return FALSE; for(int i=0;i<nm;i++) if(!wcmpi_ascii(m[i].e,e)) return m[i].nao; CLSID g; BOOL n=FAILED(lk(e,&g)); if(nm<64){ lstrcpyW(m[nm].e,e); m[nm++].nao=n; } return n; }
+static WCHAR *media(const WCHAR *fn,int sub,u32 *num){ if(sem_leitor(fn)) return 0; static const struct { GUID g; DWORD p; } K[]={ {{0xF29F85E0,0x4FF9,0x1068,{0xAB,0x91,0x08,0x00,0x2B,0x27,0xB3,0xD9}},2},{{0x56A3372E,0xCE9C,0x11D2,{0x9F,0x0E,0x00,0x60,0x97,0xC6,0x86,0xF6}},2},{{0x56A3372E,0xCE9C,0x11D2,{0x9F,0x0E,0x00,0x60,0x97,0xC6,0x86,0xF6}},4},{{0xF29F85E0,0x4FF9,0x1068,{0xAB,0x91,0x08,0x00,0x2B,0x27,0xB3,0xD9}},6},{{0x56A3372E,0xCE9C,0x11D2,{0x9F,0x0E,0x00,0x60,0x97,0xC6,0x86,0xF6}},11},{{0x56A3372E,0xCE9C,0x11D2,{0x9F,0x0E,0x00,0x60,0x97,0xC6,0x86,0xF6}},7} };
   IShellItem2 *it=0; WCHAR *r=0; if(FAILED(SHCreateItemFromParsingName(fn,0,&IID_IShellItem2,(void**)&it))) return 0; const PROPERTYKEY *k=(const PROPERTYKEY*)&K[sub]; if(sub==5){ ULONG v=0; if(SUCCEEDED(it->lpVtbl->GetUInt32(it,k,&v))){ *num=v; r=wdup(L""); } } else { LPWSTR z=0; if(SUCCEEDED(it->lpVtbl->GetString(it,k,&z))&&z){ r=wdup(z); CoTaskMemFree(z); } } it->lpVtbl->Release(it); return r; }
 /* content: = FUN_004985e0: IFilter do Windows; sem filtro registrado, bytes do arquivo como UTF-8 (FUN_00497400) */
-static BOOL hit(QN *n,const WCHAR *w,int L){ return find_from(w,L,n->txt,n->len,n->flags,0)>=0; }
+static BOOL hit(QN *n,const WCHAR *w,int L){
+  return find_from(w,L,n->txt,n->len,n->flags,0)>=0; }
 static IStream *fstream(const WCHAR *fn){ HANDLE f=CreateFileW(fn,GENERIC_READ,7,0,OPEN_EXISTING,0,0); if(f==INVALID_HANDLE_VALUE) return 0; LARGE_INTEGER z; IStream *s=0; if(GetFileSizeEx(f,&z)){ if(!z.QuadPart) CreateStreamOnHGlobal(0,TRUE,&s); else if(z.QuadPart<0x80000000ll){ HGLOBAL g=GlobalAlloc(GMEM_MOVEABLE,(SIZE_T)z.QuadPart); if(g){ DWORD r=0; void *p=GlobalLock(g); BOOL ok=p&&ReadFile(f,p,z.LowPart,&r,0)&&r==z.LowPart; GlobalUnlock(g); if(!ok||FAILED(CreateStreamOnHGlobal(g,TRUE,&s))){ GlobalFree(g); s=0; } } } } CloseHandle(f); return s; }
 /* filtro pelo PersistentHandler da extensao, sem abrir o arquivo; o Load pelo IStream decide depois */
 static BOOL rgval(const WCHAR *k,WCHAR *o){ LONG z=79*2; o[0]=0; return RegQueryValueW(HKEY_CLASSES_ROOT,k,o,&z)==0&&o[0]=='{'; }
@@ -207,15 +228,16 @@ static BOOL tm(QN *n,Item *i){ int f=n->flags; if((f&F_FILE)&&i->folder) return 
   if((f&F_LOC)&&n->kind<=K_REGEX&&!i->parent) return FALSE; if((f&F_STEM)&&n->kind==K_ALL&&!stem15(i)) return FALSE;
   switch(n->kind){ case K_ALL: return TRUE; case K_NONE: return FALSE;
     case K_TEXT: case K_WILD: case K_REGEX:
-      if(f&F_STEM) return text_match(n,i->name,stem15(i)); if(f&F_LOC){ if(!i->parent) return FALSE; item_full(i->parent,&b); r=text_match(n,b.p,b.n); break; }
+      if(f&F_STEM) { int k=0; return text_match(n,i->name+k,stem15(i)-k); } if(f&F_LOC){ if(!i->parent) return FALSE; item_full(i->parent,&b); r=text_match(n,b.p,b.n); break; }
       if(f&(F_PATH|F_PW)){ item_full(i,&b); r=text_match(n,b.p,b.n); break; } return text_match(n,i->name,i->len);
-    case K_SIZE: return (!i->folder||(i->hs&&((q_idx&32))))&&IN(i->size); case K_DATE: { u64 v=n->sub==0?i->dm:n->sub==1?i->dc:n->sub==2?i->da:n->sub==3?i->dr:i->rc; if(!v) v=~0ull; return IN(v); }
+    case K_SIZE: if(!i->folder&&i->hs==2) return n->lo==~0ull; return (!i->folder||(i->hs==1&&((q_idx&32))))&&IN(i->size); case K_DATE: { u64 v=n->sub==0?i->dm:n->sub==1?i->dc:n->sub==2?i->da:n->sub==3?i->dr:i->rc; if(!v) v=~0ull; return IN(v); }
     case K_CHAR: { const WCHAR *s=i->name; int L=i->len; if(f&F_PATH){ L=item_full(i,&b); s=b.p; } for(int j=0;j<L&&!r;j++){ u32 c=s[j]; if(c>=0xd800&&c<0xdc00&&j+1<L&&s[j+1]>=0xdc00&&s[j+1]<0xe000) c=0x10000+((c-0xd800)<<10)+(s[++j]-0xdc00); r=IN(c); } break; }
-    case K_LEN: if(n->sub){ r=IN(stem15(i)); break; } if(f&F_PATH){ r=IN(item_full(i,&b)); break; } return IN(i->len); case K_RUNS: return IN(i->runs); case K_PARENTS: { int c=0; for(Item *p=i->parent;p;p=p->parent) c++; return IN(c); }
+    case K_LEN: if(n->sub){ r=IN(stem15(i)-(0)); break; } if(f&F_PATH){ r=IN(item_full(i,&b)); break; } return IN(i->len); case K_RUNS: return IN(i->runs); case K_PARENTS: { int c=0; for(Item *p=i->parent;p;p=p->parent) c++; return IN(c); }
     case K_CCOUNT: return i->folder&&IN(i->nfold+i->nfile); case K_CFILES: return i->folder&&IN(i->nfile); case K_CFOLD: return i->folder&&IN(i->nfold); case K_EMPTY: return i->folder&&!i->nfold&&!i->nfile; case K_ROOT: return !i->parent;
-    case K_EXT: { if(i->folder) return FALSE; const WCHAR *e=item_ext(i); int L=wlen(e);  for(int k=0;k<n->nlist;k++) if(eqf(e,L,n->list[k],wlen(n->list[k]),f)) return TRUE; return FALSE; }
+    case K_EXT: { if(i->folder) return FALSE;
+      const WCHAR *e=item_ext(i); int L=wlen(e); for(int k=0;k<n->nlist;k++){ const WCHAR *x=n->list[k]; int xl=wlen(x),dt=0; for(int j=0;j<xl;j++) dt|=x[j]=='.'; if(*x=='.') continue; if(dt&&*x=='.') x++,xl--; if(dt&&i->len>xl&&i->name[i->len-xl-1]=='.'&&eqf(i->name+i->len-xl,xl,x,xl,f)) return TRUE; } for(int k=0;k<n->nlist;k++) if(eqf(e,L,n->list[k],wlen(n->list[k]),f)) return TRUE; return FALSE; }
     case K_ATTR: return (i->attr&(u32)n->lo)==(u32)n->lo; case K_TYPE: { WCHAR t[80]; type_name(i,t,80); return text_match(n->a,t,wlen(t)); }
-    case K_INFOLDER: if(!i->parent) return !n->len; item_full(i->parent,&b); { int L=b.n; if(L&&b.p[L-1]=='\\') L--; r=eqf(b.p,L,n->txt,n->len,f); } break;
+    case K_INFOLDER: if(!i->parent){ return !n->len; int k=stem_ini(i); return k<i->len&&eqf(i->name,k-1,n->txt,n->len,f); } item_full(i->parent,&b); { int L=b.n; if(L&&b.p[L-1]=='\\') L--; r=eqf(b.p,L,n->txt,n->len,f); } break;
     case K_SHELL: item_full(i,&b); r=b.n>n->len&&b.p[n->len]=='\\'&&eqf(b.p,n->len,n->txt,n->len,f); break;
     case K_DUPE: case K_CHILD: return inv(n,i); case K_START: if((f&F_PATH)){ item_full(i,&b); r=b.n>=n->len&&eqf(b.p,n->len,n->txt,n->len,f); break; } return i->len>=n->len&&eqf(i->name,n->len,n->txt,n->len,f); case K_END: if((f&F_PATH)){ item_full(i,&b); r=b.n>=n->len&&eqf(b.p+b.n-n->len,n->len,n->txt,n->len,f); break; } return i->len>=n->len&&eqf(i->name+i->len-n->len,n->len,n->txt,n->len,f);
     case K_COUNT: return TRUE; case K_FLIST: for(int k=0;k<n->nlist&&!r;k++){ WCHAR *t=n->list[k]; int bs=0; for(WCHAR *z=t;*z;z++) bs|=*z=='\\'; if(bs){ b.n=0; item_full(i,&b); r=eqf(b.p,b.n,t,wlen(t),f); } else r=eqf(i->name,i->len,t,wlen(t),f); } break;
@@ -232,6 +254,10 @@ static BOOL ev(QN *n,Item *i){ switch(n->op){ case N_AND: return ev(n->a,i)&&ev(
 BOOL q_puro(const Query *q){ if(!q) return TRUE;
   for(QN *n=q->all;n;n=n->next) if(n->op==N_TERM) switch(n->kind){ case K_ALL: case K_NONE: case K_TEXT: case K_WILD: case K_REGEX: case K_SIZE: case K_DATE: case K_LEN: case K_PARENTS: case K_RUNS: case K_CCOUNT: case K_CFILES: case K_CFOLD: case K_EXT: case K_ATTR: case K_INFOLDER: case K_CHILD: case K_ROOT: case K_EMPTY: case K_DUPE: case K_START: case K_END: case K_COUNT: case K_FLIST: case K_FLISTNAME: case K_SHELL: case K_CHAR: break; default: return FALSE; } return TRUE; }
 /* termos que so olham nome, tamanho e tipo do proprio item: bastam os dados de Leve */
+/* precisa abrir arquivos para responder */
+BOOL q_lenta(const Query *q){
+  (void)q;
+  return FALSE; }
 BOOL q_leve(const Query *q){ if(!q) return TRUE; for(QN *n=q->all;n;n=n->next) if(n->op==N_TERM){ if(n->flags&(F_LOC|F_PATH|F_PW)) return FALSE; switch(n->kind){ case K_ALL: case K_NONE: case K_TEXT: case K_WILD: case K_REGEX: case K_SIZE: case K_EXT: case K_LEN: case K_CHAR: case K_START: case K_END: case K_COUNT: break; default: return FALSE; } } return TRUE; }
 BOOL q_match(Query *q,Item *i,Db *d){ (void)d;
   return !i->dead&&!i->imp&&(!q->root||ev(q->root,i)); }
