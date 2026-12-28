@@ -15,8 +15,8 @@ What does not match the original program. The list comes from the comparisons de
 | Check for updates on startup | Available | The option is stored, no check is made. **Help > Check for Updates** opens the voidtools download page |
 | Thumbnails | | 69 different pixels on the test screen |
 | Junction that leads back to a parent folder | Followed until the path is too long | Stops at the repetition. This is deliberate |
-| Position of the first window saved by a command-line switch | Chosen by Windows | Another position |
 | Setup engine | NSIS | Own program with the same pages. The **Installing** page passes faster |
+| After the installer closes | An empty `ns*.tmp\Everything` folder stays in `%TEMP%` | Nothing stays |
 | Repeated lines in an `.efu` list | One of them stays, with no fixed rule | Always the last one |
 | Folder moved to another folder while the program is open | Empty in the index until the next full read | Its contents stay visible |
 

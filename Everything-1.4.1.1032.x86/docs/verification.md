@@ -49,6 +49,10 @@ These comparisons were made during the work, with successive builds. The tests o
 |---|---|
 | Effect of each installation switch | Same in 32 combinations |
 | Service: name, account, start type, removal | Same |
+| Unknown switch and `-?`: windows, files and what is left after closing | Same |
+| Position and size of the first window with no settings | Same rule: Windows chooses |
+| Settings saved after sessions with and without a window, in sequence | 741 lines, equal except the position of the window |
+| When `Everything.db` is written: first index, `-reindex`, `-rescan-all`, `-update`, exit | Same: only by `-update` and on exit |
 | NTFS volume read by the service | Same list of files |
 | Files created, renamed, moved, changed and deleted, with the program open or closed | Same |
 | Everything SDK, official library and the one built here | Equal, except the access date, which also changes between two runs of the original |

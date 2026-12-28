@@ -26,7 +26,7 @@ static void color(WBuf *b,int c){ if(c!=-1) wb_fmt(b,L"#%06x",c); }
 #define LISTI(name,arr,n,expr) do{ a8(&b,name "="); for(int i=0;i<n;i++){ if(i) wb_chr(&b,','); wb_fmt(&b,L"%d",(int)(expr)); } a8(&b,"\r\n"); }while(0)
 #define LISTS(name,n,expr) do{ a8(&b,name "="); for(int i=0;i<n;i++){ if(i) wb_chr(&b,','); quoted(&b,expr); } a8(&b,"\r\n"); }while(0)
 /* grava em .tmp e renomeia; na 1.5 a primeira gravacao guarda o .ini anterior em .backup.ini (menos com -config) */
-static BOOL grava(const WCHAR *fn,WBuf *b){ extern BOOL ini_bk; extern WCHAR *cfg_arg;  WCHAR *tmp=wfmt(L"%s.tmp",fn); BOOL ok=file_write_utf8(tmp,b->p,b->n,FALSE)&&MoveFileExW(tmp,fn,MOVEFILE_REPLACE_EXISTING); mem_free(tmp); wb_free(b); return ok; }
+static BOOL grava(const WCHAR *fn,WBuf *b){ extern BOOL ini_bk; extern WCHAR *cfg_arg;  dir_of_file(fn); WCHAR *tmp=wfmt(L"%s.tmp",fn); BOOL ok=file_write_utf8(tmp,b->p,b->n,FALSE)&&MoveFileExW(tmp,fn,MOVEFILE_REPLACE_EXISTING); mem_free(tmp); wb_free(b); return ok; }
 BOOL ini_save(const WCHAR *fn){ WBuf b={0};  a8(&b,"; Please make sure Everything is not running before modifying this file.\r\n[Everything]\r\n"); if(!appdata){ wb_fmt(&b,L"run_as_admin=%d\r\n",run_as_admin);
   }
   for(int i=0;i<I_COUNT;i++){ if(lite_skip(INI[i].name)) continue; a8(&b,INI[i].name); if(INI[i].type==2){ wb_chr(&b,'='); for(const WCHAR *s=isv[i];*s&&*s!='\n';s++) wb_chr(&b,*s); a8(&b,"\r\n"); } else if(INI[i].type==3) wb_fmt(&b,L"=0x%08x\r\n",iv[i]); else wb_fmt(&b,L"=%d\r\n",iv[i]); }
@@ -79,7 +79,7 @@ void filters_default(void){ static const WCHAR *D[][3]={
  }; if(fhas(D[0][0])) return; for(int i=0;i<8;i++) if(!fhas(D[i][0])) fadd(D[i][0],D[i][1],D[i][2],0,0,0,i>0,0,0); }
 /* a 1.5 guarda o arquivo anterior em .backup.csv quando o conteudo muda (csv_backup) */
 static void csv_grava(const WCHAR *f,WBuf *b){
-    file_write_utf8(f,b->p,b->n,FALSE); }
+    dir_of_file(f); file_write_utf8(f,b->p,b->n,FALSE); }
 void filters_load(void){ WCHAR *f=datafile(L"Filters"),*t=file_read_text_utf8(f); mem_free(f); nfilters=0; if(t){ const WCHAR *p=t; int n,hn=0; WCHAR **h=csv_row(&p,&hn),**r; int cx[9]; for(int i=0;i<9;i++) cx[i]=h?colix(h,hn,FH[i]):-1; if(h) csv_free(h,hn); while((r=csv_row(&p,&n))){ if(n>1) fadd(G(0),G(6),G(7),geti(G(1)),geti(G(2)),geti(G(3)),geti(G(4)),geti(G(5)),geti(G(8))); csv_free(r,n); } mem_free(t); } filters_default(); }
 void filters_save(void){ WBuf b={0}; for(int i=0;i<9;i++){ if(i) wb_chr(&b,','); wb_str(&b,FH[i]); } wb_str(&b,L"\r\n"); for(int i=0;i<nfilters;i++){ Filter *f=&filters[i]; csv_put(&b,f->name); wb_fmt(&b,L",%d,%d,%d,%d,%d,",f->mcase,f->mword,f->mpath,f->mdia,f->regex); csv_put(&b,f->search); wb_chr(&b,','); if(*f->macro) csv_put(&b,f->macro); wb_chr(&b,','); if(f->key) wb_fmt(&b,L"%d",f->key); wb_str(&b,L"\r\n"); } WCHAR *fn=datafile(L"Filters"); csv_grava(fn,&b); mem_free(fn); wb_free(&b); }
 /* Bookmarks.csv: 17 colunas; campo vazio = "nao lembrar" (-1 / NULL) */

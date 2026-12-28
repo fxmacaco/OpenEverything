@@ -61,6 +61,10 @@ These comparisons were made during the work, with successive builds. The tests o
 |---|---|
 | Effect of each installation switch | Same in 44 combinations |
 | Service: name, account, start type, removal | Same |
+| Unknown switch and `-?`: windows, files and what is left after closing | Same |
+| Position and size of the first window with no settings | Same: centred in the work area |
+| Settings saved after sessions with and without a window, in sequence | 3,708 lines, all equal |
+| When `Everything.db` is written: first index, `-reindex`, `-rescan-all`, `-update`, exit | Same: only by `-update` and on exit |
 | NTFS volume read by the service | Same list of files |
 | Files created, renamed, moved, changed and deleted, with the program open or closed | Same |
 | Plug-in switches and the administrator's list | 26 steps, all equal |

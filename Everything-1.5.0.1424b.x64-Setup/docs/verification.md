@@ -59,10 +59,16 @@ These comparisons were made during the work, with successive builds. The tests o
 
 | Comparison | Result |
 |---|---|
-| Silent installation: files, registry, shortcuts, associations | Only the size shown in **Installed apps** differs |
-| Uninstallation: what is removed and what stays | Same |
+| Silent installation: files, registry and the order of its values, shortcuts, associations | Only the size shown in **Installed apps** differs |
+| Pages of the installer and of the removal, control by control | 8 pages, equal except the free space needed: 7 MB in the original, 4 MB here |
+| Installation in another folder with `/D=`, and again on top with the program open | Same |
+| Uninstallation: what is removed and what stays | Same. The two data folders in `AppData` stay, empty |
 | Effect of each installation switch | Same in 44 combinations |
 | Service: name, account, start type, removal | Same |
+| Unknown switch and `-?`: windows, files and what is left after closing | Same |
+| Position and size of the first window with no settings | Same: centred in the work area |
+| Settings saved after sessions with and without a window, in sequence | 3,708 lines, all equal |
+| When `Everything.db` is written: first index, `-reindex`, `-rescan-all`, `-update`, exit | Same: only by `-update` and on exit |
 | NTFS volume read by the service | Same list of files |
 | Files created, renamed, moved, changed and deleted, with the program open or closed | Same |
 | Plug-in switches and the administrator's list | 26 steps, all equal |

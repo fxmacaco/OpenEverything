@@ -5,7 +5,7 @@
 Everything is the voidtools program that finds files by name as you type. This is a reconstruction of `Everything-1.5.0.1424b.x64-Setup.exe` in plain C, written from the analysis of the original executables: index, search parser, regex engine, NTFS reader, service, plug-in host, windows and installer.
 
 - **Original:** `Everything-1.5.0.1424b.x64-Setup.exe` (`3,071,656` bytes, SHA-256 `ca2b380da56fbbe4a52332ec451a5c88c36d98c795be01f6f43730bb6db86652`)
-- **Built here:** `OpenEverything-1.5.0.1424b.x64-Setup.exe` (`2,422,272` bytes)
+- **Built here:** `OpenEverything-1.5.0.1424b.x64-Setup.exe` (`2,422,784` bytes)
 - **Source:** 99 files in `src/`, about 22,400 lines, many of them tables taken from the original program
 - **No runtime and no libraries:** GCC and Python are enough to build. The program imports only DLLs that come with Windows
 - **Not identical:** the differences that are known are listed in [Known Differences](docs/known-differences.md)

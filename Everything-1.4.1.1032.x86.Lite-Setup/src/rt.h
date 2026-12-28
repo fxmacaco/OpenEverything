@@ -25,7 +25,7 @@ void wb_add(WBuf *b, const WCHAR *s, int n); void wb_str(WBuf *b, const WCHAR *s
 void wb_fmt(WBuf *b, const WCHAR *f, ...); void wb_free(WBuf *b); void wb_u64(WBuf *b, u64 v); void wb_commas(WBuf *b, u64 v);
 /* %s=WCHAR* %S=WCHAR* %d %u %I64u %02d %04d %x %08x %c %% */
 WCHAR *wfmt(const WCHAR *f, ...); void wb_vfmt(WBuf *b, const WCHAR *f, va_list a);
-WCHAR *file_read_text_utf8(const WCHAR *fn); u8 *file_read(const WCHAR *fn, u32 *n); BOOL file_write_utf8(const WCHAR *fn, const WCHAR *s, int n, BOOL bom);
+WCHAR *file_read_text_utf8(const WCHAR *fn); u8 *file_read(const WCHAR *fn, u32 *n); BOOL file_write_utf8(const WCHAR *fn, const WCHAR *s, int n, BOOL bom); extern BOOL appdata_dirs; void dir_of_file(const WCHAR *f);
 int bz2_decompress(const u8 *in, u32 inlen, u8 **out, u32 *outlen); /* 0 = ok */
 typedef int (*cmpfn)(const void *a, const void *b);
 void ptr_sort(void **a, int n, cmpfn f); /* estavel (merge) */

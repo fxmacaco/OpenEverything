@@ -16,7 +16,7 @@ What does not match the original program. The list comes from the comparisons de
 | Check for updates on startup | Available | The option is stored, no check is made. **Help > Check for Updates** opens the voidtools download page |
 | Thumbnails | | 50 different pixels on the test screen |
 | Junction that leads back to a parent folder | Followed until the path is too long | Stops at the repetition. This is deliberate |
-| Position of the first window saved by a command-line switch | Chosen by Windows | Another position |
+| Free space asked by the installer | 7 MB | 4 MB, the real size of the files here |
 
 ## 2. Not Implemented
 

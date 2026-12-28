@@ -5,6 +5,7 @@ AcquireSRWLockShared
 CloseHandle
 CompareStringOrdinal
 CreateEventW
+CreateDirectoryW
 CreateFileW
 CreateSemaphoreW
 CreateThread

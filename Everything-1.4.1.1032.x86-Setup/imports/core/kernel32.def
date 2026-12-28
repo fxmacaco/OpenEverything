@@ -2,6 +2,7 @@ LIBRARY kernel32.dll
 EXPORTS
 CloseHandle@4
 CompareStringOrdinal@20
+CreateDirectoryW@8
 CreateEventW@16
 CreateFileW@28
 CreateSemaphoreW@16

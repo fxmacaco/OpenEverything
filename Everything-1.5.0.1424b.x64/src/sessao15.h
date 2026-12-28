@@ -172,7 +172,7 @@ static void session_save(void){
     if(!wrote){ wb_free(&b); return; }
     wb_str(&b,L"\r\n]\r\n");
     WCHAR *file=session_path(L".json"),*tmp=session_path(L".json.tmp"),*bak=session_path(L".backup.json"); (void)bak;
-    WCHAR *old=file_read_text_utf8(file); DWORD fa=GetFileAttributesW(file);
+    dir_of_file(file); WCHAR *old=file_read_text_utf8(file); DWORD fa=GetFileAttributesW(file);
     if(!(fa!=INVALID_FILE_ATTRIBUTES&&fa&FILE_ATTRIBUTE_READONLY)&&(!old||lstrcmpW(old,b.p)) && file_write_utf8(tmp,b.p,b.n,FALSE)){
         MoveFileExW(tmp,file,MOVEFILE_REPLACE_EXISTING|MOVEFILE_WRITE_THROUGH);
     }

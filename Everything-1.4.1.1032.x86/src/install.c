@@ -18,9 +18,11 @@ static void fechatudo(void){ fecha(instance);  }
 static BOOL copia(const WCHAR *s,const WCHAR *d){ for(int i=0;i<10;i++){ if(CopyFileW(s,d,FALSE)) return TRUE; DWORD e=GetLastError(); if(e!=ERROR_ACCESS_DENIED&&e!=ERROR_SHARING_VIOLATION&&e!=ERROR_USER_MAPPED_FILE) break; Sleep(500); } return FALSE; }
 BOOL install_to(const WCHAR *dir,const WCHAR *opt,BOOL c15){ (void)c15; fechatudo(); svc_stop(FALSE); int e=SHCreateDirectoryExW(0,dir,0); if(e&&e!=ERROR_ALREADY_EXISTS&&e!=ERROR_FILE_EXISTS) return FALSE; u64 tam=0; for(int i=0;i<5;i++){ WCHAR *s=wfmt(L"%s\\%s",exe_dir,F[i]),*d=wfmt(L"%s\\%s",dir,F[i]); BOOL ok=TRUE; WIN32_FILE_ATTRIBUTE_DATA a; if(GetFileAttributesExW(s,0,&a)){ tam+=a.nFileSizeLow; if(lstrcmpiW(s,d)) ok=copia(s,d); } mem_free(s); mem_free(d); if(!ok) return FALSE; }
   WCHAR *ex=wfmt(L"%s\\Everything.exe",dir); HKEY k; if(!RegCreateKeyExW(HKEY_LOCAL_MACHINE,UK,0,0,0,KEY_WRITE,0,&k,0)){
-    WCHAR *q=wfmt(L"%s\\Uninstall.exe",dir); sz(k,L"DisplayVersion",L"1.4.1.1032"); dw(k,L"EstimatedSize",3072);
+    WCHAR *q=wfmt(L"%s\\Uninstall.exe",dir);
     sz(k,L"DisplayName",L"Everything 1.4.1.1032 (x86)");
-    sz(k,L"DisplayIcon",ex); sz(k,L"InstallLocation",dir); sz(k,L"Publisher",L"voidtools"); sz(k,L"UninstallString",q); dw(k,L"NoModify",1); dw(k,L"NoRepair",1); RegCloseKey(k); mem_free(q); }
+    /* the values are created in the order of the original */
+    sz(k,L"UninstallString",q); dw(k,L"NoModify",1); dw(k,L"NoRepair",1); sz(k,L"Publisher",L"voidtools"); dw(k,L"EstimatedSize",3072); sz(k,L"DisplayIcon",ex); sz(k,L"DisplayVersion",L"1.4.1.1032"); sz(k,L"InstallLocation",dir);
+    RegCloseKey(k); mem_free(q); }
   if(!RegCreateKeyExW(HKEY_LOCAL_MACHINE,VK,0,0,0,KEY_WRITE,0,&k,0)){ sz(k,L"InstallLocation",dir);  RegCloseKey(k); }
 
   DWORD rc=0; if(opt&&*opt&&!runsh(ex,opt,SW_SHOWNORMAL,TRUE,&rc)) rc=1; mem_free(ex); return rc==0; }

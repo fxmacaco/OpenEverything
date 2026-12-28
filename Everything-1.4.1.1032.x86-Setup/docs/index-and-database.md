@@ -86,6 +86,6 @@ Each item has 60 bytes followed by its name:
 
 After the items there may be a block `0x31474643` with the configuration the index was built from and the next rescan time of each folder.
 
-The file is written to `Everything.db.tmp` and then renamed. A file with another signature, another version or impossible sizes is ignored, and the index is built again.
+With the default settings the file is saved when the program closes and by `-update`. Reading the folders again does not save it. The original does the same. The file is written to `Everything.db.tmp` and then renamed. A file with another signature, another version or impossible sizes is ignored, and the index is built again.
 
 If the index came only from folders and lists, and the configuration is the same, the saved file is used without scanning again. With volumes, the saved file is shown at once while the volumes are read again in the background, and the new index then takes its place.

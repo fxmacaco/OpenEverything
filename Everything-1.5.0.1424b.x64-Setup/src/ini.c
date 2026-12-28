@@ -31,7 +31,7 @@ static void m15(WBuf *b); BOOL ini_puro; /* gravacao so pela linha de comando, a
 void keys15(void){ mem_free(keys); keys=mem_alloc(512*sizeof *keys); nkeys=0; for(int i=0;i<(int)(sizeof TECL15/sizeof *TECL15);i++){ const WCHAR *s=x15s(TECL15[i].n); while(s&&*s){ int v=0; while(*s>='0'&&*s<='9') v=v*10+*s++-'0'; if(v&&nkeys<512){ keys[nkeys].cmd=TECL15[i].c; keys[nkeys].mod=v>>8; keys[nkeys++].vk=v&255; } while(*s&&(*s<'0'||*s>'9')) s++; } } }
 void ini_def15(void){ WBuf b={0}; a8(&b,INI15); ini_text(b.p); keys15(); }
 /* grava em .tmp e renomeia; na 1.5 a primeira gravacao guarda o .ini anterior em .backup.ini (menos com -config) */
-static BOOL grava(const WCHAR *fn,WBuf *b){ extern BOOL ini_bk; extern WCHAR *cfg_arg; if(!cfg_arg&&ini_bk){ ini_bk=FALSE; int n=wlen(fn); if(n>4){ WCHAR *c=wndup(fn,n-4),*k=wfmt(L"%s.backup.ini",c); MoveFileExW(fn,k,MOVEFILE_REPLACE_EXISTING); mem_free(k); mem_free(c); } } WCHAR *tmp=wfmt(L"%s.tmp",fn); BOOL ok=file_write_utf8(tmp,b->p,b->n,FALSE)&&MoveFileExW(tmp,fn,MOVEFILE_REPLACE_EXISTING); mem_free(tmp); wb_free(b); return ok; }
+static BOOL grava(const WCHAR *fn,WBuf *b){ extern BOOL ini_bk; extern WCHAR *cfg_arg; if(!cfg_arg&&ini_bk){ ini_bk=FALSE; int n=wlen(fn); if(n>4){ WCHAR *c=wndup(fn,n-4),*k=wfmt(L"%s.backup.ini",c); MoveFileExW(fn,k,MOVEFILE_REPLACE_EXISTING); mem_free(k); mem_free(c); } } dir_of_file(fn); WCHAR *tmp=wfmt(L"%s.tmp",fn); BOOL ok=file_write_utf8(tmp,b->p,b->n,FALSE)&&MoveFileExW(tmp,fn,MOVEFILE_REPLACE_EXISTING); mem_free(tmp); wb_free(b); return ok; }
 static void g15put(WBuf *b,int ap);
 BOOL ini_save(const WCHAR *fn){ WBuf b={0}; { for(int i=1;i<nfolders;i++){ FolderCfg q=folders[i]; int j=i; for(;j&&lstrcmpiW(folders[j-1].path,q.path)>0;j--) folders[j]=folders[j-1]; folders[j]=q; } for(int i=1;i<nexfold;i++){ WCHAR *q=exfold[i]; int j=i; for(;j&&lstrcmpiW(exfold[j-1],q)>0;j--) exfold[j]=exfold[j-1]; exfold[j]=q; } } a8(&b,"; Please make sure Everything is not running before modifying this file.\r\n[Everything]\r\n");
   for(int i=0;i<I_COUNT;i++){ if(lite_skip(INI[i].name)) continue; a8(&b,INI[i].name); if(INI[i].type==2){ wb_chr(&b,'='); for(const WCHAR *s=isv[i];*s&&*s!='\n';s++) wb_chr(&b,*s); a8(&b,"\r\n"); } else if(INI[i].type==3&&(lstrcmpA(INI[i].name,"cancel_delay"))) wb_fmt(&b,L"=0x%08x\r\n",iv[i]); else wb_fmt(&b,L"=%d\r\n",iv[i]); }
@@ -175,7 +175,7 @@ void filters_default(void){ static const WCHAR *D[][3]={
 /* a 1.5 guarda o arquivo anterior em .backup.csv quando o conteudo muda (csv_backup) */
 static void csv_grava(const WCHAR *f,WBuf *b){
   if(x15("csv_backup")){ WCHAR *v=file_read_text_utf8(f); if(v&&lstrcmpW(v,b->p?b->p:L"")){ int k=wlen(f); WBuf q={0}; wb_add(&q,f,k>4?k-4:k); wb_str(&q,L".backup.csv"); MoveFileExW(f,q.p,MOVEFILE_REPLACE_EXISTING); wb_free(&q); } mem_free(v); }
-    file_write_utf8(f,b->p,b->n,FALSE); }
+    dir_of_file(f); file_write_utf8(f,b->p,b->n,FALSE); }
 /* Filters.csv e Bookmarks.csv da 1.5: 17 e 25 colunas */
 static const WCHAR *F5[17]={L"Name",L"Case",L"Whole Word",L"Path",L"Diacritics",L"Prefix",L"Suffix",L"Ignore Punctuation",L"Ignore Whitespace",L"Regex",L"Search",L"Columns",L"Sort",L"Descending",L"View",L"Macro",L"Key"},*B5[25]={L"Name",L"Type",L"Folder",L"Case",L"Whole Word",L"Path",L"Diacritic",L"Prefix",L"Suffix",L"Ignore Punctuation",L"Ignore Whitespace",L"Regex",L"Search",L"Filter",L"Columns",L"Sort",L"Descending",L"View",L"Index",L"File List",L"Host",L"Link Type",L"Macro",L"Key",L"Icon"};
 static int opt5(const WCHAR *v){ return *v?geti(v):-1; }
