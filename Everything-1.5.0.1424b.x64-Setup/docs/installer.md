@@ -66,7 +66,7 @@ Name `Everything`, automatic start, running `Everything.exe -svc`. It exists onl
 
 ### Removal
 
-The uninstaller deletes the program, its settings, lists and index, the service, the shortcuts and the keys above. It also cleans the data folders of the other user profiles. Files it does not know are left, and so is the folder if it is not empty.
+The uninstaller deletes the program, its settings, lists and index, the service, the shortcuts and the keys above. It also cleans the data folders of the other user profiles. The `Everything` folders in `%APPDATA%` and `%LOCALAPPDATA%` stay, empty, as with the original. Files it does not know are left, and so is the folder if it is not empty.
 
 ## 5. Package Format
 

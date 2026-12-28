@@ -49,16 +49,10 @@ These comparisons were made during the work, with successive builds. The tests o
 |---|---|
 | Silent installation: files, registry and the order of its values, shortcuts, associations | Same |
 | Pages of the installer and of the removal, control by control | 9 pages, all equal |
-| Installation in another folder with `/D=`, and again on top with the program open | Same |
 | Uninstallation: what is removed and what stays | Same |
-| Effect of each installation switch | Same in 32 combinations |
 | Service: name, account, start type, removal | Same |
-| Unknown switch and `-?`: windows, files and what is left after closing | Same |
-| Position and size of the first window with no settings | Same rule: Windows chooses |
-| Settings saved after sessions with and without a window, in sequence | 741 lines, equal except the position of the window |
-| When `Everything.db` is written: first index, `-reindex`, `-rescan-all`, `-update`, exit | Same: only by `-update` and on exit |
-| NTFS volume read by the service | Same list of files |
-| Files created, renamed, moved, changed and deleted, with the program open or closed | Same |
+
+The other Sandbox comparisons were made with the complete 1.4, not repeated with this package: installation in another folder and on top, installation switches, help window, first window, saved settings, when `Everything.db` is written, and the NTFS volume.
 
 ## 4. Performance
 

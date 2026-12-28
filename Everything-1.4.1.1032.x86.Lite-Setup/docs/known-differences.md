@@ -31,3 +31,4 @@ What does not match the original program. The list comes from the comparisons de
 | Display scaling of 125% and 150% | Not run |
 | Indexes with millions of files | The largest had 200,000 items |
 | Windows versions other than 11 | Not run |
+| Installation in another folder and on top, installation switches, saved settings and NTFS volume with this package | Run only with the complete 1.4 |
